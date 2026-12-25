@@ -1,0 +1,2558 @@
+{
+ "id": "dac",
+ "updated": "2026-12-24T08:21:07+00:00",
+ "years": [
+  {
+   "year": 2026,
+   "known": 656,
+   "from_arxiv": 0,
+   "papers": [
+    {
+     "id": "2602.22896",
+     "title": "DySL-VLA: Efficient Vision-Language-Action Model Inference via Dynamic-Static Layer-Skipping for Robot Manipulation",
+     "url": "https://arxiv.org/abs/2602.22896",
+     "abstract": "Vision-Language-Action (VLA) models have shown remarkable success in robotic tasks like manipulation by fusing a language model's reasoning with a vision model's 3D understanding. However, their high computational cost remains a major obstacle for real-world applications that require real-time performance. We observe that the actions within a task have varying levels of importance: critical steps demand high precision, while less important ones can tolerate more variance. Leveraging this insight, we propose DySL-VLA, a novel framework that addresses computational cost by dynamically skipping VLA layers based on each action's importance. DySL-VLA categorizes its layers into two types:…",
+     "authors": [
+      "Ze-Bin Yang",
+      "Yijiahao Qi",
+      "Tong Xie",
+      "Bo Yu",
+      "Shao-Shan Liu",
+      "Meng Li"
+     ],
+     "cites": 24,
+     "topics": [
+      "robot",
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2603.01581",
+     "title": "KERV: Kinematic-Rectified Speculative Decoding for Embodied VLA Models",
+     "url": "https://arxiv.org/abs/2603.01581",
+     "abstract": "Vision-Language-Action (VLA) models build a token-domain robot control paradigm, yet suffer from low speed. Speculative Decoding (SD) is an optimization strategy that can boost inference speed. Two key issues emerge when integrating VLA and SD: first, SD relies on re-inference to address token errors, which is computationally expensive; second, to mitigate token errors, the acceptance threshold in SD requires careful adjustment. Existing works fail to address the above two issues effectively. Meanwhile, as the bridge between AI and the physical world, existing embodied intelligence has overlooked the application of robotic kinematics. To address these issues, we innovatively combine…",
+     "authors": [
+      "Zi-Hao Zheng",
+      "Z. Mao",
+      "Mao-Liang Li",
+      "Jia-Yu Chen",
+      "Xin-Hao Sun"
+     ],
+     "more": 4,
+     "cites": 22,
+     "topics": [
+      "robot",
+      "vision"
+     ]
+    },
+    {
+     "id": "2604.15082",
+     "title": "Autonomous Evolution of EDA Tools: Multi-Agent Self-Evolved ABC",
+     "url": "https://arxiv.org/abs/2604.15082",
+     "abstract": "This paper introduces the first self-evolving logic synthesis framework, which leverages Large Language Model (LLM) agents to autonomously improve the source code of ABC, the widely adopted logic synthesis system. Our framework operates on the entire integrated ABC codebase, and the output repository preserves its single-binary execution model and command interface. In the initial evolution cycle, we bootstrap the system using existing prior open-source synthesis components, covering flow tuning, logic minimization, and technology mapping, but without manually injecting new heuristics. On top of this foundation, a team of LLM-based agents iteratively rewrites and evolves specific…",
+     "authors": [
+      "Cun-Xi Yu",
+      "Hao-Xing Ren"
+     ],
+     "cites": 18,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.02811",
+     "title": "ChatSVA: Bridging SVA Generation for Hardware Verification via Task-Specific LLMs",
+     "url": "https://arxiv.org/abs/2604.02811",
+     "abstract": "Functional verification consumes over 50% of the IC development lifecycle, where SystemVerilog Assertions (SVAs) are indispensable for formal property verification and enhanced simulation-based debugging. However, manual SVA authoring is labor-intensive and error-prone. While Large Language Models (LLMs) show promise, their direct deployment is hindered by low functional accuracy and a severe scarcity of domain-specific data. To address these challenges, we introduce ChatSVA, an end-to-end SVA generation system built upon a multi-agent framework. At its core, the Agent-Bridge platform enables this multi-agent approach by systematically generating high-purity datasets, overcoming the data…",
+     "authors": [
+      "Lik-Tung Fu",
+      "Jie Zhou",
+      "Shao-Kai Ren",
+      "Meng-Li Zhang",
+      "Jia Xiong"
+     ],
+     "more": 4,
+     "cites": 14,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2606.15052",
+     "title": "Special Research Session: PANDA: An LLM-Enhanced Performance-Driven Analog Design Framework Bridging Design Intent and Layout Generation",
+     "url": "https://arxiv.org/abs/2606.15052",
+     "abstract": "Traditional design of analog circuits heavily relies on manual interventions across topology, sizing, and layout, with prior automation addressing stages in isolation. In this work, we propose PANDA, an LLM-enhanced framework that bridges high-level design intent to final layout by actively managing cross-stage dependencies through guided topology synthesis, substructure-aware sizing, and constraint-driven layout generation. This shifts automation from algorithm-centric execution to intent-centric co-design, reducing turnaround time from days or weeks to hours while improving design performance. PANDA is released at https://github.com/PKU-IDEA/PANDA.",
+     "authors": [
+      "Hao-Yi Zhang",
+      "Wei-Jian Fan",
+      "Xiao-Han Gao",
+      "Bing-Yang Liu",
+      "Run-Sheng Wang",
+      "Yi-Bo Lin"
+     ],
+     "cites": 10,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2603.27138",
+     "title": "ScoutAttention: Efficient KV Cache Offloading via Layer-Ahead CPU Pre-computation for LLM Inference",
+     "url": "https://arxiv.org/abs/2603.27138",
+     "abstract": "Large language models encounter critical GPU memory capacity constraints during long-context inference, where KV cache memory consumption severely limits decode batch sizes. While existing research has explored offloading KV cache to DRAM, these approaches either demand frequent GPU-CPU data transfers or impose extensive CPU computation requirements, resulting in poor GPU utilization as the system waits for I/O operations or CPU processing to complete. We propose ScoutAttention, a novel KV cache offloading framework that accelerates LLM inference through collaborative GPU-CPU attention computation. To prevent CPU computation from bottlenecking the system, ScoutAttention introduces GPU-CPU…",
+     "authors": [
+      "Qiu-Yang Zhang",
+      "Kai Zhou",
+      "Ding Tang",
+      "Kai Lu",
+      "Cheng Li"
+     ],
+     "more": 3,
+     "cites": 9,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.08891",
+     "title": "Ortho2CAD: 3D CAD generation from orthographic drawings using vision language models",
+     "url": "https://arxiv.org/abs/2607.08891",
+     "abstract": "Engineering design intent is often communicated through rasterized orthographic drawings. However, downstream workflows inherently require editable and parametrically defined 3D computer-aided design (CAD) models. To bridge this gap, we introduce Ortho2CAD, a vision-language model (VLM) specifically designed to translate rasterized orthographic drawings directly into editable CadQuery code, which can then be seamlessly converted into 3D CAD models. To train the model effectively, we utilize supervised fine-tuning (SFT) for instances where explicit CadQuery code labels already exist, and we apply geometry-grounded reinforcement learning (RL) to optimize the model in scenarios where…",
+     "authors": [
+      "Aditya Joglekar",
+      "Amit Regmi",
+      "Kenji Shimada",
+      "L. Kara"
+     ],
+     "cites": 9,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2602.23592",
+     "title": "KEEP: A KV-Cache-Centric Memory Management System for Efficient Embodied Planning",
+     "url": "https://arxiv.org/abs/2602.23592",
+     "abstract": "Memory-augmented Large Language Models (LLMs) have demonstrated remarkable capability for complex and long-horizon embodied planning. By keeping track of past experiences and environmental states, memory enables LLMs to maintain a global view, thereby avoiding repetitive exploration. However, existing approaches often store the memory as raw text, leading to excessively long prompts and high prefill latency. While it is possible to store and reuse the KV caches, the efficiency benefits are greatly undermined due to frequent KV cache updates. In this paper, we propose KEEP, a KV-cache-centric memory management system for efficient embodied planning. KEEP features 3 key innovations: (1) a…",
+     "authors": [
+      "Ze-Bin Yang",
+      "Tong Xie",
+      "Bao-Tong Lu",
+      "Shao-Shan Liu",
+      "Bo Yu",
+      "Meng Li"
+     ],
+     "cites": 9,
+     "topics": [
+      "llm",
+      "robot"
+     ]
+    },
+    {
+     "id": "2608.14575",
+     "title": "HW-Router: Hardware-Aware Routing for Scalable Multi-LLM Serving",
+     "url": "https://arxiv.org/abs/2608.14575",
+     "abstract": "Modern large language model (LLM) serving platforms deploy multiple models across different GPUs, requiring routers to direct incoming queries to appropriate LLMs. However, existing routing approaches primarily rely on static model attributes such as size or FLOPs to estimate serving costs. This static cost modeling fails to capture the dynamic behavior of real deployments, where the same model can exhibit vastly different inference latencies depending on hardware type (e.g., H100 vs. V100), current system load (e.g., running and waiting queue lengths), and resource contention (e.g., KV-cache usage and GPU utilization). Such hardware-agnostic routing leads to suboptimal decisions, resulting…",
+     "authors": [
+      "Ahasan Kabir",
+      "Jiaqi Xue",
+      "Meng Zheng",
+      "Qian Lou"
+     ],
+     "cites": 8,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.10152",
+     "title": "SpecMoE: A Fast and Efficient Mixture-of-Experts Inference via Self-Assisted Speculative Decoding",
+     "url": "https://arxiv.org/abs/2604.10152",
+     "abstract": "The Mixture-of-Experts (MoE) architecture has emerged as a promising approach to mitigate the rising computational costs of large language models (LLMs) by selectively activating parameters. However, its high memory requirements and sub-optimal parameter efficiency pose significant challenges for efficient deployment. Although CPU-offloaded MoE inference systems have been proposed in the literature, they offer limited efficiency, particularly for large batch sizes. In this work, we propose SpecMoE, a memory-efficient MoE inference system based on our self-assisted speculative decoding algorithm. SpecMoE demonstrates the effectiveness of applying speculative decoding to MoE inference without…",
+     "authors": [
+      "Je-Hyeon Bang",
+      "Eun-Yeong Cho",
+      "Ranggi Hwang",
+      "Jin-Won Chung",
+      "Minsoo Rhu"
+     ],
+     "cites": 8,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2605.15537",
+     "title": "RTL-BenchMT: Dynamic Maintenance of RTL Generation Benchmark Through Agent-Assisted Analysis and Revision",
+     "url": "https://arxiv.org/abs/2605.15537",
+     "abstract": "This paper introduces RTL-BenchMT, an agentic framework for dynamically maintaining RTL generation benchmarks. Large Language Models (LLMs) assisted automated RTL generation is one of the most important directions in EDA research. However, current RTL benchmarks face two critical challenges: (1) flawed cases in the benchmarks and (2) overfitting to the benchmarks. Both challenges are difficult to resolve purely by manual engineering effort. To address these issues and systematically reduce human maintenance cost, we propose an automated agentic framework, RTL-BenchMT. RTL-BenchMT focuses on two key applications: (1) automatically identifying and revising flawed benchmark cases and (2)…",
+     "authors": [
+      "Jing Wang",
+      "Shang Liu",
+      "Han Zhou",
+      "Zhi-Yao Xie"
+     ],
+     "cites": 8,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2603.01058",
+     "title": "TriMoE: Augmenting GPU with AMX-Enabled CPU and DIMM-NDP for High-Throughput MoE Inference via Offloading",
+     "url": "https://arxiv.org/abs/2603.01058",
+     "abstract": "To deploy large Mixture-of-Experts (MoE) models cost-effectively, offloading-based single-GPU heterogeneous inference is crucial. While GPU-CPU architectures that offload cold experts are constrained by host memory bandwidth, emerging GPU-NDP architectures utilize DIMM-NDP to offload non-hot experts. However, non-hot experts are not a homogeneous memory-bound group: a significant subset of warm experts exists is severely penalized by high GPU I/O latency yet can saturate NDP compute throughput, exposing a critical compute gap. We present TriMoE, a novel GPU-CPU-NDP architecture that fills this gap by synergistically leveraging AMX-enabled CPU to precisely map hot, warm, and cold experts…",
+     "authors": [
+      "Yu-Dong Pan",
+      "Yin-Tao He",
+      "Tian Han",
+      "Lian Liu",
+      "Shi-Xin Zhao"
+     ],
+     "more": 5,
+     "cites": 7
+    },
+    {
+     "id": "2608.03335",
+     "title": "SPADE: An Input-Adaptive Sparse Attention Engine for Fast Video Diffusion Models Inference",
+     "url": "https://arxiv.org/abs/2608.03335",
+     "abstract": "Video diffusion transformers (vDiTs) generate high quality but pay quadratic self-attention cost, making inference prohibitive at video-token scales. The challenge is input-adaptive sparsity: selecting critical Q/K/V tokens with negligible overhead and executing them for end-to-end gains. We present SPADE, a training-free sparse-attention engine of three parts: (i) vDiT-SSR, spec defining 3D blocking candidates and formalizing dynamic masks via Summarizer/Estimator expressions; (ii) runtime scheme generation using SICS and a head-wise policy; and (iii) an executor with low-overhead index search, flash block-sparse attention, and kernel grouping. Across Hunyuan-Video, Wan 2.1/2.2 (T2V/I2V),…",
+     "authors": [
+      "Shang-Hao Liu",
+      "Ren-Ze Chen",
+      "Si-Ze Zheng",
+      "Yuan-Qiang Liu",
+      "Yun Liang",
+      "Hai-Long Yang"
+     ],
+     "cites": 6,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2604.26591",
+     "title": "MappingEvolve: LLM-Driven Code Evolution for Technology Mapping",
+     "url": "https://arxiv.org/abs/2604.26591",
+     "abstract": "Technology mapping is a critical yet challenging stage in logic synthesis. While Large Language Models (LLMs) have been applied to generate optimization scripts, their potential for core algorithm enhancement remains untapped. We introduce MappingEvolve, an open-source framework that pioneers the use of LLMs to directly evolve technology mapping code. Our method abstracts the mapping process into distinct optimization operators and employs a hierarchical agent-based architecture, comprising a Planner, Evolver, and Evaluator, to guide the evolutionary search. This structured approach enables strategic and effective code modifications. Experiments show our method significantly outperforms…",
+     "authors": [
+      "Rong-Liang Fu",
+      "Yi Liu",
+      "Qiang Xu",
+      "Tsung-Yi Ho"
+     ],
+     "cites": 6,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2603.10042",
+     "title": "Targeted Bit-flip Attacks on LLM-Based Agents",
+     "url": "https://arxiv.org/abs/2603.10042",
+     "abstract": "Targeted bit-flip attacks (BFAs) exploit hardware faults to manipulate model parameters, posing a significant security threat. While prior work targets single-step inference models (e.g., image classifiers), LLM-based agents with multi-stage pipelines and external tools present new attack surfaces, which remain unexplored. This work introduces Flip-Agent, the first targeted BFA framework for LLM-based agents, manipulating both final outputs and tool invocations. Our experiments show that Flip-Agent significantly outperforms existing targeted BFAs on real-world agent tasks, revealing a critical vulnerability in LLM-based agent systems.",
+     "authors": [
+      "Jia-Lai Wang",
+      "Yan-Xuan Wen",
+      "Zhong-Mou Liu",
+      "Yu-Xiao Wu",
+      "Bing-Yi He"
+     ],
+     "more": 2,
+     "cites": 6,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "6771947cfc2df0e041b6eb73c05eb802096550c2",
+     "title": "Syndrome Extraction Circuits with Near-Optimal Depths for Practical Quantum Error Correcting Code Families",
+     "url": "https://www.semanticscholar.org/paper/6771947cfc2df0e041b6eb73c05eb802096550c2",
+     "abstract": "Fault-tolerant quantum computing relies on low-depth and high-fidelity syndrome extraction for quantum error correcting codes. We propose a scheduling strategy for syndrome extraction circuits for the broad class of quasi-abelian lifted-product codes, encompassing both hypergraph product and bicycle codes. Our approach constructs syndrome extraction circuits with CNOT depths no more than one layer above the fundamental lower bound, frequently achieving optimal depth. A pipelined variant further reduces the average depth per round, and the strategy generalizes naturally to higher-dimensional product codes. This scheduling framework enables computational speedups for quantum computing…",
+     "authors": [
+      "D. Tan",
+      "J. P. Ataides",
+      "Varun Menon",
+      "Jin Ming Koh",
+      "Andrei C. Diaconu",
+      "M. Lukin"
+     ],
+     "cites": 6
+    },
+    {
+     "id": "2605.04704",
+     "title": "UVMarvel: an Automated LLM-aided UVM Machine for Subsystem-level RTL Verification",
+     "url": "https://arxiv.org/abs/2605.04704",
+     "abstract": "Verification presents a major bottleneck in Integrated Circuit (IC) development, consuming nearly 70% of total effort. While the Universal Verification Methodology (UVM) improves reuse through structured verification environments, constructing subsystem-level UVM testbenches and generating high-quality stimuli still require extensive manual coding, repeated EDA tool runs, and deep protocol and micro-architectural expertise. We present UVMarvel, an automated verification framework that leverages Large Language Models (LLMs) to build UVM testbenches for subsystem-level RTL. UVMarvel introduces an Intermediate Representation (IR) and a Bus Protocol Library to translate heterogeneous…",
+     "authors": [
+      "Jun-Hao Ye",
+      "Ding-Rong Pan",
+      "Han-Yuan Liu",
+      "Yu-Chen Hu",
+      "Jie Zhou"
+     ],
+     "more": 5,
+     "cites": 5,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2603.16428",
+     "title": "An Efficient Heterogeneous Co-Design for Fine-Tuning on a Single GPU",
+     "url": "https://arxiv.org/abs/2603.16428",
+     "abstract": "Fine-tuning Large Language Models (LLMs) has become essential for domain adaptation, but its memory-intensive property exceeds the capabilities of most GPUs. To address this challenge and democratize LLM fine-tuning, we present SlideFormer, a novel system designed for single-GPU environments. Our innovations are: (1) A lightweight asynchronous engine that treats the GPU as a sliding window and overlaps GPU computation with CPU updates and multi-tier I/O. (2) A highly efficient heterogeneous memory management scheme significantly reduces peak memory usage. (3) Optimized Triton kernels to solve key bottlenecks and integrated advanced I/O. This collaborative design enables fine-tuning of the…",
+     "authors": [
+      "Rui-Jia Yang",
+      "Ze-Yi Wen"
+     ],
+     "cites": 5,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.25326",
+     "title": "AHASD: Asynchronous Heterogeneous Architecture for LLM Adaptive Drafting Speculative Decoding on Mobile Devices",
+     "url": "https://arxiv.org/abs/2604.25326",
+     "abstract": "Speculative decoding enhances the inference efficiency of large language models (LLMs) by generating drafts using a small draft language model (DLM) and verifying them in batches with a large target language model (TLM). However, adaptive drafting inference on a mobile single-NPU-PIM system faces idle overhead in traditional operator-level synchronous execution and wasted computation in asynchronous execution due to fluctuations in draft length. This paper introduces AHASD, a task-level asynchronous mobile NPU-PIM heterogeneous architecture for speculative decoding. Notably, AHASD achieves parallel drafting on the PIM and verification on a single NPU through task-level DLM-TLM decoupling…",
+     "authors": [
+      "Zi-Rui Ma",
+      "Zhi-Hua Fan",
+      "Wen-Xing Li",
+      "Hai-Bin Wu",
+      "Fu-Lin Zhang"
+     ],
+     "more": 2,
+     "cites": 5,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "2601.16986",
+     "title": "Crystal-KV: Efficient KV Cache Management for Chain-of-Thought LLMs via Answer-First Principle",
+     "url": "https://arxiv.org/abs/2601.16986",
+     "abstract": "Chain-of-Thought (CoT) reasoning in large language models (LLMs) significantly improves accuracy on complex tasks, yet incurs excessive memory overhead due to the long think-stage sequences stored in the Key-Value (KV) cache. Unlike traditional generation tasks where all tokens are uniformly important, CoT emphasizes the final answer, rendering conventional KV compression strategies ineffective. In this paper, we present Crystal-KV, an efficient KV cache management framework tailored for CoT reasoning. Our key insight is the answer-first principle. By mapping answer preferences into think-stage attention map, we distinguish between SlipKV, which mainly maintains the reasoning flow but may…",
+     "authors": [
+      "Zi-Han Wang",
+      "Cheng Tang",
+      "Lei Gong",
+      "Cheng Li",
+      "Chao Wang"
+     ],
+     "more": 3,
+     "cites": 5,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2605.17889",
+     "title": "CoX-MoE: Coalesced Expert Execution for High-Throughput MoE Inference with AMX-Enabled CPU-GPU Co-Execution",
+     "url": "https://arxiv.org/abs/2605.17889",
+     "abstract": "The Mixture-of-Experts (MoE) architecture improves computational efficiency via sparse expert activation, but throughput-oriented inference faces substantial GPU memory pressure due to a significant parameter size and intermediate data. Prior works attempt to mitigate this using expert offloading with micro-batching or by offloading computation to the CPU. However, the fragmented workload resulting from micro-batching degrades operational intensity, causing expert execution to become memory-bound. Meanwhile, CPU offloading is constrained by slow PCIe transfers and its limited applicability to attention computation in the decode stage. Consequently, these inefficiencies prevent effective…",
+     "authors": [
+      "Mu-Young Son",
+      "Yi Chen",
+      "Seungjae Yoo",
+      "Soongyu Choi",
+      "Joo-Young Kim"
+     ],
+     "cites": 4
+    },
+    {
+     "id": "c8a7bc97ce53b230bbe8dd5ec019bc3a8d7fe406",
+     "title": "sMoE: Elastic MoE-Based Inference with Serverless Computing via Fine-grained Expert Scaling",
+     "url": "https://www.semanticscholar.org/paper/c8a7bc97ce53b230bbe8dd5ec019bc3a8d7fe406",
+     "abstract": "Mixture-of-Experts (MoE) architecture enables large-scale inference via sparse activation, but skewed, time-varying expert popularity leads to cost-inefficiency. Serverless computing is an attractive substrate due to its fine-grained resource elasticity and billing. Even so, achieving cost-efficient and SLO-compliant scaling for each expert with intra- and inter-layer dependencies under concurrent requests remains fraught with challenges. In this paper, we present sMoE, a topology-aware elastic auto-scaler for serverless MoE inference. Our insight is to treat the deployment of a MoE inference pipeline as a DAG of experts and non-MoE segments. Building on this, sMoE is designed as a deep…",
+     "authors": [
+      "Xiao-Fei Yue",
+      "Zi-Ming Zhao",
+      "Jiongchi Yu",
+      "Hui-Dong Ma",
+      "Zhao-Xuan Li"
+     ],
+     "more": 2,
+     "cites": 4,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.23658",
+     "title": "FlowPlace: Flow Matching for Chip Placement",
+     "url": "https://arxiv.org/abs/2604.23658",
+     "abstract": "Chip placement plays an important role in physical design. While generative models like diffusion models offer promising learning-based solutions, current methods have the following limitations: they use random synthetic data for pre-training, require long sampling times, and often result in overlaps due to their dependence on gradient-based solvers during the sampling process. To overcome these issues, we propose FlowPlace, which features mask-guided synthetic data generation, flow-based efficient training with flexible prior injection, and hard constraint sampling for overlap-free layouts. Experiments on OpenROAD and ICCAD 2015 benchmarks show FlowPlace achieves better PPA metrics, 10–50×…",
+     "authors": [
+      "Peng Xie",
+      "Ke Xue",
+      "Yun-Qi Shi",
+      "Ruo-Tong Chen",
+      "Cheng-Rui Gao"
+     ],
+     "more": 4,
+     "cites": 4
+    },
+    {
+     "id": "2603.15530",
+     "title": "DUET: Disaggregated Hybrid Mamba-Transformer LLMs with Prefill and Decode-Specific Packages",
+     "url": "https://arxiv.org/abs/2603.15530",
+     "abstract": "Large language models operate in distinct compute-bound prefill followed by memory bandwidth-bound decode phases. Hybrid Mamba-Transformer models inherit this asymmetry while adding statespace model (SSM) recurrences and element-wise operations that map poorly to matmul-centric accelerators. This mismatch causes performance bottlenecks, showing that a homogeneous architecture cannot satisfy all requirements. We introduce DUET, a disaggregated accelerator that assigns prefill and decode phases to specialized packages. The Prefill package uses systolic array chiplets with off-package memory for efficient large matrix multiplications and long-sequence SSMs. The Decode package uses vector-unit…",
+     "authors": [
+      "Alish Kanani",
+      "Sang-Won Lee",
+      "Han-Qi Lyu",
+      "Jia-Hao Lin",
+      "Jae-Hyun Park",
+      "U. Ogras"
+     ],
+     "cites": 4,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "2605.17290",
+     "title": "Debug Like a Human: Scaling LLM-based Fault Localization to Processor Design via Block-Level Instruction-Oriented Slicing",
+     "url": "https://arxiv.org/abs/2605.17290",
+     "abstract": "Fault localization in modern processor design code is a critical yet time-consuming step during processor verification. While recent advances in LLM-based techniques for module-level hardware design have shown promising results, automatically localizing bugs in large-scale, project-level processor designs remains challenging. In this paper, we present BluesFL, a novel block-level LLM-based fault localization framework for processor designs. Inspired by the way engineers debug processors, we first propose a dataflow-based code blockization approach to guide LLMs to focus on critical local code context. We further propose a Block-level Instruction-Oriented Slicing (Blues) algorithm that…",
+     "authors": [
+      "Zi-Zhen Liu",
+      "Xiao-Guang Mao",
+      "De-Heng Yang",
+      "Jia-Yu He",
+      "Yi-Hao Qin"
+     ],
+     "more": 4,
+     "cites": 4,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.02120",
+     "title": "GEMM-GS: Accelerating 3D Gaussian Splatting on Tensor Cores with GEMM-Compatible Blending",
+     "url": "https://arxiv.org/abs/2604.02120",
+     "abstract": "Neural Radiance Fields (NeRF) enable 3D scene reconstruction from several 2D images but incur high rendering latency via the point-sampling design. 3D Gaussian Splatting (3DGS) improves upon NeRF with explicit scene representation and an optimized pipeline yet still fails to meet practical real-time demands. Existing acceleration methods overlook the evolving Tensor Cores of modern GPUs because the 3DGS pipeline lacks General Matrix Multiplication (GEMM) operations. This paper proposes GEMM-GS, an acceleration approach utilizing Tensor Cores on GPUs via GEMM-friendly blending transformation. It equivalently reformulates the 3DGS blending process into a GEMM-compatible form to utilize Tensor…",
+     "authors": [
+      "Haomin Li",
+      "Bo-Wen Zhu",
+      "Fang-Xin Liu",
+      "Zong-Wu Wang",
+      "Xin-Ran Liang"
+     ],
+     "more": 2,
+     "cites": 4,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2039ac9b9d926979dc936af7cbf128e6c5c7cb94",
+     "title": "From Fluid Dynamics to Chip Design: PDE Foundation Model Address Data Bottleneck in 3D-ICs Thermal Simulation",
+     "url": "https://www.semanticscholar.org/paper/2039ac9b9d926979dc936af7cbf128e6c5c7cb94",
+     "abstract": "Machine learning can reduce 3D-ICs thermal analysis runtime from hours to seconds, yet most existing ML-based thermal models train each chip independently from scratch, demanding large datasets while failing to exploit the shared mathematical structure between heat conduction and diffusion-type Partial Differential Equations (PDEs). We demonstrate that PDE Foundation Models pretrained on diverse PDE families enable effective transfer to 3D-ICs thermal simulation. Building on this insight, we develop PNO-Therm, a specialized model obtained through targeted fine-tuning, which surpasses the previous state-of-the-art method using less than 20% of the training data. At equal dataset sizes, our…",
+     "authors": [
+      "Zhen Huang",
+      "Hai-Yang Xin",
+      "Dongming Jiang",
+      "Yang-Bo Wei",
+      "Hong Wang"
+     ],
+     "more": 5,
+     "cites": 4
+    },
+    {
+     "id": "2603.13092",
+     "title": "Breaking the Tuning Barrier: Zero-Hyperparameters Yield Multi-Corner Analysis Via Learned Priors",
+     "url": "https://arxiv.org/abs/2603.13092",
+     "abstract": "Yield Multi-Corner Analysis validates circuits across 25+ Process-Voltage-Temperature corners, resulting in a combinatorial simulation cost of O(K×N) where K denotes corners and N exceeds 104 samples per corner. Existing methods face a fundamental trade-off: simple models achieve automation but fail on nonlinear circuits, while advanced AI models capture complex behaviors but require hours of hyperpa-rameter tuning per design iteration, forming the Tuning Barrier. We break this barrier by replacing engineered priors (i.e., model specifications) with learned priors from a foundation model pre-trained on millions of regression tasks. This model performs in-context learning, instantly adapting…",
+     "authors": [
+      "Wei W. Xing",
+      "Kai-Qi Huang",
+      "Jia-Zhan Liu",
+      "Hong-Fei Qiu",
+      "Shan Shen"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2602.10478",
+     "title": "GPU-Fuzz: Finding Memory Errors in Deep Learning Frameworks",
+     "url": "https://arxiv.org/abs/2602.10478",
+     "abstract": "GPU memory errors are a critical threat to deep learning (DL) frameworks, leading to crashes or even security issues. We introduce GPU-Fuzz, a fuzzer locating these issues efficiently by modeling operator parameters as formal constraints. GPU-Fuzz utilizes a constraint solver to generate test cases that systematically probe error-prone boundary conditions in GPU kernels. Applied to Py-Torch, TensorFlow, and PaddlePaddle, we uncovered 13 unknown bugs, demonstrating the effectiveness of GPU-Fuzz in finding memory errors.",
+     "authors": [
+      "Zi-Hao Li",
+      "Hong-Yi Lu",
+      "Ya-Nan Guo",
+      "Zhen-Kai Zhang",
+      "Shuai Wang",
+      "Feng-Wei Zhang"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2607.02465",
+     "title": "Probabilistic Memory Design for Efficient Trustworthy Edge Intelligence",
+     "url": "https://arxiv.org/abs/2607.02465",
+     "abstract": "Probabilistic computation plays an important role in trustworthy edge intelligence to quantify uncertainty, enhance robustness, reconstruct data and protect privacy, but its adoption is limited by the orders-of-magnitude data throughput gap between Gaussian random number generation (GRNG) and computation, as well as instruction overhead. This paper introduces probabilistic memory (p-MEM), a unified memory primitive that stores distribution parameters (e.g., mean and standard deviation) and samples directly at the native memory bandwidth where deterministic data becomes the zero-variance special case. Using a layout-validated p-MEM simulator, we comprehensively explore device choices, memory…",
+     "authors": [
+      "Li-Kai Pei",
+      "Jia-Hao Zheng",
+      "Xue-Ji Zhao",
+      "Emilie Ye",
+      "Jian-Bo Liu"
+     ],
+     "more": 7,
+     "cites": 3
+    },
+    {
+     "id": "2604.10306",
+     "title": "Special Research Session: SatReg: Regression-based Neural Architecture Search for Lightweight Satellite Image Segmentation",
+     "url": "https://arxiv.org/abs/2604.10306",
+     "abstract": "As Earth-observation workloads move toward onboard and edge processing, remote-sensing segmentation models must operate under tight latency and energy constraints. We present SatReg, a regression-based hardware-aware tuning framework for lightweight remote-sensing segmentation on edge platforms. Using CM-UNet as the teacher architecture, we reduce the search space to two dominant width-related variables, profile a small set of student models on an NVIDIA Jetson Orin Nano, and fit low-order surrogate models for mIoU, latency, and power. Knowledge distillation is used to efficiently train the sampled students. The learned surrogates enable fast selection of near-optimal architecture settings…",
+     "authors": [
+      "Edward Humes",
+      "T. Mohsenin"
+     ],
+     "cites": 3,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2604.17808",
+     "title": "Enabling AI ASICs for Zero Knowledge Proof",
+     "url": "https://arxiv.org/abs/2604.17808",
+     "abstract": "Zero-knowledge proof (ZKP) provers remain costly because multi-scalar multiplication (MSM) and number-theoretic transforms (NTTs) dominate runtime as they need significant computation. AI ASICs such as TPUs provide massive matrix throughput and SotA energy efficiency. We present MORPH, the first framework that reformulates ZKP kernels to match AI-ASIC execution. We introduce Big-T complexity, a hardware-aware complexity model that exposes heterogeneous bottlenecks and layout-transformation costs ignored by Big-O. Guided by this analysis, (1) at arithmetic level, MORPH develops an MXU-centric extended-RNS lazy reduction that converts high-precision modular arithmetic into dense low-precision…",
+     "authors": [
+      "Jian-Ming Tong",
+      "Jing-Tian Dang",
+      "Simon Langowski",
+      "Tian-Hao Huang",
+      "Asra Ali"
+     ],
+     "more": 4,
+     "cites": 3,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "959bb96187327f5051bdfe87688999d84485798a",
+     "title": "LLM4SDC: Leveraging Multi-Agent System for Automated SDC Generation and Benchmarking",
+     "url": "https://www.semanticscholar.org/paper/959bb96187327f5051bdfe87688999d84485798a",
+     "abstract": "Logic synthesis quality depends critically on accurate Synopsys design constraints (SDCs), yet manual generation is labor-intensive and error-prone. We construct SDCBench, the first SDC generation benchmark with aligned specification-design-testbench triples, and LLM4SDC, the first end-to-end automated framework for SDC generation. LLM4SDC hierarchically decomposes the task into specialized agents to extract timing-relevant information, conduct domain-specific retrieval-augmented generation, and synthesize static constraints from expert-curated templates, as well as discover dynamic timing exceptions by verification-guided pipelines. Evaluated on SDCBench, LLM4SDC achieves near-perfect…",
+     "authors": [
+      "Peiyi Han",
+      "Yun-Tao Lu",
+      "Hai-Yang Liu",
+      "Fang-Zhou Liu",
+      "Xu-Feng Yao",
+      "Yu-Yang Ye"
+     ],
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "608e83f18c00cb430ea8560c5769b114547fb06f",
+     "title": "Insights from Verification: Training a Verilog Generation LLM using Reinforcement Learning with Testbench Feedback",
+     "url": "https://www.semanticscholar.org/paper/608e83f18c00cb430ea8560c5769b114547fb06f",
+     "abstract": "Large language models (LLMs) have achieved strong results in software programming tasks, which motivates their application to hardware design, especially in generating Verilog code from natural language specifications. Existing methods mainly use instruction tuning, which optimizes token-level probability and does not match the need for functional correctness in Verilog generation. To address this, we use reinforcement learning (RL) with feedback from verification tools, so that the training objective directly reflects functional correctness. RL training with verification feedback is limited by the lack of functional verification code, or testbenches. To solve this, we propose an automatic…",
+     "authors": [
+      "Ning Wang",
+      "Bing-Kun Yao",
+      "Jie Zhou",
+      "Yu-Chen Hu",
+      "Xi Wang"
+     ],
+     "more": 2,
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "5394fbbbee2cec909f13787ea99445b74da57d74",
+     "title": "E3-CODE: Embedded and Efficient Error-Correcting Code for Error-Resilient Neural Networks",
+     "url": "https://www.semanticscholar.org/paper/5394fbbbee2cec909f13787ea99445b74da57d74",
+     "abstract": "Neural networks are widely deployed at the edge to process high-dimensional sensor data, but they are susceptible to burst errors that can corrupt weights and degrade inference accuracy. Conventional error-correcting codes (ECC) mitigate errors but incur significant memory overhead. Recent ECC methods for neural networks overwrite the least significant bits of the model weights with parity bits, providing zero-overhead resilience at the expense of slightly reduced inference accuracy. In this paper, we propose a framework for Embedded and Efficient Error-Correcting Code for Error-Resilient Neural Networks called (E3-CODE). The proposed method embeds multi-bit parity within the entire weight…",
+     "authors": [
+      "Venkata Nithin Kamineni",
+      "H. Rahaman",
+      "Ovishake Sen",
+      "B. Chatterjee",
+      "S. Bhunia",
+      "Rickard Ewetz"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2602.24010",
+     "title": "LeGend: A Data-Driven Framework for Lemma Generation in Hardware Model Checking",
+     "url": "https://arxiv.org/abs/2602.24010",
+     "abstract": "Property checking of RTL designs is a central task in formal verification. Among available engines, IC3/PDR is a widely used backbone whose performance critically depends on inductive generalization—the step that generalizes a concrete counterexample-to-induction (CTI) cube into a lemma. Prior work has explored machine learning to guide this step and achieved encouraging results, yet most methods adopt a per-clause graph analysis paradigm: for each clause they repeatedly build and analyze graphs, incurring heavy overhead and creating a scalability bottleneck. We introduce LeGend, which replaces this paradigm with one-time global representation learning. LeGend pre-trains a domain-adapted…",
+     "authors": [
+      "Ming-Kai Miao",
+      "Guangyu Hu",
+      "Wei Zhang",
+      "Hong-Ce Zhang"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2604.11000",
+     "title": "Compiler Framework for Directional Transport in Zoned Neutral-Atom Systems with AOD Assistance: A Hybrid Remote CZ Approach",
+     "url": "https://arxiv.org/abs/2604.11000",
+     "abstract": "We present a directional-transport (DT)-based remote CZ gate and compiler for zoned neutral-atom arrays that overcomes movement-bound entanglement limitations. Current AOD-based shuttling faces row/column non-crossing constraints, device-speed limits, and hardware-restricted range—bottlenecks for long-distance connectivity. Our approach reserves AODs for channel setup and micro-tuning while making DT the default for remote entanglement. Under antiblockade, a detuning-modulated ϕ-pulse sequence drives directional transport of a Rydberg excitation along a dynamic and resettable ancilla corridor, realizing a CZ gate between stationary, non-adjacent qubits. This cuts entangling-stage duration…",
+     "authors": [
+      "Ling-Yi Kong",
+      "Chen-Ke Huang",
+      "Zhe-Min Zhang",
+      "Yi-Dong Zhou",
+      "Xiang-Yu Ren"
+     ],
+     "more": 2,
+     "cites": 3
+    },
+    {
+     "id": "2606.04246",
+     "title": "StepPRM-RTL: Stepwise Process-Reward Guided LLM Fine-Tuning for Enhanced RTL Synthesis",
+     "url": "https://arxiv.org/abs/2606.04246",
+     "abstract": "Automatic generation of RTL code for digital hardware designs remains challenging due to long-horizon reasoning, multi-step dependencies, and strict correctness constraints in Verilog and VHDL. We present StepPRM-RTL, a novel framework that combines stepwise trajectory modeling, process-reward modeling (PRM), and retrieval-augmented fine-tuning (RAFT) to enhance both the functional correctness and reasoning fidelity of LLM-based RTL code generation. StepPRM-RTL constructs stepwise reasoning trajectories from canonical solutions, where each step contains a rationale and incremental code modification. A Process Reward Model (PRM) evaluates intermediate steps, providing dense feedback that…",
+     "authors": [
+      "P. Vijayaraghavan",
+      "Apoorva Nitsure",
+      "Lu-Yao Shi",
+      "David Beymer",
+      "Ehsan Degan",
+      "Vandana V. Mukherjee"
+     ],
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.15493",
+     "title": "End-to-End Physical Design Automation Flow for Yield-Optimized Inverse-Designed Large-Scale Electronic-Photonic Integrated Circuits",
+     "url": "https://arxiv.org/abs/2604.15493",
+     "abstract": "As AI systems scale to multi-chiplet and wafer-level architectures, the demand for ultra-high bandwidth and system scalability has outpaced the capabilities of electrical interconnects and computing units. Large-scale heterogeneous electronic-photonic integrated chiplets (EPICs) provide a promising solution, but their practical adoption is limited by the lack of a unified, fabrication-aware physical design automation stack. At the same time, inverse-designed ultracompact photonic devices offer orders-of-magnitude improvements in spatial and spectral density, yet remain constrained by insufficient design-for-manufacturing support and yield optimization. In this work, we present…",
+     "authors": [
+      "Hong-Jian Zhou",
+      "Hao-Yu Yang",
+      "Hao-Xing Ren",
+      "J. Matres",
+      "Jia-Qi Gu"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2604.15499",
+     "title": "SecureRouter: Encrypted Routing for Efficient Secure Inference",
+     "url": "https://arxiv.org/abs/2604.15499",
+     "abstract": "Cryptographically secure neural network inference typically relies on secure computing techniques such as Secure Multi-Party Computation (MPC), enabling cloud servers to process client inputs without decrypting them. Although prior privacy-preserving inference systems co-design network optimizations with MPC, they remain slow and costly, limiting real-world deployment. A major bottleneck is their use of a single, fixed transformer model for all encrypted inputs, ignoring that different inputs require different model sizes to balance efficiency and accuracy. We present SecureRouter, an end-to-end encrypted routing and inference framework that accelerates secure transformer inference through…",
+     "authors": [
+      "Yu-Kuan Zhang",
+      "Meng Zheng",
+      "Qian Lou"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2602.22238",
+     "title": "TT-SEAL: TTD-Aware Selective Encryption for Adversarially-Robust and Low-Latency Edge AI",
+     "url": "https://arxiv.org/abs/2602.22238",
+     "abstract": "Cloud-edge AI must jointly satisfy model compression and security under tight device budgets. While Tensor-Train Decomposition (TTD) shrinks on-device models, prior selective-encryption studies largely assume dense weights, leaving its practicality under TTD compression unclear. We present TT-SEAL, a selective-encryption framework for TT-decomposed networks. TT-SEAL ranks TT cores with a sensitivity-based importance metric, calibrates a one-time robustness threshold, and uses a value-DP optimizer to encrypt the minimum set of critical cores with AES. Under TTD-aware, transfer-based threat models—and on an FPGA-prototyped edge processor—TT-SEAL matches the robustness of full (black-box)…",
+     "authors": [
+      "Kyeongpil Min",
+      "Sang-cheol Jeon",
+      "Jae-Jin Lee",
+      "Woojoo Lee"
+     ],
+     "cites": 3,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2603.15589",
+     "title": "LEXI: Lossless Exponent Coding for Efficient Inter-Chiplet Communication in Hybrid LLMs",
+     "url": "https://arxiv.org/abs/2603.15589",
+     "abstract": "Data movement overheads increase the inference latency of state-of-the-art large language models (LLMs). These models commonly use bfloat16 (BF16) format for stable training. Floating-point standards allocate eight bits to the exponent, but our profiling reveals that exponent streams exhibit fewer than 3 bits Shannon entropy, indicating high inherent compressibility. To exploit this potential, we propose LEXI, a novel lossless exponent compression scheme based on Huffman coding. LEXI compresses activations and caches on the fly while storing compressed weights for just-in-time decompression near compute, without sacrificing system throughput and model accuracy. The codecs at the ingress and…",
+     "authors": [
+      "Miao Sun",
+      "Alish Kanani",
+      "Kaushik Shroff",
+      "U. Ogras"
+     ],
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "13cfb63e668340aed2166ae459ddb8abdf57823c",
+     "title": "Special Research Session: Toward Agentic Solution for DRC Challenges in Digital VLSI Design",
+     "url": "https://www.semanticscholar.org/paper/13cfb63e668340aed2166ae459ddb8abdf57823c",
+     "abstract": "As technology nodes scale, design rule checks (DRC) have become increasingly complex and context-dependent, making design rule violation (DRV) repair a major bottleneck in digital VLSI design closure. Today, DRC debugging remains largely manual, requiring iterative analysis of rule reports and layout context under tight tape-out schedules. Recent advances in large language models (LLMs), particularly agentic systems capable of tool interaction and iterative reasoning, offer a promising direction to automate DRC workflows. We introduce a multimodal benchmark suite for agentic DRC tasks, covering both DRV detection and DRV repair. The benchmark spans multiple design scales, from polygon-level…",
+     "authors": [
+      "Bing-Yue Wu",
+      "Chia-Tung Ho",
+      "Hao-Yu Yang",
+      "Chen-Chia Chang",
+      "Abhishek B. Akkur"
+     ],
+     "more": 2,
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2603.20486",
+     "title": "COmPOSER: Circuit Optimization of mm-wave/RF circuits with Performance-Oriented Synthesis for Efficient Realizations",
+     "url": "https://arxiv.org/abs/2603.20486",
+     "abstract": "This work presents COmPOSER, an open-source, end-to-end framework for RF/mm-wave design automation that translates target specifications into optimized circuits with layouts. It unifies schematic synthesis, layout generation for actives/passives, and place-and-route, incorporating physics-based equations and machine-learning-driven electromagnetic models. Based on post-layout validation on multiple LNAs and PAs at up to 60 GHz in a commercial 65 nm process, COmPOSER meets performance targets, comparable to manual designs, and delivers a 100–300× productivity gain.",
+     "authors": [
+      "Subha Ghosh",
+      "S. Peri",
+      "R. S.",
+      "Sosina A. Berhan",
+      "Endalk Y. Gebru"
+     ],
+     "more": 2,
+     "cites": 3
+    },
+    {
+     "id": "110a994f859a5102c5027342cd587020170e4ef7",
+     "title": "MoE-Balance: Unleashing the Full Potential of CPU-GPU Heterogeneity for Efficient MoE Inference",
+     "url": "https://www.semanticscholar.org/paper/110a994f859a5102c5027342cd587020170e4ef7",
+     "abstract": "Sparse Mixture-of-Experts (MoE) models offer a powerful way to increase the capacity of large language models without proportionally increasing computation. Yet, their extremely large expert weight parameters create severe memory challenges for consumer-grade GPUs and edge devices. Existing offloading and hybrid CPU-GPU approaches fall short in fully utilizing CPU resources, and their coarse-grained scheduling and poorly overlapped CPU-GPU data transfers leave CPU cores frequently idle, thus causing pipeline bubbles and exacerbating overall system inefficiency. We present MoE-Balance, a system that efficiently utilizes heterogeneous CPU-GPU resources for MoE inference. The key innovations…",
+     "authors": [
+      "Tian-Tian Lin",
+      "Xiao-Hang Wang",
+      "Ying-Tao Jiang",
+      "Amit Kumar Singh",
+      "Kui Ren"
+     ],
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "0b334849156a4ae62482069a39ca8ca36d1b36b2",
+     "title": "Making Sense of Job Preemption for Distributed Deep Learning Acceleration",
+     "url": "https://www.semanticscholar.org/paper/0b334849156a4ae62482069a39ca8ca36d1b36b2",
+     "abstract": "Preemptive scheduling is gaining attention in GPU scheduling for distributed training because it reduces job completion times (JCT). However, our analysis of production traces reveals that, surprisingly, it can increase JCT in practice. We identify two key contributors to this inefficiency. First, preemptions become \"futile\" when a job is preempted right after being loaded, before it begins execution. We find this futile preemption wastes the load time and so inflates JCT ~1.6×. Second, existing GPU schedulers run at fixed intervals (e.g., 360 s) rather than upon new job arrivals or when a job completes. So, new jobs must wait until the scheduler kicks in, which, we find, increases JCT…",
+     "authors": [
+      "Young-Hun Go",
+      "Chang-Yong Shin",
+      "Mi-Gyung Kang",
+      "Jae-Hyun Hwang",
+      "Chuck Yoo",
+      "Gyeongsik Yang"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "02789448554be5e3d980ae7b3e158a3dca0df063",
+     "title": "A Differentiable Approach to Task Graph Partitioning: A Case Study in RTL Simulation",
+     "url": "https://www.semanticscholar.org/paper/02789448554be5e3d980ae7b3e158a3dca0df063",
+     "abstract": "Graph partitioning is essential for many EDA applications that leverage task graph parallelism for faster execution. For instance, RTL simulators partition an input RTL design into dependent tasks and schedule them across threads. However, existing partitioners are largely limited to general-purpose heuristics that overlook real threading costs, resulting in suboptimal performance. Consequently, we introduce DiffPart, a differentiable task graph partitioning framework that automatically learns high-quality partitions under real operating conditions. Applied to RTL simulation, DiffPart improves state-of-the-art Verilator's partitioning quality, delivering up to 1.22–55.25× faster simulation…",
+     "authors": [
+      "Aditya Das Sarma",
+      "Wan-Luan Lee",
+      "Shui Jiang",
+      "Bo-Yang Zhang",
+      "Tsung-Wei Huang"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2603.11596",
+     "title": "LHGstore: An In-Memory Learned Graph Storage for Fast Updates and Analytics",
+     "url": "https://arxiv.org/abs/2603.11596",
+     "abstract": "Various real-world applications rely on in-memory dynamic graphs that must efficiently handle frequent updates while supporting low-latency analytics on evolving structures. Achieving both objectives remains challenging due to the trade-off between update efficiency and traversal locality, particularly under highly skewed degree distributions. This motivates the design of graph indexing schemes optimized for in-memory graph management on modern multi-core CPUs. We present LHGstore, a degree-aware Learned Hierarchical Graph storage that, for the first time, integrates learned indexing into graph management. LHGstore designs a two-level hierarchy that decouples vertex and edge access and…",
+     "authors": [
+      "Peng-Peng Qiao",
+      "Zhi-Wei Zhang",
+      "Xin-Zhou Wang",
+      "Zhe-Tao Li",
+      "Xiao-Chun Cao",
+      "Yang Cao"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2603.12797",
+     "title": "CellE: Automated Standard Cell Library Extension via Equality Saturation",
+     "url": "https://arxiv.org/abs/2603.12797",
+     "abstract": "Automated standard cell library extension is crucial for maximizing Quality of Results (QoR) in modern VLSI design. We introduce CellE, a novel framework that leverages formal methods to achieve exhaustive discovery of functionally equivalent subcircuits. CellE applies equality saturation to the post-mapping netlist, generating an e-graph to cluster all functionally equivalent implementations. This canonical representation enables an efficient pattern mining algorithm to select the most area-optimal standard cells. Experimental results show a 15.41% average area reduction (up to 23.64% over prior work). Furthermore, characterization in a commercial flow demonstrates an 8.00% average delay…",
+     "authors": [
+      "Yi Ren",
+      "Yu-Kun Wang",
+      "Xiang-Chen Meng",
+      "Guo-Yao Cheng",
+      "Bao-Kang Peng"
+     ],
+     "more": 4,
+     "cites": 2
+    },
+    {
+     "id": "dfb104d28ecab2beb9e5a8df23226adfe2d792ff",
+     "title": "Excavating Consistency Across Editing Steps for Effective Multi-Step Image Editing",
+     "url": "https://www.semanticscholar.org/paper/dfb104d28ecab2beb9e5a8df23226adfe2d792ff",
+     "abstract": "Multi-step image editing with diffusion models typically requires repeatedly executing the inversion-denoising paradigm, which leads to severe challenges in both image quality and computational efficiency. Repeated inversion introduces errors that accumulate across editing steps, degrading image quality, while regeneration of unchanged background regions incurs substantial computational overhead. In this paper, we present ExCave, a training-free multi-step editing framework that improves both image quality and computational efficiency by excavating consistency across editing steps. ExCave introduces an inversion sharing mechanism that performs inversion once and reuses its consistent…",
+     "authors": [
+      "Chun-Yu Qi",
+      "Zhuo-Ran Song",
+      "Cheng Gu",
+      "Zhi-Hui Fu",
+      "Jiang-Long Chang"
+     ],
+     "more": 3,
+     "cites": 2,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2603.01170",
+     "title": "ATLAS: AI-Assisted Threat-to-Assertion Learning for System-on-Chip Security Verification",
+     "url": "https://arxiv.org/abs/2603.01170",
+     "abstract": "This work presents ATLAS, an LLM-driven framework that bridges standardized threat modeling and property-based formal verification for System-on-Chip (SoC) security. Starting from vulnerability knowledge bases such as Common Weakness Enumeration (CWE), the framework identifies SoC-specific assets, maps relevant weaknesses, and generates assertion-based security properties and JasperGold scripts for verification. By combining asset-centric analysis with standardized threat model templates, it automates the transformation from vulnerability reasoning to formal proof. Evaluated on three HACK@DAC benchmarks, ATLAS detected 39/48 CWEs and, out of that 39, ATLAS was able to generate correct…",
+     "authors": [
+      "Ishraq Tashdid",
+      "Kimia Tasnia",
+      "Alexander Garcia",
+      "Jonathan Valamehr",
+      "Sazadur Rahman"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2606.25296",
+     "title": "SafeGen: LLM-Driven Assertion Generation and Fault Criticality Evaluation for Functional Safety",
+     "url": "https://arxiv.org/abs/2606.25296",
+     "abstract": "With advances in autonomous driving and electric vehicle technologies, functional safety has become a key requirement in automotive chip design. Traditional simulation-based fault analysis tends to be overly conservative at the module level and fails to reflect true fault criticality. This paper presents SafeGen, an LLM-driven, formal-verification-assisted framework for functional-safety-oriented fault criticality assessment. SafeGen employs large language models (LLMs) with a document-level Hyper Knowledge Graph (HyperKG) that incorporates Failure Modes, Effects, and Diagnostic Analysis (FMEDA) guidelines to extract verifiable specifications from design and safety documents and to evaluate…",
+     "authors": [
+      "Xuan-Yi Tan",
+      "Arjun Chaudhuri",
+      "R. Parekhji",
+      "K. Chakrabarty"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2606.30805",
+     "title": "CryoZip: An Efficient Cryogenic Compressor for Quantum Error Correction Syndromes",
+     "url": "https://arxiv.org/abs/2606.30805",
+     "abstract": "Scaling fault-tolerant quantum computing is increasingly constrained by the limited bandwidth and power budget across the 4 K-room temperature (RT) interface. We present CryoZip1, a cross-stack cryogenic compression framework that cooperates with a lightweight cryogenic quantum error correction (QEC) predecoder to reduce 4 K-to-RT syndrome transmission under realistic, circuit-level noise. CryoZip targets sparse syndrome vectors with a sliding-window compression architecture sized under strict decoding latency constraints to maximize energy efficiency. We implement and evaluate the design in 22 nm FDSOI characterized at 4 K, using vector-based power, performance, and area analysis to obtain…",
+     "authors": [
+      "Guan-Chen Tao",
+      "Alexander Knapen",
+      "Jacob Mack",
+      "Gokul Subramanian Ravi",
+      "Qirui Zhang"
+     ],
+     "more": 2,
+     "cites": 2
+    },
+    {
+     "id": "2604.17720",
+     "title": "FlashFPS: Efficient Farthest Point Sampling for Large-Scale Point Clouds via Pruning and Caching",
+     "url": "https://arxiv.org/abs/2604.17720",
+     "abstract": "Point-based Neural Networks (PNNs) have become a key approach for point cloud processing. However, a core operation in these models, Farthest Point Sampling (FPS), often introduces significant inference latency, especially for large-scale processing. Despite existing CUDA- and hardware-level optimizations, FPS remains a major bottleneck due to exhaustive computations across multiple network layers in PNNs, which hinders scalability. Through systematic analysis, we identify three substantial redundancies in FPS, including unnecessary full-cloud computations, redundant late-stage iterations, and predictable inter-layer outputs that make later FPS computations avoidable. To address these, we…",
+     "authors": [
+      "Yu-Zhe Fu",
+      "Han-Cheng Ye",
+      "Cong Guo",
+      "Jun-Yao Zhang",
+      "Qin-Si Wang"
+     ],
+     "more": 4,
+     "cites": 2
+    },
+    {
+     "id": "2603.01661",
+     "title": "HeRo: Adaptive Orchestration of Retrieval-Augmented Generation on Heterogeneous Mobile SoC",
+     "url": "https://arxiv.org/abs/2603.01661",
+     "abstract": "Agentic retrieval-augmented generation (RAG) is promising for on-device deployment on mobile SoCs, but its multi-stage and dynamic workflow is difficult to schedule efficiently across heterogeneous processors due to accelerator affinity, shape sensitivity, and shared-memory bandwidth contention. We present HeRo, a heterogeneous-aware framework for low-latency on-device agentic RAG. It combines profiling-based performance modeling with a lightweight online scheduler to enable shape-aware partitioning, criticality-aware mapping, and bandwidth-aware concurrency control. Experiments on commercial mobile devices show up to 10.94× lower end-to-end latency over existing strategies, making…",
+     "authors": [
+      "Mao-Liang Li",
+      "Jia-Yu Chen",
+      "Zi-Hao Zheng",
+      "Zi-Qiang Li",
+      "Xin-Hao Sun"
+     ],
+     "more": 3,
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "af6eda43d8413de2482e0182a6209192411ca0ca",
+     "title": "LLMVA: LLMs Empowered Verilog-A Iterative for MRAM Design Technology Co-Optimization",
+     "url": "https://www.semanticscholar.org/paper/af6eda43d8413de2482e0182a6209192411ca0ca",
+     "abstract": "Emerging device characteristics modeling is indispensable for potential circuit design integration. In the modeling process, the Verilog-A language is employed, leveraging the physical parameters and test results of the device. This work demonstrates the large language model (LLM) empowered Verilog-A iterative (LLMVA) for the modeling process of spin-transfer-torque magnetic-tunnel-junction (STT-MTJ). LLM enhances the quick interaction with device-level characteristics and circuit-level indicators, and realize design technology co-optimization (DTCO). To the best of the authors' knowledge, this is the first work to use LLM for device modeling and MRAM DTCO. The iterative test results show…",
+     "authors": [
+      "Jiong-Zhe Su",
+      "Quan-Hai Zhu",
+      "Jie Zhou",
+      "Xiang-Yi Meng",
+      "Hao-Ran Du"
+     ],
+     "more": 6,
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2603.26926",
+     "title": "TopoCtrl: Post-Optimization Topology Editing Toward Target Structural Characteristics",
+     "url": "https://arxiv.org/abs/2603.26926",
+     "abstract": "Topology optimization can generate high-performance structures, but designers often need to revise the resulting topology in ways that reflect fabrication preferences, structural intuition, or downstream design constraints. In particular, they may wish to explicitly control interpretable structural characteristics such as member thickness, characteristic member length, the number of joints, or the number of members connected to a joint. These quantities are often discrete, non-smooth, or only available through a forward evaluation procedure, making them difficult to impose within conventional optimization pipelines. We present TopoCtrl, a post-optimization control framework that repurposes…",
+     "authors": [
+      "Hong-Rui Chen",
+      "D. Ha",
+      "J. Carstensen",
+      "Faez Ahmed"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "ab411d4f6df549727383c17586e1773cb0f184b5",
+     "title": "FlexiCTS: CPPR-Aware 3D Clock Tree Synthesis for Face-to-Face Bonded ICs",
+     "url": "https://www.semanticscholar.org/paper/ab411d4f6df549727383c17586e1773cb0f184b5",
+     "abstract": "Face-to-Face 3D ICs enable advanced vertical integration but pose critical challenges for clock tree synthesis (CTS). Existing pseudo-3D flows rigidly partition clock paths across dies, fragmenting common paths and crippling Common Path Pessimism Removal (CPPR), resulting in excessive skew and inefficient hybrid bonding terminal (HBT) utilization. We present FlexiCTS, a correct-by-construction CPPR-aware framework featuring adaptive cross-die buffer assignment to maximize path sharing and optimize HBT allocation. Experimental results show that FlexiCTS achieves 4.1× skew reduction and 88% fewer HBTs than state-of-the-art methods, while simultaneously matching 2D timing quality with superior…",
+     "authors": [
+      "Shan-Yi Li",
+      "Lei-Lei Jin",
+      "Si-Yuan Liang",
+      "Zhen Zhuang",
+      "Rong-Mei Chen"
+     ],
+     "more": 2,
+     "cites": 2
+    },
+    {
+     "id": "aad84e35a8e2ceb54a1d13b44f53a34dc018732f",
+     "title": "PCBgen: Self-Evolving LLM Agent for Specification-to-Schematic PCB Design with Parameter Tuning",
+     "url": "https://www.semanticscholar.org/paper/aad84e35a8e2ceb54a1d13b44f53a34dc018732f",
+     "abstract": "Printed circuit board (PCB) design is increasingly critical as artificial intelligence (AI) systems demand higher integration density and stricter electrical constraints, while purely manual workflows struggle to keep up. We introduce PCBgen, a verifiable spec-to-schematic framework that integrates PCB knowledge graph (PCB-KG)-based retrieval, constraint-aware pre-filtering, a multi-modal intermediate representation (IR), and SPICE-in-the-loop, training-free Group Relative Policy Optimization (TF-GRPO) into a unified closed-loop pipeline for board-level design. This pipeline compresses an otherwise combinatorial search space (up to ~ 1020 candidates) to roughly 103 simulatable designs while…",
+     "authors": [
+      "Yi-Ming Zhang",
+      "Yang-Bo Wei",
+      "Zhang-Qi Huang",
+      "Yu-Hao Gao",
+      "Ting-Jung Lin"
+     ],
+     "more": 3,
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.16715",
+     "title": "Scalable and Adaptive Parallel Training of Graph Transformer on Large Graphs",
+     "url": "https://arxiv.org/abs/2604.16715",
+     "abstract": "Graph foundation models have demonstrated remarkable adaptability across diverse downstream tasks through large-scale pretraining on graphs. However, existing implementations of the backbone model, graph transformers, are typically limited to single-GPU systems, leading to long training times or out-of-memory issues on large graphs. Moreover, parallelizing graph transformer training over the full graph is challenging, as efficiency depends heavily on both the graph structure and system characteristics, such as bandwidth and memory capacity. In this work, we introduce a distributed training framework for graph transformers, which automatically selects and optimizes par-allelization…",
+     "authors": [
+      "Jun-Liang Lin",
+      "K. Madduri",
+      "M. Kandemir"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2603.12618",
+     "title": "Human-AI Collaborative Autonomous Experimentation With Proxy Modeling for Comparative Observation",
+     "url": "https://arxiv.org/abs/2603.12618",
+     "abstract": "Optimization for different tasks like material characterization, synthesis, and functional properties for desired applications over multi-dimensional control parameters need a rapid strategic search through active learning such as Bayesian optimization (BO). However, such high-dimensional experimental physical descriptors are complex and noisy, from which realization of a low-dimensional mathematical scalar metrics or objective functions can be erroneous. Moreover, in traditional purely data-driven autonomous exploration, such objective functions often ignore the subtle variation and key features of the physical descriptors, thereby can fail to discover unknown phenomenon of the material…",
+     "authors": [
+      "Arpan Biswas",
+      "H. Funakubo",
+      "Yong-Tao Liu"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "78e1f0b2097257cab4e0a23c9619d9a9b0e8ea15",
+     "title": "SDM: A Variation-Tolerant Soft Decision Machine with In-Memory Sigmoid Computation",
+     "url": "https://www.semanticscholar.org/paper/78e1f0b2097257cab4e0a23c9619d9a9b0e8ea15",
+     "abstract": "Edge deployment of interpretable models like Decision Trees (DTs) and Random Forests (RFs) is hindered by the von Neumann bottleneck in conventional digital hardware and hard, sequential decision boundaries catastrophically amplify device variations in analog in-memory computing hardware with emerging devices. We propose a hardware-algorithm co-design, the Soft Decision Machine (SDM), that overcomes these challenges. Algorithmically, SDM introduces a training scheme that transforms a globally-learned multivariate model into a hardware-friendly univariate form for parallel inference. At the hardware level, we design a compact 1-FeFET analog Content-Addressable Memory cell, where SDM natively…",
+     "authors": [
+      "Bo Wen",
+      "Zhi-Cheng Xu",
+      "Peng-Yu Ren",
+      "Guo-Yun Gao",
+      "X. S. Hu",
+      "Can Li"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "690ac2f38fc0bccb4f14f6fb230c75a4fd1ee983",
+     "title": "CelestialEye: A Synergistic CPU-FPGA Engine for Accurate Frequency Measurement in High-speed Data Streams",
+     "url": "https://www.semanticscholar.org/paper/690ac2f38fc0bccb4f14f6fb230c75a4fd1ee983",
+     "abstract": "Accurate frequency measurement in high-speed data streams is crucial. While FPGA-based solutions are promising, existing designs often trade off throughput against accuracy due to limited hardware resources. This paper introduces CelestialEye, a CPU-FPGA synergistic architecture that employs a CPU-based heuristic decoding algorithm for high accuracy and offloads high-throughput tasks to the FPGA. Its pipelined hardware integrates hot/cold item separation, advanced compression, and encoding to optimize on-chip SRAM efficiency and bandwidth utilization. Furthermore, the frequency bounds generated by the FPGA process can accelerate the CPU's decoding. Experimental results demonstrate that…",
+     "authors": [
+      "Zhong-Xian Liang",
+      "Ying Li",
+      "Zi-Mo Dong",
+      "Han Wang",
+      "Wen-Jun Li"
+     ],
+     "more": 3,
+     "cites": 2
+    },
+    {
+     "id": "679fae353601417cfd12828468548c73c20c373d",
+     "title": "Integrated Timing-driven Placement for Hybrid-Bonding-based Face-to-Face 3D ICs",
+     "url": "https://www.semanticscholar.org/paper/679fae353601417cfd12828468548c73c20c373d",
+     "abstract": "With the deceleration of Moore's Law, three-dimensional (3D) integration via hybrid bonding enables higher performance. However, existing 3D placers exhibit limitations: pseudo-3D placers suffer from modeling inaccuracies, while true-3D placers neglect timing closure. Prior 3D static timing analysis (STA) lacks accurate parasitic modeling, impeding timing optimization. This paper presents the first timing-driven true-3D placement framework for hybrid-bonding-based integrated circuits. We develop a 3D STA engine with accurate parasitic modeling and integrate a sample-based 3D wirelength model with hybrid weighting for global placement, followed by Lagrangian-based detailed placement. Results…",
+     "authors": [
+      "Yu-Hao Ji",
+      "Yun-Qi Shi",
+      "Tian-Shu Hou",
+      "Yuxuan Zhao",
+      "Chun-Yuan Zhao"
+     ],
+     "more": 5,
+     "cites": 2
+    },
+    {
+     "id": "5c08421d1f4c3a25a68d36584d2bc7261b8a004c",
+     "title": "TierANNS: Scalable Graph-based ANNS with CXL-enabled Tiered Data Placement",
+     "url": "https://www.semanticscholar.org/paper/5c08421d1f4c3a25a68d36584d2bc7261b8a004c",
+     "abstract": "Performing Approximate Nearest Neighbor Search (ANNS) on large-scale vector datasets is essential for AI applications. Graph-based ANNS demonstrates superior performance and accuracy, positioning itself as a leading approach within the ANNS landscape. However, its inherent reliance on random data access mandates a memory-centric deployment strategy, which, in turn, poses significant scalability challenges. Recent advancements in Compute eXpress Link (CXL) technologies, known for their high-bandwidth memory extension capabilities, offer a critical opportunity to enhance the scalability of graph-based ANNS. Nonetheless, the implications of the CXL-extended memory architecture when applied to…",
+     "authors": [
+      "Ying Zhang",
+      "Chao Li",
+      "Xiao-Wei Chen",
+      "Tian-Yu Wang",
+      "Chen-Lin Ma"
+     ],
+     "more": 3,
+     "cites": 2
+    },
+    {
+     "id": "2603.19338",
+     "title": "DAPA: Distribution Aware Piecewise Activation Functions for On-Device Transformer Inference and Training",
+     "url": "https://arxiv.org/abs/2603.19338",
+     "abstract": "Non-linear activation functions play a pivotal role in on-device inference and training, as they not only consume substantial hardware resources but also impose a significant impact on system performance and energy efficiency. In this work, we propose Distribution-Aware Piecewise Activation (DAPA), a differentiable and hardware-friendly activation function for Transformer architectures by exploiting the distribution of pre-activation data. DAPA employs a non-uniform piecewise approximation that allocates finer segments to high-probability regions of the distribution, improving generalizability over prior piecewise linear methods. The resulting approximation is further quantized using…",
+     "authors": [
+      "Mao-Yang Xiang",
+      "Bo Wang"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "5972a7d85feea52c68c01907516d9374cef9dde0",
+     "title": "iHyperG: Incremental Hypergraph Partitioning on GPU",
+     "url": "https://www.semanticscholar.org/paper/5972a7d85feea52c68c01907516d9374cef9dde0",
+     "abstract": "Recent advances in GPU-accelerated hypergraph partitioning have achieved substantial performance gains but remain limited to full partitioning. In particular, the lack of support for incrementality is a critical limitation for use in many CAD applications, where circuit hypergraphs iteratively undergo incremental modifications as part of optimization loops. To overcome this limitation, we present iHyperG, the first GPU-parallel incremental k-way hypergraph partitioner. iHyperG introduces a scalable delta-based hypergraph data structure for efficient incremental modifications on a GPU, along with an effective incremental partitioning algorithm that rebalances partitions in a single pass and…",
+     "authors": [
+      "Wan-Luan Lee",
+      "Aditya Das Sarma",
+      "Che Chang",
+      "Chih-Chun Chang",
+      "Tsung-Wei Huang"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2603.24768",
+     "title": "Supervising Ralph Wiggum: Exploring a Metacognitive Co-Regulation Agentic AI Loop for Engineering Design",
+     "url": "https://arxiv.org/abs/2603.24768",
+     "abstract": "The engineering design research community has studied agentic AI systems that use Large Language Model (LLM) agents to automate the engineering design process. However, these systems are prone to some of the same pathologies that plague humans. Just as human designers, LLM design agents can fixate on existing paradigms and fail to explore alternatives when solving design challenges, potentially leading to suboptimal solutions. In this work, we propose (1) a novel Self-Regulation Loop (SRL), in which the Design Agent self-regulates and explicitly monitors its own metacognition, and (2) a novel Co-Regulation Design Agentic Loop (CRDAL), in which a Metacognitive Co-Regulation Agent assists the…",
+     "authors": [
+      "Ze-Da Xu",
+      "Nikolas Martelaro",
+      "C. McComb"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2605.23796",
+     "title": "UniSpike: Accelerating Spiking Neural Networks on Neuromorphic Systems via Eliminating Address Redundancy",
+     "url": "https://arxiv.org/abs/2605.23796",
+     "abstract": "Many-core neuromorphic systems serve as specialized accelerators for Spiking Neural Networks (SNNs). However, the communication mechanisms in existing neuromorphic systems incur significant traffic and energy overhead due to redundant address transmissions, a bottleneck exacerbated by the short payloads inherent to the spike-based communication nature of SNNs. Specifically, our characterization reveals that in current neuromorphic systems, duplicate address transmissions can account for up to 49% of the total traffic in representative workloads. This paper presents UniSpike, a hardware-software co-design that eliminates address redundancy by aggregating spikes destined for the same core…",
+     "authors": [
+      "Qing-Hui Xing",
+      "Zhuo Chen",
+      "Xin Du",
+      "Ou-Wen Jin",
+      "Ming Zhang"
+     ],
+     "more": 4,
+     "cites": 2
+    },
+    {
+     "id": "47d2c9792d75bddb57e42c45ead25032e63aceb1",
+     "title": "Weaver: Stratified Expert Scheduling for Memory-Constrained MoE Inference",
+     "url": "https://www.semanticscholar.org/paper/47d2c9792d75bddb57e42c45ead25032e63aceb1",
+     "abstract": "Mixture-of-Experts (MoE) models have achieved remarkable performance through sparse expert activation, yet deployment on resource-constrained platforms faces severe memory challenges as their parameter size exceeds device capacity, necessitating CPU offloading. While existing systems optimize data movement and leverage CPU computation during MoE layers, they leave the CPU underutilized during GPU attention computation. We present Weaver, a stratified scheduling framework that exploits this idle window through score-stratified expert treatment. Our key insight reveals asymmetric expert importance: low-scoring experts tolerate input approximation while high-scoring ones remain…",
+     "authors": [
+      "Han Li",
+      "Jing-Wei Sun",
+      "Jun-Qing Lin",
+      "Guang-Zhong Sun"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2603.09032",
+     "title": "Two Teachers Better Than One: Hardware-Physics Co-Guided Distributed Scientific Machine Learning",
+     "url": "https://arxiv.org/abs/2603.09032",
+     "abstract": "Scientific machine learning (SciML) is increasingly applied to infield processing, controlling, and monitoring; however, wide-area sensing, real-time demands, and strict energy and reliability constraints make centralized SciML implementation impractical. Most SciML models assume raw data aggregation at a central node, incurring prohibitively high communication latency and energy costs; yet, distributing models developed for general-purpose ML often breaks essential physical principles, resulting in degraded performance. To address these challenges, we introduce EPIC, a hardware- and physics-co-guided distributed SciML framework, using full-waveform inversion (FWI) as a representative task.…",
+     "authors": [
+      "Yu-Chen Yuan",
+      "Jun-Huan Yang",
+      "Hao Wan",
+      "Yi-Pei Liu",
+      "Han-Han Wu"
+     ],
+     "more": 2,
+     "cites": 2
+    },
+    {
+     "id": "2603.05266",
+     "title": "Network Design for Wafer-Scale Systems with Wafer-on-Wafer Hybrid Bonding",
+     "url": "https://arxiv.org/abs/2603.05266",
+     "abstract": "Transformer-based large language models are increasingly constrained by data movement as communication bandwidth drops sharply beyond the chip boundary. Wafer-scale integration using wafer-on-wafer hybrid bonding alleviates this limitation by providing ultra-high bandwidth between reticles on bonded wafers. In this paper, we investigate how the physical placement of reticles on wafers influences the achievable network topology and the resulting communication performance. Starting from a 2D mesh-like baseline, we propose four reticle placements (Aligned, Interleaved, Rotated, and Contoured) that improve throughput by up to 250%, reduce latency by up to 36%, and decrease energy per…",
+     "authors": [
+      "Patrick Iff",
+      "Tommaso Bonato",
+      "Maciej Besta",
+      "L. Benini",
+      "T. Hoefler"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2603.13042",
+     "title": "OpenACMv2: An Accuracy-Constrained Co-Optimization Framework for Approximate DCiM",
+     "url": "https://arxiv.org/abs/2603.13042",
+     "abstract": "Digital Compute-in-Memory (DCiM) accelerates neural networks by reducing data movement. Approximate DCiM can further improve power-performance-area (PPA), but demands accuracy-constrained co-optimization across coupled architecture and transistor-level choices. Building on OpenYield, we introduce Accuracy-Constrained Co-Optimization (ACCO) and present OpenACMv2, an open framework that operationalizes ACCO via two-level optimization: (1) accuracy-constrained architecture search of compressor combinations and SRAM macro parameters, driven by a fast GNN-based surrogate for PPA and error; and (2) variation- and PVT-aware transistor sizing for standard cells and SRAM bitcells using Monte Carlo.…",
+     "authors": [
+      "Yi-Qi Zhou",
+      "Yue-Ming Yuan",
+      "Yi-Kai Wang",
+      "Bo-Hao Liu",
+      "Qin-Xin Mei"
+     ],
+     "more": 6,
+     "cites": 2
+    },
+    {
+     "id": "2604.25191",
+     "title": "How Can Reinforcement Learning Achieve Expert-level Placement?",
+     "url": "https://arxiv.org/abs/2604.25191",
+     "abstract": "Chip placement is a critical step in physical design. While reinforcement learning (RL)-based methods have recently emerged, their training primarily focuses on wirelength optimization, and therefore often fail to achieve expert-quality layouts. We identify the reward design as the primary cause for the performance gap with experts, and instead of formalizing intricate processes, we circumvent this by directly learning from expert layouts to derive a reward model. Our approach starts from the final expert layouts to infer step-by-step expert trajectories. Using these trajectories as demonstrations or preferences, we train a model that captures the latent implicit rewards in expert results.…",
+     "authors": [
+      "Ruo-Tong Chen",
+      "Ke Xue",
+      "Cheng-Rui Gao",
+      "Yun-Qi Shi",
+      "Tian Xu"
+     ],
+     "more": 5,
+     "cites": 2
+    },
+    {
+     "id": "3735ac63bb640a1a3e1f1894d3b29fda4ea5902a",
+     "title": "drcAgent: A Design Rule Aware LLM Agent for DRC Auto-Fix with Adversarial Reinforcement Learning",
+     "url": "https://www.semanticscholar.org/paper/3735ac63bb640a1a3e1f1894d3b29fda4ea5902a",
+     "abstract": "As semiconductor manufacturing advances toward leading-edge nodes, such as 7 nm and below, Design Rule Checking (DRC) and violation correction have emerged as critical bottlenecks in achieving design closure. This challenge arises from intricate geometric constraints and complex rule dependencies, which conventional template-based or heuristic methods are inadequate to resolve efficiently. Moreover, these methods exhibit limited adaptability when migrating to new process nodes. To address these challenges, we propose drcAgent, a novel framework for automated correction of DRC violations. The framework integrates a multimodal Large Language Model (LLM) agent with a Retrieval-Augmented…",
+     "authors": [
+      "Zi-Han Ma",
+      "Zhuo-Heng Wan",
+      "Hao-Dong Lu",
+      "Kun Wang"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.11948",
+     "title": "Active Imitation Learning for Thermal- and Kernel-Aware LFM Inference on 3D S-NUCA Many-Cores",
+     "url": "https://arxiv.org/abs/2604.11948",
+     "abstract": "Large Foundation Model (LFM) inference is both memory- and compute-intensive, traditionally relying on GPUs. However, the limited availability and high cost have motivated the adoption of high-performance general-purpose CPUs, especially emerging 3D-stacked Static Non-Uniform Cache Architecture (3D S-NUCA) systems. These architectures offer enhanced bandwidth and locality but suffer from severe thermal challenges and uneven cache latencies due to 3D Networks-on-Chip (NoC). Optimal management of thread migration and V/f scaling is non-trivial due to LFM kernel diversity and system heterogeneity. Existing thermal management approaches often rely on oversimplified analytical models and lack…",
+     "authors": [
+      "Y. Shen",
+      "Chao-Yao Shen",
+      "Jan Deen",
+      "G. Floros",
+      "A. Pimentel",
+      "Anuj Pathania"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "34e643721a30f34756eba60552226b225175676f",
+     "title": "Disentangled Differentiable Timing-Power Co-Optimization with Quad-Gradient Gate sizing",
+     "url": "https://www.semanticscholar.org/paper/34e643721a30f34756eba60552226b225175676f",
+     "abstract": "Co-optimizing timing and power in modern VLSI designs remains challenging under realistic static timing analysis and standard-cell libraries. Classical gate sizing often scales poorly, while learning-based sizers behave as expensive black boxes with limited generality. Recent differentiable physical optimization enables gradient-based design flows, but existing approaches still struggle to stay aligned with library-based implementations and to provide controlled timing-power trade-offs. We propose a library-native quad-gradient gate sizing framework that leverages differentiable timing to derive structured guidance for timing and power, enabling more systematic and interpretable…",
+     "authors": [
+      "Zi-Xuan Pan",
+      "Zi-Zheng Guo",
+      "Yu-Fan Du",
+      "Run-Sheng Wang",
+      "Yi-Bo Lin"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2fdc87c02916b7b0253e1cb78e29101ba8fca160",
+     "title": "ReflectBench: An Agentic Framework for Generating System-Level Design Testbench via Consensus and Reflection",
+     "url": "https://www.semanticscholar.org/paper/2fdc87c02916b7b0253e1cb78e29101ba8fca160",
+     "abstract": "Hardware design verification is essential for ensuring the functional correctness of electronic designs. Recent advances have explored using Large Language Models (LLMs) to automate hardware test-bench synthesis. However, existing approaches primarily target single hardware modules and often fail to generalize to complex, system-level designs. As design complexity increases, both the LLM-generated testbench and the reference design are more likely to exhibit correlated or compensating errors, often producing false-positive outcomes that obscure true functional violations. To tackle these challenges, we propose ReflectBench, an agentic framework for automated system-level hardware design…",
+     "authors": [
+      "Jun-Zhe Liu",
+      "Chao Li",
+      "Pu-Yuan Zhang",
+      "Jin-Heng Wang",
+      "Xiao-Wei Chen"
+     ],
+     "more": 5,
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.16527",
+     "title": "Late Breaking Results: Hardware-Aware Compilation Reshapes Trainability in Variational Quantum Circuits",
+     "url": "https://arxiv.org/abs/2604.16527",
+     "abstract": "Variational quantum circuits (VQCs) are typically evaluated at the logical design level when analyzing trainability. However, execution on real quantum devices requires hardware-aware compilation (transpilation) to satisfy qubit connectivity and native gate-set constraints. In this paper, we examine how transpilation can alter the gradient statistics. Using parameter-shift differentiation and gradient variance estimation, we compare logical and transpiled circuits across three representative ansatz families: Efficient SU2 (dense entanglement), TTN (tree tensor network), and Real Amplitudes (linear entanglement). We observe architecture-dependent trainability shifts where densely entangling…",
+     "authors": [
+      "Muhammad Kashif",
+      "Muhammad Shafique"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "1f75c105bf8973c4c89d261bb931605bfe55932d",
+     "title": "SVACoder: Training Specialized LLMs for Hardware Assertion Generation via RTL-Grounded Bidirectional Data Synthesis",
+     "url": "https://www.semanticscholar.org/paper/1f75c105bf8973c4c89d261bb931605bfe55932d",
+     "abstract": "SystemVerilog Assertions (SVAs) are crucial for hardware verification. Recent studies leverage general-purpose LLMs to translate natural language properties to SVAs (NL2SVA), but they perform poorly due to limited data. We propose a data synthesis framework to tackle two challenges: the scarcity of high-quality real-world SVA corpora and the lack of reliable methods to determine NL-SVA semantic equivalence. For the former, large-scale open-source RTLs are used to guide LLMs to generate real-world SVAs; for the latter, bidirectional translation serves as a data selection method. With the synthesized data, we train SVACoder, a series of SVA generation models. Notably, SVACoder-14B achieves…",
+     "authors": [
+      "Yu-Tong Wu",
+      "Chenrui Cao",
+      "Peng-Wei Jin",
+      "Di Huang",
+      "Rui Zhang"
+     ],
+     "more": 4,
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "known": 580,
+   "from_arxiv": 0,
+   "papers": [
+    {
+     "id": "2505.14646",
+     "title": "CAD-Coder: An Open-Source Vision-Language Model for Computer-Aided Design Code Generation",
+     "url": "https://arxiv.org/abs/2505.14646",
+     "abstract": "Efficient creation of accurate and editable 3D CAD models is critical in engineering design, significantly impacting cost and time-to-market in product innovation. Current manual workflows remain highly time-consuming and demand extensive user expertise. While recent developments in AI-driven CAD generation show promise, existing models are limited by incomplete representations of CAD operations, inability to generalize to real-world images, and low output accuracy. This paper introduces CAD-Coder, an open-source Vision-Language Model (VLM) explicitly fine-tuned to generate editable CAD code (CadQuery Python) directly from visual input. Leveraging a novel dataset that we…",
+     "authors": [
+      "Anna C. Doris",
+      "Md Ferdous Alam",
+      "Amin Nobari",
+      "Faez Ahmed"
+     ],
+     "cites": 93,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2505.15269",
+     "title": "LiveVLM: Efficient Online Video Understanding via Streaming-Oriented KV Cache and Retrieval",
+     "url": "https://arxiv.org/abs/2505.15269",
+     "abstract": "Recent developments in Video Large Language Models (Video LLMs) have enabled models to process hour-long videos and exhibit exceptional performance. Nonetheless, the Key-Value (KV) cache expands linearly over time, leading to substantial memory overhead and response delay-critical challenges in various real-world online applications, such as Deepseek services, autonomous driving and robotics. To mitigate these issues, we propose LiveVLM, a training-free and query-agnostic framework specifically designed for online video understanding and real-time interaction. LiveVLM employs a Vision Sink Bucketing (VSB) mechanism to process video streams in real time, retain long-term video details and…",
+     "authors": [
+      "Zhen-Yu Ning",
+      "Guang-Da Liu",
+      "Qi-Hao Jin",
+      "Cheng-Wei Li",
+      "Wen-Chao Ding"
+     ],
+     "more": 2,
+     "cites": 85,
+     "topics": [
+      "llm",
+      "vision",
+      "robot"
+     ]
+    },
+    {
+     "id": "2503.23315",
+     "title": "AI Agents in Engineering Design: A Multi-Agent Framework for Aesthetic and Aerodynamic Car Design",
+     "url": "https://arxiv.org/abs/2503.23315",
+     "abstract": "We introduce the concept of “Design Agents” for engineering applications, particularly focusing on the automotive design process, while emphasizing that our approach can be readily extended to other engineering and design domains. Our framework integrates AI-driven design agents into the traditional engineering workflow, demonstrating how these specialized computational agents interact seamlessly with engineers and designers to augment creativity, enhance efficiency, and significantly accelerate the overall design cycle. By automating and streamlining tasks traditionally performed manually, such as conceptual sketching, styling enhancements, 3D shape retrieval and generative modeling,…",
+     "authors": [
+      "Mohamed Elrefaie",
+      "Janet Qian",
+      "Raina Wu",
+      "Qian Chen",
+      "Angela Dai",
+      "Faez Ahmed"
+     ],
+     "cites": 52,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2504.05897",
+     "title": "HybriMoE: Hybrid CPU-GPU Scheduling and Cache Management for Efficient MoE Inference",
+     "url": "https://arxiv.org/abs/2504.05897",
+     "abstract": "The Mixture of Experts (MoE) architecture has demonstrated significant advantages as it enables to increase the model capacity without a proportional increase in computation. However, the large MoE model size still introduces substantial memory demands, which usually requires expert offloading on resource-constrained platforms and incurs significant overhead. Hybrid CPU-GPU inference has been proposed to leverage CPU computation to reduce expert loading overhead but faces major challenges: on one hand, the expert activation patterns of MoE models are highly unstable, rendering the fixed mapping strategies in existing works inefficient; on the other hand, the hybrid CPU-GPU schedule for MoE…",
+     "authors": [
+      "Shu-Zhang Zhong",
+      "Yanfan Sun",
+      "Ling Liang",
+      "Run-Sheng Wang",
+      "Ru Huang",
+      "Meng Li"
+     ],
+     "cites": 49,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "6377dd60576080c525f272e53c1410ef46e76fbf",
+     "title": "INSTA: An Ultra-Fast, Differentiable, Statistical Static Timing Analysis Engine for Industrial Physical Design Applications",
+     "url": "https://www.semanticscholar.org/paper/6377dd60576080c525f272e53c1410ef46e76fbf",
+     "abstract": "Prior GPU-accelerated Static Timing Analysis (GPU-STA) works all struggle to find industrial adoption, primarily because they aim to build standalone timing engines that can never emulate the proprietary delay models used in commercial tools. In this paper, we adopt a different philosophy by presenting INSTA, the first-ever differentiable, statistical GPU-STA engine that achieves unprecedented accuracy and scalability by a one-time initialization from any reference tool, bringing two transformative capabilities to Physical Design (PD): (1) rapid, high-fidelity timing analysis for incremental netlist update, and (2) gradient-based truly-global timing optimization at scale. Notably, INSTA…",
+     "authors": [
+      "Yi-Chen Lu",
+      "Zhi Guo",
+      "Kishor Kunal",
+      "Rong-Jian Liang",
+      "Hao-Xing Ren"
+     ],
+     "cites": 34
+    },
+    {
+     "id": "2509.07209",
+     "title": "BlendedNet: A Blended Wing Body Aircraft Dataset and Surrogate Model for Aerodynamic Predictions",
+     "url": "https://arxiv.org/abs/2509.07209",
+     "abstract": "We introduce BlendedNet, a publicly available aerodynamic dataset featuring 999 unique blended wing body (BWB) geometries. Each geometry was simulated across approximately 9 distinct aerodynamic cases, resulting in a total of 8,830 successfully converged cases. BlendedNet geometries are systematically generated using sampling across geometric design parameters and flight conditions, and analyzed with high-fidelity Reynolds-Averaged Navier-Stokes (RANS) simulations employing the Spalart-Allmaras turbulence model using 9 to 14 million volume cells per case. In addition to this dataset, we introduce a fully end-to-end surrogate modeling framework for point-wise aerodynamic coefficient…",
+     "authors": [
+      "Nicholas Sung",
+      "Steven Spreizer",
+      "M. Elrefaie",
+      "Kaira M. Samuel",
+      "Matthew C. Jones",
+      "Faez Ahmed"
+     ],
+     "cites": 31
+    },
+    {
+     "id": "2508.16449",
+     "title": "GreenLLM: SLO-Aware Dynamic Frequency Scaling for Energy-Efficient LLM Serving",
+     "url": "https://arxiv.org/abs/2508.16449",
+     "abstract": "Today's Large Language Models (LLMs) inference costs are dominated by GPU energy consumption. LLM inference consists of two stages: prefill and decode, each exhibiting different characteristics. However, current GPU power governors disregard these differences and are not aware of runtime performance, leading to suboptimal DVFS configurations, head-of-line blocking, and excessive energy consumption. We introduce GreenLLM, a service-level objectives (SLO)-aware serving framework that minimizes GPU energy by explicitly separating prefill and decode control with a runtime optimization algorithm for end-to-end energy reduction without sacrificing performance. For prefill, GreenLLM solves a…",
+     "authors": [
+      "Qun-You Liu",
+      "Da-Rong Huang",
+      "M. Zapater",
+      "David Atienza"
+     ],
+     "cites": 30,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2504.14557",
+     "title": "Enhancing LLM-based Quantum Code Generation with Multi-Agent Optimization and Quantum Error Correction",
+     "url": "https://arxiv.org/abs/2504.14557",
+     "abstract": "Multi-agent frameworks with Large Language Models (LLMs) have become promising tools for generating generalpurpose programming languages using test-driven development, allowing developers to create more accurate and robust code. However, their potential has not been fully unleashed for domainspecific programming languages, where specific domain exhibits unique optimization opportunities for customized improvement. In this paper, we take the first step in exploring multi-agent code generation for quantum programs. By identifying the unique optimizations in quantum designs such as quantum error correction, we introduce a novel multi-agent framework tailored to generating accurate,…",
+     "authors": [
+      "Charlie Campbell",
+      "H. Chen",
+      "W. Luk",
+      "Hong-Xiang Fan"
+     ],
+     "cites": 26,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2504.09260",
+     "title": "NetTAG: A Multimodal RTL-and-Layout-Aligned Netlist Foundation Model via Text-Attributed Graph",
+     "url": "https://arxiv.org/abs/2504.09260",
+     "abstract": "Circuit representation learning has shown promise in advancing Electronic Design Automation (EDA) by capturing structural and functional circuit properties for various tasks. Existing pre-trained solutions rely on graph learning with complex functional supervision, such as truth table simulation. However, they only handle simple andinverter graphs (AIGs), struggling to fully encode other complex gate functionalities. While large language models (LLMs) excel at functional understanding, they lack the structural awareness for flattened netlists. To advance netlist representation learning, we present NetTAG, a netlist foundation model that fuses gate semantics with graph structure, handling…",
+     "authors": [
+      "Wen-Ji Fang",
+      "Wen-Kai Li",
+      "Shang Liu",
+      "Yao Lu",
+      "Hong-Ce Zhang",
+      "Zhi-Yao Xie"
+     ],
+     "cites": 25,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2507.08619",
+     "title": "Agentic Large Language Models for Conceptual Systems Engineering and Design",
+     "url": "https://arxiv.org/abs/2507.08619",
+     "abstract": "This study investigates whether large language model (LLM)–powered agents can effectively manage long-context reasoning, ensure task continuity, and perform iterative refinements in early-stage engineering design. Focusing on a Solar-Powered Water Filtration System, we first engaged OpenAI’s o1 model through a human-driven conversation to establish a high-quality baseline for functional decomposition, subsystem mapping, and numerical model scripts. We then developed a multi-agent framework, which leverages a graph-based approach to capture and refine the system’s functions, subsystems, and numerical modeling elements. An ablation study compared this multi-agent setup to a simpler two-agent…",
+     "authors": [
+      "Soheyl Massoudi",
+      "M. Fuge"
+     ],
+     "cites": 25,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.24053",
+     "title": "ReaLM: Reliable and Efficient Large Language Model Inference with Statistical Algorithm-Based Fault Tolerance",
+     "url": "https://arxiv.org/abs/2503.24053",
+     "abstract": "The demand for efficient large language model (LLM) inference has propelled the development of dedicated accelerators. As accelerators are vulnerable to hardware faults due to aging, variation, etc, existing accelerator designs often reserve a large voltage margin or leverage algorithm-based fault tolerance (ABFT) techniques to ensure LLM inference correctness. However, previous methods often overlook the inherent fault tolerance of LLMs, leading to high computation and energy overhead. To enable reliable yet efficient LLM inference, in this paper, we propose a novel algorithm/circuit co-design framework, dubbed ReaLM. For the first time, we systematically characterize the fault tolerance…",
+     "authors": [
+      "Tong Xie",
+      "Jia-Wang Zhao",
+      "Zi-Shen Wan",
+      "Zuo-Dong Zhang",
+      "Yuan Wang"
+     ],
+     "more": 3,
+     "cites": 23,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2510.15968",
+     "title": "Self-Attention to Operator Learning-based 3D-IC Thermal Simulation",
+     "url": "https://arxiv.org/abs/2510.15968",
+     "abstract": "Thermal management in 3D ICs is increasingly challenging due to higher power densities. Traditional PDESolving based methods, while accurate, are too slow for iterative design. Machine learning approaches like FNO provide faster alternatives but suffer from high-frequency information loss and high-fidelity data dependency. We introduce Self-Attention UNet Fourier Neural Operator (SAU-FNO), a novel framework combining self-attention and U-Net with FNO to capture longrange dependencies and model local high-frequency features effectively. Transfer learning is employed to fine-tune low-fidelity data, minimizing the need for extensive high-fidelity datasets and speeding up training. Experiments…",
+     "authors": [
+      "Zhen Huang",
+      "Hong Wang",
+      "Wen-Kai Yang",
+      "Muxi Tang",
+      "De-Peng Xie"
+     ],
+     "more": 4,
+     "cites": 21
+    },
+    {
+     "id": "2504.11574",
+     "title": "E-morphic: Scalable Equality Saturation for Structural Exploration in Logic Synthesis",
+     "url": "https://arxiv.org/abs/2504.11574",
+     "abstract": "In technology mapping, the quality of the final implementation heavily relies on the circuit structure after technologyindependent optimization. Recent studies have introduced equality saturation as a novel optimization approach. However, its efficiency remains a hurdle against its wide adoption in logic synthesis. This paper proposes a highly scalable and efficient framework named E-morphic. It is the first work that employs equality saturation for resynthesis after conventional technology-independent logic optimizations, enabling structure exploration before technology mapping. Powered by several key enhancements to the equality saturation framework, such as direct e-graph-circuit…",
+     "authors": [
+      "Chen Chen",
+      "Guangyu Hu",
+      "Cun-Xi Yu",
+      "Yu-Zhe Ma",
+      "Hong-Ce Zhang"
+     ],
+     "cites": 21
+    },
+    {
+     "id": "2502.14094",
+     "title": "CND-IDS: Continual Novelty Detection for Intrusion Detection Systems",
+     "url": "https://arxiv.org/abs/2502.14094",
+     "abstract": "Intrusion detection systems (IDS) play a crucial role in IoT and network security by monitoring system data and alerting to suspicious activities. Machine learning (ML) has emerged as a promising solution for IDS, offering highly accurate intrusion detection. However, ML-IDS solutions often overlook two critical aspects needed to build reliable systems: continually changing data streams and a lack of attack labels. Streaming network traffic and associated cyber attacks are continually changing, which can degrade the performance of deployed ML models. Labeling attack data, such as zero-day attacks, in real-world intrusion scenarios may not be feasible, making the use of ML solutions that do…",
+     "authors": [
+      "Sean Fuhrman",
+      "Onat Güngör",
+      "Tajana Rosing"
+     ],
+     "cites": 18
+    },
+    {
+     "id": "2503.04057",
+     "title": "Insights from Rights and Wrongs: A Large Language Model for Solving Assertion Failures in RTL Design",
+     "url": "https://arxiv.org/abs/2503.04057",
+     "abstract": "SystemVerilog Assertions (SVAs) are essential for verifying Register Transfer Level (RTL) designs, as they can be embedded into key functional paths to detect unintended behaviours. During simulation, assertion failures occur when the design’s behaviour deviates from expectations. Solving these failures, i.e., identifying and fixing the issues causing the deviation, requires analysing complex logical and timing relationships between multiple signals. This process heavily relies on human expertise, and there is currently no automatic tool available to assist with it. Here, we present AssertSolver, an opensource Large Language Model (LLM) specifically designed for solving assertion failures.…",
+     "authors": [
+      "Jie Zhou",
+      "Youshu Ji",
+      "Ning Wang",
+      "Yu-Chen Hu",
+      "Xinyao Jiao"
+     ],
+     "more": 5,
+     "cites": 17,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "ca6c60ad01de0f0b7e87bd2d09b08424fe5843b2",
+     "title": "GEM: GPU-Accelerated Emulator-Inspired RTL Simulation",
+     "url": "https://www.semanticscholar.org/paper/ca6c60ad01de0f0b7e87bd2d09b08424fe5843b2",
+     "abstract": "In this paper, we present a GPU-accelerated RTL simulator addressing critical challenges in high-speed circuit verification. Traditional CPU-based RTL simulators struggle with scalability and performance, and while FPGA-based emulators offer acceleration, they are costly and less accessible. Previous GPU-based attempts have failed to speed up RTL simulation due to the heterogeneous nature of circuit partitions, which conflicts with the SIMT (Single Instruction, Multiple Thread) paradigm of GPUs. Inspired by the design of emulators, our approach introduces a novel virtual Very Long Instruction Word (VLIW) architecture, designed for efficient CUDA execution. We also design a flow that maps…",
+     "authors": [
+      "Zi-Zheng Guo",
+      "Yan-Qing Zhang",
+      "Run-Sheng Wang",
+      "Yi-Bo Lin",
+      "Haoxing Ren"
+     ],
+     "cites": 15
+    },
+    {
+     "id": "2503.16681",
+     "title": "GauRast: Enhancing GPU Triangle Rasterizers to Accelerate 3D Gaussian Splatting",
+     "url": "https://arxiv.org/abs/2503.16681",
+     "abstract": "3D intelligence leverages rich 3D features and stands as a promising frontier in AI, with 3D rendering fundamental to many downstream applications. 3D Gaussian Splatting (3DGS), an emerging high-quality 3D rendering method, requires significant computation, making real-time execution on existing GPU-equipped edge devices infeasible. Previous efforts to accelerate 3DGS rely on dedicated accelerators that require substantial integration overhead and hardware costs. This work proposes an acceleration strategy that leverages the similarities between the 3DGS pipeline and the highly optimized conventional graphics pipeline in modern GPUs. Instead of developing a dedicated accelerator, we enhance…",
+     "authors": [
+      "Si-Xu Li",
+      "Ben Keller",
+      "Y. Lin",
+      "Brucek Khailany"
+     ],
+     "cites": 15,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "b7f7c9912089092229ba8a87cfae996a36517020",
+     "title": "LEMOE: LLM-Enhanced Multi-Objective Bayesian Optimization for Microarchitecture Exploration",
+     "url": "https://www.semanticscholar.org/paper/b7f7c9912089092229ba8a87cfae996a36517020",
+     "abstract": "Designing processor microarchitectures is increasingly challenging due to a vast design space and the need to balance multiple metrics. Traditional algorithm-driven design space exploration (DSE) approaches often struggle to incorporate the extensive domain knowledge of expert architects. To address this, we introduce LEMOE, a multi-objective microarchitecture optimization framework that leverages large language model (LLM) to enhance an implicit Bayesian model. LEMOE features a program-aware warm-up phase utilizing LLM and LLVM to produce an initial design set with rich prior knowledge. By harnessing LLM’s contextual learning, our approach improves surrogate modeling and sampling under…",
+     "authors": [
+      "Jing-Yuan Li",
+      "Jian-Rong Zhang",
+      "Ye Li",
+      "Wen-Bo Yin",
+      "Ling-Li Wang"
+     ],
+     "cites": 15,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2504.05577",
+     "title": "BoolE: Exact Symbolic Reasoning via Boolean Equality Saturation",
+     "url": "https://arxiv.org/abs/2504.05577",
+     "abstract": "Boolean symbolic reasoning for gate-level netlists is a critical step in verification, logic and datapath synthesis, and hardware security. Specifically, reasoning datapath and adder tree in bit-blasted Boolean networks is particularly crucial for verification and synthesis, and challenging. Conventional approaches either fail to accurately (exactly) identify the function blocks of the designs in gate-level netlist with structural hashing and symbolic propagation, or their reasoning performance is highly sensitive to structure modifications caused by technology mapping or logic optimization. This paper introduces BoolE, an exact symbolic reasoning framework for Boolean netlists using…",
+     "authors": [
+      "Jia-Qi Yin",
+      "Zhan Song",
+      "Chen Chen",
+      "Qi-Hao Hu",
+      "Cun-Xi Yu"
+     ],
+     "cites": 15
+    },
+    {
+     "id": "2507.18181",
+     "title": "SpecASR: Accelerating LLM-based Automatic Speech Recognition via Speculative Decoding",
+     "url": "https://arxiv.org/abs/2507.18181",
+     "abstract": "Large language model (LLM)-based automatic speech recognition (ASR) has recently attracted a lot of attention due to its high recognition accuracy and enhanced multi-dialect support. However, the high decoding latency of LLMs challenges the real-time ASR requirements. Although speculative decoding has been explored for better decoding efficiency, they usually ignore the key characteristics of the ASR task and achieve limited speedup. To further reduce the real-time ASR latency, in this paper, we propose a novel speculative decoding framework specialized for ASR, dubbed SpecASR. SpecASR is developed based on our core observation that ASR decoding is audio-conditioned, which results in high…",
+     "authors": [
+      "Lin-Ye Wei",
+      "Shu-Zhang Zhong",
+      "Songqiang Xu",
+      "Run-Sheng Wang",
+      "Ru Huang",
+      "Meng Li"
+     ],
+     "cites": 15,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2506.09070",
+     "title": "STREAMINGGS: Voxel-Based Streaming 3D Gaussian Splatting with Memory Optimization and Architectural Support",
+     "url": "https://arxiv.org/abs/2506.09070",
+     "abstract": "3D Gaussian Splatting (3DGS) has gained popularity for its efficiency and sparse Gaussian-based representation. However, 3DGS struggles to meet the real-time requirement of 90 frames per second (FPS) on resource-constrained mobile devices, achieving only 2 to 9 FPS. Existing accelerators focus on compute efficiency but overlook memory efficiency, leading to redundant DRAM traffic. We introduce STREAMINGGS, a fully streaming 3DGS algorithm-architecture co-design that achieves fine-grained pipelining and reduces DRAM traffic by transforming from a tile-centric rendering to a memory-centric rendering. Results show that our design achieves up to 45.7 × speedup and 62.9 × energy savings over…",
+     "authors": [
+      "Chenqi Zhang",
+      "Yu Feng",
+      "Jie-Ru Zhao",
+      "Guang-Da Liu",
+      "Wen-Chao Ding"
+     ],
+     "more": 2,
+     "cites": 14,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "53e563a64d13104b6994a57ddeb4a01b9c6362ee",
+     "title": "Location is Key: Leveraging LLM for Functional Bug Localization in Verilog Design",
+     "url": "https://www.semanticscholar.org/paper/53e563a64d13104b6994a57ddeb4a01b9c6362ee",
+     "abstract": "In Verilog code design, identifying and locating functional bugs is an important yet challenging task. Existing automatic bug localization methods have limited capabilities; they only suggest a set of potential buggy lines rather than precisely identifying the bug. Moreover, they depend on verification tools like testbenches and reference models, which require expert input and are time-consuming to develop. This paper introduces LiK (Location is Key), an open-source Large Language Model (LLM) to precisely locate functional bugs in Verilog code without the need for expert-written verification tools. LiK is developed from the open-source coding LLM Deepseek-Coder-Lite-Base-16B through a…",
+     "authors": [
+      "Bing-Kun Yao",
+      "Ning Wang",
+      "Jie Zhou",
+      "Xi Wang",
+      "Hong Gao"
+     ],
+     "more": 2,
+     "cites": 14,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "fb68aa9559a6f41ddf1c303010445347ac09a514",
+     "title": "3D-TokSIM: Stacking 3D Memory with Token-Stationary Compute-in-Memory for Speculative LLM Inference",
+     "url": "https://www.semanticscholar.org/paper/fb68aa9559a6f41ddf1c303010445347ac09a514",
+     "abstract": "The LLM decoding process poses a significant challenge for memory bandwidth due to its autoregressive nature. Prior 2D memory solutions fail to overcome this memory bottleneck due to limited memory-to-logic bandwidth. In this work, we propose 3D-TokSIM, a cross-stack solution by stacking 3D memory on logic die with a specially designed token-stationary compute-in-memory (CIM) to efficiently accelerate speculative decoding. Our CIM is developed with novel token-stationary dataflow to reduce data movement on logic die to save power and balance computation and memory access. To further reduce the buffer requirements, we perform architecture exploration and allocate notable CIM resources for…",
+     "authors": [
+      "Wen-Tao Zhao",
+      "Boya Lv",
+      "Meng Wu",
+      "Pei-Yu Chen",
+      "Fengyun Yan"
+     ],
+     "more": 4,
+     "cites": 13,
+     "topics": [
+      "npu",
+      "llm"
+     ]
+    },
+    {
+     "id": "c0bee047c1c8382a610d90e4bb182db699616938",
+     "title": "3D-CIMlet: A Chiplet Co-Design Framework for Heterogeneous In-Memory Acceleration of Edge LLM Inference and Continual Learning",
+     "url": "https://www.semanticscholar.org/paper/c0bee047c1c8382a610d90e4bb182db699616938",
+     "abstract": "The design space for edge AI hardware supporting large language model (LLM) inference and continual learning is underexplored. We present 3D-CIMlet, a thermal-aware modeling and co-design framework for 2.5D/3D edge-LLM engines exploiting heterogeneous computing-in-memory (CIM) chiplets, adaptable for both inference and continual learning. We develop memory-reliability-aware chiplet mapping strategies for a case study of edge LLM system integrating RRAM, capacitor-less eDRAM, and hybrid chiplets in mixed technology nodes. Compared to 2 D baselines, $2.5 \\mathrm{D} / 3 \\mathrm{D}$ designs improve energy efficiency by up to 9.3 x and 12 x, with up to 90.2% and 92.5% energy-delay product (EDP)…",
+     "authors": [
+      "Shu-Ting Du",
+      "Lu-Qi Zheng",
+      "Aradhana Mohan Parvathy",
+      "Feifan Xie",
+      "Ti-Wei Wei"
+     ],
+     "more": 2,
+     "cites": 13,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "2503.14473",
+     "title": "EnQode: Fast Amplitude Embedding for Quantum Machine Learning Using Classical Data",
+     "url": "https://arxiv.org/abs/2503.14473",
+     "abstract": "Amplitude embedding (AE) is essential in quantum machine learning (QML) for encoding classical data onto quantum circuits. However, conventional AE methods suffer from deep, variable-length circuits that introduce high output error due to extensive gate usage and variable error rates across samples, resulting in noise-driven inconsistencies that degrade model accuracy. We introduce EnQode, a fast AE technique based on symbolic representation that addresses these limitations by clustering dataset samples and solving for cluster mean states through a low-depth, machine-specific ansatz. Optimized to reduce physical gates and SWAP operations, EnQode ensures all samples face consistent, low…",
+     "authors": [
+      "Jason Han",
+      "Nicholas S. DiBrita",
+      "Younghyun Cho",
+      "Hengrui Luo",
+      "Tirthak Patel"
+     ],
+     "cites": 13
+    },
+    {
+     "id": "2512.20276",
+     "title": "ActionFlow: A Pipelined Action Acceleration for Vision Language Models on Edge",
+     "url": "https://arxiv.org/abs/2512.20276",
+     "abstract": "Vision-Language-Action (VLA) models have emerged as a unified paradigm for robotic perception and control, enabling emergent generalization and long-horizon task execution. However, their deployment in dynamic, real-world environments is severely hindered by high inference latency. While smooth robotic interaction requires control frequencies of 20–30 Hz, current VLA models typically operate at only 3–5 Hz on edge devices due to the memory-bound nature of autoregressive decoding. Existing optimizations often require extensive retraining or compromise model accuracy. To bridge this gap, we introduce ActionFlow, a system-level inference framework tailored for resource-constrained edge…",
+     "authors": [
+      "Yun-Tao Dai",
+      "Hang Gu",
+      "Teng Wang",
+      "Qian-Yu Cheng",
+      "Yi-Fei Zheng"
+     ],
+     "more": 4,
+     "cites": 13,
+     "topics": [
+      "robot",
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2504.01468",
+     "title": "HH-PIM: Dynamic Optimization of Power and Performance with Heterogeneous-Hybrid PIM for Edge AI Devices",
+     "url": "https://arxiv.org/abs/2504.01468",
+     "abstract": "Processing-in-Memory (PIM) architectures offer promising solutions for efficiently handling AI applications in energy-constrained edge environments. While traditional PIM designs enhance performance and energy efficiency by reducing data movement between memory and processing units, they are limited in edge devices due to continuous power demands and the storage requirements of large neural network weights in SRAM and DRAM. Hybrid PIM architectures, incorporating nonvolatile memories like MRAM and ReRAM, mitigate these limitations but struggle with a mismatch between fixed computing resources and dynamically changing inference workloads. To address these challenges, this study introduces a…",
+     "authors": [
+      "Sang-Min Jeon",
+      "Kang-Ju Lee",
+      "Kyeongwon Lee",
+      "Woojoo Lee"
+     ],
+     "cites": 13,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2504.19323",
+     "title": "NSFlow: An End-to-End FPGA Framework with Scalable Dataflow Architecture for Neuro-Symbolic AI",
+     "url": "https://arxiv.org/abs/2504.19323",
+     "abstract": "Neuro-Symbolic AI (NSAI) is an emerging paradigm that integrates neural networks with symbolic reasoning to enhance the transparency, reasoning capabilities, and data efficiency of AI systems. Recent NSAI systems have gained traction due to their exceptional performance in reasoning tasks and human-AI collaborative scenarios. Despite these algorithmic advancements, executing NSAI tasks on existing hardware (e.g., CPUs, GPUs, TPUs) remains challenging, due to their heterogeneous computing kernels, high memory intensity, and unique memory access patterns. Moreover, current NSAI algorithms exhibit significant variation in operation types and scales, making them incompatible with existing ML…",
+     "authors": [
+      "Han-Chen Yang",
+      "Zi-Shen Wan",
+      "Ritik Raj",
+      "Joongun Park",
+      "Ziwei Li"
+     ],
+     "more": 3,
+     "cites": 13,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2505.19734",
+     "title": "ReChisel: Effective Automatic Chisel Code Generation by LLM with Reflection",
+     "url": "https://arxiv.org/abs/2505.19734",
+     "abstract": "Coding with hardware description languages (HDLs) such as Verilog is a time-intensive and laborious task. With the rapid advancement of large language models (LLMs), there is increasing interest in applying LLMs to assist with HDL coding. Recent efforts have demonstrated the potential of LLMs in translating natural language to traditional HDL Verilog. Chisel, a next-generation HDL based on Scala, introduces higher-level abstractions, facilitating more concise, maintainable, and scalable hardware designs. However, the potential of using LLMs for Chisel code generation remains largely unexplored. This work proposes ReChisel, an LLM-based agentic system designed to enhance the effectiveness of…",
+     "authors": [
+      "Ju-Xin Niu",
+      "Xiang-Feng Liu",
+      "Dan Niu",
+      "Xi Wang",
+      "Zhe Jiang",
+      "Nan Guan"
+     ],
+     "cites": 13,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2504.08340",
+     "title": "All-in-Memory Stochastic Computing using ReRAM",
+     "url": "https://arxiv.org/abs/2504.08340",
+     "abstract": "As the demand for efficient, low-power computing in embedded and edge devices grows, traditional computing methods are becoming less effective for handling complex tasks. Stochastic computing (SC) offers a promising alternative by approximating complex arithmetic operations, such as addition and multiplication, using simple bitwise operations, like majority or AND, on random bit-streams. While SC operations are inherently fault-tolerant, their accuracy largely depends on the length and quality of the stochastic bit-streams (SBS). These bit-streams are typically generated by CMOS-based stochastic bit-stream generators that consume over 80% of the SC system’s power and area. Current SC…",
+     "authors": [
+      "J. P. C. de Lima",
+      "M. Moghadam",
+      "Sercan Aygün",
+      "J. Castrillón",
+      "M. Najafi",
+      "A. A. Khan"
+     ],
+     "cites": 13
+    },
+    {
+     "id": "2506.12200",
+     "title": "PRO-V-R1: Reasoning Enhanced Programming Agent for RTL Verification",
+     "url": "https://arxiv.org/abs/2506.12200",
+     "abstract": "Register-Transfer Level (RTL) verification is a primary bottleneck consuming 60-70% of development time. While Large Language Models (LLMs) show promise for RTL automation, their performance and research focus have overwhelmingly centered on RTL generation rather than verification. Current methods for RTL verification rely on large scale proprietary models (e.g., GPT-4o) to generate Python-based functional references, incurring a high cost and raising data-privacy risks. To date, an end-to-end open-source solution for autonomous verification remains absent. We introduce PRO-V-R1, the first trainable open-source agentic framework for autonomous RTL verification. Our contributions are…",
+     "authors": [
+      "Yu-Jie Zhao",
+      "Zhi-Jing Wu",
+      "Boqin Yuan",
+      "Zhong-Ming Yu",
+      "He-Jia Zhang"
+     ],
+     "more": 4,
+     "cites": 13,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2512.00119",
+     "title": "NetDeTox: Adversarial and Efficient Evasion of Hardware-Security GNNs via RL-LLM Orchestration",
+     "url": "https://arxiv.org/abs/2512.00119",
+     "abstract": "Graph neural networks (GNNs) have shown promise in hardware security by learning structural motifs from netlist graphs. However, this reliance on motifs makes GNNs vulnerable to adversarial netlist rewrites; even small-scale edits can mislead GNN predictions. Existing adversarial approaches, ranging from synthesis-recipe perturbations to gate transformations, come with high design overheads. We present NetDeTox, an automated end-to-end framework that orchestrates large language models (LLMs) with reinforcement learning (RL) in a systematic manner, enabling focused local rewriting. The RL agent identifies netlist components critical for GNN-based reasoning, while the LLM devises rewriting…",
+     "authors": [
+      "Zeng Wang",
+      "Ming-Hao Shao",
+      "Akashdeep Saha",
+      "R. Karri",
+      "J. Knechtel"
+     ],
+     "more": 2,
+     "cites": 13,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.18329",
+     "title": "Hardware-Software Co-design for Distributed Quantum Computing",
+     "url": "https://arxiv.org/abs/2503.18329",
+     "abstract": "Distributed quantum computing (DQC) offers a pathway for scaling up quantum computing architectures beyond the confines of a single chip. Entanglement is a crucial resource for implementing nonlocal operations in DQC, and it is required to allow teleportation of quantum states and gates. Remote entanglement generation in practical systems is probabilistic, has longer duration than that of local operations, and is nondeterministic. Therefore, optimizing the performance of probabilistic remote entanglement generation is critically important for the performance of DQC architectures. In this paper we propose and study a new DQC architecture that combines (1) buffering of successfully generated…",
+     "authors": [
+      "Ji Liu",
+      "Allen Zang",
+      "Martin Suchara",
+      "Tian Zhong",
+      "P. Hovland"
+     ],
+     "cites": 13
+    },
+    {
+     "id": "2503.11982",
+     "title": "TetrisLock: Quantum Circuit Split Compilation with Interlocking Patterns",
+     "url": "https://arxiv.org/abs/2503.11982",
+     "abstract": "In quantum computing, quantum circuits are fundamental representations of quantum algorithms, which are compiled into executable functions for quantum solutions. Quantum compilers transform algorithmic quantum circuits into one compatible with target quantum computers, bridging quantum software and hardware. However, untrusted quantum compilers pose significant risks. They can lead to the theft of quantum circuit designs and compromise sensitive intellectual property (IP). In this paper, we propose TetrisLock, a split compilation method for quantum circuit obfuscation that uses an interlocking splitting pattern to effectively protect IP with minimal resource overhead. Our approach divides…",
+     "authors": [
+      "Qian Wang",
+      "Jayden John",
+      "Ben Dong",
+      "Yun-Tao Liu"
+     ],
+     "cites": 12
+    },
+    {
+     "id": "2505.14902",
+     "title": "RISC-Q: A Generator for Real-Time Quantum Control System-on-Chips Compatible with RISC-V",
+     "url": "https://arxiv.org/abs/2505.14902",
+     "abstract": "Quantum computing imposes stringent requirements for the precise control of large-scale qubit systems, including, for example, microsecond-latency feedback and nanosecond-precision timing of gigahertz signals—demands that far exceed the capabilities of conventional real-time systems. The rapidly evolving and highly diverse nature of quantum control necessitates the development of specialized hardware accelerators. While a few custom real-time systems have been developed to meet the tight timing constraints of specific quantum platforms, they face major challenges in scaling and adapting to increasingly complex control demands—largely due to fragmented toolchains and limited support for…",
+     "authors": [
+      "Jun-Yi Liu",
+      "Yi Lee",
+      "Hao-Wei Deng",
+      "Connor Clayton",
+      "Geng-Zhi Yang",
+      "Xiao-Di Wu"
+     ],
+     "cites": 12
+    },
+    {
+     "id": "876f07ae20bc9b163fa2df45b3112c3ae3cf7410",
+     "title": "PIMoE: Towards Efficient MoE Transformer Deployment on NPU-PIM System through Throttle-Aware Task Offloading",
+     "url": "https://www.semanticscholar.org/paper/876f07ae20bc9b163fa2df45b3112c3ae3cf7410",
+     "abstract": "Mixture-of-experts (MoE) technique holds significant promise for scaling up Transformer models. However, the data transfer overhead and imbalanced workload hinder efficient deployment. This work presents PIMoE, a heterogeneous system combining processing-in-memory (PIM) and neural-processing-unit (NPU) to facilitate efficient MoE Transformer inference. We propose a throttle-aware task offloading method that addresses workload imbalance between NPU and PIM, achieving optimal task distribution. Furthermore, we design a near-memory-controller data condenser to address the mismatch of sparse data layout between NPU and PIM, enhancing data transfer efficiency. Experimental results demonstrate…",
+     "authors": [
+      "Lizhou Wu",
+      "Hao-Zhe Zhu",
+      "Si-Qi He",
+      "Xuan-Da Lin",
+      "Xiao-Yang Zeng",
+      "Chi-Xiao Chen"
+     ],
+     "cites": 12,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2512.16465",
+     "title": "cuPilot: A Strategy-Coordinated Multi-agent Framework for CUDA Kernel Evolution",
+     "url": "https://arxiv.org/abs/2512.16465",
+     "abstract": "Optimizing CUDA kernels is a challenging and labor-intensive task, given the need for hardware-software co-design expertise and the proprietary nature of high-performance kernel libraries. While recent large language models (LLMs) combined with evolutionary algorithms show promise in automatic kernel optimization, existing approaches often fall short in performance due to their suboptimal agent designs and mismatched evolution representations. This work identifies these mismatches and proposes cuPilot, a strategy-coordinated multi-agent framework that introduces strategy as an intermediate semantic representation for kernel evolution. Key contributions include a strategy-coordinated…",
+     "authors": [
+      "Jin-Wu Chen",
+      "Qi-Die Wu",
+      "Bin Li",
+      "Lin Ma",
+      "Xin Si"
+     ],
+     "more": 3,
+     "cites": 12,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2504.14091",
+     "title": "DataMaestro: A Versatile and Efficient Data Streaming Engine Bringing Decoupled Memory Access To Dataflow Accelerators",
+     "url": "https://arxiv.org/abs/2504.14091",
+     "abstract": "Deep Neural Networks (DNNs) have achieved remarkable success across various intelligent tasks but encounter performance and energy challenges in inference execution due to data movement bottlenecks. We introduce DataMaestro, a versatile and efficient data streaming unit that brings the decoupled access/execute architecture to DNN dataflow accelerators to address this issue. DataMaestro supports flexible and programmable access patterns to accommodate diverse workload types and dataflows, incorporates fine-grained prefetch and addressing mode switching to mitigate bank conflicts, and enables customizable on-the-fly data manipulation to reduce memory footprints and access counts. We integrate…",
+     "authors": [
+      "Xiao-Ling Yi",
+      "Yun-Hao Deng",
+      "R. Antonio",
+      "Fan-Chen Kong",
+      "Guilherme Paim",
+      "M. Verhelst"
+     ],
+     "cites": 11,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "e47dcc79a20dce18888ab10a665198dd6abb6710",
+     "title": "iG-kway: Incremental k-way Graph Partitioning on GPU",
+     "url": "https://www.semanticscholar.org/paper/e47dcc79a20dce18888ab10a665198dd6abb6710",
+     "abstract": "Recent advances in GPU-accelerated graph partitioning have achieved significant performance gains but remain limited to full graph partitioning, lacking support for incremental updates. This limitation is critical in CAD applications, where circuit graphs undergo iterative, incremental modifications during optimization. We present iG-kway, the first GPU-based incremental k-way graph partitioner. iG-kway features an incrementality-aware data structure and a refinement kernel that efficiently updates only affected vertices with minimal quality loss. Experiments show that iG-kway delivers up to $84 \\times$ speedup over the state-of-the-art G-kway with comparable partitioning quality.",
+     "authors": [
+      "Wan-Luan Lee",
+      "Shui Jiang",
+      "Dian-Lun Lin",
+      "Che Chang",
+      "Bo-Yang Zhang"
+     ],
+     "more": 4,
+     "cites": 11
+    },
+    {
+     "id": "be007f607c4859226e4090e314b15aa8cdc6227f",
+     "title": "X-SAT: An Efficient Circuit-Based SAT Solver",
+     "url": "https://www.semanticscholar.org/paper/be007f607c4859226e4090e314b15aa8cdc6227f",
+     "abstract": "In modern digital circuit design, verifying the equivalence of arithmetic circuits is a significant and challenging task. This paper introduces a new circuit solver based on the Conflict-Driven Clause Learning (CDCL) algorithm, which integrates structural elimination techniques to reduce the number of variables and clauses while maintaining the circuit structure. Additionally, branching heuristics have been enhanced specifically for the structure of arithmetic circuits. Experimental results demonstrate that X-SAT significantly outperforms best previous circuit solver could be found on all benchmarks. Further, X-SAT performs better than the state-of-the-art CNF-based SAT solvers on complex…",
+     "authors": [
+      "Yu-Hang Qian",
+      "Zhi-Han Chen",
+      "Xin-Di Zhang",
+      "Shao-Wei Cai"
+     ],
+     "cites": 11
+    },
+    {
+     "id": "2512.12990",
+     "title": "SliceMoE: Bit-Sliced Expert Caching under Miss-Rate Constraints for Efficient MoE Inference",
+     "url": "https://arxiv.org/abs/2512.12990",
+     "abstract": "MoE models offer efficient scaling through conditional computation, but their large parameter size and expensive expert offloading make on-device deployment challenging. Existing acceleration techniques such as prefetching or expert clustering often increase energy usage or reduce expert diversity. We present SliceMoE, an energy-efficient MoE inference framework for miss-rate-constrained deployment. SliceMoE introduces Dynamic Bit-Sliced Caching (DBSC), which caches experts at slice-level granularity and assigns precision on demand to expand effective expert capacity. To support mixed-precision experts without memory duplication, we propose Calibration-Free Asymmetric Matryoshka…",
+     "authors": [
+      "Yuseon Choi",
+      "Sang-Jin Kim",
+      "Jungjun Oh",
+      "Gwangtae Park",
+      "Byeongcheol Kim",
+      "Hoi-Jun Yoo"
+     ],
+     "cites": 11,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.08839",
+     "title": "Assessing Quantum Layout Synthesis Tools via Known Optimal-SWAP Cost Benchmarks",
+     "url": "https://arxiv.org/abs/2502.08839",
+     "abstract": "Quantum layout synthesis (QLS) is a critical step in quantum program compilation for superconducting quantum computers, involving the insertion of SWAP gates to satisfy hardware connectivity constraints. While previous works have introduced SWAP-free benchmarks with known-optimal depths for evaluating QLS tools, these benchmarks overlook SWAP count-a key performance metric. Real-world applications often require SWAP gates, making SWAP-free benchmarks insufficient for fully assessing QLS tool performance. To address this limitation, we introduce QUBIKOS, a benchmark set with provableoptimal SWAP counts and non-trivial circuit structures. For the first time, we are able to quantify the…",
+     "authors": [
+      "Shuohao Ping",
+      "Wan-Hsuan Lin",
+      "D. Tan",
+      "J. Cong"
+     ],
+     "cites": 11
+    },
+    {
+     "id": "2509.00911",
+     "title": "GS-TG: 3D Gaussian Splatting Accelerator with Tile Grouping for Reducing Redundant Sorting while Preserving Rasterization Efficiency",
+     "url": "https://arxiv.org/abs/2509.00911",
+     "abstract": "3D Gaussian Splatting (3D-GS) has emerged as a promising alternative to neural radiance fields (NeRF) as it offers high speed as well as high image quality in novel view synthesis. Despite these advancements, 3D-GS still struggles to meet the frames per second (FPS) demands of real-time applications. In this paper, we introduce GS-TG, a tile-grouping-based accelerator that enhances 3D-GS rendering speed by reducing redundant sorting operations and preserving rasterization efficiency. GS-TG addresses a critical trade-off issue in 3D-GS rendering: increasing the tile size effectively reduces redundant sorting operations, but it concurrently increases unnecessary rasterization computations.…",
+     "authors": [
+      "Joongho Jo",
+      "Jongsun Park"
+     ],
+     "cites": 11,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "ca3492fc95f8d795fe2959cfb0a5e9d3e438702d",
+     "title": "AdreamDCO: AI-Driven Robust and Efficient Design Automation for Digitally Controlled Oscillators",
+     "url": "https://www.semanticscholar.org/paper/ca3492fc95f8d795fe2959cfb0a5e9d3e438702d",
+     "abstract": "This paper presents how we leverage AI-human collaboration to develop an end-to-end, automated design flow for digitally controlled oscillators (DCOs), a key radio-frequency (RF) integrated circuits (ICs) building block that dominates phase noise and jitter performance of RF systems. Specifically, we decompose the DCO design process into two steps and use AI to enhance productivity and optimize performance within each step. Additionally, we demonstrate how AI can assist RF IC designers in creating unconventional circuit components to tackle challenging design specifications. Overall, the proposed flow is capable of synthesizing the DCO design including the schematic and layout in 80 seconds…",
+     "authors": [
+      "Yao-Long Hu",
+      "Hao Guo",
+      "Shi-Kai Wang",
+      "Jiaqi Liu",
+      "Weidong Cao",
+      "Tai-Yun Chi"
+     ],
+     "cites": 10
+    },
+    {
+     "id": "2506.15155",
+     "title": "eLLM: Elastic Memory Management Framework for Efficient LLM Serving",
+     "url": "https://arxiv.org/abs/2506.15155",
+     "abstract": "GPU memory management is critical for efficient Large Language Model (LLM) serving. LLM memory usage primarily comprises weights, activations, and KV caches. While weights are static, activations and KV caches exhibit dynamic and unpredictable behavior, posing significant memory management challenges. Modern LLM serving systems address this through a dual-level approach: activations inherit static tensor abstractions from deep learning frameworks, while KV caches employ specialized page-table virtualization (i.e., PagedAttention). Although this reduces KV cache fragmentation, the fundamental isolation between activation and KV cache management prevents memory sharing across these spaces,…",
+     "authors": [
+      "Jia-Le Xu",
+      "Rui Zhang",
+      "Yi Xiong",
+      "Cong Guo",
+      "Zi-Han Liu"
+     ],
+     "more": 9,
+     "cites": 10,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "adca23fff8cc7e019f249f1f3ea5372c8b3ef26f",
+     "title": "Near-Memory LLM Inference Processor based on 3D DRAM-to-logic Hybrid Bonding",
+     "url": "https://www.semanticscholar.org/paper/adca23fff8cc7e019f249f1f3ea5372c8b3ef26f",
+     "abstract": "Large language model (LLM) inference poses dual challenges, demanding substantial memory bandwidth and computing resources. Recent advancements in near-memory accelerators leveraging 3D DRAM-to-logic hybrid-bonding (HB) interconnects have gained attention due to their highly parallel data transfer capabilities. We address limitations in previous HB-DRAM accelerators, such as those stemming from distributed controller designs, by introducing an architecture with a centralized controller and dual-IO scheme. This approach not only reduces the chip area overhead but also enables reconfigurable GEMV/GEMM operations, boosting the performance. Simulations for the OPT 66B model show that our…",
+     "authors": [
+      "Sang-Hyeok Han",
+      "Byung-Kuk Yoon",
+      "Gyeong-Hwan Park",
+      "Choungki Song",
+      "DongKyun Kim",
+      "Jae-Joon Kim"
+     ],
+     "cites": 10,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "2503.12512",
+     "title": "A Systematic Approach for Multi-objective Double-side Clock Tree Synthesis",
+     "url": "https://arxiv.org/abs/2503.12512",
+     "abstract": "As the scaling of semiconductor devices nears its limits, utilizing the back-side space of silicon has emerged as a new trend for future integrated circuits. With intense interest, several works have hacked existing backend tools to explore the potential of synthesizing double-side clock trees via nano Through-Silicon-Vias (nTSVs). However, these works lack a systematic perspective on design resource allocation and multi-objective optimization. We propose a systematic approach to design clock trees with double-side metal layers, including hierarchical clock routing, concurrent buffers and nTSVs insertion, and skew refinement. Compared with the state-of-the-art (SOTA) methods, the…",
+     "authors": [
+      "Xun Jiang",
+      "Hao-Ran Lu",
+      "Yuxuan Zhao",
+      "Jia-Rui Wang",
+      "Zi-Zheng Guo"
+     ],
+     "more": 6,
+     "cites": 10
+    },
+    {
+     "id": "2504.03661",
+     "title": "MILLION: MasterIng Long-Context LLM Inference Via Outlier-Immunized KV Product QuaNtization",
+     "url": "https://arxiv.org/abs/2504.03661",
+     "abstract": "Large language models (LLMs) are increasingly utilized for complex tasks requiring longer context lengths, with some models supporting up to 128 K or 1 M tokens. This trend, however, presents significant challenges in inference speed and memory management. The primary bottleneck in long-context LLM inference is the quadratic computational complexity of attention mechanisms, causing substantial slowdowns as sequence length increases. KV cache mechanism alleviates this issue by storing pre-computed data, but introduces memory requirements that scale linearly with context length, hindering efficient LLM deployment. Quantization emerges as a promising approach to address the widening gap…",
+     "authors": [
+      "Zong-Wu Wang",
+      "Peng Xu",
+      "Fang-Xin Liu",
+      "Yi-Wei Hu",
+      "Qingxiao Sun"
+     ],
+     "more": 5,
+     "cites": 10,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2511.20947",
+     "title": "Compilation Pipeline for Predicting Algorithmic Break-Even in an Early-Fault-Tolerant Surface Code Architecture",
+     "url": "https://arxiv.org/abs/2511.20947",
+     "abstract": "Recent experimental progress in realizing the surface code on hardware has materially advanced the prospects for fault-tolerant quantum computation. This progress creates urgency for the development of compilation workflows that directly target the forthcoming generation of devices with thousands of physical qubits, for which algorithm execution becomes practical. We develop a pipeline for compiling logical algorithms into physical circuits for the surface code, and use this pipeline to identify the requirements for achieving algorithmic break-even—where error correction improves the performance of a quantum algorithm—for two prominent quantum algorithms: the quantum approximate…",
+     "authors": [
+      "Tian-Yi Hao",
+      "Joseph Sullivan",
+      "Sivaprasad Omanakuttan",
+      "M. Perlin",
+      "R. Shaydulin"
+     ],
+     "cites": 10
+    },
+    {
+     "id": "0d0d387d7cf044dc06d513085bf740c20473e322",
+     "title": "UPVSS: Jointly Managing Vector Similarity Search with Near-Memory Processing Systems",
+     "url": "https://www.semanticscholar.org/paper/0d0d387d7cf044dc06d513085bf740c20473e322",
+     "abstract": "Vector similarity search plays a pivotal role in modern applications, including recommendation systems, image search, large language models (LLMs), and high-dimensional data retrieval. As data size scales, our research reveals that the search phase imposes substantial demands on DRAM bandwidth, leading to performance limitations in conventional von Neumann architecture with shared memory buses. This data movement bottleneck restricts the efficiency and scalability of vector similarity search due to insufficient memory bandwidth. To mitigate this issue, we leverage UPMEM, an off-the-shelf near-memory processing (NMP) system, to minimize the data movement between memory and compute units.…",
+     "authors": [
+      "Chun-Chien Liu",
+      "Chun-Feng Wu",
+      "Yunho Jin"
+     ],
+     "cites": 10,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2508.02236",
+     "title": "GSIM: Accelerating RTL Simulation for Large-Scale Designs",
+     "url": "https://arxiv.org/abs/2508.02236",
+     "abstract": "Register Transfer Level (RTL) simulation is widely used in design space exploration, verification, debugging, and preliminary performance evaluation for hardware design. Among various RTL simulation approaches, software simulation is the most commonly used due to its flexibility, low cost, and ease of debugging. However, the slow simulation of complex designs has become the bottleneck in design flow. In this work, we explore the sources of computation overhead of RTL simulation and conclude them into four factors. To optimize these factors, we propose several techniques at the supernode level, node level, and bit level. Finally, we implement these techniques in a novel RTL simulator GSIM.…",
+     "authors": [
+      "Lu Chen",
+      "Dingyi Zhao",
+      "Zihao Yu",
+      "N. Sun",
+      "Yun-Gang Bao"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "e08e74cfee75009429bd9ed4e98b8a1988b0f055",
+     "title": "Decoupling Analog Circuit Representation from Technology for Behavior-Centric Optimization",
+     "url": "https://www.semanticscholar.org/paper/e08e74cfee75009429bd9ed4e98b8a1988b0f055",
+     "abstract": "Analog IC design is mainly manual and implemented at the device level. A major reason is circuit behavior-extraction. Unlike its digital counterpart, analog IC design is strongly coupled with technology nodes and is difficult to represent by an abstract behavioral model. The lack of accurate and efficient analog modeling has become a bottleneck in analog design automation. This paper proposes a behavior-centric optimization framework for analog circuits that represents circuit behavior using transistor electrical properties instead of sizes, improving model generalization and reducing optimization complexity. To characterize the process, we propose a method for mapping transistor electrical…",
+     "authors": [
+      "Jin-Tao Li",
+      "Hao-Chang Zhi",
+      "Jiang Xiao",
+      "Ke-Ren Zhu",
+      "Yun Li"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "a6e756fe9cc5b1abd96255019c657b7bc0bda7c3",
+     "title": "INSIGHT: A Universal Neural Simulator Framework for Analog Circuits with Autoregressive Transformers",
+     "url": "https://www.semanticscholar.org/paper/a6e756fe9cc5b1abd96255019c657b7bc0bda7c3",
+     "abstract": "The compute-intensive nature of SPICE simulations hinders effective analog design automation. This paper introduces INSIGHT, a data-efficient, adaptive, high-fidelity, technologyagnostic universal neural simulator framework that formulates analog performance prediction as an autoregressive sequence generation task to accurately predict performance across diverse circuits. INSIGHT achieves test $\\mathbf{R}^{\\mathbf{2}}$ scores $\\geq \\mathbf{0. 9 5}$, outperforming existing neural surrogates. Cross-technology transfer learning experiments show that INSIGHT can preserve model performance with $\\sim \\mathbf{6 0 \\%}$ less training data. Low-Rank Adaptation (LoRA) integration further reduces…",
+     "authors": [
+      "Souradip Poddar",
+      "Youngmin Oh",
+      "Yao Lai",
+      "Hanqing Zhu",
+      "Bosun Hwang",
+      "David Z. Pan"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "2503.17061",
+     "title": "Replay4NCL: An Efficient Memory Replay-based Methodology for Neuromorphic Continual Learning in Embedded AI Systems",
+     "url": "https://arxiv.org/abs/2503.17061",
+     "abstract": "Neuromorphic Continual Learning (NCL) paradigm leverages Spiking Neural Networks (SNNs) to enable continual learning (CL) capabilities for AI systems to adapt to dynamically changing environments. Currently, the state-of-the-art employ a memory replay-based method to maintain the old knowledge. However, this technique relies on long timesteps and compressiondecompression steps, thereby incurring significant latency and energy overheads, which are not suitable for tightly-constrained embedded AI systems (e.g., mobile agents/robotics). To address this, we propose Replay4NCL, a novel efficient memory replaybased methodology for enabling NCL in embedded AI systems. Specifically, Replay4NCL…",
+     "authors": [
+      "M. Minhas",
+      "Rachmad Vidya Wicaksana Putra",
+      "F. Awwad",
+      "O. Hasan",
+      "M. Shafique"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "924c52e5b097a9684ab1d35a64b9e2f5bc03370c",
+     "title": "Pipirima: Predicting Patterns in Sparsity to Accelerate Matrix Algebra",
+     "url": "https://www.semanticscholar.org/paper/924c52e5b097a9684ab1d35a64b9e2f5bc03370c",
+     "abstract": "While sparsity, a feature of data in many applications, provides optimization opportunities such as reducing unnecessary computations, data transfers, and storage, it causes several challenges, too. For instance, even in state-of-the-art sparse accelerators, sparsity can result in load imbalance; a performance bottleneck. To solve such challenges, our key insight is that if while reading/streaming compressed sparse matrices we can quickly anticipate the locations of the non-zero values in a sparse matrix, we can leverage this knowledge to accelerate processing sparse matrices. To enable this, we propose Pipirima, a lightweight prediction-based sparse accelerator. Inspired by traditional…",
+     "authors": [
+      "Ubaid Bakhtiar",
+      "Donghyeon Joo",
+      "Bahar Asgari"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "2505.11208",
+     "title": "GLOVA: Global and Local Variation-Aware Analog Circuit Design with Risk-Sensitive Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2505.11208",
+     "abstract": "Analog/mixed-signal circuit design encounters significant challenges due to performance degradation from process, voltage, and temperature (PVT) variations. To achieve commercial-grade reliability, iterative manual design revisions and extensive statistical simulations are required. While several studies have aimed to automate variation-aware analog design to reduce time-to-market, the substantial mismatches in real-world wafers have not been thoroughly addressed. In this paper, we present GLOVA, an analog circuit sizing framework that effectively manages the impact of diverse random mismatches to improve robustness against PVT variations. In the proposed approach, risk-sensitive…",
+     "authors": [
+      "Dongjun Kim",
+      "Jun-Woo Park",
+      "Chaehyeon Shin",
+      "Jaeheon Jung",
+      "Kyungho Shin"
+     ],
+     "more": 6,
+     "cites": 9
+    },
+    {
+     "id": "2504.12217",
+     "title": "zkVC: Fast Zero-Knowledge Proof for Private and Verifiable Computing",
+     "url": "https://arxiv.org/abs/2504.12217",
+     "abstract": "In the context of cloud computing, services are held on cloud servers, where the clients send their data to the server and obtain the results returned by server. However, the computation, data and results are prone to tampering due to the vulnerabilities on the server side. Thus, verifying the integrity of computation is important in the client-server setting. The cryptographic method known as Zero-Knowledge Proof (ZKP) is renowned for facilitating private and verifiable computing. ZKP allows the client to validate that the results from the server are computed correctly without violating the privacy of the server’s intellectual property. Zero-Knowledge Succinct NonInteractive Argument of…",
+     "authors": [
+      "Yan-Cheng Zhang",
+      "Meng Zheng",
+      "Xun Chen",
+      "Jingtong Hu",
+      "Wei-Dong Shi"
+     ],
+     "more": 3,
+     "cites": 9
+    },
+    {
+     "id": "fb50720dd88dd37bd82fe7e9b3df72ea0d4b870d",
+     "title": "MEDA: A Multi-Agent System For Parametric CAD Model Creation",
+     "url": "https://www.semanticscholar.org/paper/fb50720dd88dd37bd82fe7e9b3df72ea0d4b870d",
+     "abstract": "Parametric modeling is a critical technique in engineering design that enables the rapid generation and evaluation of candidate designs. To create parametric models, engineers need to be familiar with various Computer-Aided Design (CAD) software or have a strong grasp of at least one CAD scripting library. Modern multi-modal large language models (MLLMs) present an opportunity to automate parametric modeling, as they have shown the ability to write and execute code and also to analyze outputs such as images for further refinement. Based on these multidimensional capabilities, we propose Mechanical Engineering Design Agents (MEDA), an autonomous multi-agent framework that leverages AI agents…",
+     "authors": [
+      "Nirmal Panta",
+      "Saugat Kafley",
+      "Rujal Acharya",
+      "Sashank Parajuli",
+      "Dikshya Parajuli"
+     ],
+     "more": 6,
+     "cites": 8,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "dcc0179e474a8f8b8341249453c6d32f60e7efbd",
+     "title": "A Novel Image-Graph Heterogeneous Fusion Framework for Static IR Drop Prediction",
+     "url": "https://www.semanticscholar.org/paper/dcc0179e474a8f8b8341249453c6d32f60e7efbd",
+     "abstract": "IR drop analysis is crucial for ensuring the reliability and performance of integrated circuits (ICs) but poses computational challenges as the IC designs grow larger, especially for ultra deep-submicron VLSI designs. Deep learnings (DL) as the efficiency-promising solutions, mainly employ various CNN-based networks to achieve image-to-image IR drop predictions. However, they neglect and lose the power delivery network (PDN) global spatial features and cell instance topological information. This paper proposes a novel image-graph heterogeneous fusion framework (IGHF), which integrates the effectiveness and complementarity of dual branches (CNN and GNN) for higher prediction performance. In…",
+     "authors": [
+      "Dan Niu",
+      "De-Kang Zhang",
+      "Yichao Cao",
+      "Zhou Jin",
+      "Chao Wang"
+     ],
+     "more": 2,
+     "cites": 8
+    },
+    {
+     "id": "2601.19903",
+     "title": "STELLAR: Structure-guided LLM Assertion Retrieval and Generation for Formal Verification",
+     "url": "https://arxiv.org/abs/2601.19903",
+     "abstract": "Formal Verification (FV) relies on high-quality SystemVerilog Assertions (SVAs), but the manual writing process is slow and error-prone. Existing LLM-based approaches either generate assertions from scratch or ignore structural patterns in hardware designs and expert-crafted assertions. This paper presents STELLAR, the first framework that guides LLM-based SVA generation with structural similarity. STELLAR represents RTL blocks as AST structural fingerprints, retrieves structurally relevant (RTL, SVA) pairs from a knowledge base, and integrates them into structure-guided prompts. Experiments show that STELLAR achieves superior syntax correctness, stylistic alignment, and functional…",
+     "authors": [
+      "Saeid Rajabi",
+      "Cheng-Mo Yang",
+      "Satwik Patnaik"
+     ],
+     "cites": 8,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2504.13113",
+     "title": "Quorum: Zero-Training Unsupervised Anomaly Detection using Quantum Autoencoders",
+     "url": "https://arxiv.org/abs/2504.13113",
+     "abstract": "Detecting mission-critical anomalous events and data is a crucial challenge across various industries, including finance, healthcare, and energy. Quantum computing has recently emerged as a powerful tool for tackling several machine learning tasks, but training quantum machine learning models remains challenging, particularly due to the difficulty of gradient calculation. The challenge is even greater for anomaly detection, where unsupervised learning methods are essential to ensure practical applicability. To address these issues, we propose Quorum, the first quantum anomaly detection framework designed for unsupervised learning that operates without requiring any training.",
+     "authors": [
+      "J. Ludmir",
+      "Sophia Rebello",
+      "Jacob Ruiz",
+      "Tirthak Patel"
+     ],
+     "cites": 8
+    },
+    {
+     "id": "2509.06326",
+     "title": "AttestLLM: Efficient Attestation Framework for Billion-scale On-device LLMs",
+     "url": "https://arxiv.org/abs/2509.06326",
+     "abstract": "This paper presents AttestLLM, the first attestation framework to protect device vendors' hardware-level intellectual property by ensuring that only authorized large language models (LLMs) can execute on target platforms. To overcome the scalability and efficiency limitations of prior work, AttestLLM leverages an algorithm/software/hardware co-design approach to embed robust watermarks onto the activation of LLM layers. In addition, it optimizes the attestation protocol within the trusted execution environment, providing efficient ownership verification without compromising inference throughput. Extensive evaluations on various on-device LLMs demonstrate AttestLLM's attestation reliability,…",
+     "authors": [
+      "Ruisi Zhang",
+      "Yi-Fei Zhao",
+      "Neusha Javidnia",
+      "Meng Zheng",
+      "F. Koushanfar"
+     ],
+     "cites": 8,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "cf8360635d959d69a689a386b0ae445ffc3dfe36",
+     "title": "YAP: Yield Modeling and Simulation for Advanced Packaging",
+     "url": "https://www.semanticscholar.org/paper/cf8360635d959d69a689a386b0ae445ffc3dfe36",
+     "abstract": "Three-dimensional integration technologies present a promising path forward for extending Moore’s law, facilitating high-density interconnects between chips and supporting multi-tier architectural designs. Cu-Cu hybrid bonding has emerged as a favored technique for the integration of chiplets at high interconnect density. This paper introduces YAP, a yield model for wafer-to-wafer (W2W) and die-to-wafer (D2W) hybrid bonding process. The model accounts for key failure mechanisms that contribute to yield loss, including overlay errors, particle defects, Cu recess variations, excessive wafer surface roughness, and Cu density. We also develop an open-source yield simulator and compare the…",
+     "authors": [
+      "Zhi-Chao Chen",
+      "Puneet Gupta"
+     ],
+     "cites": 8
+    },
+    {
+     "id": "c42875c188f032cd41f6cb0b825cc966523b5294",
+     "title": "ASRR-PINN: Adaptive Sub-Regional Random Resampling-Based PINN for Thermal Analysis of 3D-ICs",
+     "url": "https://www.semanticscholar.org/paper/c42875c188f032cd41f6cb0b825cc966523b5294",
+     "abstract": "The physics-informed neural network (PINN) is a promising technology to accelerate thermal analysis of integrated circuits (ICs). However, the application of PINN to threedimensional (3D) scenarios is faced with numerous challenges, including the requirement of a vast number of sampling points as well as the high-level fitting capability of the network. This paper introduces an Adaptive Sub-regional Random Resamplingbased PINN (ASRR-PINN) to accelerate the thermal analysis of 3D-ICs. The adaptive sub-regional random resampling (ASRR) algorithm is proposed for efficient sampling in PINN, which divides the solution domain into a series of sub-regions and further adaptively decomposes these…",
+     "authors": [
+      "Zijian Zhou",
+      "Min Tang",
+      "Liang Chen"
+     ],
+     "cites": 8
+    },
+    {
+     "id": "2504.03529",
+     "title": "PHOENIX: Pauli-Based High-Level Optimization Engine for Instruction Execution on NISQ Devices",
+     "url": "https://arxiv.org/abs/2504.03529",
+     "abstract": "Variational quantum algorithms (VQA) based on Hamiltonian simulation represent a specialized class of quantum programs well-suited for near-term quantum computing applications due to its modest resource requirements in terms of qubits and circuit depth. Unlike the conventional single-qubit (1 Q) and two-qubit (2 Q) gate sequence representation, Hamiltonian simulation programs are essentially composed of disciplined subroutines known as Pauli exponentiations (Pauli strings with coefficients) that are variably arranged. To capitalize on these distinct program features, this study introduces PHOENIX, a highly effective compilation framework that primarily operates at the high-level Pauli-based…",
+     "authors": [
+      "Zhao-Hui Yang",
+      "Dawei Ding",
+      "C. Zhu",
+      "Jian-Xin Chen",
+      "Yuan Xie"
+     ],
+     "cites": 8
+    },
+    {
+     "id": "8ed69474149bb6f7f4df10b0770ec6ebcbe0b568",
+     "title": "GSAcc: Accelerate 3D Gaussian Splatting via Depth Speculation and Gaussian-centric Rasterization",
+     "url": "https://www.semanticscholar.org/paper/8ed69474149bb6f7f4df10b0770ec6ebcbe0b568",
+     "abstract": "D Gaussian Splatting (3DGS) has emerged as a promising real-time photorealistic radiance field rendering technique. Existing GPU and hardware accelerators face limitations due to insufficient parallelism in sequential rendering pipeline stages and the memory overhead associated with interim results. This paper presents GSAcc, a hardware accelerator co-designed with dataflow to render compressed 3DGS models on edge platforms efficiently. GSAcc enhances 3DGS rendering performance through several key innovations. First, it introduces Gaussian depth speculation, parallelizing preprocessing and sorting tasks. Second, GSAcc adopts a Gaussian-centric dataflow that interleaves preprocessing and…",
+     "authors": [
+      "Mengtian Yang",
+      "Yipeng Wang",
+      "Chieh-Pu Lo",
+      "Xiuhao Zhang",
+      "Sirish Oruganti",
+      "Jaydeep P. Kulkarni"
+     ],
+     "cites": 8,
+     "topics": [
+      "vision",
+      "npu"
+     ]
+    },
+    {
+     "id": "2504.08112",
+     "title": "Scaling Laws of Graph Neural Networks for Atomistic Materials Modeling*",
+     "url": "https://arxiv.org/abs/2504.08112",
+     "abstract": "Atomistic materials modeling is a critical task with wide-ranging applications, from drug discovery to materials science, where accurate predictions of the target material property can lead to significant advancements in scientific discovery. Graph Neural Networks (GNNs) represent the state-of-the-art approach for modeling atomistic material data thanks to their capacity to capture complex relational structures. While machine learning performance has historically improved with larger models and datasets, GNNs for atomistic materials modeling remain relatively small compared to large language models (LLMs), which leverage billions of parameters and terabyte-scale datasets to achieve…",
+     "authors": [
+      "Chao-Jian Li",
+      "Zhi-Fan Ye",
+      "Massimiliano Lupo Pasini",
+      "Jong Youl Choi",
+      "Cheng Wan"
+     ],
+     "more": 2,
+     "cites": 8,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "81b00285c6ef9b43d96cbeb253ce253660955a20",
+     "title": "DCO-3D: Differentiable Congestion Optimization in 3D ICs",
+     "url": "https://www.semanticscholar.org/paper/81b00285c6ef9b43d96cbeb253ce253660955a20",
+     "abstract": "State-of-the-art 3D IC flows fail to consider 3D congestion during earlier stages, leading to excessive use of end-of-flow ECO resources for routability correction that severely degrades full-chip Power, Performance, and Area metrics. We present DCO-3D, a Machine Learning-based routability-aware 3D PD flow that performs early post-route congestion prediction using Siamese Networks and resolves the predicted hotspots using a fully differentiable 3D cell spreading with Graph Neural Network. On 6 industrial designs in a commercial 3nm node, DCO-3D improves Pin-3D, the known best Pin-3D flow, by up to 47.2% in overflow, 86.2% in TNS and 5.1% in power at signoff.",
+     "authors": [
+      "Hao-Hsiang Hsiao",
+      "Yi-Chen Lu",
+      "Pruek Vanna-iampikul",
+      "Anthony Agnesina",
+      "Rong-Jian Liang"
+     ],
+     "more": 3,
+     "cites": 8
+    },
+    {
+     "id": "7ef4afbf24368260607746226d6aa7ac9249e0c9",
+     "title": "IRGNN: A Graph-based Framework Integrating Numerical Solution and Point Cloud for Static IR Drop Prediction",
+     "url": "https://www.semanticscholar.org/paper/7ef4afbf24368260607746226d6aa7ac9249e0c9",
+     "abstract": "With the continued scaling of integrated circuits (ICs), IR drop analysis for on-chip power grids (PGs) is crucial but increasingly computationally demanding. Traditional numerical methods deliver high accuracy but are prohibitively time-intensive, while various machine learning (ML) methods have been introduced to alleviate these computational burdens. However, most CNN-based methods ignore the fine structure and topological information of PGs, and face interpretability or scalability issues. In this work, we propose a novel graphbased framework, IRGNN, leveraging the PG topology with the integration of numerical solutions and point clouds. Our framework applies a numerical solver,…",
+     "authors": [
+      "Feng Guo",
+      "Yue-Yue Xi",
+      "Jian-Wang Zhai",
+      "Jing-Yu Jia",
+      "Jia-Wei Liu"
+     ],
+     "more": 2,
+     "cites": 8
+    },
+    {
+     "id": "2503.03544",
+     "title": "KLiNQ: Knowledge Distillation-Assisted Lightweight Neural Network for Qubit Readout on FPGA",
+     "url": "https://arxiv.org/abs/2503.03544",
+     "abstract": "Superconducting qubits are among the most promising candidates for building quantum information processors. Yet, they are often limited by slow and error-prone qubit readout-a critical factor in achieving high-fidelity operations. While current methods, including deep neural networks, enhance readout accuracy, they typically lack support for mid-circuit measurements essential for quantum error correction, and they usually rely on large, resource-intensive network models. This paper presents KLiNQ, a novel qubit readout architecture leveraging lightweight neural networks optimized via knowledge distillation. Our approach achieves around a $99 \\%$ reduction in model size compared to the…",
+     "authors": [
+      "Xiaorang Guo",
+      "Tigran Bunarjyan",
+      "Dai-Lin Liu",
+      "Benjamin Lienhard",
+      "M. Schulz"
+     ],
+     "cites": 8
+    },
+    {
+     "id": "5f0d4548a9dd0a683de8d3acf9c4e837702550e2",
+     "title": "PIMPAL: Accelerating LLM Inference on Edge Devices via In-DRAM Arithmetic Lookup",
+     "url": "https://www.semanticscholar.org/paper/5f0d4548a9dd0a683de8d3acf9c4e837702550e2",
+     "abstract": "Deploying Large Language Models (LLMs) on edge devices poses significant challenges due to their high computational and memory demands. In particular, General MatrixVector Multiplication (GEMV), a key operation in LLM inference, is highly memory-intensive, making it difficult to accelerate using conventional edge computing systems. While Processing-in-memory (PIM) architectures have emerged as a promising solution to this challenge, they often suffer from high area overhead or restricted computational precision. This paper proposes PIMPAL (Processing-In-Memory architecture with Parallel Arithmetic Lookup), a cost-effective PIM architecture leveraging LookUp Table (LUT)-based computation for…",
+     "authors": [
+      "Yoonho Jang",
+      "Hyeongjun Cho",
+      "Y. Ryu",
+      "Jungrae Kim",
+      "Seok-In Hong"
+     ],
+     "cites": 8,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "2512.04169",
+     "title": "Exploiting Movable Logical Qubits for Lattice Surgery Compilation",
+     "url": "https://arxiv.org/abs/2512.04169",
+     "abstract": "Lattice surgery with two-dimensional quantum error correcting codes is among the leading schemes for fault-tolerant quantum computation, motivated by superconducting hardware architectures. In conventional lattice surgery compilation schemes, logical circuits are compiled following a place-and-route paradigm, where logical qubits remain statically fixed in space throughout the computation. In this work, we introduce a paradigm shift by exploiting movable logical qubits via teleportation during the logical lattice surgery CNOT gate. Focusing on lattice surgery with the color code, we propose a proof-of-concept compilation scheme that leverages this capability. Numerical simulations show that…",
+     "authors": [
+      "Laura S. Herzog",
+      "Lucas Berent",
+      "A. Kubica",
+      "R. Wille"
+     ],
+     "cites": 8
+    },
+    {
+     "id": "2512.13790",
+     "title": "Search Smarter, Not Harder: A Scalable, High-Quality Zoned Neutral Atom Compiler",
+     "url": "https://arxiv.org/abs/2512.13790",
+     "abstract": "Zoned neutral atom architectures are emerging as a promising platform for large-scale quantum computing. Their growing scale, however, creates a critical need for efficient and automated compilation solutions. Yet, existing methods fail to scale to the thousands of qubits these devices promise. State-of-the-art compilers, in particular, suffer from immense memory requirements that limit them to small-scale problems. This work proposes a scalable compilation strategy that \"searches smarter, not harder\". We introduce Iterative Diving Search (IDS), a goal-directed search algorithm that avoids the memory issues of previous methods, and relaxed routing, an optimization to mitigate atom…",
+     "authors": [
+      "Yannick Stade",
+      "L. Burgholzer",
+      "R. Wille"
+     ],
+     "cites": 8
+    },
+    {
+     "id": "36017bcb3b6050a50c348d22de9991de63093e10",
+     "title": "CXL-INTERPLAY: Unraveling and Characterizing CXL Interference in Modern Computer Systems",
+     "url": "https://www.semanticscholar.org/paper/36017bcb3b6050a50c348d22de9991de63093e10",
+     "abstract": "Compute Express Link (CXL) is a promising technology that addresses memory and storage challenges. Despite its advantages, CXL faces performance threats from external interference when coexisting with current memory and storage systems. This interference is under-explored in existing research. To address this, we develop CXL-Interplay, systematically characterizing and analyzing interference from memory and storage systems. To the best of our knowledge, we are the first to characterize CXL interference on real CXL hardware. We also provide reverse-reasoning analysis with performance counters and kernel functions. In the end, we propose and evaluate mitigation solutions.",
+     "authors": [
+      "Shunyu Mao",
+      "Jia-Jun Luo",
+      "Yixin Li",
+      "Jia-Peng Zhou",
+      "Weidong Zhang"
+     ],
+     "more": 3,
+     "cites": 8
+    },
+    {
+     "id": "1bddbe532a60f4ab5600ffb0ef2c56aa60f732cc",
+     "title": "AttenPIM: Accelerating LLM Attention with Dual-mode GEMV in Processing-in-Memory",
+     "url": "https://www.semanticscholar.org/paper/1bddbe532a60f4ab5600ffb0ef2c56aa60f732cc",
+     "abstract": "Large Language Models (LLMs) have demonstrated unprecedented generative performance across a wide range of applications. While recent heterogeneous architectures attempt to address the memory-bound bottleneck from attention computations by processing-in-memory (PIM) offloading, they overlook two critical characteristics of attention GEMVs that distinguish them from traditional PIM scenarios: (1) dynamic matrix dimensions that scale with token length, and (2) distinct GEMV patterns between score computation ($Q \\times K_{t}$) and context computation ($S \\times V$). Existing PIM designs, employing either uniform or transposed computing modes, suffer from inefficiencies in newly generated…",
+     "authors": [
+      "Liyan Chen",
+      "Dongxu Lyu",
+      "Zhen-Yu Li",
+      "Jian-Fei Jiang",
+      "Qin Wang"
+     ],
+     "more": 2,
+     "cites": 8,
+     "topics": [
+      "npu",
+      "llm"
+     ]
+    },
+    {
+     "id": "2504.15721",
+     "title": "BBAL: A Bidirectional Block Floating Point-Based Quantisation Accelerator for Large Language Models",
+     "url": "https://arxiv.org/abs/2504.15721",
+     "abstract": "Large language models (LLMs), with their billions of parameters, pose substantial challenges for deployment on edge devices, straining both memory capacity and computational resources. Block Floating Point (BFP) quantisation reduces memory and computational overhead by converting high-overhead floating point operations into low-bit fixed point operations. However, BFP requires aligning all data to the maximum exponent, which causes loss of small and moderate values, resulting in quantisation error and degradation in the accuracy of LLMs. To address this issue, we propose a Bidirectional Block Floating Point (BBFP) data format, which reduces the probability of selecting the maximum as shared…",
+     "authors": [
+      "Xiao-Meng Han",
+      "Yuan Cheng",
+      "Jing Wang",
+      "Junyang Lu",
+      "Hui Wang"
+     ],
+     "more": 4,
+     "cites": 7,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "c82b6097ce6c55bc5308452a2a2cfb0cd0a2167d",
+     "title": "Quantum-Resistant Security: PQC Readiness and Research Challenges (Invited)",
+     "url": "https://www.semanticscholar.org/paper/c82b6097ce6c55bc5308452a2a2cfb0cd0a2167d",
+     "abstract": "What is your PQC-readiness” - in this paper, we have explored this problem, some of the key challenges to address it and how ciphersuite dependency graphs alongwith observability plays a vital role in addressing some of those challenges. Quantum computing capabilities are evolving fast and on course to develop a cryptographically relevant quantum computer (CRQC). With that several widely used classical cryptography protocols such as RSA are poised to be broken in the next few years. NIST has announced three cryptography protocols as part of the first batch of post-quantum cryptography standards. However, implementation and adoption of quantum-resistant cryptography is a hard problem given…",
+     "authors": [
+      "Ashish Kundu",
+      "R. Kompella"
+     ],
+     "cites": 7
+    },
+    {
+     "id": "c4d99c046889c9ef3fe1acbdf3c59afd706647d9",
+     "title": "Curvilinear Optical Proximity Correction via Cardinal Spline",
+     "url": "https://www.semanticscholar.org/paper/c4d99c046889c9ef3fe1acbdf3c59afd706647d9",
+     "abstract": "This paper presents a novel curvilinear optical proximity correction (OPC) framework. The proposed approach involves representing mask patterns with control points, which are interconnected through cardinal splines. Mask optimization is achieved by iteratively adjusting these control points, guided by lithography simulation. To ensure compliance with mask rule checking (MRC) criteria, we develop comprehensive methods for checking width, space, area, and curvature. Additionally, to match the performance of inverse lithography techniques (ILT), we design algorithms to fit ILT results and resolve MRC violations. Extensive experiments demonstrate the effectiveness of our methodology,…",
+     "authors": [
+      "Su Zheng",
+      "Xiao-Xiao Liang",
+      "Zi-Yang Yu",
+      "Yu-Zhe Ma",
+      "Bei Yu",
+      "Martin D. F. Wong"
+     ],
+     "cites": 7
+    },
+    {
+     "id": "2505.06096",
+     "title": "Free and Fair Hardware: A Pathway to Copyright Infringement-Free Verilog Generation using LLMs",
+     "url": "https://arxiv.org/abs/2505.06096",
+     "abstract": "Limitations in Large Language Model (LLM) capabilities for hardware design tasks, such as generating functional Verilog codes, have motivated various fine-tuning optimizations utilizing curated hardware datasets from open-source repositories. However, these datasets remain limited in size and contain minimal checks on licensing for reuse, resulting in potential copyright violations by fine-tuned LLMs. Therefore, we propose an evaluation benchmark to estimate the risk of Verilog-trained LLMs to generate copyright-protected codes. To minimize this risk, we present an open-source Verilog dataset, FreeSet, containing over 220k files, along with the automated dataset curation framework utilized…",
+     "authors": [
+      "S. Bush",
+      "Matthew DeLorenzo",
+      "Phat Tieu",
+      "J. Rajendran"
+     ],
+     "cites": 7,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "bdaa47f00aaaddd884fbbe00fe7ecc2121eb943d",
+     "title": "Hydra: Harnessing Expert Popularity for Efficient Mixture-of-Expert Inference on Chiplet System",
+     "url": "https://www.semanticscholar.org/paper/bdaa47f00aaaddd884fbbe00fe7ecc2121eb943d",
+     "abstract": "The rapid growth of model sizes in advanced artificial intelligence algorithms, particularly in Transformerbased large language models (LLMs), has led to significant computational overhead. Mixture-of-Expert (MoE) models offer a solution through their sparsely gating mechanism but introduce new challenges of extensive all-to-all communication and model computational inefficiencies. This paper presents Hydra, a software/hardware co-design aimed at accelerating MoE inference on chiplet-based architectures. In software, Hydra employs a popularity-aware expert mapping strategy to optimize interchiplet communication. In hardware, it incorporates Content Addressable Memory (CAM) to eliminate…",
+     "authors": [
+      "Si-Qi He",
+      "Hao-Zhe Zhu",
+      "Jia-Pei Zheng",
+      "Lizhou Wu",
+      "Bo Jiao"
+     ],
+     "more": 3,
+     "cites": 7,
+     "topics": [
+      "llm"
+     ]
+    }
+   ]
+  }
+ ]
+}

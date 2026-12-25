@@ -1,0 +1,2658 @@
+{
+ "id": "icml",
+ "updated": "2026-12-24T02:51:59+00:00",
+ "years": [
+  {
+   "year": 2026,
+   "known": 200,
+   "from_arxiv": 200,
+   "papers": [
+    {
+     "id": "2607.04293",
+     "title": "CausalGame: Benchmarking Causal Thinking of LLM Agents in Games",
+     "url": "https://arxiv.org/abs/2607.04293",
+     "abstract": "Building AI Scientist agents with Large Language Models (LLMs) has recently attracted growing attention. Since scientific discovery fundamentally relies on uncovering causal relationships from observations, the capability of causal thinking, i.e., distinguishing causation from correlation and recognizing hidden biases, is essential to LLM agents. Although a number of benchmarks exist for AI Scientists, none explicitly incorporate challenges from selection bias, measurement error, and hidden confounders that widely exist in real-world scientific discovery. To this end, we present CausalGame, a benchmark that evaluates the causal thinking capabilities of LLM agents through interactive games.…",
+     "authors": [
+      "Zhenhao Chen",
+      "Yongqiang Chen",
+      "Chenxi Liu",
+      "Junchi Yu",
+      "Xiangchen Song"
+     ],
+     "more": 5,
+     "cites": 18,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.04655",
+     "title": "FormalRx: Rectify and eXamine Semantic Failures in Autoformalization",
+     "url": "https://arxiv.org/abs/2607.04655",
+     "abstract": "The veracious semantic alignment in autoformalization is significant for formal mathematical reasoning. However, existing evaluations provide only opaque binary verdicts or scalar scores, offering no interpretable insight into where or why translations fail. This opacity severely limits both human understanding and automated system improvement. To bridge this gap, we introduce FormalRx, a comprehensive diagnostic evaluation framework that transforms autoformalization assessment from black-box judgments into actionable feedback. At its core is SCI Error Taxonomy, a hierarchical classification scheme decomposing autoformalization errors into 28 distinct categories with strict priority…",
+     "authors": [
+      "Haocheng Wang",
+      "Baiyu Huang",
+      "Yingjia Wan",
+      "Xiao Zhu",
+      "Xiaoyang Liu"
+     ],
+     "more": 2,
+     "cites": 15,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2608.25585",
+     "title": "RA-VLA: Retrieval-Augmented VLA for Test-Time Adaptation",
+     "url": "https://arxiv.org/abs/2608.25585",
+     "abstract": "Vision-Language-Action (VLA) models provide a versatile foundation for general robotic manipulation, yet they exhibit significant brittleness when confronted with novel task distributions. While In-Context Imitation Learning (ICIL) offers a training-free alternative, existing frameworks suffer from an adaptation bottleneck that hinders the effective translation of expert context to executable actions. This failure originates from superficial retrieval mechanisms and an inherent behavioral inertia that anchors the policy to its pre-trained priors. To address these limitations, we present RA-VLA, a retrieval-augmented VLA framework that integrates behavior-aligned context retrieval with a…",
+     "authors": [
+      "Sanghwan Jang",
+      "Minjin Jeon",
+      "Minsoo Kim",
+      "Seongjin Choi",
+      "Dongha Kim",
+      "Hwanjo Yu"
+     ],
+     "cites": 14,
+     "topics": [
+      "robot",
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2607.20536",
+     "title": "AppWorld-UL: Benchmarking Diverse Agent-User Interactions for Tool-Use",
+     "url": "https://arxiv.org/abs/2607.20536",
+     "abstract": "Tool-use agents that address day-to-day digital tasks such as ordering groceries must not only operate applications, but also interact with the user, e.g., to ask clarification questions, prompt for confirmation, and inform the user when the instruction is infeasible. However, current benchmarks for evaluating agent-user interactions do not capture the diversity of such interactions. Further, they operate in small environments with few, often non-state-changing, APIs. To address this gap, we introduce AppWorld-UL, a ``user-in-the-loop'' benchmark of 516 challenging tasks requiring diverse agent-user interactions. Building upon the AppWorld framework with 9 popular simulated apps like Amazon…",
+     "authors": [
+      "Junzhi Chen",
+      "Harsh Trivedi",
+      "Jane Pan",
+      "Michael JQ Zhang",
+      "Tejas Srinivasan"
+     ],
+     "more": 2,
+     "cites": 12,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2608.23541",
+     "title": "The Interaction Tax: When Communication Erases Diversity in Multi-Agent Teams",
+     "url": "https://arxiv.org/abs/2608.23541",
+     "abstract": "Does multi-agent LLM interaction help or hurt? Some work reports gains from debate (Du et al., 2024), critique loops (Chen et al., 2025), and mixture-of-agents synthesis (Wang et al., 2025), while other work finds that interaction adds cost without improving quality under equal budgets (Tran & Kiela, 2026; Xu et al., 2026; Jarrett et al., 2025), or that independent sampling already captures multi-agent gains (Li et al., 2024). We argue this contradiction partly reflects a missing distinction, because not all multi-agent communication is equal. Different model families find structurally different solutions, but when agents read each other's complete outputs, their proposals converge within…",
+     "authors": [
+      "Summer Eunhyung Ann",
+      "Haokun Liu",
+      "Chenhao Tan"
+     ],
+     "cites": 9,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.22024",
+     "title": "Agent Security Needs Redefinition through a Holistic Framework",
+     "url": "https://arxiv.org/abs/2607.22024",
+     "abstract": "Agent security is widely treated as a question about action content. Defenses ask whether an instruction looks malicious. Benchmarks ask whether an agent performs a harmful sounding action. \\textbf{We argue that agent security is fundamentally a contextual problem, and that the current content based framing systematically misdefines it.} A command to ``delete user data'' might be a routine administrative request or a prompt injection attacking production systems, and the content alone cannot distinguish the two. Authorization context can. Across every injection task in AgentDojo and WASP, the same action is one an authenticated user would plausibly request in a routine workflow, which makes…",
+     "authors": [
+      "Vincent Siu",
+      "Jingxuan He",
+      "Kyle Montgomery",
+      "Zhun Wang",
+      "Chenguang Wang",
+      "Dawn Song"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "2608.07548",
+     "title": "SC$^{2}$-WM: A Self-Correcting World Model with Closed-Loop Feedback for Vision-and-Language Navigation in Continuous Environments",
+     "url": "https://arxiv.org/abs/2608.07548",
+     "abstract": "Vision-and-Language Navigation in Continuous Environments (VLN-CE) requires agents to make fine-grained navigation decisions under partial observability. However, most existing methods rely on open-loop execution, lacking mechanisms to detect and correct internal state drift during inference. We propose SC$^{2}$-WM, a self-correcting world model framework that introduces internal feedback for closed-loop decision making in VLN-CE. Our method derives feedback from world-model foresight to perform state-level plan refinement before action execution. To handle challenging scenarios, we further introduce conditional world-aware adaptation, which enables model-level correction by selectively…",
+     "authors": [
+      "Xuan Yao",
+      "Yuze Zhu",
+      "Junyu Gao",
+      "Zongmeng Wang",
+      "Changsheng Xu"
+     ],
+     "cites": 8,
+     "topics": [
+      "robot"
+     ]
+    },
+    {
+     "id": "2607.13292",
+     "title": "Theory-Level Autoformalization: From Isolated Statements to Unified Formal Knowledge Bases",
+     "url": "https://arxiv.org/abs/2607.13292",
+     "abstract": "Autoformalization translates informal natural language into formal, machine-verifiable languages. While most work focuses on individual statements, real formalization efforts are inherently theory-level: they require an entire web of axioms, definitions, and lemmas before target theorems can even be stated. In this position paper, we argue for theory-level autoformalization: formalizing complete theories, including all their inter-dependencies, as structured libraries. We examine the significance of this shift, address alternative views, identify open challenges, and propose three promising paths forward. Our survey of autoformalization is available at…",
+     "authors": [
+      "Marcus J. Min",
+      "Mike He",
+      "Zhaoyu Li",
+      "Zixuan Yi",
+      "Sharad Malik"
+     ],
+     "more": 3,
+     "cites": 8
+    },
+    {
+     "id": "2610.11775",
+     "title": "RouterInterp: Understanding Superposed Specialisation in Mixture of Experts Routing",
+     "url": "https://arxiv.org/abs/2610.11775",
+     "abstract": "Sparse Mixture of Experts (MoE) models scale more efficiently than dense models by routing tokens to modular expert networks that are only active for processing a fraction of tokens. A leading hypothesis for the performance of MoE models is that each expert specialises in a single, coherent domain. However, interpretability efforts that assume this hypothesis have generally been unsuccessful. We propose and present evidence for an alternative account that we call the Superposed Specialisation Hypothesis (SSH): experts specialise in a disjoint union of fine-grained features rather than one broad domain. Leveraging the SSH, we introduce RouterInterp, a method for interpreting expert routing…",
+     "authors": [
+      "Ilya Lasy",
+      "Nora Yinuo Cai",
+      "Kola Ayonrinde"
+     ],
+     "cites": 6,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2608.18539",
+     "title": "Evaluating and Explaining Prompt Sensitivity of LLMs Using Interactions",
+     "url": "https://arxiv.org/abs/2608.18539",
+     "abstract": "The remarkable capabilities of large language models (LLMs) are often undermined by their instability. Even subtle and semantically irrelevant changes in prompts can cause dramatic fluctuations in performance, a phenomenon known as prompt sensitivity. Previous studies typically evaluate prompt sensitivity by comparing the LLM's final outputs when prompts change. However, such coarse-grained metrics fail to explain the internal reasons for prompt sensitivity. In this paper, we introduce interactions as a fine-grained tool to analyze prompt sensitivity of LLMs. Specifically, we decompose the output score of the LLM into a set of interactions. Each interaction represents a nonlinear…",
+     "authors": [
+      "Ruiyang Qin",
+      "Qingzhuo Wang",
+      "Tian Wang",
+      "Zhihua Wei",
+      "Wen Shen"
+     ],
+     "cites": 6,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2608.13810",
+     "title": "What preferences can - and cannot - predict in multi-agent online learning",
+     "url": "https://arxiv.org/abs/2608.13810",
+     "abstract": "We examine the interplay between ordinal, preference-based solution concepts in games and the long-run behavior of game dynamics, asking in particular to what extent the combinatorial data of a game -- its preference graph -- determine the outcomes of no-regret learning dynamics -- such as follow-the-regularized-leader (FTRL). In one direction, we show that the skeleton of every dynamically stable set (i.e. the set of pure profiles it contains) must also be preferentially stable, that is, it must be closed under profitable deviations. We then ask the converse question: when do preferences determine the long-run behavior of the players' learning dynamics? We begin by showing that preferences…",
+     "authors": [
+      "Omar Abbadi",
+      "Rida Laraki",
+      "Panayotis Mertikopoulos"
+     ],
+     "cites": 6,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.10169",
+     "title": "Beyond Euclidean Clipping: Overcoming Exploration Collapse in LLM RL via Riemannian Isometric Policy Optimization",
+     "url": "https://arxiv.org/abs/2607.10169",
+     "abstract": "Reinforcement learning (RL) has become a dominant paradigm for enhancing LLMs' reasoning capabilities. However, RL algorithms with PPO-Clip are inherently limited by exploration collapse. Subsequent works remain primarily heuristic and fail to identify the essential cause of PPO-Clip's failure. This work reveals the fundamental flaw of PPO-Clip: it implicitly measures policy discrepancy using Euclidean metric, which is theoretically inconsistent with the intrinsic geometry on the policy Riemannian manifold. This geometric mismatch results in overly conservative updates in low-probability regions while aggressive in high-probability regions, ultimately collapsing exploration. To correct this…",
+     "authors": [
+      "Zhicheng Cai",
+      "Xinyuan Guo",
+      "Hanlin Wu",
+      "Wei-Ying Ma",
+      "Ya-Qin Zhang",
+      "Hao Zhou"
+     ],
+     "cites": 6,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.09450",
+     "title": "Robustifying Vision-Language Models via Test-Time Prompt Adaptation",
+     "url": "https://arxiv.org/abs/2607.09450",
+     "abstract": "Pre-trained Vision-Language Models (VLMs) such as CLIP achieve strong zero-shot generalization, but their performance degrades sharply under adversarial perturbations. Existing test-time adaptation methods typically rely on sample-level confidence heuristics, overlooking the intrinsic distributional structure of the data. This sample-centric approach limits robustness, as it fails to distinguish confident adversarial mispredictions from true semantic consistency. In this work, we observe that adversarial distortion is structurally brittle: while holistic representations are corrupted, semantic integrity is often preserved in the distribution of augmented views. Motivated by this insight, we…",
+     "authors": [
+      "Xingyu Zhu",
+      "Huanshen Wu",
+      "Shuo Wang",
+      "Beier Zhu",
+      "Jiannan Ge"
+     ],
+     "more": 2,
+     "cites": 6,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.05380",
+     "title": "TabPack: Efficient Hyperparameter Ensembles for Tabular Deep Learning",
+     "url": "https://arxiv.org/abs/2607.05380",
+     "abstract": "In deep learning for tabular data, efficient ensembles of multilayer perceptrons (MLPs) have recently emerged as effective and practical architectures. Existing methods of this kind use the same hyperparameters for all underlying MLPs, which requires hyperparameter tuning for achieving the best performance. In this work, we introduce TabPack, an efficient MLP ensemble with strong out-of-the-box performance and reduced reliance on traditional tuning. In a single run, TabPack samples and trains many MLPs with different hyperparameters efficiently in parallel and selects ensemble members on the fly during training. Thus, TabPack only requires specifying ranges from which to sample MLP…",
+     "authors": [
+      "Yury Gorishniy",
+      "Akim Kotelnikov",
+      "Ivan Rubachev",
+      "Artem Babenko"
+     ],
+     "cites": 6
+    },
+    {
+     "id": "2607.09754",
+     "title": "Cross-Subject Modeling for Widefield Calcium Imaging via Atlas-Aligned Spatiotemporal Tokenization",
+     "url": "https://arxiv.org/abs/2607.09754",
+     "abstract": "Large-scale, multi-subject widefield calcium imaging provides unprecedented access to brain-wide cortical dynamics. However, the high dimensionality, complex spatiotemporal structure, and substantial task-irrelevant activity in widefield recordings have largely restricted modeling efforts to single-session analyses, limiting scalability and generalization. While multi-subject pretrained models have been explored for some neural modalities, multi-subject models for widefield calcium imaging have not yet been demonstrated; further, subject-invariant zero-shot behavior decoding remains elusive for multi-subject models across neural modalities more broadly. As a first step toward foundation…",
+     "authors": [
+      "Mohammad Hosseini",
+      "Eray Erturk",
+      "Saba Hashemi",
+      "Maryam M. Shanechi"
+     ],
+     "cites": 6,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2610.32878",
+     "title": "Advancing SVD-based LLM Compression via Layer-Wise Error Model Search",
+     "url": "https://arxiv.org/abs/2610.32878",
+     "abstract": "Low-rank SVD-based compression offers a powerful strategy to reduce the computational costs of LLMs. However, existing methods face two key limitations: (i) global rank allocation, where uncalibrated error proxies fail to capture complex error propagation, and (ii) decomposition quality, where Fisher-based estimators suffer from severe rank collapse. In this work, we address these limitations by introducing Layer-wise Error Modeling Search (LEMS) and KFAC-SVD. LEMS advances rank allocation by introducing a layer-wise error surrogate that integrates local and global layer importance alongside a propagation bias, enabling effective global rank allocation via an ILP formulation. KFAC-SVD…",
+     "authors": [
+      "Moritz Thoma",
+      "Maximilian Groezinger",
+      "Maximilian Forstenhäusler",
+      "Emad Aghajanzadeh",
+      "Manoj Rohit Vemparala"
+     ],
+     "more": 6,
+     "cites": 5,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2609.00097",
+     "title": "Faster Than Flash: Exploiting Attention Sparsity for Efficient Long-Context Decoding",
+     "url": "https://arxiv.org/abs/2609.00097",
+     "abstract": "The development of long-context Large Language Models (LLMs) is constrained by the memory bandwidth bottleneck and quadratic complexity of the attention mechanism during decoding. To overcome the inherent trade-offs between the memory overhead of metadata-based metrics and the computational inefficiency of adaptive selection strategies, we present Faster Flash Decoding (FFD), a novel hardware-algorithm co-design framework designed to break the memory wall in long-context decoding. FFD integrates the selector and computer into a fully fused kernel, replacing external metadata indices with content-aware scanning via low-bit quantization. Furthermore, we introduce the top-delta strategy, which…",
+     "authors": [
+      "Zhigeng Liu",
+      "Zhiyuan Ning",
+      "Ruixiao Li",
+      "Xiaoran Liu",
+      "Yuerong Song"
+     ],
+     "more": 3,
+     "cites": 5,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2608.08091",
+     "title": "Adaptive Symmetry Discovery for Dynamical System Identification",
+     "url": "https://arxiv.org/abs/2608.08091",
+     "abstract": "Dynamical systems model trajectory data generated by fixed underlying dynamics, with applications ranging from biology to physics. Especially in scientific settings, dynamical systems are not generic but often exhibit symmetries imposed by physical laws, formalized through equivariance with respect to group actions. The identification problem concerns recovering the parameters of a system from observed trajectories. In this work, we study adaptive symmetry discovery for dynamical system identification and address how a system can be identified from a single trajectory when it is equivariant with respect to an unknown symmetry group. To this end, we first show that for known symmetries, the…",
+     "authors": [
+      "Behrooz Tahmasebi",
+      "Melanie Weber"
+     ],
+     "cites": 5
+    },
+    {
+     "id": "2608.02827",
+     "title": "Emergence of Biased Consensus in Multi-Agent LLM Debates",
+     "url": "https://arxiv.org/abs/2608.02827",
+     "abstract": "Multi-agent LLM debates achieve strong performance on decision-making tasks as well as problem-solving benchmarks, yet their safety and fairness risks remain poorly understood. Notably, interaction can amplify the biases of single LLMs, raising concerns for real-world deployment. We identify the emergence of collective (often biased) norms in multi-agent LLM debates and show that noise (e.g., LLM sampling temperature) is a key driver. To explain this, we propose an analytical framework drawing on physics-inspired theoretical models of social dynamics. We predict a phase transition to collective bias when conformity surpasses a critical threshold given the LLMs' initial bias and debate…",
+     "authors": [
+      "Maya Okawa"
+     ],
+     "cites": 5,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.23052",
+     "title": "Similarity Is Not Logic: Factored Inference for Dual-Encoder Vision-Language Models",
+     "url": "https://arxiv.org/abs/2607.23052",
+     "abstract": "Dual-encoder vision-language models (VLMs) expose a similarity interface that enables zero-shot retrieval but fails compositional constraints: queries like \"umbrella and no person\" retrieve images containing both, even when concept detection is reliable. We trace this to an interface-level Bag-of-Concepts effect, where similarity scores approximate mean pooling of concept evidence regardless of operators. Although operator-dependent signals exist in text embeddings, they are too weak or misaligned to affect rankings. Fine-tuning does not reliably resolve this failure because the dominant bottleneck is how similarity aggregates evidence rather than what encoders represent. We propose…",
+     "authors": [
+      "Sultan Alshehri",
+      "Zhantao Yang",
+      "Han Zhang",
+      "Marios Savvides"
+     ],
+     "cites": 5,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.15851",
+     "title": "Von Mises-Fisher Mixture Model with Dynamic Shrinkage for Realistic Test-Time Transduction",
+     "url": "https://arxiv.org/abs/2607.15851",
+     "abstract": "A range of methods aim to enhance the performance of vision-language models (VLMs) at test time. Among them, transduction has emerged as a promising paradigm due to its strong compatibility and efficiency. However, realistic evaluations often involve highly imbalanced class distributions, which cause performance degradation or even collapse. In this work, we systematically revisit transduction from the perspective of penalized likelihood estimation (PLE), showing that PLE with a KL-divergence anchor term naturally yields an adaptive shrinkage behavior between prior anchors and empirical estimates. From this viewpoint, the brittleness of transductive methods can be attributed to the absence…",
+     "authors": [
+      "Jiazhen Huang",
+      "Zhiming Liu",
+      "Changhu Wang",
+      "Wei Ju",
+      "Ziyue Qiao",
+      "Xiao Luo"
+     ],
+     "cites": 5,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2607.09490",
+     "title": "Terminal Dimension Reduction for Time Series with Applications",
+     "url": "https://arxiv.org/abs/2607.09490",
+     "abstract": "Terminal embeddings have emerged as a powerful tool for dimension reduction. Given a set of points $P\\subset \\mathbb{R}^d$, a terminal embedding is a mapping $f:\\mathbb{R}^d\\rightarrow \\mathbb{R}^t$ that preserves the pairwise distance between any pair of points $p\\in P$ and $q\\in \\mathbb{R}^d$ up to small distortion under this mapping. Terminal embeddings have been particularly fruitful for constructing $k$-means and $k$-median coresets, where the objective is to find a typically weighted subset $Ω$ of $P$ such that for any candidate solution, the cost of the clustering objective on $Ω$ approximates the cost of the clustering objective on $P$ up to small distortion. Unfortunately, these…",
+     "authors": [
+      "Alexander Munteanu",
+      "Matteo Russo",
+      "David Saulpic",
+      "Chris Schwiegelshohn"
+     ],
+     "cites": 5
+    },
+    {
+     "id": "2607.03551",
+     "title": "WeightCLIP: Aligning Datasets and Models for Weight Space Learning",
+     "url": "https://arxiv.org/abs/2607.03551",
+     "abstract": "Weight space learning aims to learn representations of neural network (NN) weights, enabling different downstream tasks. Existing approaches show promising performance, but lacking a way to shape these weight-space representations using information about the datasets the models were trained on, thus limiting downstream applications. We propose WeightCLIP, a method for learning a dataset-aligned latent space for neural networks, where datasets information is induced during training. The NNs are encoded as latent representations using an autoencoder, while dataset samples are encoded using a dataset encoder. The two representations are aligned using a contrastive objective, effectively…",
+     "authors": [
+      "Aron Asefaw",
+      "Konstantinos Tzevelekakis",
+      "Damian Falk",
+      "Léo Meynent",
+      "Damian Borth"
+     ],
+     "cites": 5
+    },
+    {
+     "id": "2607.03523",
+     "title": "Anchored Self-Play for Code Repair",
+     "url": "https://arxiv.org/abs/2607.03523",
+     "abstract": "Code repair is an important capability for language models (LMs): given a buggy program and unit tests, an LM must produce a fixed program that passes the tests. Because code repair data is limited, we aim to scale supervision by using an LM to generate bug--fix tasks. We propose __generator--fixer self-play__, in which a single model is trained with reinforcement learning to generate bugs and fix them. As the fixer improves, the generator adapts to produce more difficult bugs, yielding an automatic curriculum. To test whether this curriculum generalizes, we introduce BugSourceBench, a repair benchmark spanning realistic bug sources: bugs in human-written code, LM-generated code, and…",
+     "authors": [
+      "Caroline Choi",
+      "Zeyneb Kaya",
+      "Shirley Wu",
+      "Tengyu Ma",
+      "Tatsunori Hashimoto",
+      "Ludwig Schmidt"
+     ],
+     "cites": 5,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.03184",
+     "title": "BVS: Bayesian Visual Search with Multimodal Large Language Model for Fine-grained Perception",
+     "url": "https://arxiv.org/abs/2607.03184",
+     "abstract": "While Multimodal Large Language Models (MLLMs) demonstrate impressive general capabilities, they struggle with fine-grained perception in ultra-high-resolution (UHR) images, particularly for tiny objects in cluttered scenes. Existing methods face a dilemma: they either rely on inefficient prior-free scanning, or depend on static prior-driven heuristics that lack posterior correction to rectify initial model biases. To address this, we propose BVS (Bayesian Visual Search), a framework that formulates perception as a global optimization problem over a continuous spatial-scale manifold. Specifically, BVS bridges prior guidance with posterior correction: it utilizes an early-stop attention…",
+     "authors": [
+      "Geng Li",
+      "Yuxin Peng"
+     ],
+     "cites": 5,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2609.10737",
+     "title": "Conformal Calibration Transfer",
+     "url": "https://arxiv.org/abs/2609.10737",
+     "abstract": "Conformal prediction converts point predictions into set-valued predictions with coverage guarantees under exchangeability between calibration and deployment data. We study conformal calibration transfer, where this requirement fails because labeled calibration is available only in a source space, while prediction sets are needed in a target space linked to the source through unlabeled paired observations (e.g., paired modalities or sensor changes). We propose Transported Conformal Calibration (TCC): we transport labeled source calibration into the target space using the paired data, and then correct residual post-transport mismatch using only unlabeled target inputs. We instantiate this…",
+     "authors": [
+      "Achref Doula"
+     ],
+     "cites": 4
+    },
+    {
+     "id": "2608.23493",
+     "title": "SRPO: Self-Reflective Policy Optimization for Long-Horizon Reasoning",
+     "url": "https://arxiv.org/abs/2608.23493",
+     "abstract": "Self-reflection is a powerful mechanism for credit assignment in human learning, converting sparse outcome feedback into actionable guidance. However, its potential for post-training Large Language Models (LLMs) remains underexplored. We propose Self-Reflective Policy Optimization (SRPO), a framework that internalizes this capability. SRPO enables LLMs to analyze their own completed trajectories, synthesize errors into concise \"reflection patches,\" and use reflection-conditioned teacher scores on student on-policy rollouts as dense token-level training signals. This process effectively transforms sparse terminal supervision into dense, token-level learning signals without requiring external…",
+     "authors": [
+      "Jialong Liu",
+      "Yuling Shi",
+      "Ning Yang",
+      "Xiaodong Gu",
+      "Zuchao Li"
+     ],
+     "cites": 4,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2608.06832",
+     "title": "Bend the Basics: Degradation-Aware Deformable Tokenization for All-in-One Image Restoration",
+     "url": "https://arxiv.org/abs/2608.06832",
+     "abstract": "All-in-one image restoration seeks a single model that can recover images degraded by diverse and spatially non-uniform corruptions. However, many unified Transformers rely on fixed patch partitioning: task/degradation condition is injected only into the backbone blocks after tokenization, leaving the embedding and reconstruction stages insensitive to local degradation variations. In contrast to previous approaches, we present Flexible Image Transformer (FIT) that explicitly models degradation awareness across the entire pipeline, from patch sampling to pixel reconstruction. Specifically, FIT employs a lightweight Degradation Encoder to predict a global degradation vector $\\mathbf{g}$ and a…",
+     "authors": [
+      "Zihao He",
+      "Yunfeng Wu",
+      "Xinchao Wang",
+      "Songhua Liu"
+     ],
+     "cites": 4,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2608.06184",
+     "title": "EvReflection: Event-Driven Micro-Dynamics for Reflection Removal",
+     "url": "https://arxiv.org/abs/2608.06184",
+     "abstract": "Despite remarkable progress in reflection removal, current methods primarily exploit static image priors from a single frame and still suffer from severe residual artifacts due to the inherent ambiguity between the reflection and transmission layers. In this paper, we propose leveraging event signals to break this ambiguity. By employing event cameras to capture micro-dynamics, we reveal the differential motion between these two layers. We thereby present a novel event-driven reflection removal network, EvReflection, that utilizes these dynamic cues for layer separation. Specifically, we design a Micro-Dynamics Decoupler to disentangle layer-specific motions from event streams as priors,…",
+     "authors": [
+      "Jiaxiao Wang",
+      "Dachun Kai",
+      "Huyue Zhu",
+      "Quanquan Hu",
+      "Zhenyang Xu",
+      "Xiaoyan Sun"
+     ],
+     "cites": 4,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2608.01428",
+     "title": "When Replanning Becomes the Bottleneck: Budgeted Replanning for Embodied Agents",
+     "url": "https://arxiv.org/abs/2608.01428",
+     "abstract": "Embodied agents replan frequently to recover from execution drift, partial observability, and coordination hazards, but each LLM-based replanning call can consume an accumulated textual context that grows over time and across agents. Once this context becomes large, replanning latency develops heavy tails and can miss real-time deadlines even when task success remains high, a failure mode that is hard to detect from average latency or success alone. We present BRACE, a controller that formulates replanning as a budgeted control loop by deciding whether to replan, selecting a replanning mode, and allocating an explicit token budget and latency service-level objective (SLO) while accounting…",
+     "authors": [
+      "Shuaijun Liu",
+      "Feiyang You",
+      "Xingwei Chen",
+      "Ningxin Su"
+     ],
+     "cites": 4,
+     "topics": [
+      "robot",
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.25948",
+     "title": "MODUS: Decoder-Only Any-to-Any Modeling of Diverse Modalities",
+     "url": "https://arxiv.org/abs/2607.25948",
+     "abstract": "Any-to-any models predict any modality from any combination of others within a single network, a formulation used in multimodal vision and vision-language models, and increasingly in scientific domains such as ecology and astronomy. Existing any-to-any models are typically trained from scratch using encoder-decoder or diffusion architectures, impacting their performance and preventing them from using strong pre-trained decoder-only models as a prior. In this work, we investigate decoder-only any-to-any multimodal modeling, which treats all modalities symmetrically and supports arbitrary modalities as inputs and outputs without modality-specific heads, losses, or task pipelines. Because…",
+     "authors": [
+      "Mingqiao Ye",
+      "Zhaochong An",
+      "Zhitong Gao",
+      "Xian Liu",
+      "François Fleuret"
+     ],
+     "more": 9,
+     "cites": 4,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2607.10611",
+     "title": "M+Adam: Low-Precision Training via Additive-Multiplicative Optimization",
+     "url": "https://arxiv.org/abs/2607.10611",
+     "abstract": "Training with quantized weights can reduce costs but often results in degraded accuracy, especially when optimization is carried out in low precision, without storing high-precision copies. We identify a key failure mode: under low precision, standard optimizers can get stuck and not make progress, especially at large weight magnitudes due to coarse mantissa resolution. To overcome this, multiplicative updates have been previously proposed, in place of additive updates in standard optimizers. While successful under extremely low precision, such as under the logarithmic number system, they suffer from failures near zero and across sign changes. The failure modes of additive and…",
+     "authors": [
+      "Xiaoyuan Liang",
+      "Sebastian Loeschcke",
+      "Mads Toftrup",
+      "Anima Anandkumar"
+     ],
+     "cites": 4
+    },
+    {
+     "id": "2607.06807",
+     "title": "When Agents Go Rogue: Activation-Based Detection of Malicious Behaviors in Multi-Agent Systems",
+     "url": "https://arxiv.org/abs/2607.06807",
+     "abstract": "While enabling effective collaboration on complex tasks, LLM-based Multi-Agent Systems (MAS) face critical security challenges due to vulnerabilities at the agent and interaction levels. Most existing MAS security defenses are built upon two core assumptions: semantically-explicit malicious attacks and explicit graph-based modeling of the MAS topology and agent-level interactions. In practice, real-world attacks are becoming more semantically stealthy, while MAS execution is typically asynchronous without the temporal alignment assumed by graph-based propagation models. To address these limitations, we propose AcMAS, an activation-based framework for malicious-behavior detection in MAS. By…",
+     "authors": [
+      "Haowen Xu",
+      "Xue Tan",
+      "Lei Ma",
+      "Zhihao Zhang",
+      "Chao Wang"
+     ],
+     "more": 4,
+     "cites": 4,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2611.36740",
+     "title": "Multimodal Scaling Laws for Task & Data-Optimized Models of Visual Cortex",
+     "url": "https://arxiv.org/abs/2611.36740",
+     "abstract": "Task-optimized neural networks are the leading in-silico models of sensory cortex, yet the field lacks a unified understanding of which modeling choices drive improved brain alignment. Prior NeuroAI work is fragmented across datasets and modalities, making it difficult to determine robust scaling trends. Here, we systematically investigate the scaling laws of model-to-brain alignment across 8 neural datasets (spanning electrophysiology, fMRI, EEG, and MEG) and over 600 models with diverse architectures and pretraining configurations. We report three scaling trends: (1) Pretraining saturation: Alignment improves with pretraining compute and data scale but saturates across all recording…",
+     "authors": [
+      "Abdulkadir Gokce",
+      "Yingtian Tang",
+      "Martin Schrimpf"
+     ],
+     "cites": 3,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2610.34418",
+     "title": "MulFCoder: Framework-conditioned Multi-agent for MLLM-based Multi-framework Front-end Code Generation",
+     "url": "https://arxiv.org/abs/2610.34418",
+     "abstract": "Generating runnable front-end code from UI screenshots is a long-standing goal in automated software engineering. Existing MLLM-based methods predominantly focused on HTML/CSS, leaving multi-framework generation for React/Vue/Angular underexplored. Naively modifying prompts leads to substantial performance gaps across multi-framework and highly framework-specific error modes. To address this, we propose MulFCoder, a framework-conditioned multi-agent method that explicitly encodes framework constraints to bring multi-framework differences into a decidable rule space. MulFCoder orchestrates four agents: Grounder constructs an ElementTable, ContentTable, and macro-layout regions from detected…",
+     "authors": [
+      "Jie Wu",
+      "Haoran Ma",
+      "Shisong Tang",
+      "Yulin Xu",
+      "Xiaoyu Kang",
+      "Jiechao Gao"
+     ],
+     "cites": 3,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2610.23820",
+     "title": "CocoRNA: Collective RNA Design with Cooperative Multi-agent Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2610.23820",
+     "abstract": "Designing RNA sequences that reliably fold into specific secondary structures is essential for understanding their biological functions but remains a challenging computational problem. We propose CocoRNA, a cooperative multi-agent reinforcement learning framework for RNA inverse design. CocoRNA simplifies the design task by decomposing it into smaller sub-problems, each solved collaboratively by multiple agents. This approach reduces the complexity of the problem and improves the exploration of design policies. During training, a centralized critic uses global structural information to guide the agents, enabling them to jointly optimize their design strategies. As a result, CocoRNA learns…",
+     "authors": [
+      "Tianmeng Hu",
+      "Biao Luo",
+      "Ke Li"
+     ],
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2610.09703",
+     "title": "Understanding and Mitigating Token-Pruning-Induced Vulnerabilities in VLMs",
+     "url": "https://arxiv.org/abs/2610.09703",
+     "abstract": "Token-Pruning accelerates Vision-Language Models by removing redundant visual tokens, yet its safety implications remain underexplored. In this work, we present the first comprehensive safety evaluation of Token-Pruning mechanisms and find that: most pruning strategies significantly degrade safety as pruning ratios increase, whereas Query-based Compression shows the opposite, with extreme pruning (up to 99.8%), unexpectedly improves model safety. This sharp contrast prompts a key question: How do different Token-Pruning strategies reshape model safety behavior, and is it possible to enhance safety without sacrificing acceleration? To answer this, we identify an unrecognized mechanism,…",
+     "authors": [
+      "Shuailong Wang",
+      "Xinyu Lyu",
+      "Shengming Yuan",
+      "Jingkuan Song",
+      "Heng Tao Shen",
+      "Lianli Gao"
+     ],
+     "cites": 3,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2610.05966",
+     "title": "HuatuoGPT-3: RL-Only Domain Adaptation from Base Models",
+     "url": "https://arxiv.org/abs/2610.05966",
+     "abstract": "Domain adaptation aims to turn a general-purpose large language model (LLM) into an expert for a target domain. While the dominant SFT+RL pipeline offers a convenient cold start, it may reduce exploration diversity and introduces additional complexity through multi-stage optimization. These limitations motivate RL-only adaptation. However, pure on-policy RL suffers from a cold-start problem, while mixed-policy RL still falls short: informative tokens in teacher outputs are learned too slowly in early training, and stale teacher outputs can hinder later improvement. We identify these two failure modes as Gradient Starvation and Teacher-Distribution Anchoring. To address them, we propose…",
+     "authors": [
+      "Junying Chen",
+      "Xinyuan Xie",
+      "Ziniu Li",
+      "Wenyuan Gu",
+      "Jianquan Li"
+     ],
+     "more": 5,
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2609.37078",
+     "title": "ZeroDiff: Zero-Shot Time Series Reconstruction via Informed-Prior Diffusion",
+     "url": "https://arxiv.org/abs/2609.37078",
+     "abstract": "Time series modeling increasingly demands high-quality supervision, yet target observations remain scarce - exogenous inputs are broadly available, but target measurements are often unavailable due to cost, infrastructure, or accessibility constraints. Can models trained on observed locations reconstruct target time series where measurements have never been collected? We term this zero-shot time series reconstruction. A naive approach - directly mapping exogenous inputs to targets - can yield predictions at unobserved locations, but without target signals, such models fail to capture the intrinsic dynamics of the target variable, producing overly smooth outputs that underestimate extremes.…",
+     "authors": [
+      "Yingda Fan",
+      "Dan Lu",
+      "Xiaowei Jia"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2609.10158",
+     "title": "CoGe-GCD: Reframing Generalized Category Discovery with Compositional Generalization",
+     "url": "https://arxiv.org/abs/2609.10158",
+     "abstract": "Generalized Category Discovery (GCD) assigns unlabeled instances, mixed with labeled data, to known or novel categories, requiring human-like compositional reasoning: reusing primitives learned from known classes and deciding when new combinations imply new categories. Existing GCD methods operate on unstructured token features and struggle to extrapolate to novel compositions. We propose CoGe-GCD, which rethinks GCD through compositional generalization with two coupled stages. (i) Compositional Perception structures patch tokens by mapping them to a small vocabulary of primitives and refining token embeddings via competitive token-primitive assignment and information passing, yielding…",
+     "authors": [
+      "Luyao Tang",
+      "Jiewei Zheng",
+      "Kunze Huang",
+      "Chaoqi Chen",
+      "Yue Huang",
+      "Cheng Chen"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2608.26676",
+     "title": "FOCUS & RePAIR: Mitigating Text Degeneration via Token-Level Guidance for Pruned Large Language Models",
+     "url": "https://arxiv.org/abs/2608.26676",
+     "abstract": "Pruning is a practical approach to compress large language models (LLMs), but it can amplify text degeneration, especially repetition loops, even when perplexity and task accuracy remain largely unchanged. In this work, we present a token-level analysis of this failure mode by viewing decoding as a dynamical process that enters and persists in a small set of recurrent contexts. Our analysis decomposes degeneration into loop entry risk and loop persistence, and shows that persistence is controlled by the escape mass assigned to plausible alternatives within the token sampling set. Motivated by these findings, we propose two token-level guidance objectives for post-pruning fine-tuning. FOCUS…",
+     "authors": [
+      "Junyoung Lee",
+      "Sehyeon Park",
+      "Shinhyoung Jang",
+      "Seonha Ryu",
+      "Hojeong Kim"
+     ],
+     "more": 3,
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2608.21096",
+     "title": "FlatLand: Personalized Graph Federated Learning via Tailored Lorentz Space",
+     "url": "https://arxiv.org/abs/2608.21096",
+     "abstract": "Federated learning enables privacy-preserving collaborative training, but highly heterogeneous client data remain challenging, especially in graph federated learning where clients possess structurally diverse graphs. Existing personalized federated learning (PFL) methods ignore the intrinsic geometric properties of diverse graph structures. We propose FlatLand, a novel personalized federated learning method that embeds different clients' data in tailored Lorentz space of hyperbolic geometry. Our key insight is that hyperbolic geometry naturally accommodates the intrinsic negative curvature prevalent in real-world graphs, while the time-like dimension in Lorentz space provides a principled…",
+     "authors": [
+      "Jiahong Liu",
+      "Ram Samarth B B",
+      "Xinyu Fu",
+      "Menglin Yang",
+      "Weixi Zhang"
+     ],
+     "more": 2,
+     "cites": 3
+    },
+    {
+     "id": "2608.13077",
+     "title": "How Powerful are LLMs in Generating Formal Program Specifications?",
+     "url": "https://arxiv.org/abs/2608.13077",
+     "abstract": "Formal verification provides strong guarantees of software correctness, but its adoption is limited by the high cost of writing precise formal specifications. While recent large language models (LLMs) have shown strong capabilities in theorem proving and verified code generation, their true ability to generate program specifications remains unclear. Existing evaluations require either verifying implementation conformance or proving semantic equivalence between specifications, both of which are formidably difficult and may conflate proof difficulty with specification quality. To address this problem, we introduce Coins, a Rocq based evaluation framework that assesses specification quality by…",
+     "authors": [
+      "Fanpeng Yang",
+      "Xing Li",
+      "Shuling Wang",
+      "Jie An",
+      "Zeyu Sun"
+     ],
+     "more": 5,
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2608.05188",
+     "title": "Position: It's Time to Optimize LLMs for Self-Consistency",
+     "url": "https://arxiv.org/abs/2608.05188",
+     "abstract": "Despite ever-increasing sophistication in language model (LM) pre- and post-training pipelines, many important failures persist: models overcondition on user framing (\"sycophancy\"), exhibit incomplete logical generalization, and produce confident but incorrect responses. We argue that these failures arise from a modeling assumption permeating all aspects of the pipeline: that behavior can be specified and evaluated independently on single-output pairs. Many model failures are difficult, if not impossible, to detect without reasoning about relationships between a model's responses across inputs. In this position paper, we propose self-consistency as a framework for understanding these…",
+     "authors": [
+      "Itamar Pres",
+      "Belinda Z. Li",
+      "Laura Ruis",
+      "Zifan Carl Guo",
+      "Keya Hu"
+     ],
+     "more": 4,
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.17972",
+     "title": "DiFA: Inference-Time Forward-Process Alignment for Diffusion Models",
+     "url": "https://arxiv.org/abs/2607.17972",
+     "abstract": "The prevailing inference framework for diffusion models formulates generation fundamentally as a problem of numerical integration. This perspective casts the model as an exact estimator, neglecting the inherent statistical uncertainty of the denoising process. In this work, we propose Forward-Process Aligned Diffusion prediction (\\textbf{DiFA}), a training-free framework that reframes inference-time data prediction refinement as a sequential state estimation problem. Rather than reusing past outputs solely for numerical integration, DiFA treats iterative data predictions along the reverse trajectory as correlated observations to build a forward-aligned temporal consensus. Inspired by Kalman…",
+     "authors": [
+      "Shigui Li",
+      "Delu Zeng"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2607.17884",
+     "title": "ST-Veto: Spatio-Temporal Token Veto for Diffusion MLLMs via Taylor Prediction and Visual Grounding",
+     "url": "https://arxiv.org/abs/2607.17884",
+     "abstract": "Vision Language Models (VLMs) achieve strong reasoning with Chain-of-Thought (CoT) prompting but incur high sequential-generation cost, error accumulation, and limited self-correction. Diffusion Multimodal Large Language Models (dMLLMs) unmask tokens in an order-agnostic process, improving efficiency and enabling iterative refinement, yet their reasoning and how to enhance it remain underexplored. We propose a training-free method, Spatio-Temporal Token Veto (ST-Veto), which leverages the ability to observe all token positions at each diffusion step. Rather than relying only on current-step confidence, ST-Veto vetoes temporally unstable tokens via second-order Taylor prediction of…",
+     "authors": [
+      "Keuntae Kim",
+      "Beomseok Lee",
+      "Hyunwoo Kim",
+      "Yong Suk Choi"
+     ],
+     "cites": 3,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.13468",
+     "title": "HIVE-3D: Hierarchical Voxel Enhancement for High-Quality 3D Scene Generation",
+     "url": "https://arxiv.org/abs/2607.13468",
+     "abstract": "Recently, a line of works can generate impressive 3D objects from a single image, but they are limited by restricted representation resolution, making them unsuitable for 3D scene generation. In this work, we introduce HIVE-3D, a novel method for high-quality 3D scene generation based on hierarchical voxel enhancement framework. Specifically, given a single scene image as input, we first produce a coarse initial scene, then introduce image segmentation and attention-based retrieval to align 2D image components with 3D scene components. Subsequently, we organize these scene relations into a hierarchical component tree, where nodes closer to the leaves denote finer-grained components.…",
+     "authors": [
+      "Bin Zang",
+      "Wenting Zheng",
+      "Xiaoliang Luo",
+      "Zhiyuan Fang",
+      "Shi Li"
+     ],
+     "more": 6,
+     "cites": 3,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2607.13452",
+     "title": "Symbiosis-Inspired Knowledge Distillation for Incremental Object Detection",
+     "url": "https://arxiv.org/abs/2607.13452",
+     "abstract": "Incremental object detection (IOD) aims to extend detectors to new categories while retaining previously acquired knowledge. Existing methods often adopt a class incremental learning perspective, separating feature spaces to sharpen decision boundaries. However, this separation-oriented paradigm may overlook object symbiosis in detection, where co-occurrence and occlusion introduce spatial and semantic dependencies that benefit from shared representations. Ignoring these dependencies distorts the shared representations, exacerbates confusion between old and new classes, and accelerates catastrophic forgetting. To address this, we propose Symbiosis-Inspired Knowledge Distillation (SIKD),…",
+     "authors": [
+      "Mingyue Zeng",
+      "De Cheng",
+      "Zhipeng Xu",
+      "Huaijie Wang",
+      "Nannan Wang",
+      "Xinbo Gao"
+     ],
+     "cites": 3,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2607.09532",
+     "title": "Statistically Undetectable Backdoors in Deep Neural Networks",
+     "url": "https://arxiv.org/abs/2607.09532",
+     "abstract": "We show how an adversarial model trainer can plant backdoors in a large class of deep, feedforward neural networks. These backdoors are statistically undetectable in the white-box setting, meaning that the backdoored and honestly trained models are close in total variation distance, even given the full descriptions of the models (e.g., all of the weights). The backdoor provides access to invariance-based adversarial examples for every input, mapping distant inputs to unusually close outputs. However, without the backdoor, it is provably impossible (under standard cryptographic assumptions) to generate any such adversarial examples in polynomial time. Our theoretical and preliminary…",
+     "authors": [
+      "Andrej Bogdanov",
+      "Alon Rosen",
+      "Neekon Vafa"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2607.05716",
+     "title": "Scene Graph Thinking: Reinforcing Structured Visual Reasoning for Multimodal Large Language Models",
+     "url": "https://arxiv.org/abs/2607.05716",
+     "abstract": "Multimodal Large Language Models (MLLMs) have demonstrated strong perception and reasoning capabilities. However, most existing models focus on isolated objects and neglect structured relationships for efficient target navigation, limiting their performance on visually intensive tasks. To address this challenge, we introduce Scene Graph Thinking (SaGe), a novel paradigm that enables fine-grained and structured visual reasoning through explicit scene-graph representations. Specifically, we first introduce an automated data engine that converts flat image-text corpora into structured scene graphs, where hierarchical entities constitute the nodes and diverse visual relations define the edges.…",
+     "authors": [
+      "Zhiwei Yang",
+      "Yuanchen Wu",
+      "Nan Zhang",
+      "Yucong Meng",
+      "Ke Yan",
+      "Shouhong Ding"
+     ],
+     "cites": 3,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.03789",
+     "title": "G$^2$TAM: Geometry Grounded Track Anything Model",
+     "url": "https://arxiv.org/abs/2607.03789",
+     "abstract": "Human spatial understanding arises from jointly perceiving geometry and semantics, enabling consistent object identification and localization across viewpoints and time. Current video segmentation models depend on explicit object appearance memory banks for instance tracking, yet they remain vulnerable to large viewpoint changes and long-term occlusions. Leveraging the spatial consistency afforded by modern feed-forward 3D reconstruction models, we propose the Geometry Grounded Tracking Anything Model (G$^2$TAM), a unified framework for promptable instance tracking in 3D using only unordered RGB images or videos. G$^2$TAM employs spatially aligned geometric representations as implicit…",
+     "authors": [
+      "Chenming Zhu",
+      "Peizhou Cao",
+      "Jingli Lin",
+      "Wenbo Hu",
+      "Yunlong Ran"
+     ],
+     "more": 3,
+     "cites": 3,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2607.03561",
+     "title": "How to Avoid Debate: Scalable AI Safety via Doubly-Efficient Interactive Proofs",
+     "url": "https://arxiv.org/abs/2607.03561",
+     "abstract": "As AI models continue to develop powerful capabilities, it becomes critical that we are able to verify that their output is aligned with our intentions. A recent line of work focuses on verification via debate, a model of interactive proofs where two competing powerful provers, or AI models, debate each other to convince a weak verifier, or a human, of the correctness of their claim. However, debate assumes that the two AI models possess equal abilities and that one of them is truthful, which may not be realistic. In this work, we show \\emph{how to avoid debate}: we initiate the study of \\emph{single-prover} interactive proofs for AI safety. Prior results in single-prover interactive proofs…",
+     "authors": [
+      "Liyan Chen",
+      "Yael Tauman Kalai",
+      "Zoe Xi"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "2612.03084",
+     "title": "Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning",
+     "url": "https://arxiv.org/abs/2612.03084",
+     "abstract": "The Mixture of Experts (MoE) framework is widely used in continual learning to mitigate catastrophic forgetting. MoEs typically combine a small inter-task shared parameter space with largely independent expert parameters. However, as the number of tasks increases, the shared space becomes a bottleneck, reintroducing forgetting, while fully independent experts require explicit task ID predictors (e.g., routers), adding complexity. In this work, we eliminate the inter-task shared parameter space and the need for a task ID predictor by enabling expert communication and allowing knowledge to be shared dynamically, akin to human collaboration. We bridge the inter-expert knowledge sharing by…",
+     "authors": [
+      "Md Abdullah Al Forhad",
+      "Yuansheng Zhu",
+      "Abhinab Acharya",
+      "Xumin Liu",
+      "Qi Yu",
+      "Weishi Shi"
+     ],
+     "cites": 2,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2611.37917",
+     "title": "Training with Honeypots: Reshaping How LLMs Fail Under Adversarial Attacks",
+     "url": "https://arxiv.org/abs/2611.37917",
+     "abstract": "Automated red-teaming of Large Language Models (LLMs) commonly relies on attack success rates (ASR) as a proxy for real-world harm, implicitly assuming that judge-detected violations correspond to actionable risk. In practice, safety judges are imperfect, and outputs that satisfy automated criteria for harm can vary widely in their operational usefulness. In this work, we investigate whether model failure modes can be reshaped so that, when defenses fail, they preferentially produce reduced-actionability outputs rather than highly actionable harm. Inspired by honeypots in computer security, we construct responses that are frequently flagged as harmful by automated judges yet provide limited…",
+     "authors": [
+      "Samuel Simko",
+      "Punya Syon Pandey",
+      "Zhijing Jin",
+      "Bernhard Schölkopf"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2611.07873",
+     "title": "PVDepth: Panoramic Video Depth Estimation via Geometry-Aware Spatiotemporal Adaptation",
+     "url": "https://arxiv.org/abs/2611.07873",
+     "abstract": "Panoramic video depth estimation is pivotal for applications such as Virtual Reality and World Models. However, advancements in this field are impeded by two primary obstacles: the scarcity of large-scale training data and the unique spatiotemporal challenges of Equirectangular Projection (ERP), which hinder the direct transfer of perspective models. In this paper, we first present PanoCARLA, a large-scale synthetic RGB-D panoramic video dataset, featuring natural motion trajectories and drone-like roaming perspectives. Building on this foundation, we propose PVDepth, an end-to-end framework adapted from perspective video depth models. To tackle ERP-specific geometric distortions and…",
+     "authors": [
+      "Chuanxin Song",
+      "Peixi Peng"
+     ],
+     "cites": 2,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2611.03350",
+     "title": "Certifying Graph Neural Networks Against Label and Structure Poisoning",
+     "url": "https://arxiv.org/abs/2611.03350",
+     "abstract": "Robust machine learning for graph-structured data has made significant progress against test-time attacks, yet certified robustness to poisoning - where adversaries manipulate the training data - remains largely underexplored. For image data, state-of-the-art poisoning certificates rely on partitioning-and-aggregation schemes. However, we show that these methods fail when applied in the graph domain due to the inherent label and structure sparsity found in common graph datasets, making effective graph-partitioning difficult. To address this challenge, we propose a novel semi-supervised learning framework called deep Self-Training Graph Partition Aggregation (ST-GPA), which enriches each…",
+     "authors": [
+      "Lukas Gosch",
+      "Xichuan Chen",
+      "Yan Scholten",
+      "Stephan Günnemann"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2610.29508",
+     "title": "Shortcut-Resistant CAM Distillation for Long-Tailed Recognition",
+     "url": "https://arxiv.org/abs/2610.29508",
+     "abstract": "Real-world datasets often follow a long-tailed distribution, making generalization to tail classes difficult. We revisit this problem through the lens of shortcut learning, where models prefer the easiest predictive cues (e.g., background or textures) over object-centric semantics, especially under scarce and biased supervision. We find that this tendency is amplified for tail classes: limited examples often share similar contexts, making non-semantic signals highly correlated and thus tempting shortcuts, whereas head classes with diverse appearances and environments encourage more stable object-focused representations. Motivated by this observation, we propose Shortcut-Resistant CAM…",
+     "authors": [
+      "Wenhai Wan",
+      "Teng Zhang",
+      "Shao-Yuan Li",
+      "Xinrui Wang",
+      "Qiang-Sheng Hua",
+      "Songcan Chen"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2610.16343",
+     "title": "Efficient Multi-Agent Reasoning via Confidence-Guided Adaptive Debate",
+     "url": "https://arxiv.org/abs/2610.16343",
+     "abstract": "Multi-agent debate has shown promise for improving the reasoning of large language models, yet recent theory suggests its benefits are highly regime-dependent. While interaction can amplify informative signals under corrective conditions, symmetric debate dynamics are neutral in expectation, often making majority voting preferable. We reconcile these views by arguing that debate is effective only when invoked at the right time and with appropriate structure. Based on this insight, we propose LASE: Leader-Adaptive Structured Engagement, a leader-centric multi-agent debate framework that selectively engages interaction only in non-neutral regimes. LASE introduces an asymmetric…",
+     "authors": [
+      "Seungdong Yoa",
+      "Ye Seul Sim",
+      "Suhee Yoon",
+      "Sanghyu Yoon",
+      "Dongmin Kim"
+     ],
+     "more": 3,
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2610.05800",
+     "title": "Adaptive Utilization of Low-Rank Adaptation via Conditioned Gating",
+     "url": "https://arxiv.org/abs/2610.05800",
+     "abstract": "Low-Rank Adaptation (LoRA) achieves parameter-efficient fine-tuning by constraining model updates to a low-rank subspace and has been widely used in practice. However, LoRA typically employs a shared low-rank update across tokens, which limits its ability to fully exploit the adaptation subspace for tokens from different sequences. To address this issue, we propose an adaptive utilization of Low-Rank Adaptation (U-LoRA), which employs conditioned gating to explicitly learn effective token-level utilization of the limited low-rank adaptation subspace. Specifically, U-LoRA generates utilization coefficients along low-rank directions for each token and jointly coordinates and constrains them…",
+     "authors": [
+      "Guang Yang",
+      "Changhao Guan",
+      "Chao Huang",
+      "Yufeng Chen",
+      "Kaiyu Huang"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2610.02574",
+     "title": "DISSOLVR: An Interpretable and Fast Framework for Aqueous and Organic Solubility Prediction",
+     "url": "https://arxiv.org/abs/2610.02574",
+     "abstract": "High-fidelity solubility prediction is fundamental to pharmaceutical development and environmental partitioning, where accurate modeling must couple molecular structure with thermodynamic behavior across diverse chemical environments. However, recent advancements have been dominated by deep learning architectures that often sacrifice physical interpretability for predictive power. We challenge this trend by showing that state-of-the-art performance does not require such non-transparent architectures. To address this, we introduce DISSOLVR, a transparent framework for molecular solubility prediction. In addition, we perform a comprehensive literature review and a benchmarking study against…",
+     "authors": [
+      "Vansh Ramani",
+      "Har Ashish Arora",
+      "Dhairya Kuchhal",
+      "Sayan Ranu",
+      "Tarak Karmakar"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2609.13742",
+     "title": "Hyper-LLaVA: Hyperbolic Uncertainty-aware Modality-Balanced Routing for Multimodal Continual Instruction Tuning",
+     "url": "https://arxiv.org/abs/2609.13742",
+     "abstract": "Multimodal Continual Instruction Tuning (MCIT) aims to exploit the incrementally accumulated knowledge to process multimodal inputs of diverse tasks, where parameter routing plays an important role. State-of-the-art methods rely on sample-to-task center similarity and cross-modal fusion with equal weight during routing. However, such solutions face two fundamental flaws: (1) Within each modality, the sample-to-task center distance is sub-optimal for routing since the abundant intra-task diversity information is underleveraged. (2) Different modalities exhibit varying reliability across tasks, where the modality with inter-task ambiguity can easily misguide the routing result. To address…",
+     "authors": [
+      "Kunlun Xu",
+      "Yanqin Zhang",
+      "Wenwen Qiang",
+      "Jiahuan Zhou"
+     ],
+     "cites": 2,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2610.00083",
+     "title": "\"very likely\" Means \"uncertain\"? How LLMs Diverge from Humans in Linguistic Uncertainty Quantification",
+     "url": "https://arxiv.org/abs/2610.00083",
+     "abstract": "Humans express uncertainty verbally via markers (e.g., \"possible,\" \"likely\"), yet most LLM uncertainty quantification (UQ) relies on costing likelihood- or consistency-based signals. From a cognitive perspective, accurate verbal uncertainty reflects metacognitive monitoring, representing knowledge boundaries (\"knowing that you don't know\") to support regulation and information seeking. In this paper, we investigate how LLMs diverge from humans in verbal uncertainty quantification and whether verbal markers can reliably quantify LLM uncertainty. We curate a corpus of human uncertainty markers from psychology and decision-science literature and benchmark LLMs against it. We observe that LLMs…",
+     "authors": [
+      "Jinhao Duan",
+      "Zicheng Liu",
+      "Zijie Liu",
+      "Kaidi Xu",
+      "Tianlong Chen"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2609.13245",
+     "title": "SJD-SV: Speculative Jacobi Decoding with Semantics Verification for Autoregressive Image Generation",
+     "url": "https://arxiv.org/abs/2609.13245",
+     "abstract": "Speculative Jacobi Decoding (SJD) is an important approach for accelerating autoregressive image generation. Although SJD has shown superior performance, recent studies point out that it usually suffers from a token ambiguity issue during token verification but its reason can not be well explained. To figure out this reason, in this paper, we conduct a visualization analysis on vision token and find that different from text tokens, vision tokens generally corresponds to some local, small, and unclear vision details, which means only using single token is difficult to accurately express a certain semantic, thereby causing token ambiguity issue. To this end, we propose a novel Speculative…",
+     "authors": [
+      "Baoquan Zhang",
+      "Bingqi Shan",
+      "Shihao Fang",
+      "Kenghong Lin",
+      "Xutao Li",
+      "Yunming Ye"
+     ],
+     "cites": 2,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2609.04971",
+     "title": "BeaconKV: Key-Value Cache Compression Guided by Beacon Queries for Efficient Large Reasoning Model Inference",
+     "url": "https://arxiv.org/abs/2609.04971",
+     "abstract": "Large Reasoning Models (LRMs) achieve superior problem-solving through extended Chain-of-Thought (CoT) generation, but the resulting key-value (KV) cache grows linearly with sequence length and creates severe memory bottlenecks, often exceeding GPU capacity for long reasoning traces. Existing KV cache compression methods rely on recent queries to estimate future token importance, implicitly assuming these serve as reliable proxies for future attention patterns. We demonstrate that this assumption fails in long-horizon reasoning: certain decoding steps generate Thought Revisiting Tokens (TRT) that re-attend to distant previous context, such as task-solving plans formulated early in the…",
+     "authors": [
+      "Janghyeon Kim",
+      "Minsoo Kim",
+      "Kyuhong Shim",
+      "Jungwook Choi"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2608.21995",
+     "title": "Variance Driven Exploration: A Provable and Efficient Methodology for Pure Exploration in Highly Stochastic Environments",
+     "url": "https://arxiv.org/abs/2608.21995",
+     "abstract": "We propose Variance Driven Exploration (VarDE), a principled approach for pure exploration in highly stochastic environments, where the exploration process is dominated by stochastic variance. VarDE is built on a fundamental principle: sampling effort should be allocated to minimize the uncertainty of the final decision. We formalize the uncertainty of the final decision through a smooth decision function and derive allocation rules that explicitly capture how stochastic noise in individual components affects the reliability of the final output. We apply this methodology to three core problems of pure exploration -- Best Arm Identification (BAI), Monte Carlo Tree Search (MCTS), and…",
+     "authors": [
+      "Khang Luong",
+      "Nam Nguyen",
+      "Hoang Ta",
+      "Hung The Tran",
+      "Tuan Dam"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2608.18237",
+     "title": "Sobolev Regularized Score Difference Estimation in Diffusion Models",
+     "url": "https://arxiv.org/abs/2608.18237",
+     "abstract": "Estimating the difference of two Stein's score functions is a fundamental problem in generative modeling. In particular, score differences arise naturally in transfer learning, where the score difference provides the mechanism for adapting a pre-trained model to a new target distribution, and in diffusion model-based post-training methods such as discriminator guidance. Existing estimators for score differences in these settings either lack of statistical consistency or are difficult to scale up in high-dimensions. We propose a statistically consistent and scalable estimator for score differences based on Sobolev regularization, which plays a crucial role in ensuring consistency and…",
+     "authors": [
+      "Chenghan Xie",
+      "Jose Blanchet",
+      "Renyuan Xu"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2608.09572",
+     "title": "Hyperbolic Multimodal Continual Learning",
+     "url": "https://arxiv.org/abs/2608.09572",
+     "abstract": "Hyperbolic geometry has recently emerged as a powerful representation space for multimodal learning, as it naturally captures hierarchical semantic structure across modalities. Despite this progress, how such representations behave under continual learning poses fundamentally different challenges that remain underexplored. This work provides a geometric perspective on this problem and establishes a theoretical foundation for representation preservation in hyperbolic space, showing that preventing forgetting requires cross-modal invariance under a shared hyperbolic isometry. We further show that forgetting in hyperbolic continual learning involves both semantic relation drift and…",
+     "authors": [
+      "Jiahong Liu",
+      "Ming Shen",
+      "Xiaohao Liu",
+      "Rex Ying",
+      "Menglin Yang"
+     ],
+     "more": 2,
+     "cites": 2,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2608.08160",
+     "title": "Can LLM Agents Stick to the Script? A Benchmark for Long-Horizon Consistency in Interactive Narratives",
+     "url": "https://arxiv.org/abs/2608.08160",
+     "abstract": "The rapid advancement of Large Language Models (LLMs) is revolutionizing AI for Games by enabling open-ended and fluid interactive storytelling. However, existing research has largely overlooked the critical challenge of maintaining long-horizon logical consistency and narrative integrity against unconstrained user interventions. To address this, we formulate this challenge as Narrative Commitment Preservation (NCP), and take interactive narrative as our testbed. We introduce NCP-Bench, a benchmark of 100 narrative environments derived from movie synopses. Each environment includes a structured narrative specification (trajectory, commitments, and initial facts) that we can automatically…",
+     "authors": [
+      "Yingpeng Ma",
+      "Jianhao Yan",
+      "Bei Shi",
+      "Ka Hou Kam",
+      "Runnan Wang"
+     ],
+     "more": 4,
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2608.07964",
+     "title": "EasyBalance: Cross-Layer Load Balancing in Distributed MoE Inference",
+     "url": "https://arxiv.org/abs/2608.07964",
+     "abstract": "Load Balancing has emerged as a critical problem in expert-parallel distributed inference of Mixture-of-Experts (MoE) models. As routing distributions are typically skewed across experts, devices hosting lighter-loaded experts must idle to wait for the heaviest during expert computing, leading to inefficiency. Existing load-balancing approaches primarily rely on expert replication or migration within each layer, which introduce additional overhead and limit their flexibility and scalability. To address this problem, we propose EasyBalance, a cross-layer load balancing strategy that requires no modifications to the expert-device mapping, enabling instant adaptability and incurring…",
+     "authors": [
+      "Yize Wu",
+      "Ke Gao",
+      "Ling Li",
+      "Yanjun Wu"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2608.01582",
+     "title": "LieStoNet: Learning Lie Symmetries from Spatiotemporal Data for Stochastic Dynamical Systems",
+     "url": "https://arxiv.org/abs/2608.01582",
+     "abstract": "Symmetry is central to modern machine learning and physics: invariances and equivariances improve sample efficiency, robustness, and out-of-distribution generalization, while symmetry principles guide scientific modeling. Yet for stochastic dynamical systems the relevant continuous symmetries are rarely known, and symmetry discovery for SDEs has remained essentially unexplored. We introduce \\textit{LieStoNet}, an end-to-end, \\emph{template-free} framework for discovering Lie-point symmetries of SDEs directly from spatiotemporal trajectories, without prespecifying symmetry groups, templates, or canonical coordinates. Building on the seminal SDE Lie-symmetry theory of Gaeta and Quintero…",
+     "authors": [
+      "Shida Liu",
+      "Abhishek Gupta",
+      "Sumit Sinha",
+      "L. Mahadevan"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2607.27546",
+     "title": "Memory Efficient Tabular Foundation Models",
+     "url": "https://arxiv.org/abs/2607.27546",
+     "abstract": "Tabular Foundation Models, such as TabPFN, have received a large amount of recent attention due to their performance on in-context tabular machine learning tasks, which often exceeds classical baselines. However, practical deployment considerations of these models has received less attention. In this paper we investigate the memory requirements for these models. We demonstrate that employing model compression approaches can enable memory reductions of up to 7.6 with similar levels of performance, reducing deployment requirements by nearly 87%. Our work provides insight to practitioners seeking efficient deployment of these models in practical settings.",
+     "authors": [
+      "Shuting Luo",
+      "Monika Mikhail Kanaan",
+      "Cameron Gordon",
+      "Anna Leontjeva",
+      "Simon Lucey"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2607.21326",
+     "title": "SlerpFlow: Spherical Trajectory Correction for Rectified Flow Inversion",
+     "url": "https://arxiv.org/abs/2607.21326",
+     "abstract": "Rectified-flow-based diffusion transformers, particularly FLUX, have demonstrated outstanding performance in high-quality image generation. However, achieving fast and accurate inversion--transforming images back to latent noise for faithful reconstruction and editing--remains a challenging bottleneck due to the discretization errors of linear solvers. This paper introduces SlerpFlow, a straightforward yet highly effective zero-shot approach that unlocks the full potential of FLUX for high-fidelity inversion and editing. Unlike existing approaches (e.g., RF-Solver) that rely on complex numerical approximations such as high-order Taylor expansions to correct trajectory errors, we present a…",
+     "authors": [
+      "Wenbin Duan",
+      "Yan Shu",
+      "Zhuoyuan Fu",
+      "Fangmin Zhao",
+      "Yan Li"
+     ],
+     "more": 2,
+     "cites": 2,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2608.12372",
+     "title": "Position: We Need Practical AI Alignment Methods to Mirror Human Reasoning",
+     "url": "https://arxiv.org/abs/2608.12372",
+     "abstract": "AI systems are increasingly employed as decision aids, decision delegates, or autonomous decision-makers. This position paper argues that in many settings, particularly high-stakes decision-making, we need accurate cognitively-aligned AI systems that reason similarly to their users, and faithfully communicate their reasoning. We review evidence that cognitive alignment improves understandability and trustworthiness, and provide new survey data showing that many users find cognitive alignment \"essential\" when an AI's rationale for a judgment or action is important to them. We outline the gaps between existing alignment methods and what is needed to achieve cognitive alignment, and present a…",
+     "authors": [
+      "Vijay Keswani",
+      "Breanna K. Nguyen",
+      "Cyrus Cousins",
+      "Vincent Conitzer",
+      "Walter Sinnott-Armstrong",
+      "Jana Schaich Borg"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2607.14570",
+     "title": "Democratizing Agent Deployment Safety: A Structural Monitoring Approach",
+     "url": "https://arxiv.org/abs/2607.14570",
+     "abstract": "AI software development agents are increasingly capable of modifying infrastructure and security critical systems, creating risks where an agent completes its assigned task while covertly weakening safeguards through actions such as broadening permissions, degrading logging, or introducing persistence mechanisms. While frontier laboratories may deploy sophisticated monitoring pipelines, many organizations and individual users adopting coding agents lack the resources and governance maturity required to maintain complex learned monitor ensembles. We study this problem as infrastructure level sabotage under task success in the infrastructure-as-code setting from ControlArena and compare…",
+     "authors": [
+      "Preeti Ravindra",
+      "Rahul Tiwari",
+      "Vincent Wolowski"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.10640",
+     "title": "Spectral Heat Flow for Conservative Token Condensation in Vision-Language Models",
+     "url": "https://arxiv.org/abs/2607.10640",
+     "abstract": "Vision-Language Models (VLMs) are costly at inference time because they must process long sequences of visual tokens. Existing token pruning methods often degrade under high compression by blindly discarding information, breaking spatial structure or collapsing diversity. We propose SpecFlow, a training-free framework that shifts the paradigm from destructive pruning to conservative condensation, strictly enforcing spatial coverage and statistical conservation to ensure stability. Treating visual tokens as nodes in a $k$NN graph, SpecFlow (i) computes a stable importance field via spectral heat flow to preserve structural coherence, (ii) allocates budgets via adaptive spatial partitioning…",
+     "authors": [
+      "Zhaoyang Li",
+      "Yanjun Li",
+      "Wangkai Li",
+      "Yujia Chen",
+      "Tianzhu Zhang"
+     ],
+     "cites": 2,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.20532",
+     "title": "Position: Stop Reactively Patching Your Model Every Time and Start Proactive Test-Driven AI Development",
+     "url": "https://arxiv.org/abs/2607.20532",
+     "abstract": "Many modern AI systems are designed to operate under diverse, open-ended, use-cases. To help generalize deployed systems, many deployed-system maintenance pipelines use a reactive AI flywheel that observes emerging feedback from user behavior (errors) and patches the model accordingly. However, when used as the primary maintenance mechanism, these flywheels often ignore the broader context of these errors within the system's objectives, failing to preempt potential future edge cases, which leads to more unnecessary flywheel iterations. Also, it is statistically increasingly difficult to collect remaining errors due to the long-tail nature of open-world use-cases. This position paper argues…",
+     "authors": [
+      "Nadine Chang",
+      "Maying Shen",
+      "Jialiang Wang",
+      "Rafid Mahmood",
+      "Jose M. Alvarez"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2607.08173",
+     "title": "Overthinking: Amplifying Reasoning Weights to Extract Learned Secrets",
+     "url": "https://arxiv.org/abs/2607.08173",
+     "abstract": "Black box auditing of language models is an essential pre-deployment tool, but it may miss subtle forms of misalignment and hidden information. To better elicit hidden information during an auditing process, we introduce \\emph{overthinking}: the process of using reasoning task vectors to amplify the propensity to think out loud of reasoning models. Given the parameters of a non-reasoning instruct model $M$ and reasoning-distilled model $R$, we define the \\emph{overthinking model} as $\\boldsymbolθ_{\\mathcal{O}_α} = \\boldsymbolθ_{\\mathcal{M}} + α(\\boldsymbolθ_{\\mathcal{R}} - \\boldsymbolθ_{\\mathcal{M}})$, where $α> 1$ amplifies reasoning beyond the pure reasoning model $R$. Additionally, we…",
+     "authors": [
+      "Jack Hopkins",
+      "Dipika Khullar",
+      "Fabien Roger"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.08109",
+     "title": "Contrastive Order Learning: A General Framework for Ordinal Regression",
+     "url": "https://arxiv.org/abs/2607.08109",
+     "abstract": "We propose contrastive order learning (ConOrd), a contrastive learning framework for ordinal regression that integrates the strengths of contrastive learning and order learning. While contrastive learning effectively leverages all samples in a batch, it typically ignores the inherent ordering among rank labels. Conversely, order learning explicitly models label ordinality but often relies on local, margin-based comparisons, limiting its ability to capture global ordinal structure. ConOrd addresses these limitations by introducing a contrastive order loss with soft affinity and disparity weights based on rank differences, enabling fine-grained modeling of ordinal relationships across all…",
+     "authors": [
+      "Chaewon Lee",
+      "BeomJun Shim",
+      "Kwang Pyo Choi",
+      "Chang-Su Kim"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2607.06527",
+     "title": "RSF-GLLM: Bridging the Semantic Gap in Multi-Hop Knowledge Graph QA via Recurrent Soft-Flow and Decoupled LLM Generation",
+     "url": "https://arxiv.org/abs/2607.06527",
+     "abstract": "Multi-hop Question Answering over Knowledge Graphs faces a critical challenge: traditional retrieve-then-read pipelines break differentiability, preventing the retriever from learning to bridge the semantic gap where intermediate nodes lack lexical overlap with the query. To address this, we propose RSF-GLLM, a framework decoupling differentiable graph reasoning from answer generation. Our Recurrent Soft-Flow (RSF) module employs a GRU-guided query updater to propagate continuous relevance scores, utilizing a dynamic gating mechanism to traverse semantically dissimilar bridge nodes via structural cues. We introduce flow sparsity regularization to theoretically guarantee convergence from…",
+     "authors": [
+      "Sambaran Bandyopadhyay",
+      "Ananth Muppidi"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.03870",
+     "title": "Evaluating LLM Uncertainty in Long-Form Generation Using Deterministic Ground Truth",
+     "url": "https://arxiv.org/abs/2607.03870",
+     "abstract": "As LLMs generate increasingly long outputs, effective uncertainty estimation must identify errors at fine-grained levels rather than discard entire responses. While such methods exist, evaluating uncertainty at any resolution (token to an entire generation) is challenging and highly sensitive to label imperfections, making zero-noise benchmarks essential; yet, long-form generation benchmarks tend to rely on fallible labels rather than deterministic ground truth. We introduce Single-answer Atomic Long-form Target (SALT), a benchmark of six procedurally generated tasks with single deterministic long textual ground truths, enabling unit-level evaluation of correctness, calibration, and ranking…",
+     "authors": [
+      "Ido Amit",
+      "Ido Galil",
+      "Ran El-Yaniv"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "known": 2686,
+   "from_arxiv": 0,
+   "papers": [
+    {
+     "id": "d67976e4cd3ddc541172455c854c2be76d15baae",
+     "title": "The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models",
+     "url": "https://www.semanticscholar.org/paper/d67976e4cd3ddc541172455c854c2be76d15baae",
+     "authors": [
+      "Shishir G. Patil",
+      "Huan-Zhi Mao",
+      "Fanjia Yan",
+      "Charlie Cheng-Jie Ji",
+      "Vishnu Suresh"
+     ],
+     "more": 2,
+     "cites": 866,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2501.17161",
+     "title": "SFT Memorizes, RL Generalizes: A Comparative Study of Foundation Model Post-training",
+     "url": "https://arxiv.org/abs/2501.17161",
+     "abstract": "Supervised fine-tuning (SFT) and reinforcement learning (RL) are widely used post-training techniques for foundation models. However, their roles in enhancing model generalization capabilities remain unclear. This paper studies the difference between SFT and RL on generalization and memorization, focusing on text-based rule variants and visual variants. We introduce GeneralPoints, an arithmetic reasoning card game, and adopt V-IRL, a real-world navigation environment, to assess how models trained with SFT and RL generalize to unseen variants in both textual and visual domains. We show that RL, especially when trained with an outcome-based reward, generalizes across both rule-based textual…",
+     "authors": [
+      "Tian-Zhe Chu",
+      "Yuexiang Zhai",
+      "Jihan Yang",
+      "Shengbang Tong",
+      "Sai-Ning Xie"
+     ],
+     "more": 4,
+     "cites": 863,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2504.01848",
+     "title": "PaperBench: Evaluating AI's Ability to Replicate AI Research",
+     "url": "https://arxiv.org/abs/2504.01848",
+     "abstract": "We introduce PaperBench, a benchmark evaluating the ability of AI agents to replicate state-of-the-art AI research. Agents must replicate 20 ICML 2024 Spotlight and Oral papers from scratch, including understanding paper contributions, developing a codebase, and successfully executing experiments. For objective evaluation, we develop rubrics that hierarchically decompose each replication task into smaller sub-tasks with clear grading criteria. In total, PaperBench contains 8,316 individually gradable tasks. Rubrics are co-developed with the author(s) of each ICML paper for accuracy and realism. To enable scalable evaluation, we also develop an LLM-based judge to automatically grade…",
+     "authors": [
+      "Giulio Starace",
+      "Oliver Jaffe",
+      "Dane Sherburn",
+      "James Aung",
+      "Jun Shern Chan"
+     ],
+     "more": 8,
+     "cites": 498,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.05564",
+     "title": "TabICL: A Tabular Foundation Model for In-Context Learning on Large Data",
+     "url": "https://arxiv.org/abs/2502.05564",
+     "abstract": "The long-standing dominance of gradient-boosted decision trees on tabular data is currently challenged by tabular foundation models using In-Context Learning (ICL): setting the training data as context for the test data and predicting in a single forward pass without parameter updates. While TabPFNv2 foundation model excels on tables with up to 10K samples, its alternating column- and row-wise attentions make handling large training sets computationally prohibitive. So, can ICL be effectively scaled and deliver a benefit for larger tables? We introduce TabICL, a tabular foundation model for classification, pretrained on synthetic datasets with up to 60K samples and capable of handling 500K…",
+     "authors": [
+      "Jin-Gang Qu",
+      "David Holzmüller",
+      "G. Varoquaux",
+      "Marine Le Morvan"
+     ],
+     "cites": 497
+    },
+    {
+     "id": "2502.19417",
+     "title": "Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models",
+     "url": "https://arxiv.org/abs/2502.19417",
+     "abstract": "Generalist robots that can perform a range of different tasks in open-world settings must be able to not only reason about the steps needed to accomplish their goals, but also process complex instructions, prompts, and even feedback during task execution. Intricate instructions (e.g.,\"Could you make me a vegetarian sandwich?\"or\"I don't like that one\") require not just the ability to physically perform the individual steps, but the ability to situate complex commands and feedback in the physical world. In this work, we describe a system that uses vision-language models in a hierarchical structure, first reasoning over complex prompts and user feedback to deduce the most appropriate next step…",
+     "authors": [
+      "L. Shi",
+      "Brian Ichter",
+      "M. Equi",
+      "Liyiming Ke",
+      "Karl Pertsch"
+     ],
+     "more": 10,
+     "cites": 455,
+     "topics": [
+      "robot",
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.10517",
+     "title": "KernelBench: Can LLMs Write Efficient GPU Kernels?",
+     "url": "https://arxiv.org/abs/2502.10517",
+     "abstract": "Efficient GPU kernels are crucial for building performant machine learning architectures, but writing them is a time-consuming challenge that requires significant expertise; therefore, we explore using language models (LMs) to automate kernel generation. We introduce KernelBench, an open-source framework for evaluating LMs' ability to write fast and correct kernels on a suite of 250 carefully selected PyTorch ML workloads. KernelBench represents a real-world engineering environment and making progress on the introduced benchmark directly translates to faster practical kernels. We introduce a new evaluation metric fast_p, which measures the percentage of generated kernels that are…",
+     "authors": [
+      "Anne Ouyang",
+      "Simon Guo",
+      "Simran Arora",
+      "Alex L. Zhang",
+      "William Hu"
+     ],
+     "more": 2,
+     "cites": 435,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.02013",
+     "title": "Layer by Layer: Uncovering Hidden Representations in Language Models",
+     "url": "https://arxiv.org/abs/2502.02013",
+     "abstract": "From extracting features to generating text, the outputs of large language models (LLMs) typically rely on the final layers, following the conventional wisdom that earlier layers capture only low-level cues. However, our analysis shows that intermediate layers can encode even richer representations, often improving performance on a range of downstream tasks. To explain and quantify these hidden-layer properties, we propose a unified framework of representation quality metrics based on information theory, geometry, and invariance to input perturbations. Our framework highlights how each layer balances information compression and signal preservation, revealing why mid-depth embeddings can…",
+     "authors": [
+      "Oscar Skean",
+      "Md Rifat Arefin",
+      "Dan Zhao",
+      "Niket Patel",
+      "Jalal Naghiyev"
+     ],
+     "more": 2,
+     "cites": 414,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2501.04519",
+     "title": "rStar-Math: Small LLMs Can Master Math Reasoning with Self-Evolved Deep Thinking",
+     "url": "https://arxiv.org/abs/2501.04519",
+     "abstract": "We present rStar-Math to demonstrate that small language models (SLMs) can rival or even surpass the math reasoning capability of OpenAI o1, without distillation from superior models. rStar-Math achieves this by exercising\"deep thinking\"through Monte Carlo Tree Search (MCTS), where a math policy SLM performs test-time search guided by an SLM-based process reward model. rStar-Math introduces three innovations to tackle the challenges in training the two SLMs: (1) a novel code-augmented CoT data sythesis method, which performs extensive MCTS rollouts to generate step-by-step verified reasoning trajectories used to train the policy SLM; (2) a novel process reward model training method that…",
+     "authors": [
+      "Xin-Yu Guan",
+      "L. Zhang",
+      "Yifei Liu",
+      "Ning Shang",
+      "Youran Sun"
+     ],
+     "more": 3,
+     "cites": 397,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.09560",
+     "title": "EmbodiedBench: Comprehensive Benchmarking Multi-modal Large Language Models for Vision-Driven Embodied Agents",
+     "url": "https://arxiv.org/abs/2502.09560",
+     "abstract": "Leveraging Multi-modal Large Language Models (MLLMs) to create embodied agents offers a promising avenue for tackling real-world tasks. While language-centric embodied agents have garnered substantial attention, MLLM-based embodied agents remain underexplored due to the lack of comprehensive evaluation frameworks. To bridge this gap, we introduce EmbodiedBench, an extensive benchmark designed to evaluate vision-driven embodied agents. EmbodiedBench features: (1) a diverse set of 1,128 testing tasks across four environments, ranging from high-level semantic tasks (e.g., household) to low-level tasks involving atomic actions (e.g., navigation and manipulation); and (2) six meticulously…",
+     "authors": [
+      "Rui Yang",
+      "Han-Yang Chen",
+      "Jun-Yu Zhang",
+      "Mark Zhao",
+      "Cheng Qian"
+     ],
+     "more": 8,
+     "cites": 393,
+     "topics": [
+      "llm",
+      "vision",
+      "robot"
+     ]
+    },
+    {
+     "id": "2502.14802",
+     "title": "From RAG to Memory: Non-Parametric Continual Learning for Large Language Models",
+     "url": "https://arxiv.org/abs/2502.14802",
+     "abstract": "Our ability to continuously acquire, organize, and leverage knowledge is a key feature of human intelligence that AI systems must approximate to unlock their full potential. Given the challenges in continual learning with large language models (LLMs), retrieval-augmented generation (RAG) has become the dominant way to introduce new information. However, its reliance on vector retrieval hinders its ability to mimic the dynamic and interconnected nature of human long-term memory. Recent RAG approaches augment vector embeddings with various structures like knowledge graphs to address some of these gaps, namely sense-making and associativity. However, their performance on more basic factual…",
+     "authors": [
+      "Bernal Jimenez Gutierrez",
+      "Yiheng Shu",
+      "Weijian Qi",
+      "Si-Zhe Zhou",
+      "Yu Su"
+     ],
+     "cites": 373,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2501.18362",
+     "title": "MedXpertQA: Benchmarking Expert-Level Medical Reasoning and Understanding",
+     "url": "https://arxiv.org/abs/2501.18362",
+     "abstract": "We introduce MedXpertQA, a highly challenging and comprehensive benchmark to evaluate expert-level medical knowledge and advanced reasoning. MedXpertQA includes 4,460 questions spanning 17 specialties and 11 body systems. It includes two subsets, Text for text evaluation and MM for multimodal evaluation. Notably, MM introduces expert-level exam questions with diverse images and rich clinical information, including patient records and examination results, setting it apart from traditional medical multimodal benchmarks with simple QA pairs generated from image captions. MedXpertQA applies rigorous filtering and augmentation to address the insufficient difficulty of existing benchmarks like…",
+     "authors": [
+      "Yu-Xin Zuo",
+      "Shang Qu",
+      "Yi-Fei Li",
+      "Zhangren Chen",
+      "Xuekai Zhu"
+     ],
+     "more": 4,
+     "cites": 334,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2501.17148",
+     "title": "AxBench: Steering LLMs? Even Simple Baselines Outperform Sparse Autoencoders",
+     "url": "https://arxiv.org/abs/2501.17148",
+     "abstract": "Fine-grained steering of language model outputs is essential for safety and reliability. Prompting and finetuning are widely used to achieve these goals, but interpretability researchers have proposed a variety of representation-based techniques as well, including sparse autoencoders (SAEs), linear artificial tomography, supervised steering vectors, linear probes, and representation finetuning. At present, there is no benchmark for making direct comparisons between these proposals. Therefore, we introduce AxBench, a large-scale benchmark for steering and concept detection, and report experiments on Gemma-2-2B and 9B. For steering, we find that prompting outperforms all existing methods,…",
+     "authors": [
+      "Zhengxuan Wu",
+      "Aryaman Arora",
+      "Atticus Geiger",
+      "Zheng Wang",
+      "Jing Huang"
+     ],
+     "more": 3,
+     "cites": 322,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2501.06848",
+     "title": "A General Framework for Inference-time Scaling and Steering of Diffusion Models",
+     "url": "https://arxiv.org/abs/2501.06848",
+     "abstract": "Diffusion models produce impressive results in modalities ranging from images and video to protein design and text. However, generating samples with user-specified properties remains a challenge. Recent research proposes fine-tuning models to maximize rewards that capture desired properties, but these methods require expensive training and are prone to mode collapse. In this work, we present Feynman-Kac (FK) steering, an inference-time framework for steering diffusion models with reward functions. FK steering works by sampling a system of multiple interacting diffusion processes, called particles, and resampling particles at intermediate steps based on scores computed using functions called…",
+     "authors": [
+      "Raghav Singhal",
+      "Zachary Horvitz",
+      "Ryan Teehan",
+      "Mengye Ren",
+      "Zhou Yu"
+     ],
+     "more": 2,
+     "cites": 319,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2502.01776",
+     "title": "Sparse VideoGen: Accelerating Video Diffusion Transformers with Spatial-Temporal Sparsity",
+     "url": "https://arxiv.org/abs/2502.01776",
+     "abstract": "Diffusion Transformers (DiTs) dominate video generation but their high computational cost severely limits real-world applicability, usually requiring tens of minutes to generate a few seconds of video even on high-performance GPUs. This inefficiency primarily arises from the quadratic computational complexity of 3D Full Attention with respect to the context length. In this paper, we propose a training-free framework termed Sparse VideoGen (SVG) that leverages the inherent sparsity in 3D Full Attention to boost inference efficiency. We reveal that the attention heads can be dynamically classified into two groups depending on distinct sparse patterns: (1) Spatial Head, where only…",
+     "authors": [
+      "Hao-Cheng Xi",
+      "Shuo Yang",
+      "Yi-Long Zhao",
+      "Chen-Feng Xu",
+      "Mu-Yang Li"
+     ],
+     "more": 9,
+     "cites": 319,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2505.00212",
+     "title": "Which Agent Causes Task Failures and When? On Automated Failure Attribution of LLM Multi-Agent Systems",
+     "url": "https://arxiv.org/abs/2505.00212",
+     "abstract": "Failure attribution in LLM multi-agent systems-identifying the agent and step responsible for task failures-provides crucial clues for systems debugging but remains underexplored and labor-intensive. In this paper, we propose and formulate a new research area: automated failure attribution for LLM multi-agent systems. To support this initiative, we introduce the Who&When dataset, comprising extensive failure logs from 127 LLM multi-agent systems with fine-grained annotations linking failures to specific agents and decisive error steps. Using the Who&When, we develop and evaluate three automated failure attribution methods, summarizing their corresponding pros and cons. The best method…",
+     "authors": [
+      "Shao-Kun Zhang",
+      "Ming Yin",
+      "Jie-Yu Zhang",
+      "Jia-Le Liu",
+      "Zhi-Guang Han"
+     ],
+     "more": 6,
+     "cites": 296,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.01100",
+     "title": "ZebraLogic: On the Scaling Limits of LLMs for Logical Reasoning",
+     "url": "https://arxiv.org/abs/2502.01100",
+     "abstract": "We investigate the logical reasoning capabilities of large language models (LLMs) and their scalability in complex non-monotonic reasoning. To this end, we introduce ZebraLogic, a comprehensive evaluation framework for assessing LLM reasoning performance on logic grid puzzles derived from constraint satisfaction problems (CSPs). ZebraLogic enables the generation of puzzles with controllable and quantifiable complexity, facilitating a systematic study of the scaling limits of models such as Llama, o1 models, and DeepSeek-R1. By encompassing a broad range of search space complexities and diverse logical constraints, ZebraLogic provides a structured environment to evaluate reasoning under…",
+     "authors": [
+      "Bill Yuchen Lin",
+      "Ronan Le Bras",
+      "Kyle Richardson",
+      "Ashish Sabharwal",
+      "R. Poovendran"
+     ],
+     "more": 2,
+     "cites": 286,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.06768",
+     "title": "Train for the Worst, Plan for the Best: Understanding Token Ordering in Masked Diffusions",
+     "url": "https://arxiv.org/abs/2502.06768",
+     "abstract": "In recent years, masked diffusion models (MDMs) have emerged as a promising alternative approach for generative modeling over discrete domains. Compared to autoregressive models (ARMs), MDMs trade off complexity at training time with flexibility at inference time. At training time, they must learn to solve an exponentially large number of infilling problems, but at inference time, they can decode tokens in essentially arbitrary order. In this work, we closely examine these two competing effects. On the training front, we theoretically and empirically demonstrate that MDMs indeed train on computationally intractable subproblems compared to their autoregressive counterparts. On the inference…",
+     "authors": [
+      "Jaeyeon Kim",
+      "Kulin Shah",
+      "Vasilis Kontonis",
+      "S. Kakade",
+      "Si-Tan Chen"
+     ],
+     "cites": 285
+    },
+    {
+     "id": "2503.09572",
+     "title": "Plan-and-Act: Improving Planning of Agents for Long-Horizon Tasks",
+     "url": "https://arxiv.org/abs/2503.09572",
+     "abstract": "Large language models (LLMs) have shown remarkable advancements in enabling language agents to tackle simple tasks. However, applying them for complex, multi-step, long-horizon tasks remains a challenge. Recent work have found success by separating high-level planning from low-level execution, which enables the model to effectively balance high-level planning objectives and low-level execution details. However, generating accurate plans remains difficult since LLMs are not inherently trained for this task. To address this, we propose Plan-and-Act, a novel framework that incorporates explicit planning into LLM-based agents and introduces a scalable method to enhance plan generation through a…",
+     "authors": [
+      "Lutfi Eren Erdogan",
+      "Nicholas Lee",
+      "Se-Hoon Kim",
+      "Suhong Moon",
+      "Hiroki Furuta"
+     ],
+     "more": 3,
+     "cites": 284,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.02538",
+     "title": "Flow Q-Learning",
+     "url": "https://arxiv.org/abs/2502.02538",
+     "abstract": "We present flow Q-learning (FQL), a simple and performant offline reinforcement learning (RL) method that leverages an expressive flow-matching policy to model arbitrarily complex action distributions in data. Training a flow policy with RL is a tricky problem, due to the iterative nature of the action generation process. We address this challenge by training an expressive one-step policy with RL, rather than directly guiding an iterative flow policy to maximize values. This way, we can completely avoid unstable recursive backpropagation, eliminate costly iterative action generation at test time, yet still mostly maintain expressivity. We experimentally show that FQL leads to strong…",
+     "authors": [
+      "Seohong Park",
+      "Qi-Yang Li",
+      "S. Levine"
+     ],
+     "cites": 273
+    },
+    {
+     "id": "2501.07542",
+     "title": "Imagine while Reasoning in Space: Multimodal Visualization-of-Thought",
+     "url": "https://arxiv.org/abs/2501.07542",
+     "abstract": "Chain-of-Thought (CoT) prompting has proven highly effective for enhancing complex reasoning in Large Language Models (LLMs) and Multimodal Large Language Models (MLLMs). Yet, it struggles in complex spatial reasoning tasks. Nonetheless, human cognition extends beyond language alone, enabling the remarkable capability to think in both words and images. Inspired by this mechanism, we propose a new reasoning paradigm, Multimodal Visualization-of-Thought (MVoT). It enables visual thinking in MLLMs by generating image visualizations of their reasoning traces. To ensure high-quality visualization, we introduce token discrepancy loss into autoregressive MLLMs. This innovation significantly…",
+     "authors": [
+      "Chengzu Li",
+      "Wenshan Wu",
+      "Huanyu Zhang",
+      "Yan Xia",
+      "Shao-Guang Mao"
+     ],
+     "more": 3,
+     "cites": 273,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "9b916ec48e5589741c632a922dd7f603c0933a61",
+     "title": "WorldSimBench: Towards Video Generation Models as World Simulators",
+     "url": "https://www.semanticscholar.org/paper/9b916ec48e5589741c632a922dd7f603c0933a61",
+     "authors": [
+      "Yi-Ran Qin",
+      "Zhe-Lun Shi",
+      "Ji-Wen Yu",
+      "Xijun Wang",
+      "En-Shen Zhou"
+     ],
+     "more": 7,
+     "cites": 266,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2502.00816",
+     "title": "Sundial: A Family of Highly Capable Time Series Foundation Models",
+     "url": "https://arxiv.org/abs/2502.00816",
+     "abstract": "We introduce Sundial, a family of native, flexible, and scalable time series foundation models. To predict the next-patch's distribution, we propose a TimeFlow Loss based on flow-matching, which facilitates native pre-training of Transformers on continuous-valued time series without discrete tokenization. Conditioned on arbitrary-length time series, our models are pre-trained without specifying any prior distribution and can generate multiple probable predictions, achieving more flexibility in representation learning than using parametric densities. Towards time series foundation models, we leverage minimal but crucial adaptations of Transformers and curate TimeBench with one trillion time…",
+     "authors": [
+      "Yong Liu",
+      "Guo Qin",
+      "Zhi-Yuan Shi",
+      "Zhi Chen",
+      "Caiyi Yang"
+     ],
+     "more": 3,
+     "cites": 258
+    },
+    {
+     "id": "2502.12147",
+     "title": "Learning Smooth and Expressive Interatomic Potentials for Physical Property Prediction",
+     "url": "https://arxiv.org/abs/2502.12147",
+     "abstract": "Machine learning interatomic potentials (MLIPs) have become increasingly effective at approximating quantum mechanical calculations at a fraction of the computational cost. However, lower errors on held out test sets do not always translate to improved results on downstream physical property prediction tasks. In this paper, we propose testing MLIPs on their practical ability to conserve energy during molecular dynamic simulations. If passed, improved correlations are found between test errors and their performance on physical property prediction tasks. We identify choices which may lead to models failing this test, and use these observations to improve upon highly-expressive models. The…",
+     "authors": [
+      "Xiang Fu",
+      "Brandon M. Wood",
+      "Luis Barroso-Luque",
+      "Daniel S. Levine",
+      "Meng Gao"
+     ],
+     "more": 2,
+     "cites": 252
+    },
+    {
+     "id": "2502.06764",
+     "title": "History-Guided Video Diffusion",
+     "url": "https://arxiv.org/abs/2502.06764",
+     "abstract": "Classifier-free guidance (CFG) is a key technique for improving conditional generation in diffusion models, enabling more accurate control while enhancing sample quality. It is natural to extend this technique to video diffusion, which generates video conditioned on a variable number of context frames, collectively referred to as history. However, we find two key challenges to guiding with variable-length history: architectures that only support fixed-size conditioning, and the empirical observation that CFG-style history dropout performs poorly. To address this, we propose the Diffusion Forcing Transformer (DFoT), a video diffusion architecture and theoretically grounded training objective…",
+     "authors": [
+      "Kiwhan Song",
+      "Boyuan Chen",
+      "M. Simchowitz",
+      "Yilun Du",
+      "Russ Tedrake",
+      "Vincent Sitzmann"
+     ],
+     "cites": 251,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2502.07529",
+     "title": "Training Deep Learning Models with Norm-Constrained LMOs",
+     "url": "https://arxiv.org/abs/2502.07529",
+     "abstract": "In this work, we study optimization methods that leverage the linear minimization oracle (LMO) over a norm-ball. We propose a new stochastic family of algorithms that uses the LMO to adapt to the geometry of the problem and, perhaps surprisingly, show that they can be applied to unconstrained problems. The resulting update rule unifies several existing optimization methods under a single framework. Furthermore, we propose an explicit choice of norm for deep architectures, which, as a side benefit, leads to the transferability of hyperparameters across model sizes. Experimentally, we demonstrate significant speedups on nanoGPT training using our algorithm, Scion, without any reliance on…",
+     "authors": [
+      "T. Pethick",
+      "Wan-Yun Xie",
+      "Kimon Antonakopoulos",
+      "Zhen-Yu Zhu",
+      "Antonio Silveti-Falls",
+      "V. Cevher"
+     ],
+     "cites": 250
+    },
+    {
+     "id": "2502.04180",
+     "title": "Multi-agent Architecture Search via Agentic Supernet",
+     "url": "https://arxiv.org/abs/2502.04180",
+     "abstract": "Large Language Model (LLM)-empowered multi-agent systems extend the cognitive boundaries of individual agents through disciplined collaboration and interaction, while constructing these systems often requires labor-intensive manual designs. Despite the availability of methods to automate the design of agentic workflows, they typically seek to identify a static, complex, one-size-fits-all system, which, however, fails to dynamically allocate inference resources based on the difficulty and domain of each query. To address this challenge, we shift away from the pursuit of a monolithic agentic system, instead optimizing the \\textbf{agentic supernet}, a probabilistic and continuous distribution…",
+     "authors": [
+      "Gui-Min Zhang",
+      "Lu-Yang Niu",
+      "Jun-Feng Fang",
+      "Kun Wang",
+      "Lei Bai",
+      "Xiang Wang"
+     ],
+     "cites": 246,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.22738",
+     "title": "ShieldAgent: Shielding Agents via Verifiable Safety Policy Reasoning",
+     "url": "https://arxiv.org/abs/2503.22738",
+     "abstract": "Autonomous agents powered by foundation models have seen widespread adoption across various real-world applications. However, they remain highly vulnerable to malicious instructions and attacks, which can result in severe consequences such as privacy breaches and financial losses. More critically, existing guardrails for LLMs are not applicable due to the complex and dynamic nature of agents. To tackle these challenges, we propose ShieldAgent, the first guardrail agent designed to enforce explicit safety policy compliance for the action trajectory of other protected agents through logical reasoning. Specifically, ShieldAgent first constructs a safety policy model by extracting verifiable…",
+     "authors": [
+      "Zhao-Run Chen",
+      "Min-Tong Kang",
+      "Bo Li"
+     ],
+     "cites": 232,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.03983",
+     "title": "Audio Flamingo 2: An Audio-Language Model with Long-Audio Understanding and Expert Reasoning Abilities",
+     "url": "https://arxiv.org/abs/2503.03983",
+     "abstract": "Understanding and reasoning over non-speech sounds and music are crucial for both humans and AI agents to interact effectively with their environments. In this paper, we introduce Audio Flamingo 2 (AF2), an Audio-Language Model (ALM) with advanced audio understanding and reasoning capabilities. AF2 leverages (i) a custom CLAP model, (ii) synthetic Audio QA data for fine-grained audio reasoning, and (iii) a multi-stage curriculum learning strategy. AF2 achieves state-of-the-art performance with only a 3B parameter small language model, surpassing large open-source and proprietary models across over 20 benchmarks. Next, for the first time, we extend audio understanding to long audio segments…",
+     "authors": [
+      "Sreyan Ghosh",
+      "Zhi-Feng Kong",
+      "Sonal Kumar",
+      "S. Sakshi",
+      "Jae-Hyeon Kim"
+     ],
+     "more": 4,
+     "cites": 229,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.16428",
+     "title": "XAttention: Block Sparse Attention with Antidiagonal Scoring",
+     "url": "https://arxiv.org/abs/2503.16428",
+     "abstract": "Long-Context Transformer Models (LCTMs) are vital for real-world applications but suffer high computational costs due to attention's quadratic complexity. Block-sparse attention mitigates this by focusing computation on critical regions, yet existing methods struggle with balancing accuracy and efficiency due to costly block importance measurements. In this paper, we introduce XAttention, a plug-and-play framework that dramatically accelerates long-context inference in Transformers models using sparse attention. XAttention's key innovation is the insight that the sum of antidiagonal values (i.e., from the lower-left to upper-right) in the attention matrix provides a powerful proxy for block…",
+     "authors": [
+      "Ru-Yi Xu",
+      "Guang-Xuan Xiao",
+      "Hao-Feng Huang",
+      "Jun-Xian Guo",
+      "Song Han"
+     ],
+     "cites": 220,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2501.18427",
+     "title": "SANA 1.5: Efficient Scaling of Training-Time and Inference-Time Compute in Linear Diffusion Transformer",
+     "url": "https://arxiv.org/abs/2501.18427",
+     "abstract": "This paper presents SANA-1.5, a linear Diffusion Transformer for efficient scaling in text-to-image generation. Building upon SANA-1.0, we introduce three key innovations: (1) Efficient Training Scaling: A depth-growth paradigm that enables scaling from 1.6B to 4.8B parameters with significantly reduced computational resources, combined with a memory-efficient 8-bit optimizer. (2) Model Depth Pruning: A block importance analysis technique for efficient model compression to arbitrary sizes with minimal quality loss. (3) Inference-time Scaling: A repeated sampling strategy that trades computation for model capacity, enabling smaller models to match larger model quality at inference time.…",
+     "authors": [
+      "En-Ze Xie",
+      "Jun-Song Chen",
+      "Yuyang Zhao",
+      "Jin-Cheng Yu",
+      "Li-Geng Zhu"
+     ],
+     "more": 9,
+     "cites": 212,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2502.18137",
+     "title": "SpargeAttention: Accurate and Training-free Sparse Attention Accelerating Any Model Inference",
+     "url": "https://arxiv.org/abs/2502.18137",
+     "abstract": "An efficient attention implementation is essential for large models due to its quadratic time complexity. Fortunately, attention commonly exhibits sparsity, i.e., many values in the attention map are near zero, allowing for the omission of corresponding computations. Many studies have utilized the sparse pattern to accelerate attention. However, most existing works focus on optimizing attention within specific models by exploiting certain sparse patterns of the attention map. A universal sparse attention that guarantees both the speedup and end-to-end performance of diverse models remains elusive. In this paper, we propose SpargeAttn, a universal sparse and quantized attention for any…",
+     "authors": [
+      "Jintao Zhang",
+      "Chen-Dong Xiang",
+      "Hao-Feng Huang",
+      "Jia Wei",
+      "Hao-Cheng Xi"
+     ],
+     "more": 2,
+     "cites": 209,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2502.04507",
+     "title": "Fast Video Generation with Sliding Tile Attention",
+     "url": "https://arxiv.org/abs/2502.04507",
+     "abstract": "Diffusion Transformers (DiTs) with 3D full attention power state-of-the-art video generation, but suffer from prohibitive compute cost -- when generating just a 5-second 720P video, attention alone takes 800 out of 945 seconds of total inference time. This paper introduces sliding tile attention (STA) to address this challenge. STA leverages the observation that attention scores in pretrained video diffusion models predominantly concentrate within localized 3D windows. By sliding and attending over the local spatial-temporal region, STA eliminates redundancy from full attention. Unlike traditional token-wise sliding window attention (SWA), STA operates tile-by-tile with a novel…",
+     "authors": [
+      "Pei-Yuan Zhang",
+      "Yongqi Chen",
+      "Runlong Su",
+      "Hangliang Ding",
+      "I. Stoica"
+     ],
+     "more": 2,
+     "cites": 208,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2503.17547",
+     "title": "Learning Multi-Level Features with Matryoshka Sparse Autoencoders",
+     "url": "https://arxiv.org/abs/2503.17547",
+     "abstract": "Sparse autoencoders (SAEs) have emerged as a powerful tool for interpreting neural networks by extracting the concepts represented in their activations. However, choosing the size of the SAE dictionary (i.e. number of learned concepts) creates a tension: as dictionary size increases to capture more relevant concepts, sparsity incentivizes features to be split or absorbed into more specific features, leaving high-level features missing or warped. We introduce Matryoshka SAEs, a novel variant that addresses these issues by simultaneously training multiple nested dictionaries of increasing size, forcing the smaller dictionaries to independently reconstruct the inputs without using the larger…",
+     "authors": [
+      "Bart Bussmann",
+      "Noa Nabeshima",
+      "Adam Karvonen",
+      "Neel Nanda"
+     ],
+     "cites": 198
+    },
+    {
+     "id": "2503.09532",
+     "title": "SAEBench: A Comprehensive Benchmark for Sparse Autoencoders in Language Model Interpretability",
+     "url": "https://arxiv.org/abs/2503.09532",
+     "abstract": "Sparse autoencoders (SAEs) are a popular technique for interpreting language model activations, and there is extensive recent work on improving SAE effectiveness. However, most prior work evaluates progress using unsupervised proxy metrics with unclear practical relevance. We introduce SAEBench, a comprehensive evaluation suite that measures SAE performance across eight diverse metrics, spanning interpretability, feature disentanglement and practical applications like unlearning. To enable systematic comparison, we open-source a suite of over 200 SAEs across eight recently proposed SAE architectures and training algorithms. Our evaluation reveals that gains on proxy metrics do not reliably…",
+     "authors": [
+      "Adam Karvonen",
+      "Can Rager",
+      "Johnny Lin",
+      "Curt Tigges",
+      "J. Bloom"
+     ],
+     "more": 10,
+     "cites": 198,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.00640",
+     "title": "CollabLLM: From Passive Responders to Active Collaborators",
+     "url": "https://arxiv.org/abs/2502.00640",
+     "abstract": "Large Language Models are typically trained with next-turn rewards, limiting their ability to optimize for long-term interaction. As a result, they often respond passively to ambiguous or open-ended user requests, failing to help users reach their ultimate intents and leading to inefficient conversations. To address these limitations, we introduce CollabLLM, a novel and general training framework that enhances multiturn human-LLM collaboration. Its key innovation is a collaborative simulation that estimates the long-term contribution of responses using Multiturn-aware Rewards. By reinforcement fine-tuning these rewards, CollabLLM goes beyond responding to user requests and actively uncovers…",
+     "authors": [
+      "Shirley Wu",
+      "Michel Galley",
+      "Baolin Peng",
+      "Hao Cheng",
+      "Gavin Li"
+     ],
+     "more": 5,
+     "cites": 191,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "b119a9d06314e02dac5e594aad97ba7638870b13",
+     "title": "Do NOT Think That Much for 2+3=? On the Overthinking of Long Reasoning Models",
+     "url": "https://www.semanticscholar.org/paper/b119a9d06314e02dac5e594aad97ba7638870b13",
+     "authors": [
+      "Xing-Yu Chen",
+      "Jia-Hao Xu",
+      "Tian Liang",
+      "Zhiwei He",
+      "Jian-Hui Pang"
+     ],
+     "more": 9,
+     "cites": 190
+    },
+    {
+     "id": "2502.05167",
+     "title": "NoLiMa: Long-Context Evaluation Beyond Literal Matching",
+     "url": "https://arxiv.org/abs/2502.05167",
+     "abstract": "Recent large language models (LLMs) support long contexts ranging from 128K to 1M tokens. A popular method for evaluating these capabilities is the needle-in-a-haystack (NIAH) test, which involves retrieving a\"needle\"(relevant information) from a\"haystack\"(long irrelevant context). Extensions of this approach include increasing distractors, fact chaining, and in-context reasoning. However, in these benchmarks, models can exploit existing literal matches between the needle and haystack to simplify the task. To address this, we introduce NoLiMa, a benchmark extending NIAH with a carefully designed needle set, where questions and needles have minimal lexical overlap, requiring models to infer…",
+     "authors": [
+      "Ali Modarressi",
+      "Hanieh Deilamsalehy",
+      "Franck Dernoncourt",
+      "Trung Bui",
+      "Ryan A. Rossi"
+     ],
+     "more": 2,
+     "cites": 188,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2506.10892",
+     "title": "The Diffusion Duality",
+     "url": "https://arxiv.org/abs/2506.10892",
+     "abstract": "Uniform-state discrete diffusion models hold the promise of fast text generation due to their inherent ability to self-correct. However, they are typically outperformed by autoregressive models and masked diffusion models. In this work, we narrow this performance gap by leveraging a key insight: Uniform-state diffusion processes naturally emerge from an underlying Gaussian diffusion. Our method, Duo, transfers powerful techniques from Gaussian diffusion to improve both training and sampling. First, we introduce a curriculum learning strategy guided by the Gaussian process, doubling training speed by reducing variance. Models trained with curriculum learning surpass autoregressive models in…",
+     "authors": [
+      "S. Sahoo",
+      "Justin Deschenaux",
+      "Aaron Gokaslan",
+      "Guang-Han Wang",
+      "Justin T. Chiu",
+      "V. Kuleshov"
+     ],
+     "cites": 186
+    },
+    {
+     "id": "2503.18938",
+     "title": "AdaWorld: Learning Adaptable World Models with Latent Actions",
+     "url": "https://arxiv.org/abs/2503.18938",
+     "abstract": "World models aim to learn action-controlled future prediction and have proven essential for the development of intelligent agents. However, most existing world models rely heavily on substantial action-labeled data and costly training, making it challenging to adapt to novel environments with heterogeneous actions through limited interactions. This limitation can hinder their applicability across broader domains. To overcome this limitation, we propose AdaWorld, an innovative world model learning approach that enables efficient adaptation. The key idea is to incorporate action information during the pretraining of world models. This is achieved by extracting latent actions from videos in a…",
+     "authors": [
+      "Shen-Yuan Gao",
+      "Siyuan Zhou",
+      "Yilun Du",
+      "Jun Zhang",
+      "Chuang Gan"
+     ],
+     "cites": 184
+    },
+    {
+     "id": "2501.05444",
+     "title": "Can MLLMs Reason in Multimodality? EMMA: An Enhanced MultiModal ReAsoning Benchmark",
+     "url": "https://arxiv.org/abs/2501.05444",
+     "abstract": "The ability to organically reason over and with both text and images is a pillar of human intelligence, yet the ability of Multimodal Large Language Models (MLLMs) to perform such multimodal reasoning remains under-explored. Existing benchmarks often emphasize text-dominant reasoning or rely on shallow visual cues, failing to adequately assess integrated visual and textual reasoning. We introduce EMMA (Enhanced MultiModal reAsoning), a benchmark targeting organic multimodal reasoning across mathematics, physics, chemistry, and coding. EMMA tasks demand advanced cross-modal reasoning that cannot be addressed by reasoning independently in each modality, offering an enhanced test suite for…",
+     "authors": [
+      "Yun-Zhuo Hao",
+      "Jiawei Gu",
+      "Huichen Will Wang",
+      "Linjie Li",
+      "Zheng-Yuan Yang"
+     ],
+     "more": 2,
+     "cites": 181,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.17332",
+     "title": "CVE-Bench: A Benchmark for AI Agents' Ability to Exploit Real-World Web Application Vulnerabilities",
+     "url": "https://arxiv.org/abs/2503.17332",
+     "abstract": "Large language model (LLM) agents are increasingly capable of autonomously conducting cyberattacks, posing significant threats to existing applications. This growing risk highlights the urgent need for a real-world benchmark to evaluate the ability of LLM agents to exploit web application vulnerabilities. However, existing benchmarks fall short as they are limited to abstracted Capture the Flag competitions or lack comprehensive coverage. Building a benchmark for real-world vulnerabilities involves both specialized expertise to reproduce exploits and a systematic approach to evaluating unpredictable threats. To address this challenge, we introduce CVE-Bench, a real-world cybersecurity…",
+     "authors": [
+      "Yuxuan Zhu",
+      "Antony Kellermann",
+      "Dylan Bowman",
+      "Phil Li",
+      "Akul Gupta"
+     ],
+     "more": 11,
+     "cites": 179,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2501.08316",
+     "title": "Diffusion Adversarial Post-Training for One-Step Video Generation",
+     "url": "https://arxiv.org/abs/2501.08316",
+     "abstract": "The diffusion models are widely used for image and video generation, but their iterative generation process is slow and expansive. While existing distillation approaches have demonstrated the potential for one-step generation in the image domain, they still suffer from significant quality degradation. In this work, we propose Adversarial Post-Training (APT) against real data following diffusion pre-training for one-step video generation. To improve the training stability and quality, we introduce several improvements to the model architecture and training procedures, along with an approximated R1 regularization objective. Empirically, our experiments show that our adversarial post-trained…",
+     "authors": [
+      "Shanchuan Lin",
+      "X. Xia",
+      "Yu-Xi Ren",
+      "Ce-Yuan Yang",
+      "Xue-Feng Xiao",
+      "Lu Jiang"
+     ],
+     "cites": 177,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2502.17420",
+     "title": "The Geometry of Refusal in Large Language Models: Concept Cones and Representational Independence",
+     "url": "https://arxiv.org/abs/2502.17420",
+     "abstract": "The safety alignment of large language models (LLMs) can be circumvented through adversarially crafted inputs, yet the mechanisms by which these attacks bypass safety barriers remain poorly understood. Prior work suggests that a single refusal direction in the model's activation space determines whether an LLM refuses a request. In this study, we propose a novel gradient-based approach to representation engineering and use it to identify refusal directions. Contrary to prior work, we uncover multiple independent directions and even multi-dimensional concept cones that mediate refusal. Moreover, we show that orthogonality alone does not imply independence under intervention, motivating the…",
+     "authors": [
+      "Tom Wollschlager",
+      "Jannes Elstner",
+      "Simon Geisler",
+      "Vincent Cohen-Addad",
+      "Stephan Günnemann",
+      "J. Gasteiger"
+     ],
+     "cites": 174,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.09838",
+     "title": "HealthGPT: A Medical Large Vision-Language Model for Unifying Comprehension and Generation via Heterogeneous Knowledge Adaptation",
+     "url": "https://arxiv.org/abs/2502.09838",
+     "abstract": "We present HealthGPT, a powerful Medical Large Vision-Language Model (Med-LVLM) that integrates medical visual comprehension and generation capabilities within a unified autoregressive paradigm. Our bootstrapping philosophy is to progressively adapt heterogeneous comprehension and generation knowledge to pre-trained large language models (LLMs). This is achieved through a novel heterogeneous low-rank adaptation (H-LoRA) technique, which is complemented by a tailored hierarchical visual perception approach and a three-stage learning strategy. To effectively learn the HealthGPT, we devise a comprehensive medical domain-specific comprehension and generation dataset called VL-Health.…",
+     "authors": [
+      "Tianwei Lin",
+      "Wen-Qiao Zhang",
+      "Si-Jing Li",
+      "Yuqian Yuan",
+      "Bin-He Yu"
+     ],
+     "more": 10,
+     "cites": 171,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2502.05174",
+     "title": "MELON: Provable Defense Against Indirect Prompt Injection Attacks in AI Agents",
+     "url": "https://arxiv.org/abs/2502.05174",
+     "abstract": "Recent research has explored that LLM agents are vulnerable to indirect prompt injection (IPI) attacks, where malicious tasks embedded in tool-retrieved information can redirect the agent to take unauthorized actions. Existing defenses against IPI have significant limitations: either require essential model training resources, lack effectiveness against sophisticated attacks, or harm the normal utilities. We present MELON (Masked re-Execution and TooL comparisON), a novel IPI defense. Our approach builds on the observation that under a successful attack, the agent's next action becomes less dependent on user tasks and more on malicious tasks. Following this, we design MELON to detect…",
+     "authors": [
+      "Kai-Jie Zhu",
+      "Xianjun Yang",
+      "Jin-Dong Wang",
+      "Wen-Bo Guo",
+      "William Yang Wang"
+     ],
+     "cites": 171,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2501.18564",
+     "title": "SAM2Act: Integrating Visual Foundation Model with A Memory Architecture for Robotic Manipulation",
+     "url": "https://arxiv.org/abs/2501.18564",
+     "abstract": "Robotic manipulation systems operating in diverse, dynamic environments must exhibit three critical abilities: multitask interaction, generalization to unseen scenarios, and spatial memory. While significant progress has been made in robotic manipulation, existing approaches often fall short in generalization to complex environmental variations and addressing memory-dependent tasks. To bridge this gap, we introduce SAM2Act, a multi-view robotic transformer-based policy that leverages multi-resolution upsampling with visual representations from large-scale foundation model. SAM2Act achieves a state-of-the-art average success rate of 86.8% across 18 tasks in the RLBench benchmark, and…",
+     "authors": [
+      "Haoquan Fang",
+      "M. Grotz",
+      "Wilbert Pumacay",
+      "Yi-Ru Wang",
+      "D. Fox"
+     ],
+     "more": 2,
+     "cites": 167,
+     "topics": [
+      "robot"
+     ]
+    },
+    {
+     "id": "2502.12115",
+     "title": "SWE-Lancer: Can Frontier LLMs Earn $1 Million from Real-World Freelance Software Engineering?",
+     "url": "https://arxiv.org/abs/2502.12115",
+     "abstract": "We introduce SWE-Lancer, a benchmark of over 1,400 freelance software engineering tasks from Upwork, valued at \\$1 million USD total in real-world payouts. SWE-Lancer encompasses both independent engineering tasks--ranging from \\$50 bug fixes to \\$32,000 feature implementations--and managerial tasks, where models choose between technical implementation proposals. Independent tasks are graded with end-to-end tests triple-verified by experienced software engineers, while managerial decisions are assessed against the choices of the original hired engineering managers. We evaluate model performance and find that frontier models are still unable to solve the majority of tasks. To facilitate…",
+     "authors": [
+      "Samuel Miserendino",
+      "Michele Wang",
+      "Tejal A. Patwardhan",
+      "Johannes Heidecke"
+     ],
+     "cites": 165,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.16681",
+     "title": "Are Sparse Autoencoders Useful? A Case Study in Sparse Probing",
+     "url": "https://arxiv.org/abs/2502.16681",
+     "abstract": "Sparse autoencoders (SAEs) are a popular method for interpreting concepts represented in large language model (LLM) activations. However, there is a lack of evidence regarding the validity of their interpretations due to the lack of a ground truth for the concepts used by an LLM, and a growing number of works have presented problems with current SAEs. One alternative source of evidence would be demonstrating that SAEs improve performance on downstream tasks beyond existing baselines. We test this by applying SAEs to the real-world task of LLM activation probing in four regimes: data scarcity, class imbalance, label noise, and covariate shift. Due to the difficulty of detecting concepts in…",
+     "authors": [
+      "S. Kantamneni",
+      "Joshua Engels",
+      "Senthooran Rajamanoharan",
+      "Max Tegmark",
+      "Neel Nanda"
+     ],
+     "cites": 164,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.04959",
+     "title": "No Task Left Behind: Isotropic Model Merging with Common and Task-Specific Subspaces",
+     "url": "https://arxiv.org/abs/2502.04959",
+     "abstract": "Model merging integrates the weights of multiple task-specific models into a single multi-task model. Despite recent interest in the problem, a significant performance gap between the combined and single-task models remains. In this paper, we investigate the key characteristics of task matrices -- weight update matrices applied to a pre-trained model -- that enable effective merging. We show that alignment between singular components of task-specific and merged matrices strongly correlates with performance improvement over the pre-trained model. Based on this, we propose an isotropic merging framework that flattens the singular value spectrum of task matrices, enhances alignment, and…",
+     "authors": [
+      "Daniel Marczak",
+      "Simone Magistri",
+      "Sebastian Cygert",
+      "Bartłomiej Twardowski",
+      "Andrew D. Bagdanov",
+      "J. van de Weijer"
+     ],
+     "cites": 163
+    },
+    {
+     "id": "2502.02414",
+     "title": "Transolver++: An Accurate Neural Solver for PDEs on Million-Scale Geometries",
+     "url": "https://arxiv.org/abs/2502.02414",
+     "abstract": "Although deep models have been widely explored in solving partial differential equations (PDEs), previous works are primarily limited to data only with up to tens of thousands of mesh points, far from the million-point scale required by industrial simulations that involve complex geometries. In the spirit of advancing neural PDE solvers to real industrial applications, we present Transolver++, a highly parallel and efficient neural solver that can accurately solve PDEs on million-scale geometries. Building upon previous advancements in solving PDEs by learning physical states via Transolver, Transolver++ is further equipped with an extremely optimized parallelism framework and a local…",
+     "authors": [
+      "Hua-Kun Luo",
+      "Haixu Wu",
+      "Hang Zhou",
+      "Lanxiang Xing",
+      "Yi-Chen Di"
+     ],
+     "more": 2,
+     "cites": 159
+    },
+    {
+     "id": "2501.08603",
+     "title": "Monte Carlo Tree Search for Comprehensive Exploration in LLM-Based Automatic Heuristic Design",
+     "url": "https://arxiv.org/abs/2501.08603",
+     "abstract": "Handcrafting heuristics for solving complex optimization tasks (e.g., route planning and task allocation) is a common practice but requires extensive domain knowledge. Recently, Large Language Model (LLM)-based automatic heuristic design (AHD) methods have shown promise in generating high-quality heuristics without manual interventions. Existing LLM-based AHD methods employ a population to maintain a fixed number of top-performing LLM-generated heuristics and introduce evolutionary computation (EC) to iteratively enhance the population. However, these population-based procedures cannot fully develop the potential of each heuristic and are prone to converge into local optima. To more…",
+     "authors": [
+      "Zhi Zheng",
+      "Zhuo-Liang Xie",
+      "Zhen-Kun Wang",
+      "Bryan Hooi"
+     ],
+     "cites": 158,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.02492",
+     "title": "VideoJAM: Joint Appearance-Motion Representations for Enhanced Motion Generation in Video Models",
+     "url": "https://arxiv.org/abs/2502.02492",
+     "abstract": "Despite tremendous recent progress, generative video models still struggle to capture real-world motion, dynamics, and physics. We show that this limitation arises from the conventional pixel reconstruction objective, which biases models toward appearance fidelity at the expense of motion coherence. To address this, we introduce VideoJAM, a novel framework that instills an effective motion prior to video generators, by encouraging the model to learn a joint appearance-motion representation. VideoJAM is composed of two complementary units. During training, we extend the objective to predict both the generated pixels and their corresponding motion from a single learned representation. During…",
+     "authors": [
+      "Hila Chefer",
+      "Uriel Singer",
+      "Amit Zohar",
+      "Yuval Kirstain",
+      "Adam Polyak"
+     ],
+     "more": 3,
+     "cites": 155,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2502.09621",
+     "title": "MME-CoT: Benchmarking Chain-of-Thought in Large Multimodal Models for Reasoning Quality, Robustness, and Efficiency",
+     "url": "https://arxiv.org/abs/2502.09621",
+     "abstract": "Answering questions with Chain-of-Thought (CoT) has significantly enhanced the reasoning capabilities of Large Language Models (LLMs), yet its impact on Large Multimodal Models (LMMs) still lacks a systematic assessment and in-depth investigation. In this paper, we introduce MME-CoT, a specialized benchmark evaluating the CoT reasoning performance of LMMs, spanning six domains: math, science, OCR, logic, space-time, and general scenes. As the first comprehensive study in this area, we propose a thorough evaluation suite incorporating three novel metrics that assess the reasoning quality, robustness, and efficiency at a fine-grained level. Leveraging curated high-quality data and a unique…",
+     "authors": [
+      "Dong-Zhi Jiang",
+      "Ren-Rui Zhang",
+      "Ziyu Guo",
+      "Yan-Wei Li",
+      "Yu Qi"
+     ],
+     "more": 9,
+     "cites": 154,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2503.07572",
+     "title": "Optimizing Test-Time Compute via Meta Reinforcement Fine-Tuning",
+     "url": "https://arxiv.org/abs/2503.07572",
+     "abstract": "Training models to effectively use test-time compute is crucial for improving the reasoning performance of LLMs. Current methods mostly do so via fine-tuning on search traces or running RL with 0/1 outcome reward, but do these approaches efficiently utilize test-time compute? Would these approaches continue to scale as the budget improves? In this paper, we try to answer these questions. We formalize the problem of optimizing test-time compute as a meta-reinforcement learning (RL) problem, which provides a principled perspective on spending test-time compute. This perspective enables us to view the long output stream from the LLM as consisting of several episodes run at test time and leads…",
+     "authors": [
+      "Yu-Xiao Qu",
+      "Matthew Y. R. Yang",
+      "Amrith Rajagopal Setlur",
+      "Lewis Tunstall",
+      "Edward Beeching"
+     ],
+     "more": 2,
+     "cites": 149,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.13967",
+     "title": "FlexTok: Resampling Images into 1D Token Sequences of Flexible Length",
+     "url": "https://arxiv.org/abs/2502.13967",
+     "abstract": "Image tokenization has enabled major advances in autoregressive image generation by providing compressed, discrete representations that are more efficient to process than raw pixels. While traditional approaches use 2D grid tokenization, recent methods like TiTok have shown that 1D tokenization can achieve high generation quality by eliminating grid redundancies. However, these methods typically use a fixed number of tokens and thus cannot adapt to an image's inherent complexity. We introduce FlexTok, a tokenizer that projects 2D images into variable-length, ordered 1D token sequences. For example, a 256x256 image can be resampled into anywhere from 1 to 256 discrete tokens, hierarchically…",
+     "authors": [
+      "Roman Bachmann",
+      "Jesse Allardice",
+      "David Mizrahi",
+      "Enrico Fini",
+      "Oğuzhan Fatih Kar"
+     ],
+     "more": 4,
+     "cites": 149,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2505.05071",
+     "title": "FG-CLIP: Fine-Grained Visual and Textual Alignment",
+     "url": "https://arxiv.org/abs/2505.05071",
+     "abstract": "Contrastive Language-Image Pre-training (CLIP) excels in multimodal tasks such as image-text retrieval and zero-shot classification but struggles with fine-grained understanding due to its focus on coarse-grained short captions. To address this, we propose Fine-Grained CLIP (FG-CLIP), which enhances fine-grained understanding through three key innovations. First, we leverage large multimodal models to generate 1.6 billion long caption-image pairs for capturing global-level semantic details. Second, a high-quality dataset is constructed with 12 million images and 40 million region-specific bounding boxes aligned with detailed captions to ensure precise, context-rich representations. Third,…",
+     "authors": [
+      "Chun-Yu Xie",
+      "Bin Wang",
+      "Fanjing Kong",
+      "Jincheng Li",
+      "Dawei Liang"
+     ],
+     "more": 3,
+     "cites": 146,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2503.01773",
+     "title": "Why Is Spatial Reasoning Hard for VLMs? An Attention Mechanism Perspective on Focus Areas",
+     "url": "https://arxiv.org/abs/2503.01773",
+     "abstract": "Large Vision Language Models (VLMs) have long struggled with spatial reasoning tasks. Surprisingly, even simple spatial reasoning tasks, such as recognizing\"under\"or\"behind\"relationships between only two objects, pose significant challenges for current VLMs. In this work, we study the spatial reasoning challenge from the lens of mechanistic interpretability, diving into the model's internal states to examine the interactions between image and text tokens. By tracing attention distribution over the image through out intermediate layers, we observe that successful spatial reasoning correlates strongly with the model's ability to align its attention distribution with actual object locations,…",
+     "authors": [
+      "Shiqi Chen",
+      "Tong-Yao Zhu",
+      "Ruo-Chen Zhou",
+      "Jinghan Zhang",
+      "Siyang Gao"
+     ],
+     "more": 5,
+     "cites": 146,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.07565",
+     "title": "Inductive Moment Matching",
+     "url": "https://arxiv.org/abs/2503.07565",
+     "abstract": "Diffusion models and Flow Matching generate high-quality samples but are slow at inference, and distilling them into few-step models often leads to instability and extensive tuning. To resolve these trade-offs, we propose Inductive Moment Matching (IMM), a new class of generative models for one- or few-step sampling with a single-stage training procedure. Unlike distillation, IMM does not require pre-training initialization and optimization of two networks; and unlike Consistency Models, IMM guarantees distribution-level convergence and remains stable under various hyperparameters and standard model architectures. IMM surpasses diffusion models on ImageNet-256x256 with 1.99 FID using only 8…",
+     "authors": [
+      "Linqi Zhou",
+      "Stefano Ermon",
+      "Jia-Ming Song"
+     ],
+     "cites": 144
+    },
+    {
+     "id": "2506.07962",
+     "title": "Correlated Errors in Large Language Models",
+     "url": "https://arxiv.org/abs/2506.07962",
+     "abstract": "Diversity in training data, architecture, and providers is assumed to mitigate homogeneity in LLMs. However, we lack empirical evidence on whether different LLMs differ meaningfully. We conduct a large-scale empirical evaluation on over 350 LLMs overall, using two popular leaderboards and a resume-screening task. We find substantial correlation in model errors -- on one leaderboard dataset, models agree 60% of the time when both models err. We identify factors driving model correlation, including shared architectures and providers. Crucially, however, larger and more accurate models have highly correlated errors, even with distinct architectures and providers. Finally, we show the effects…",
+     "authors": [
+      "Elliot E. Kim",
+      "Avi Garg",
+      "Kenny Peng",
+      "Nikhil Garg"
+     ],
+     "cites": 143,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.03965",
+     "title": "All-atom Diffusion Transformers: Unified generative modelling of molecules and materials",
+     "url": "https://arxiv.org/abs/2503.03965",
+     "abstract": "Diffusion models are the standard toolkit for generative modelling of 3D atomic systems. However, for different types of atomic systems -- such as molecules and materials -- the generative processes are usually highly specific to the target system despite the underlying physics being the same. We introduce the All-atom Diffusion Transformer (ADiT), a unified latent diffusion framework for jointly generating both periodic materials and non-periodic molecular systems using the same model: (1) An autoencoder maps a unified, all-atom representations of molecules and materials to a shared latent embedding space; and (2) A diffusion model is trained to generate new latent embeddings that the…",
+     "authors": [
+      "Chaitanya K. Joshi",
+      "Xiang Fu",
+      "Yiyi Liao",
+      "Vahe Gharakhanyan",
+      "B. Miller"
+     ],
+     "more": 2,
+     "cites": 141
+    },
+    {
+     "id": "2503.21878",
+     "title": "Is Best-of-N the Best of Them? Coverage, Scaling, and Optimality in Inference-Time Alignment",
+     "url": "https://arxiv.org/abs/2503.21878",
+     "abstract": "Inference-time computation offers a powerful axis for scaling the performance of language models. However, naively increasing computation in techniques like Best-of-N sampling can lead to performance degradation due to reward hacking. Toward a theoretical understanding of how to best leverage additional computation, we focus on inference-time alignment, which we formalize as the problem of improving the quality of responses drawn from a pre-trained policy, given a prompt of interest and access to an imperfect reward model. We analyze the performance of inference-time alignment algorithms in terms of (i) response quality, and (ii) compute, and provide new results that highlight the…",
+     "authors": [
+      "Audrey Huang",
+      "Adam Block",
+      "Qing-Hua Liu",
+      "Nan Jiang",
+      "A. Krishnamurthy",
+      "Dylan J. Foster"
+     ],
+     "cites": 141,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2501.19324",
+     "title": "Reward-Guided Speculative Decoding for Efficient LLM Reasoning",
+     "url": "https://arxiv.org/abs/2501.19324",
+     "abstract": "We introduce Reward-Guided Speculative Decoding (RSD), a novel framework aimed at improving the efficiency of inference in large language models (LLMs). RSD synergistically combines a lightweight draft model with a more powerful target model, incorporating a controlled bias to prioritize high-reward outputs, in contrast to existing speculative decoding methods that enforce strict unbiasedness. RSD employs a process reward model to evaluate intermediate decoding steps and dynamically decide whether to invoke the target model, optimizing the trade-off between computational cost and output quality. We theoretically demonstrate that a threshold-based mixture strategy achieves an optimal balance…",
+     "authors": [
+      "Baohao Liao",
+      "Yuhui Xu",
+      "Hanze Dong",
+      "Jun-Nan Li",
+      "Christof Monz"
+     ],
+     "more": 3,
+     "cites": 138,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.07067",
+     "title": "DistiLLM-2: A Contrastive Approach Boosts the Distillation of LLMs",
+     "url": "https://arxiv.org/abs/2503.07067",
+     "abstract": "Despite the success of distillation in large language models (LLMs), most prior work applies identical loss functions to both teacher- and student-generated data. These strategies overlook the synergy between loss formulations and data types, leading to a suboptimal performance boost in student models. To address this, we propose DistiLLM-2, a contrastive approach that simultaneously increases the likelihood of teacher responses and decreases that of student responses by harnessing this synergy. Our extensive experiments show that DistiLLM-2 not only builds high-performing student models across a wide range of tasks, including instruction-following and code generation, but also supports…",
+     "authors": [
+      "Jongwoo Ko",
+      "Tian-Yi Chen",
+      "Sungnyun Kim",
+      "Tian-Yu Ding",
+      "Lu-Ming Liang"
+     ],
+     "more": 2,
+     "cites": 136,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2503.02819",
+     "title": "Feynman-Kac Correctors in Diffusion: Annealing, Guidance, and Product of Experts",
+     "url": "https://arxiv.org/abs/2503.02819",
+     "abstract": "While score-based generative models are the model of choice across diverse domains, there are limited tools available for controlling inference-time behavior in a principled manner, e.g. for composing multiple pretrained models. Existing classifier-free guidance methods use a simple heuristic to mix conditional and unconditional scores to approximately sample from conditional distributions. However, such methods do not approximate the intermediate distributions, necessitating additional `corrector' steps. In this work, we provide an efficient and principled method for sampling from a sequence of annealed, geometric-averaged, or product distributions derived from pretrained score-based…",
+     "authors": [
+      "M. Skreta",
+      "Tara Akhound-Sadegh",
+      "Viktor Ohanesian",
+      "R. Bondesan",
+      "Alán Aspuru-Guzik"
+     ],
+     "more": 4,
+     "cites": 133,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2501.18867",
+     "title": "UP-VLA: A Unified Understanding and Prediction Model for Embodied Agent",
+     "url": "https://arxiv.org/abs/2501.18867",
+     "abstract": "Recent advancements in Vision-Language-Action (VLA) models have leveraged pre-trained Vision-Language Models (VLMs) to improve the generalization capabilities. VLMs, typically pre-trained on vision-language understanding tasks, provide rich semantic knowledge and reasoning abilities. However, prior research has shown that VLMs often focus on high-level semantic content and neglect low-level features, limiting their ability to capture detailed spatial information and understand physical dynamics. These aspects, which are crucial for embodied control tasks, remain underexplored in existing pre-training paradigms. In this paper, we investigate the training paradigm for VLAs, and introduce…",
+     "authors": [
+      "Jian-Ke Zhang",
+      "Yanjiang Guo",
+      "Yu-Cheng Hu",
+      "Xiao-Yu Chen",
+      "Xiang-Pei Zhu",
+      "Jian-Yu Chen"
+     ],
+     "cites": 133,
+     "topics": [
+      "robot",
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.04957",
+     "title": "SafeArena: Evaluating the Safety of Autonomous Web Agents",
+     "url": "https://arxiv.org/abs/2503.04957",
+     "abstract": "LLM-based agents are becoming increasingly proficient at solving web-based tasks. With this capability comes a greater risk of misuse for malicious purposes, such as posting misinformation in an online forum or selling illicit substances on a website. To evaluate these risks, we propose SafeArena, the first benchmark to focus on the deliberate misuse of web agents. SafeArena comprises 250 safe and 250 harmful tasks across four websites. We classify the harmful tasks into five harm categories -- misinformation, illegal activity, harassment, cybercrime, and social bias, designed to assess realistic misuses of web agents. We evaluate leading LLM-based web agents, including GPT-4o, Claude-3.5…",
+     "authors": [
+      "Ada Defne Tur",
+      "Nicholas Meade",
+      "Xing Han Lù",
+      "Alejandra Zambrano",
+      "Arkil Patel"
+     ],
+     "more": 4,
+     "cites": 132,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.00561",
+     "title": "Position: Evaluating Generative AI Systems is a Social Science Measurement Challenge",
+     "url": "https://arxiv.org/abs/2502.00561",
+     "abstract": "The measurement tasks involved in evaluating generative AI (GenAI) systems lack sufficient scientific rigor, leading to what has been described as\"a tangle of sloppy tests [and] apples-to-oranges comparisons\"(Roose, 2024). In this position paper, we argue that the ML community would benefit from learning from and drawing on the social sciences when developing and using measurement instruments for evaluating GenAI systems. Specifically, our position is that evaluating GenAI systems is a social science measurement challenge. We present a four-level framework, grounded in measurement theory from the social sciences, for measuring concepts related to the capabilities, behaviors, and impacts of…",
+     "authors": [
+      "H. Wallach",
+      "Meera A. Desai",
+      "A. Cooper",
+      "Angelina Wang",
+      "Chad Atalla"
+     ],
+     "more": 15,
+     "cites": 132
+    },
+    {
+     "id": "2501.13041",
+     "title": "TimeFilter: Patch-Specific Spatial-Temporal Graph Filtration for Time Series Forecasting",
+     "url": "https://arxiv.org/abs/2501.13041",
+     "abstract": "Time series forecasting methods generally fall into two main categories: Channel Independent (CI) and Channel Dependent (CD) strategies. While CI overlooks important covariate relationships, CD captures all dependencies without distinction, introducing noise and reducing generalization. Recent advances in Channel Clustering (CC) aim to refine dependency modeling by grouping channels with similar characteristics and applying tailored modeling techniques. However, coarse-grained clustering struggles to capture complex, time-varying interactions effectively. To address these challenges, we propose TimeFilter, a GNN-based framework for adaptive and fine-grained dependency modeling. After…",
+     "authors": [
+      "Yi-Fan Hu",
+      "Guibin Zhang",
+      "Pei-Yuan Liu",
+      "Di-Sen Lan",
+      "Nai-Qi Li"
+     ],
+     "more": 4,
+     "cites": 130
+    },
+    {
+     "id": "2502.09509",
+     "title": "EQ-VAE: Equivariance Regularized Latent Space for Improved Generative Image Modeling",
+     "url": "https://arxiv.org/abs/2502.09509",
+     "abstract": "Latent generative models have emerged as a leading approach for high-quality image synthesis. These models rely on an autoencoder to compress images into a latent space, followed by a generative model to learn the latent distribution. We identify that existing autoencoders lack equivariance to semantic-preserving transformations like scaling and rotation, resulting in complex latent spaces that hinder generative performance. To address this, we propose EQ-VAE, a simple regularization approach that enforces equivariance in the latent space, reducing its complexity without degrading reconstruction quality. By finetuning pre-trained autoencoders with EQ-VAE, we enhance the performance of…",
+     "authors": [
+      "Theodoros Kouzelis",
+      "Ioannis Kakogeorgiou",
+      "Spyros Gidaris",
+      "N. Komodakis"
+     ],
+     "cites": 129,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2501.18160",
+     "title": "RepoAudit: An Autonomous LLM-Agent for Repository-Level Code Auditing",
+     "url": "https://arxiv.org/abs/2501.18160",
+     "abstract": "Code auditing is the process of reviewing code with the aim of identifying bugs. Large Language Models (LLMs) have demonstrated promising capabilities for this task without requiring compilation, while also supporting user-friendly customization. However, auditing a code repository with LLMs poses significant challenges: limited context windows and hallucinations can degrade the quality of bug reports, and analyzing large-scale repositories incurs substantial time and token costs, hindering efficiency and scalability. This work introduces an LLM-based agent, RepoAudit, designed to perform autonomous repository-level code auditing. Equipped with agent memory, RepoAudit explores the codebase…",
+     "authors": [
+      "Jin-Yao Guo",
+      "Cheng-Peng Wang",
+      "Xiang-Zhe Xu",
+      "Zian Su",
+      "Xiang-Yu Zhang"
+     ],
+     "cites": 127,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.03444",
+     "title": "Masked Autoencoders Are Effective Tokenizers for Diffusion Models",
+     "url": "https://arxiv.org/abs/2502.03444",
+     "abstract": "Recent advances in latent diffusion models have demonstrated their effectiveness for high-resolution image synthesis. However, the properties of the latent space from tokenizer for better learning and generation of diffusion models remain under-explored. Theoretically and empirically, we find that improved generation quality is closely tied to the latent distributions with better structure, such as the ones with fewer Gaussian Mixture modes and more discriminative features. Motivated by these insights, we propose MAETok, an autoencoder (AE) leveraging mask modeling to learn semantically rich latent space while maintaining reconstruction fidelity. Extensive experiments validate our analysis,…",
+     "authors": [
+      "Hao Chen",
+      "Yu-Jin Han",
+      "Fang-Yi Chen",
+      "Xiang Li",
+      "Yidong Wang"
+     ],
+     "more": 5,
+     "cites": 126,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2502.04313",
+     "title": "Great Models Think Alike and this Undermines AI Oversight",
+     "url": "https://arxiv.org/abs/2502.04313",
+     "abstract": "As Language Model (LM) capabilities advance, evaluating and supervising them at scale is getting harder for humans. There is hope that other language models can automate both these tasks, which we refer to as ''AI Oversight''. We study how model similarity affects both aspects of AI oversight by proposing Chance Adjusted Probabilistic Agreement (CAPA): a metric for LM similarity based on overlap in model mistakes. Using CAPA, we first show that LLM-as-a-judge scores favor models similar to the judge, generalizing recent self-preference results. Then, we study training on LM annotations, and find complementary knowledge between the weak supervisor and strong student model plays a crucial…",
+     "authors": [
+      "Shashwat Goel",
+      "Joschka Strüber",
+      "I. Auzina",
+      "Karuna K Chandra",
+      "P. Kumaraguru"
+     ],
+     "more": 4,
+     "cites": 124,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2501.16566",
+     "title": "AffectGPT: A New Dataset, Model, and Benchmark for Emotion Understanding with Multimodal Large Language Models",
+     "url": "https://arxiv.org/abs/2501.16566",
+     "abstract": "The emergence of multimodal large language models (MLLMs) advances multimodal emotion recognition (MER) to the next level, from naive discriminative tasks to complex emotion understanding with advanced video understanding abilities and natural language description. However, the current community suffers from a lack of large-scale datasets with intensive, descriptive emotion annotations, as well as a multimodal-centric framework to maximize the potential of MLLMs for emotion understanding. To address this, we establish a new benchmark for MLLM-based emotion understanding with a novel dataset (MER-Caption) and a new model (AffectGPT). Utilizing our model-based crowd-sourcing data collection…",
+     "authors": [
+      "Zheng Lian",
+      "Hao-Yu Chen",
+      "Lan Chen",
+      "Hai-Yang Sun",
+      "Li-Cai Sun"
+     ],
+     "more": 7,
+     "cites": 121,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.03275",
+     "title": "Token Assorted: Mixing Latent and Text Tokens for Improved Language Model Reasoning",
+     "url": "https://arxiv.org/abs/2502.03275",
+     "abstract": "Large Language Models (LLMs) excel at reasoning and planning when trained on chainof-thought (CoT) data, where the step-by-step thought process is explicitly outlined by text tokens. However, this results in lengthy inputs where many words support textual coherence rather than core reasoning information, and processing these inputs consumes substantial computation resources. In this work, we propose a hybrid representation of the reasoning process, where we partially abstract away the initial reasoning steps using latent discrete tokens generated by VQ-VAE, significantly reducing the length of reasoning traces. We explore the use of latent trace abstractions in two scenarios: 1) training…",
+     "authors": [
+      "Di-Jia Su",
+      "Han-Lin Zhu",
+      "Ying-Chen Xu",
+      "Jian-Tao Jiao",
+      "Yuan-Dong Tian",
+      "Qin-Qing Zheng"
+     ],
+     "cites": 117,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.06453",
+     "title": "MATH-Perturb: Benchmarking LLMs' Math Reasoning Abilities against Hard Perturbations",
+     "url": "https://arxiv.org/abs/2502.06453",
+     "abstract": "Large language models have demonstrated impressive performance on challenging mathematical reasoning tasks, which has triggered the discussion of whether the performance is achieved by true reasoning capability or memorization. To investigate this question, prior work has constructed mathematical benchmarks when questions undergo simple perturbations -- modifications that still preserve the underlying reasoning patterns of the solutions. However, no work has explored hard perturbations, which fundamentally change the nature of the problem so that the original solution steps do not apply. To bridge the gap, we construct MATH-P-Simple and MATH-P-Hard via simple perturbation and hard…",
+     "authors": [
+      "Kai-Xuan Huang",
+      "Jia-Cheng Guo",
+      "Zi-Hao Li",
+      "Xiang Ji",
+      "Jiawei Ge"
+     ],
+     "more": 13,
+     "cites": 116,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.05628",
+     "title": "AnyEdit: Edit Any Knowledge Encoded in Language Models",
+     "url": "https://arxiv.org/abs/2502.05628",
+     "abstract": "Large language models (LLMs) often produce incorrect or outdated information, necessitating efficient and precise knowledge updates. Current model editing methods, however, struggle with long-form knowledge in diverse formats, such as poetry, code snippets, and mathematical derivations. These limitations arise from their reliance on editing a single token's hidden state, a limitation we term\"efficacy barrier\". To solve this, we propose AnyEdit, a new autoregressive editing paradigm. It decomposes long-form knowledge into sequential chunks and iteratively edits the key token in each chunk, ensuring consistent and accurate outputs. Theoretically, we ground AnyEdit in the Chain Rule of Mutual…",
+     "authors": [
+      "Hou-Cheng Jiang",
+      "Jun-Feng Fang",
+      "Ningyu Zhang",
+      "Guo-Jun Ma",
+      "Mingyang Wan"
+     ],
+     "more": 3,
+     "cites": 116,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.03930",
+     "title": "DiTAR: Diffusion Transformer Autoregressive Modeling for Speech Generation",
+     "url": "https://arxiv.org/abs/2502.03930",
+     "abstract": "Several recent studies have attempted to autoregressively generate continuous speech representations without discrete speech tokens by combining diffusion and autoregressive models, yet they often face challenges with excessive computational loads or suboptimal outcomes. In this work, we propose Diffusion Transformer Autoregressive Modeling (DiTAR), a patch-based autoregressive framework combining a language model with a diffusion transformer. This approach significantly enhances the efficacy of autoregressive models for continuous tokens and reduces computational demands. DiTAR utilizes a divide-and-conquer strategy for patch generation, where the language model processes aggregated patch…",
+     "authors": [
+      "Dong-Ya Jia",
+      "Zhuo Chen",
+      "Jia-Wei Chen",
+      "Chen-Peng Du",
+      "Jian Wu"
+     ],
+     "more": 6,
+     "cites": 115
+    },
+    {
+     "id": "2501.05452",
+     "title": "ReFocus: Visual Editing as a Chain of Thought for Structured Image Understanding",
+     "url": "https://arxiv.org/abs/2501.05452",
+     "abstract": "Structured image understanding, such as interpreting tables and charts, requires strategically refocusing across various structures and texts within an image, forming a reasoning sequence to arrive at the final answer. However, current multimodal large language models (LLMs) lack this multihop selective attention capability. In this work, we introduce ReFocus, a simple yet effective framework that equips multimodal LLMs with the ability to generate\"visual thoughts\"by performing visual editing on the input image through code, shifting and refining their visual focuses. Specifically, ReFocus enables multimodal LLMs to generate Python codes to call tools and modify the input image,…",
+     "authors": [
+      "Xingyu Fu",
+      "Minqian Liu",
+      "Zhengyuan Yang",
+      "John Corring",
+      "Yi-Juan Lu"
+     ],
+     "more": 4,
+     "cites": 114,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2504.10415",
+     "title": "LLM-SRBench: A New Benchmark for Scientific Equation Discovery with Large Language Models",
+     "url": "https://arxiv.org/abs/2504.10415",
+     "abstract": "Scientific equation discovery is a fundamental task in the history of scientific progress, enabling the derivation of laws governing natural phenomena. Recently, Large Language Models (LLMs) have gained interest for this task due to their potential to leverage embedded scientific knowledge for hypothesis generation. However, evaluating the true discovery capabilities of these methods remains challenging, as existing benchmarks often rely on common equations that are susceptible to memorization by LLMs, leading to inflated performance metrics that do not reflect discovery. In this paper, we introduce LLM-SRBench, a comprehensive benchmark with 239 challenging problems across four scientific…",
+     "authors": [
+      "Parshin Shojaee",
+      "Ngoc-Hieu Nguyen",
+      "Kazem Meidani",
+      "A. Barati Farimani",
+      "Khoa D. Doan",
+      "Chandan K. Reddy"
+     ],
+     "cites": 113,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.05352",
+     "title": "ITBench: Evaluating AI Agents across Diverse Real-World IT Automation Tasks",
+     "url": "https://arxiv.org/abs/2502.05352",
+     "abstract": "Realizing the vision of using AI agents to automate critical IT tasks depends on the ability to measure and understand effectiveness of proposed solutions. We introduce ITBench, a framework that offers a systematic methodology for benchmarking AI agents to address real-world IT automation tasks. Our initial release targets three key areas: Site Reliability Engineering (SRE), Compliance and Security Operations (CISO), and Financial Operations (FinOps). The design enables AI researchers to understand the challenges and opportunities of AI agents for IT automation with push-button workflows and interpretable metrics. ITBench includes an initial set of 94 real-world scenarios, which can be…",
+     "authors": [
+      "Saurabh Jha",
+      "Rohan R. Arora",
+      "Yuji Watanabe",
+      "Takumi Yanagawa",
+      "Yin-Fang Chen"
+     ],
+     "more": 38,
+     "cites": 113,
+     "topics": [
+      "llm"
+     ]
+    }
+   ]
+  }
+ ]
+}

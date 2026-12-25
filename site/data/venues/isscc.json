@@ -1,0 +1,2401 @@
+{
+ "id": "isscc",
+ "updated": "2026-12-24T02:37:57+00:00",
+ "years": [
+  {
+   "year": 2026,
+   "known": 348,
+   "from_arxiv": 0,
+   "papers": [
+    {
+     "id": "0e52fbef23276b51e839aad9aaea678ac0be6d06",
+     "title": "15.6 A 36GB 3.3TB/S HBM4 DRAM with Per-Channel TSV RDQS Auto Calibration and Fully-Programmable MBIST",
+     "url": "https://www.semanticscholar.org/paper/0e52fbef23276b51e839aad9aaea678ac0be6d06",
+     "abstract": "LLM-based generative AI requires high-capacity and high-bandwidth memory. We propose an HBM4 with 2048 I/Os, 3.3TB/s bandwidth, and 36GB cube density. Core die uses the 6th gen. DRAM and the base die uses a 4nm Fin-FET process. TSV count and data window are doubled for high-frequency margin. tCCDR is improved via per-channel TSV-RDQS auto calibration, enhancing rank-to-rank access. PMBIST enables at-speed testing in CoW and SiP. The on-die WDQS skew cancellation ensures robust timing, enabling reliable highspeed operation and improved yield.",
+     "authors": [
+      "Sunghwan Joo",
+      "Jinyeong Kim",
+      "Yong-Sun Lee",
+      "Ji-Young Kim",
+      "Young-Song Lee"
+     ],
+     "more": 20,
+     "cites": 14,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "67f48da446c433cd01961e57f032df647f3c9d7a",
+     "title": "AI-Enabled End-to-End Design in RFICs with Controllable Architectural Style from 'Classical' to 'Non-Intuitive' for mm-Wave/sub-THz LNAs",
+     "url": "https://www.semanticscholar.org/paper/67f48da446c433cd01961e57f032df647f3c9d7a",
+     "abstract": "This paper introduces a unified algorithmic design flow for low-noise amplifiers (LNAs), spanning specifications to layout and integrating topology, architecture, circuit, and electromagnetic (EM) design in one framework. The algorithm supports designer input from classical to unconventional architectures, enhancing interpretability, debugging, and usability. We demonstrate two LNAs covering 24 to 150GHz with state-of-the-art performance, including novel architectures uncovered by the algorithm.",
+     "authors": [
+      "Jonathan Zhou",
+      "E. Karahan",
+      "Juho Park",
+      "Sherif Ghozzy",
+      "K. Sengupta"
+     ],
+     "cites": 12
+    },
+    {
+     "id": "2605.09375",
+     "title": "31.1 A 14.08-to-135.69Token/s ReRAM-on-Logic Stacked Outlier-Free Large-Language-Model Accelerator with Block-Clustered Weight-Compression and Adaptive Parallel-Speculative-Decoding",
+     "url": "https://arxiv.org/abs/2605.09375",
+     "abstract": "This work presents a 55nm speculative decoding-based LLM accelerator with bumpingbased face-to-face ReRAM-on-logic stacking technology. It features a local rotation unit for outlier-free low-bit quantization, a stacking-aware PNM architecture co-designed with blockwise vector quantization to reduce weight EMA overheads, and an adaptive parallel speculative decoding scheme with out-of-order scheduler for high resource and bandwidth utilization. Our chip achieves 14.08-to-135.69token/s and 4.46-to-7.17× speedup over vanilla speculative decoding.",
+     "authors": [
+      "Ping-Cheng Dong",
+      "Yong-Hao Tan",
+      "Xuejiao Liu",
+      "Peng Luo",
+      "Yu Liu"
+     ],
+     "more": 11,
+     "cites": 9,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "589306cd79f6ba4489fc9cabac90728f2d90d612",
+     "title": "HERACLES: 8192-Way SIMD Programmable Scalable Fully-Homomorphic Encryption SoC for Privacy-Preserving Cloud Computing in Intel 3 CMOS",
+     "url": "https://www.semanticscholar.org/paper/589306cd79f6ba4489fc9cabac90728f2d90d612",
+     "abstract": "A fully homomorphic encryption (FHE) accelerator SoC fabricated in Intel 3 CMOS with single-cycle 8k polynomial arithmetic throughput using a massively-parallel 8192-way SIMD vector compute engine is presented. The programmable SoC employs a 3-tiered memory subsystem, optimized Cooley-Tukey NTT/iNTT butterflies and a 2D mesh NoC to support multiple FHE schemes and parameters, with measured compute engine throughput of 29.49 TOPs at $0.75 \\mathrm{V}, 1.2 \\text{GHz}$, delivering up to $5547 \\times$ higher FHE performance than generalpurpose CPUs.",
+     "authors": [
+      "Anupam Golder",
+      "Raghavan Kumar",
+      "Sachin Taneja",
+      "Kylan Race",
+      "Paolo A. Aseron"
+     ],
+     "more": 25,
+     "cites": 8
+    },
+    {
+     "id": "0fa779f3b1c2635ec786cbda3fadb7397d2005e9",
+     "title": "A 32 Gb/s/λ 256Gb/S/Fiber Half-Rate Bandpass-Filtered Clock-Forwarding DWDM Optical Link in a 3D-Stacked 7nm EIC/65nm PIC Technology",
+     "url": "https://www.semanticscholar.org/paper/0fa779f3b1c2635ec786cbda3fadb7397d2005e9",
+     "abstract": "We present a $32 \\text{Gb} / \\mathrm{s} / \\lambda$ dense wavelength division multiplexing bandpass-filtered clockforwarding link featuring nine 200 GHz - spaced wavelengths (8 for data and 1 for clk). Fabricated in a 3D-stacked technology with an electronic IC in a 7 nm process and a photonic IC in a 65 nm SiPh process, our implementation achieves a throughput of $256 \\text{Gb} / \\mathrm{s} /$ fiber, delivering an energy efficiency of approximately $2.78 \\text{pJ} / \\mathrm{b}$ and an area efficiency of $1.33 \\text{Tbps} / \\text{mm}^{2}$-while maintaining 0.46 UI wide eye openings at $<1 \\mathrm{E}-11 \\text{BER}$.",
+     "authors": [
+      "Sanquan Song",
+      "Nandish Mehta",
+      "N. Nedovic",
+      "A. Rekhi",
+      "G. Kalogerakis"
+     ],
+     "more": 9,
+     "cites": 8
+    },
+    {
+     "id": "fa514476d3432f602dc9e35aa376e2794d8cc6ef",
+     "title": "17.1 NVIDIA GB10: SoC Built for AI Acceleration",
+     "url": "https://www.semanticscholar.org/paper/fa514476d3432f602dc9e35aa376e2794d8cc6ef",
+     "abstract": "This paper details the GB10 SoC that powers the recently launched DGXTM Spark workstation. A dual-die solution, fabricated in TSMC's 3 nm process, co-packages a CPU die featuring 20 ARM v9.2 cores alongside a Blackwell iGPU die tuned for desktop performance. The GPU features 5th-generation Tensor Cores, 4th-generation RT cores, and 24MB of L2 cache, achieving 31TFLOPS of FP32 and 1PFLOPS of FP4.",
+     "authors": [
+      "A. Skende",
+      "G. Rosseel",
+      "N. Pinckney"
+     ],
+     "cites": 7
+    },
+    {
+     "id": "7370f2206f51efc4f7747e0f2b45a198d11a93c3",
+     "title": "A 51.6μJ/Token Subspace-Rotation-Based Dual-Quantized Large-language-Model Accelerator with Fused Scale-Activation INT Datapath and Rearranged Bit-Slice LUT Computation",
+     "url": "https://www.semanticscholar.org/paper/7370f2206f51efc4f7747e0f2b45a198d11a93c3",
+     "abstract": "A $51.6\\mu \\mathrm{J}/\\text{token}$ accelerator for rotation-based dual-quantized LLMs is presented. A subspace-rotation method with parallel Hadamard transposer reduces on-chip rotation power by 62.3% and area by 59.7%. A fused scale-activation unit lowers energy by 61.5% vs. the naive FP design. Rearranged bit-slice LUT computation achieves $2. 28\\times$ better energy efficiency compared to a direct bit-parallel MAC implementation, while supporting flexible bit-width. The chip reduces per-token energy by 32.6% over SOTA under an equal accuracy constraint.",
+     "authors": [
+      "Bo Liu",
+      "Zi-Han Zou",
+      "Xin-Ming Yan",
+      "Xi-Long Kang",
+      "Xin-Yang Chen"
+     ],
+     "more": 6,
+     "cites": 7
+    },
+    {
+     "id": "5a4d79c43b527510aa81d11f1de2a3fd3128f621",
+     "title": "30.1 A 28nm 127.54TFLOPS/W MXFP6 and 117.42TFLOPS/W MXFP8 Compute-in-Memory Macro with Adaptive-Preserved-Bit-Width and Serial-Dual-Bit-Sliding Schemes",
+     "url": "https://www.semanticscholar.org/paper/5a4d79c43b527510aa81d11f1de2a3fd3128f621",
+     "abstract": "Conventional FP-CIMs suffer from fixed preserved bit-width (PBW), limiting their adaptability and efficiency. This work proposes the first MXFP-CIM macro enabling wide-range adaptive PBW, featuring: (1) A serial dual-bit-sliding scheme; (2) A harmless data mapping scheme with a hierarchical hidden-bit decoder; (3) An adjustable-PBW MXFP-MAC circuit via twin-stage allocation. The 28nm MXFP-CIM macro achieves a peak energy efficiency of 127.54TFLOPS/W in the MXFP6/6 mode.",
+     "authors": [
+      "Xing Wang",
+      "Yu-Cheng Du",
+      "Tian-Hui Jiao",
+      "De-Fa Wu",
+      "Xi Chen"
+     ],
+     "more": 15,
+     "cites": 7,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "4d6e0252c4ce0e61da082e0507d40d870f4a65c9",
+     "title": "A Nonintuitively Frequency-Staggered Wideband mm-Wave Low-Noise Amplifier",
+     "url": "https://www.semanticscholar.org/paper/4d6e0252c4ce0e61da082e0507d40d870f4a65c9",
+     "abstract": "An algorithmic topology optimization framework is presented to autonomously synthesize nonintuitive, multilayered wideband mm -Wave LNAs with arbitrary stage count. Cooptimization of actives and passives directly at a layout level enables improved tradeoffs among metrics like gain, bandwidth, NF, and DC power. A 3-stage SiGe HBT LNA prototype fabricated in a 180 nm BiCMOS process achieves 26.3 dB gain, $22-\\text{to}-46 \\text{GHz} 3 \\text{dB}$ bandwidth, 3.1 dB NF and 18 mW DC power, experimentally validating the method.",
+     "authors": [
+      "Vinay Chenna",
+      "H. Hashemi"
+     ],
+     "cites": 7
+    },
+    {
+     "id": "fa1b10dada9030467bc61ee28bfd808e6a933d5d",
+     "title": "15.10 A Vertical-Cell-Transistor-Based 4F2 DRAM with Cell-on-Peripheral Architecture Using Wafer-to-Wafer Hybrid Copper Bonding",
+     "url": "https://www.semanticscholar.org/paper/fa1b10dada9030467bc61ee28bfd808e6a933d5d",
+     "abstract": "The paper presents a 16Gb SDRAM with a vertical-channel-transistor-based 4F2 cell and cell-on-peripheral (COP) architecture. Wafer-to-wafer hybrid copper bonding is applied to COP, which increases the total die count per wafer by more than 20 % with the same design rules. Fabricated in a 10 nm-class DRAM process, the test chip performs read and write operations successfully, opening the possibility for further DRAM-technology scaling.",
+     "authors": [
+      "Hyunchul Yoon",
+      "Youngseok Park",
+      "Tae Jin Park",
+      "S. Kim",
+      "Seungjae Jung"
+     ],
+     "more": 18,
+     "cites": 6
+    },
+    {
+     "id": "f50b9caa8b8a4fb4f1a99f0a978a468f52b82eb9",
+     "title": "A 2Tb 4b/Cell 6-Plane 3D-Flash Memory with 37.6Gb/mm2 Bit Density and >85MB/s Write Throughput",
+     "url": "https://www.semanticscholar.org/paper/f50b9caa8b8a4fb4f1a99f0a978a468f52b82eb9",
+     "abstract": "A 332-WL-layer stacked 2Tb 4b/Cell 6-plane 3D Flash memory achieves an areal density of $37.6 \\text{Gb} / \\text{mm}^{2}$. An 8 kB -physical and 16 kB -logical page architecture realizes a $ 85 \\text{MB} / \\mathrm{s}$ program throughput. Write throughput is enhanced by 4.2% through voltage-level sensing based on SEN2-LBUS coupling, and an additional 8% by reduced verify operations using 4 check points. A fast SLC burst programming technique reduces program time by $\\sim 11 {\\%}$.",
+     "authors": [
+      "Jayanth M. Thimmaiah",
+      "R. Yamashita",
+      "In-Soo Yoon",
+      "Jason Li",
+      "Cynthia Hsu"
+     ],
+     "more": 34,
+     "cites": 6
+    },
+    {
+     "id": "a43e69f4bdec193e50aa4ce9922b3730826f008e",
+     "title": "A 22nm 96Mb 50.6-to-90.2TFLOPS/W Non-Linear MLC ReRAM CIM Macro with High-Retention for Mamba/Transformer/CNN",
+     "url": "https://www.semanticscholar.org/paper/a43e69f4bdec193e50aa4ce9922b3730826f008e",
+     "abstract": "We present a DTCO-designed high-retention multi-mode ReRAM nvCIM macro supporting linear MLC (L-MLC), non-linear MLC (NL-MLC), and SLC modes for Mamba, Transformer, and CNN workloads, addressing key challenges in inference accuracy, energy, and readout robustness. The proposed macro incorporates: 1) a reconfigurable compute mode for accuracy/efficiency tradeoff, 2) ISE-HF encoding to enhance input sparsity and save energy, 3) an S2R-Db ADC that enables high-yield, low-power NL-MLC readout. The design achieves 50.6-to-90.2TFLOPS/W (BF16) with ImageNet accuracy loss that is 79.17% lower than L-MLC after 10 years of retention.",
+     "authors": [
+      "Hung-Hsi Hsu",
+      "W. Khwa",
+      "Yao-Kai Yeh",
+      "Chih-Ling Wu",
+      "Chang-Yuan Chen"
+     ],
+     "more": 12,
+     "cites": 6
+    },
+    {
+     "id": "552ada23a5ea279b7172ac63cfbe516a8d2eecae",
+     "title": "A mm-Wave Doherty Power Amplifier in a Single-Path Footprint Using Compact Reciprocal Doherty Networks",
+     "url": "https://www.semanticscholar.org/paper/552ada23a5ea279b7172ac63cfbe516a8d2eecae",
+     "abstract": "This paper presents a compact, single-path-footprint Doherty PA with minimized passive network areas. A systematic analysis for its realization is developed based on the proposed theory of reciprocal Doherty networks employing a single transformer. Implemented with only three transformer footprints and a single driver, the design occupies a core area of 0.12 mm2, comparable to that of a linear PA, while supporting wideband, high-order QAM OFDM signals with high average efficiency.",
+     "authors": [
+      "Lianbo Liu",
+      "Yidong Fang",
+      "Qiang Zhou",
+      "Tai-Yun Chi",
+      "Sen-Sen Li"
+     ],
+     "cites": 6
+    },
+    {
+     "id": "cef23bf3c8e391ed9d7788aea51a39e66595813f",
+     "title": "8.8 A 0.292pJ/b 56Gb/s/wire Capacitively Driven Simultaneous Bidirectional Transceiver with PVT/Mismatch Tracking for XSR and D2D Interfaces in 28nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/cef23bf3c8e391ed9d7788aea51a39e66595813f",
+     "abstract": "A low-power $(0.292 \\text{pJ} / \\mathrm{b})$, high-bandwidth $(56 ~\\text{Gb} / \\mathrm{s} /$ wire) single-ended capacitively driven simultaneous bi-directional (CD-SBD) TRX with PVT tolerance is proposed. Capacitive driving reduces power and self-interference in SBD. AC/DC replica and PVT/mismatch tracking provides PVT robustness without extra hardware. Per-lane CDR and a quadrature generator with QEC/DCC, secure clock margin. The TRX sustains <1e-12 BER across -6.5 to -11.5 dB loss, $0.93-1.2 ~\\mathrm{V}$ supply, and $0-80^{\\circ} \\mathrm{C}$ temperature variation.",
+     "authors": [
+      "Ka-Hyun Kim",
+      "Yoona Lee",
+      "Dae-Hoon Na",
+      "Hajung Park",
+      "Jeong-Eun Song",
+      "Woo-Seok Choi"
+     ],
+     "cites": 5
+    },
+    {
+     "id": "c2446a9dd7c2e1b0eeb1336e9d372bd8fa2cf490",
+     "title": "4.4 A 2.1-to-3.7ppm/°C Bandgap Voltage Reference with a Current-Domain TC Compensation and ±0.06% Inaccuracy from −40°C to 125°C in 130nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/c2446a9dd7c2e1b0eeb1336e9d372bd8fa2cf490",
+     "abstract": "This paper presents a CMOS bandgap reference (BGR) with a current-domain high-order TC compensation by using a capacitively-biased-diode-based super-PTAT current bias. It achieves a TC of 2.1 to 7.1ppm/°C from −40 to 125°C after a batch trim, which is on par with state-of-the-art BGRs with a 1-point trim. After a 2-point trim, it achieves a TC that ranges from 2.1 to 3.7ppm/°C and an inaccuracy of $\\pm 0.06 \\%(3 \\sigma)$ from −40 to 125°C. Its simple architecture also results in $2 \\times$ higher energy efficiency.",
+     "authors": [
+      "Zhong Tang",
+      "S. Pan",
+      "Xiao-Peng Yu",
+      "N. Tan",
+      "Zhang-Ming Zhu"
+     ],
+     "cites": 5
+    },
+    {
+     "id": "b7d1b455912c874ce3670a0d0b22585a5ff8f98b",
+     "title": "A 1.2GHz 12.77GB/s/mm2 3D Two-DRAM-One-Logic Process-Near-Memory Chip for Edge LLM Applications",
+     "url": "https://www.semanticscholar.org/paper/b7d1b455912c874ce3670a0d0b22585a5ff8f98b",
+     "abstract": "A high-bandwidth-density $(12.77 \\text{GB} / \\mathrm{s} / \\text{mm}^{2})$ high-memory-density $(99.4 \\text{Mb} / \\text{mm}^{2})$ low-energy-consumption $(0.67 \\text{pJ} / \\mathrm{b})$ 3D PNM design that operates at 1.2 GHz is presented. The design adopts a two-DRAM-one-logic architecture that enables near-DRAM computing through a high-density 3D integration path, reducing memory-access latency by up to 93% and GEMM execution time by up to 98%, demonstrating strong potential for edge-LLM workloads.",
+     "authors": [
+      "Yue Cao",
+      "Jing Jiang",
+      "Hai-Jun Jiang",
+      "Qian Zhang",
+      "Xuan-Zhi Liu"
+     ],
+     "more": 12,
+     "cites": 5,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "b0ebdafefdcc08953258f428beb1ba38c32f66da",
+     "title": "A 28nm Mode-Reconfigurable CAM-CIM Hybrid Complete 3-SAT Solver Supporting Conflict-Driven Clause Learning with 100% Solvability",
+     "url": "https://www.semanticscholar.org/paper/b0ebdafefdcc08953258f428beb1ba38c32f66da",
+     "abstract": "The K-SAT problem is NP-complete and costly on von Neumann machines. Several ASIC solvers have been proposed to mitigate this, but they rely on inefficient crossbar mapping, overlook community structures and lack adaptability to formula size. This work presents an ASIC complete solver with conflict-driven clause learning (CDCL), employing a mode-reconfigurable CAM-CIM hybrid architecture. Fabricated in 28 nm CMOS, it achieves 4.3-to-5.1× speedup and $1.4 \\times$ energy reduction over a state-of-the-art ASIC complete solver.",
+     "authors": [
+      "Zi-Han Wu",
+      "Xi-Yuan Tang",
+      "Lishan Lin",
+      "You-Ming Yang",
+      "Hao-Yang Luo"
+     ],
+     "more": 4,
+     "cites": 5
+    },
+    {
+     "id": "ac4bb3156ea9b56b6b4967b4ede8b12a26566023",
+     "title": "A 1ppm/°C and ±0.066% 3σ Accuracy Bandgap Reference with Temperature-Adaptive PTAT Scaling",
+     "url": "https://www.semanticscholar.org/paper/ac4bb3156ea9b56b6b4967b4ede8b12a26566023",
+     "abstract": "This paper presents a process-independent, curvature-compensated bandgap reference. By introducing a temperature-adaptive duty-cycled resistor to scale the PTAT voltage, the design effectively compensates for CTAT nonlinearity without introducing offset errors. Fabricated in $0.18 \\mu \\mathrm{m}$ CMOS, the prototype chip occupies $0.068 \\text{mm}^{2}$ and consumes $15 \\mu \\mathrm{A}$. After two-point trimming, it achieves an average temperature coefficient of $1 \\text{ppm} /{ }^{\\circ} \\mathrm{C}$ and a 3 o output accuracy within $\\pm 0.066 {\\%}$.",
+     "authors": [
+      "Jiaqing Rui",
+      "Liangjian Lyu",
+      "Yu-Ting Wan",
+      "K. Shan",
+      "Wen-Xian Gu"
+     ],
+     "more": 2,
+     "cites": 5
+    },
+    {
+     "id": "81d4642f7aafecabc49ed58c2bf0764be6eeabb7",
+     "title": "20.1 An Ultra-Compact Asymmetrically Load-Pulled Series Doherty Power Amplifier in 22Nm FDSOI CMOS with 25.3dBm Psat and 29.7% PAE6dB for Ku-Band 6G FR3",
+     "url": "https://www.semanticscholar.org/paper/81d4642f7aafecabc49ed58c2bf0764be6eeabb7",
+     "abstract": "This paper presents an ultra-compact asymmetrically load-pulled series Doherty PA in 22 nm CMOS SOI with a single-footprint output combiner. A quantitative analysis of a single transformer as an impedance inverter enables a passive-network transformation to a single- footprint EM structure. In addition, an asymmetric load-pull concept is proposed. The PA achieves 25.3 dBm Psat, 1.56 W/mm2 power density, up to 30% PAE6 dB, and wideband modulation for 3GHz QPSK and 2GHz 64QAM.",
+     "authors": [
+      "Jing-Long Xu",
+      "Tzu-Yuan Huang",
+      "Mohamed Eleraky",
+      "Islam A. Tolaib",
+      "Hua Wang"
+     ],
+     "cites": 5
+    },
+    {
+     "id": "6fb79b2b91475c5623e3b8d2a262624c48e2027f",
+     "title": "PCIM-SAT: A 55nm Probabilistic K-SAT Solver with p-Bit-Based Parallel-Variable Update on a Mixed-Signal Compute-in-Memory Architecture",
+     "url": "https://www.semanticscholar.org/paper/6fb79b2b91475c5623e3b8d2a262624c48e2027f",
+     "abstract": "We present a 55 nm mixed-signal K-SAT solver with parallel-variable update algorithm for improved convergence and a compute-in-memory fabric that maps arbitrary-order K-SAT instances without preprocessing. It solves 50 -variable 3 -SAT (satisfiable) problems in $5.5 \\mu ~\\mathrm{S}$ with 100% solvability at 265nJ. A custom 11T-SRAM crossbar for one-shot analog gradient computation and ADC-less gradient-based sampling with probabilistic-bit circuits enable 4-to- $13 \\times$ speedup over prior ASICs.",
+     "authors": [
+      "T. Bhattacharya",
+      "G. Hutchinson",
+      "Dongseok Kwon",
+      "D. Strukov"
+     ],
+     "cites": 5,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "28563765f42f3368c8d71372a11d1d4edc193271",
+     "title": "34.2 Compact, Low-Power 60-and-77GHz 4T/4R Multi-Mode FMCW Radar RFICs in 28nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/28563765f42f3368c8d71372a11d1d4edc193271",
+     "abstract": "This paper presents 60-and-77GHz FMCW radar RFICs with 4T/4R MIMO and cascading capability in 28nm CMOS. The RFICs demonstrate excellent RF/analog/digital performance, including $>14.8 \\text{dBm}$ TX $P_{\\text{SAT }}$, 7-bit phase resolution, and $>36 \\text{MHz}$ RX IF BW, with a compact $4.5 \\times 4.5 \\text{mm}^{2}$ chip size and $<2.1 \\mathrm{W}$ power consumption. The RFICs support multiple radar modes and are validated through OTA tests, demonstrating their suitability for various radar applications.",
+     "authors": [
+      "Byeong-Taek Moon",
+      "Ming-Yuan Li",
+      "Junseuk Suh",
+      "Minseob Lee",
+      "Doyoon Kim"
+     ],
+     "more": 48,
+     "cites": 5
+    },
+    {
+     "id": "e9d07593074a54d69c39bcb6b80126d9437c969a",
+     "title": "An Integrated Voltage and Current Reference Together Achieving 5.7 and 9.1ppm/°C from −40 to 125°C",
+     "url": "https://www.semanticscholar.org/paper/e9d07593074a54d69c39bcb6b80126d9437c969a",
+     "abstract": "This work implements an integrated voltage and current reference circuit, which has low temperature drift. By ensuring the reuse of the main circuit, we propose a current-mirror-based seamless transition technique, which can be used to achieve sub-ranging compensation. Eventually, this work realizes 3rd-order compensation in two domains simultaneously, resulting in temperature coefficients of 5.7ppm/°C and 9.1ppm/°C for voltage and current references, respectively.",
+     "authors": [
+      "Lele Fang",
+      "Yan Zhu",
+      "R. P. Martins",
+      "Chi-Hang Chan"
+     ],
+     "cites": 4
+    },
+    {
+     "id": "adbb2dbb12fa4ba1d7d87a9aa6faa3ab4b2f9f9e",
+     "title": "6.2 A Phased-Array-Inspired Broadband RF Signal Processor for 2-to-32GHz Spectrum Sensing",
+     "url": "https://www.semanticscholar.org/paper/adbb2dbb12fa4ba1d7d87a9aa6faa3ab4b2f9f9e",
+     "abstract": "This paper presents a phased-array-inspired RF signal processor for ultra-broadband spectrum sensing. The proposed architecture exploits the bandpass response resulting from the constructive and destructive interference of a programmable dispersion-engineered array, implemented with broadband true-time delay lines and programmable phase shifters. The proposed design is fabricated in a 22 nm FDX process, achieving a measured scanning range of 2 to 32 GHz with a power consumption of 101 mW.",
+     "authors": [
+      "Liwen Zhong",
+      "Mei-Jun Tian",
+      "Woo-Ram Lee"
+     ],
+     "cites": 4
+    },
+    {
+     "id": "6e6386bd511bd7a142caf2e1bedf49d6258091ef",
+     "title": "A Fractional-N Digital PLL with a Supply-Insensitive DTC Achieving −62dBc Spur and 69fs Jitter Under 10mVpp Sinusoidal DTC Supply Ripple and 6.2mVrms DTC Supply Noise",
+     "url": "https://www.semanticscholar.org/paper/6e6386bd511bd7a142caf2e1bedf49d6258091ef",
+     "abstract": "A 28 nm fractional-N digital PLL with a supply-insensitive variable-slope digital-to-time converter (DTC) is presented. Supply insensitivity is achieved by a background calibration loop, without affecting DTC linearity or noise. Measured results demonstrate 65.6fs jitter upon 6.2 mVrms supply noise and -62dBc spurs under 10 mV pp supply-ripple over 10k-to-50 MHz disturbance frequency range. The PLL covers 8.75-to-10.25GHz tuning range, while achieving a -251 dB jitter-power figure of merit at 22.5 mW power.",
+     "authors": [
+      "D. Fagotti",
+      "R. Moleri",
+      "M. Rossoni",
+      "D. Lodi Rizzini",
+      "P. Salvi"
+     ],
+     "more": 5,
+     "cites": 4
+    },
+    {
+     "id": "63f1bce0e6f57af684b615087f39719693c0d8a4",
+     "title": "A Multi-Phase Hybrid Converter with Q Samplers Enabling Simultaneous IL Auto-Balance and Arbitrary Phase Count",
+     "url": "https://www.semanticscholar.org/paper/63f1bce0e6f57af684b615087f39719693c0d8a4",
+     "abstract": "The paper presents a multiple-phase hybrid converter with $Q$ samplers. Split- $T_{0 \\mathrm{N}}$ control enables $V_{C F}$ auto-balance and arbitrary phase counts under all-phase interleaving, while O-V $Q$ samplers support $I_{\\mathrm{L}}$ auto-balance with minimal reduction in power density. It achieves peak efficiencies of 90.5% and 91.5% at 1 V and $1.8 \\mathrm{V} V_{0}$ . With 6-phase operation and ALL-ON control, the converter attains the lowest normalized undershoot. This method is extendable to other hybrid converters.",
+     "authors": [
+      "Jia-Cheng Yang",
+      "Zi-Hao Tang",
+      "R. P. Martins",
+      "Mo Huang"
+     ],
+     "cites": 4
+    },
+    {
+     "id": "54d715212cf023e0aba9beb77505b59f14b9d0a0",
+     "title": "12.4 A 21.6fsrms-Jitter, −260.7dB-FoM Fractional-N PLL Enabled by an Intrinsically Linear Variable-Slope SPD for Quantization-Error Cancellation",
+     "url": "https://www.semanticscholar.org/paper/54d715212cf023e0aba9beb77505b59f14b9d0a0",
+     "abstract": "This work presents a fractional-N PLL with an intrinsically linear variable-slope sampling phase detector for quantization-error cancellation. Linearity, noise, and power efficiency are improved by eliminating the edge-restoration buffer. Combined with the proposed charge-injection-based nonlinearity compensation, the 14GHz prototype PLL achieves 21.6fs rms jitter, −260.7dB FoM, and −67.4dBc worst-case spur in the fractional-N mode with 18.1mW power consumption in a 28nm CMOS process.",
+     "authors": [
+      "Yan-Chao Liu",
+      "Yang Li",
+      "Kai-Hang Wang",
+      "Xiao-Hua Yu",
+      "Rong-Hua Ni"
+     ],
+     "cites": 4
+    },
+    {
+     "id": "0e658cf31cc66768c8a5b078c49482b791f1d438",
+     "title": "A 16nm, 1Mb, 1-to-8b-Configurable 444.21TOPS/W Fully Digital SRAM Compute-in-Memory Macro for Hybrid SNN-CNN Edge Computing",
+     "url": "https://www.semanticscholar.org/paper/0e658cf31cc66768c8a5b078c49482b791f1d438",
+     "abstract": "We present a silicon-verified fully digital SRAM-CIM macro that supports multi-bit hybrid SNN-CNN processing. Key innovations include: (1) a compact CFD-SC-RC architecture that shares SNN-CNN MAC hardware to minimize area and energy overhead while enabling adaptive model and precision selection; and (2) a PS-WR-ODM scheme that balances partial-sum storage and weight-update energy. Fabricated in 16nm FinFET CMOS, the test chip achieves 444.21TOPS/W (1 bIN-8bW-14bOUT, SNN) and 62.84TOPS/W(8bIN-8bW-22bOUT, CNN).",
+     "authors": [
+      "Yao-Kai Yeh",
+      "Jian-Wei Su",
+      "Ting-Hao Hsu",
+      "Mai Tseng",
+      "Jen-Chun Tien"
+     ],
+     "more": 19,
+     "cites": 4,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "f1955183c573cdf756526a420cf3d8fec8631ce2",
+     "title": "10.8 COBI: A Degree-of-56 Column-Bipartite Densely Connected Digital Ising Chip with 8b Spin Coefficients",
+     "url": "https://www.semanticscholar.org/paper/f1955183c573cdf756526a420cf3d8fec8631ce2",
+     "abstract": "We present a 65nm digital Ising chip with an advanced column-bipartite topology, featuring densely connected spins with a degree of 56 and 8b coefficients for mapping and solving computationally intensive combinatorial optimization problems. A fabricated Ising test chip with 64 spin processing elements with spin coefficients stored in flexible embedded SRAM demonstrates solving practical problems, such as MIMO detection for a wireless network, with a fast solution time (<72ns).",
+     "authors": [
+      "Yihao Wu",
+      "Jooyoung Bae",
+      "Seunghun Shin",
+      "B. Kim"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "f0ee05c26f9e4cbdaa865856bc6ac1621f12f97d",
+     "title": "7.8 A 55nm Intelligent Vision SoC Achieving 346TOPS/W System Efficiency via Fully Analog Sensing-to-Inference Pipeline",
+     "url": "https://www.semanticscholar.org/paper/f0ee05c26f9e4cbdaa865856bc6ac1621f12f97d",
+     "abstract": "This work presents a fully analog intelligent vision SoC that eliminates both sensorprocessor and inter-layer A/D conversions for end-to-end vision. A continuous analog datapath from sensing to multi-layer inference is enabled by a PWM imager, an RRAM-based CIM, and a linearity-recovery analog memory. Fabricated in 55 nm CMOS, the chip achieves 11pJ/(pixel.frame) sensing efficiency, 8,791 TOPS/W MAC efficiency, and 346 TOPS/W system-level efficiency across diverse vision tasks.",
+     "authors": [
+      "Zheng-Ke Yang",
+      "Hao-Feng Yu",
+      "Xiao Liu",
+      "Zhen Kong",
+      "Hu-Miao Li"
+     ],
+     "more": 8,
+     "cites": 3
+    },
+    {
+     "id": "eb329e2ad23b715044496929c9e48a24efc790a3",
+     "title": "SharpSAT: A Heuristic-Learning-Based SAT Accelerator Achieving 0.8μs/16.1μs Solution Time in SAT/UNSAT Cases",
+     "url": "https://www.semanticscholar.org/paper/eb329e2ad23b715044496929c9e48a24efc790a3",
+     "abstract": "We present SharpSAT, a heuristic-learning SAT accelerator that achieves fast solution times of 0.8 μs for SAT and 16.1 μs for UNSAT cases. Our design integrates: a fast clause learning unit that prunes the search space by deriving constraints from conflicts; a dual-BCP unit that accelerates implication propagation; and a heuristic variable decider introducing non-determinism to efficiently traverse the solution space. A 28 nm prototype demonstrates 21.11×/2.61× (SAT/UNSAT) speedup over prior accelerators.",
+     "authors": [
+      "Yi Huang",
+      "Hao Kong",
+      "Iris Ying Chou",
+      "Bin Wang",
+      "Xiang-Yu Kong"
+     ],
+     "more": 6,
+     "cites": 3
+    },
+    {
+     "id": "e21dd86e37cd09d4ead638fd1460ca718068b1dd",
+     "title": "21.9 A -82.3dB THD+N 60V Fully Integrated Shunt-Resistor-Based In-Line Current Sensor with DLL-Assisted Dynamic Body-Biasing Technique",
+     "url": "https://www.semanticscholar.org/paper/e21dd86e37cd09d4ead638fd1460ca718068b1dd",
+     "abstract": "Floating-$\\mathrm{G}_{\\mathrm{m}}$-based current sensors are effective in rejecting PWM common-mode voltage. But their linearity drops at high voltages due to substrate-current-induced body effect in LDMOS devices. To address this issue, this work introduces a DLL-assisted dynamic body biasing sensor in $0.18 \\mu \\mathrm{m}$ BCD, improving HD2 by 31 dB and THD+N by 14 dB. And a peak THD+N of −82.3 dB is achieved in the meanwhile. It supports 60 V common-mode, rejects PWM up to 2 MHz, and enables high-linearity sensing for high power audio and motor-driver systems.",
+     "authors": [
+      "Heng Ma",
+      "Hua-Jun Zhang",
+      "Qin-Wen Fan"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "cae76be7baeed55ca1f502f870361bff8922f229",
+     "title": "A 436-to-472GHz 4-Element IF Beamforming Phased-Array Receiver in 65nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/cae76be7baeed55ca1f502f870361bff8922f229",
+     "abstract": "This paper presents a 436-to-472GHz 4-element IF beamforming phased-array receiver in 65nm CMOS. A two-step mixing architecture reduces layout overhead. The LO frequency multiplier chain provides $>-1 \\text{dBm}$ over 180 to 214GHz to drive the THz mixer. The 6-bit phase shifter covers 51 to 66GHz with 2.5° phase error. The on-chip stacked patch antenna array enables 10dBi gain and 91GHz 3dB gain-bandwidth. The receiver achieves $\\pm 35^{\\circ}$ scanning range, 36GHz system operating bandwidth and 27.5dB noise figure.",
+     "authors": [
+      "Hao Guo",
+      "Hao-Tao Hu",
+      "Zhi-Cheng Lin",
+      "Zi-Jun Guo",
+      "Xiao-Yue Xia"
+     ],
+     "more": 2,
+     "cites": 3
+    },
+    {
+     "id": "b7b823ac98163b07c248c6fa56a3efd9a1643c99",
+     "title": "A 12b 12GS/s Two-Way Interleaved Pipeline ADC with Integrated Broadband RF VGA in 5nm",
+     "url": "https://www.semanticscholar.org/paper/b7b823ac98163b07c248c6fa56a3efd9a1643c99",
+     "abstract": "A 12b $12 \\text{GS} / \\mathrm{s}$ ADC with an integrated broadband RF VGA is implemented in a 5 nm FinFET process. This combination achieves a programmable input range of 36 dB from $250 \\text{mV}_{\\text{ppd }}$ to $16 \\mathrm{V}_{\\text{ppd }}$ , bandwidth of 8.5 GHz, SNDR of 49 dB, SFDR of 70 dBc (with a $5.1 \\text{GHz},-1 \\text{dBFS}$ input tone), and a single interleaving spur ( $ ) between DC and $\\mathrm{F}_{\\mathrm{s}} / 2$ . Two pipeline-stage architectures, “Flash Early-Trigger” and “Embedded SHA”, enable 6GS/s in a 12b sub-ADC, which is key to achieve two-way interleaving at $12 \\text{GS} / \\mathrm{s}$ .",
+     "authors": [
+      "Haiyang Zhu",
+      "Larry Singer",
+      "R. Kapusta",
+      "D. Kelly",
+      "Tao Pan"
+     ],
+     "more": 16,
+     "cites": 3
+    },
+    {
+     "id": "93807b788439d5c3a8199f3aeef85ada9f880a36",
+     "title": "Medusa: A Quantum-Inspired 200-Variable 1016-Clause Analog k-SAT Solver",
+     "url": "https://www.semanticscholar.org/paper/93807b788439d5c3a8199f3aeef85ada9f880a36",
+     "abstract": "A quantum-inspired analog variable $k$-SAT solver supporting up to 200 variables and 1016 clauses. Enabling techniques include make/break feedback, distributed $k$-SAT logic, digital macro coupling, and feedback optimization. The 28nm CMOS prototype achieves a $4.92 \\mu \\mathrm{s}$ mean solution time and a 19.1nJ mean energy consumption for 50-variable 3-SAT problems with 100% solvability and accuracy, representing $3.5 \\times$ and $3 \\times$ improvements in energy and solution time respectively, compared to the state-of-the-art.",
+     "authors": [
+      "L. Wormald",
+      "Ying-Tuan Hsu",
+      "E. Dikopoulos",
+      "Wei Tang",
+      "B. Datsko"
+     ],
+     "more": 3,
+     "cites": 3
+    },
+    {
+     "id": "922d1d2b1d3ceae8c4bfc6c2704d97325b1fb54d",
+     "title": "8.9 A 72Gb/s/pin Single-Ended Simultaneous Bi-Directional Transceiver with C-Peaking Leakage Cancellation and Dual-Loop Hybrid Impedance Calibration for Chiplet Interfaces",
+     "url": "https://www.semanticscholar.org/paper/922d1d2b1d3ceae8c4bfc6c2704d97325b1fb54d",
+     "abstract": "This paper presents a 72Gb/s/pin single-ended simultaneously bi-directional (SBD) TRX in 28nm CMOS. Capacitive peaking leakage cancellation (CPLC) suppresses the high-frequency leakage due to the main and hybrid driver mismatch in SBD links by 63%. Dual-loop hybrid impedance calibration reduces the coefficient errors of the hybrid circuits under PVT variations by 92%. The TRX achieves a 72Gb/s data rate with an eye-opening of 0.45UI and 243mV and an energy efficiency of 1.5pJ/b.",
+     "authors": [
+      "Xu-Xu Cheng",
+      "Hong-Zhi Wu",
+      "Zheng-Hao Li",
+      "Wei-Tao Wu",
+      "Xiong-Shi Luo"
+     ],
+     "more": 2,
+     "cites": 3
+    },
+    {
+     "id": "870977800e97ca799614511caf5a9809fb2e3884",
+     "title": "A 2×500Gb/s Monolithic Silicon-Photonic DWDM PAM-4 Transceiver in 45nm CMOS SOI",
+     "url": "https://www.semanticscholar.org/paper/870977800e97ca799614511caf5a9809fb2e3884",
+     "abstract": "This work presents a monolithic $2 \\times 5 \\lambda$ DWDM microring transceiver in 45 nm CMOS SOI delivering $2 \\times 500 \\text{Gb} / \\mathrm{s}$ ($100 \\text{Gb} / \\mathrm{s}$ PAM-4/channel). The transceiver features a low-noise TIA with Q-tamed CTLE, a high-speed MRM driver, and a PWM-based IL-adjustable wavelength- locking circuit. V-groove and a PSR-to-CRR front end enable low coupling loss and tight $\\lambda$-spacing. Through electro-photonic co-design, the transceiver achieves an efficiency $<2.5 \\text{pJ} / \\mathrm{b}$ at $100 \\text{Gb} / \\mathrm{s}$ per channel in end-to-end loopback.",
+     "authors": [
+      "Zi'ang Xu",
+      "Ya-Long Lin",
+      "Jin-Xuan Jin",
+      "Zhen-Kai Ye",
+      "Da-Cheng Xu"
+     ],
+     "more": 4,
+     "cites": 3
+    },
+    {
+     "id": "70e03990e0c6fb558f2851674bf37dfab7d5f214",
+     "title": "A 12nm 4Mb 104.56-to-137.75TFLOPS/W Charge-Trap Transistor-Based Computing-in-Memory Macro Using Analog-Predict-Digital-Compute for AI Edge Devices",
+     "url": "https://www.semanticscholar.org/paper/70e03990e0c6fb558f2851674bf37dfab7d5f214",
+     "abstract": "Previous non-volatile CIM (nvCIM) macros suffer from low storage density, unnecessary multiply-and-accumulate (MAC) operations, and large hardware cost for floating point computations. A 4Mb CTT nvCIM macro, fabricated in 12nm CMOS, supports INT/FP4 MAC operations with the analog-predict-digital-compute scheme for power saving, achieving an energy-efficiency of 137.75TFLOPS/W and >40 times improved density FoM (storage density×computing density).",
+     "authors": [
+      "Jun-Zhe Shen",
+      "Zhi-Dao Zhou",
+      "Wenfeng Zha",
+      "Zhi Li",
+      "Wei-Zeng Li"
+     ],
+     "more": 10,
+     "cites": 3,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "4dcd1e4f201ee010e61ce22b0d4ac906b51ec4e1",
+     "title": "20.4 An Ultra-Compact, Inherently Resilient FR3 Source-Follower Power Amplifier with 4:1 VSWR Resilience and RIMD Immunity for Large-Scale SATCOM and 6G Phased Arrays",
+     "url": "https://www.semanticscholar.org/paper/4dcd1e4f201ee010e61ce22b0d4ac906b51ec4e1",
+     "abstract": "This paper presents a source-follower power amplifier (PA) designed to combat high VSWR and reverse intermodulation distortion (RIMD) in phased arrays. Its inherently low output impedance enables conjugate matching and robust resilience to load variations, mitigating degradation from antenna mismatches up to 4:1 VSWR. The design maintains strong largesignal performance without compromise, proving its suitability for compact, calibration-free integration in large-scale SATCOM and 6G systems.",
+     "authors": [
+      "Mohamed Eleraky",
+      "Jian-Ping Zeng",
+      "Hua Wang"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "4ca5114e1c1522a33688cc768110cd697abb8e86",
+     "title": "23.2 A 2-Channel 800Gb/s Transceiver for Coherent-Lite Applications with <300ns Latency in 5nm FinFET",
+     "url": "https://www.semanticscholar.org/paper/4ca5114e1c1522a33688cc768110cd697abb8e86",
+     "abstract": "A full transceiver suitable for coherent-lite optical communications over 2-to-20km distances is presented. The low-latency transceiver combines the advantages of advanced coherent modulation with the benefits and manufacturing scale of O-band optics to deliver a power-and cost-effective module. Fabricated in 5 nm FinFET, it comprises two $400 ~\\text{Gb} / \\mathrm{s} / \\lambda$ transmitters and receivers to realize a 2 -channel DP-16QAM $800 ~\\text{Gb} / \\mathrm{s}$ link tailored to the market of distributed campus data center interconnects.",
+     "authors": [
+      "M. Sosio",
+      "C. Nani",
+      "E. Monaco",
+      "N. Ghittori",
+      "D. Albano"
+     ],
+     "more": 27,
+     "cites": 3
+    },
+    {
+     "id": "3d317974691dd77a506250a74530cbb3beba6b4f",
+     "title": "30.9 A 147TOPS/W, 250TOPS/mm2, Fully Synthesizable, Digital Compute-in-Memory Accelerator Supporting INT8×INT8 with Zero-Point Quantization in Intel 18A Technology",
+     "url": "https://www.semanticscholar.org/paper/3d317974691dd77a506250a74530cbb3beba6b4f",
+     "abstract": "A fully synthesizable DCiM on-die accelerator with 128 input channels, 32 output channels, and 2 weight sets, supporting zero-point-quantized INT8×INT8 computation, is fabricated in Intel 18A technology and occupies $0.0856 \\text{mm}^{2}$. The DCiM accelerator operates at 2.62 GHz for a supply voltage of 1.1 V, and 25 °C, achieving a peak area-efficiency of $250 \\text{TOPS} / \\text{mm}^{2}$. Robust operation of DCiM is maintained down to $400 \\text{mV}, 25^{\\circ} \\mathrm{C}$, where it delivers a peak energy-efficiency of 147TOPS/W at 25% input activity, with a power consumption of 6.1 mW.",
+     "authors": [
+      "A. Agarwal",
+      "S. Hsu",
+      "M. Anders",
+      "A. Raha",
+      "D. Mathaikutty",
+      "R. Krishnamurthy"
+     ],
+     "cites": 3,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2a9f8d8655001d7b31d2ec5fb9ad07ddc688bd7b",
+     "title": "12.1 A 74fs-Jitter, -59dBc-Spur Fractional-N DPLL Using a Supply-Resilient Time-Amplifying Dual-Ramp DTC",
+     "url": "https://www.semanticscholar.org/paper/2a9f8d8655001d7b31d2ec5fb9ad07ddc688bd7b",
+     "abstract": "This work presents a fractional-N digital PLL that employs a supply-resilient, time-amplifying dual-ramp DTC, which offers $8 \\times$ time amplification and maintains its linearity under supply variations. Additionally, a DTC code-randomization technique is included to enhance the DTC gain-calibration accuracy and convergence speed at near-integer channels. The PLL achieves $<-59 \\text{dBc}$ fractional spurs and 74fs rms jitter for a stable supply and 88.5fs rms jitter for a $29 \\text{mV} \\mathrm{V}_{\\text{rms}}, 10 \\text{MHz}$-bandwidth supply noise.",
+     "authors": [
+      "Rishabh Gurbaxani",
+      "C. Vaucher",
+      "M. Babaie"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "1f79ee150ef1c014230b50955af451768e463f74",
+     "title": "22.2 A 16-Channel Low-Power Cryo-CMOS Flux Control Pulse Generator ASIC in 14nm FinFET Technology",
+     "url": "https://www.semanticscholar.org/paper/1f79ee150ef1c014230b50955af451768e463f74",
+     "abstract": "This work presents a 16-channel flux pulse generator ASIC for qubit control in 14nm FinFET technology consuming $<7 \\text{mW}$ per channel. Multiple 10b sub-DACs operating at different rates (up to $1 \\text{GS} / \\mathrm{s}$) are used to realize a pulse generator with 14b level resolution and IIR precompensation. A custom SERDES designed for $<1 \\text{mW}$ power dissipation enables offchip $2 \\text{Gb} / \\mathrm{s}$ (up) and $250 \\text{Mb} / \\mathrm{s}$ (down) communications. Multi-qubit control is demonstrated, and measured error-per-2-qubit-gate is as low as 0.0017.",
+     "authors": [
+      "K. Tien",
+      "D. Frank",
+      "J. Bulzacchelli",
+      "P. Rosno",
+      "D. Moertl"
+     ],
+     "more": 25,
+     "cites": 3
+    },
+    {
+     "id": "173048ca70476688041bffeb42247d9d68a2a687",
+     "title": "30.6 A 16Mb 166.8TOPS/W Near-Memory Phase-Domain-Computing Ferroelectric NAND Flash for Approximate Nearest Neighbor Search on Edge Devices",
+     "url": "https://www.semanticscholar.org/paper/173048ca70476688041bffeb42247d9d68a2a687",
+     "abstract": "Previous near-memory computing (NMC) or in-memory-computing (IMC) NANDs suffers from limited IO width, large energy-delay-product, and an inability to support diverse vector formats. This work presents a fabricated 16Mb near-memory phase-domain-computing (NM-PDC) FeNAND chip can compute the 512 similarity distances between 256-dimensional 4b vectors in a single search operation, achieving 166.8TOPS/W energy efficiency and a $12.8 \\times$ reduction in end-to-end search latency.",
+     "authors": [
+      "Wei-Zeng Li",
+      "Bo-Han Wang",
+      "Zhi-Dao Zhou",
+      "Jun-Yu Zhu",
+      "Zhi Li"
+     ],
+     "more": 9,
+     "cites": 3
+    },
+    {
+     "id": "0dcb07fcef29ac388190f8ab455d142e8605285f",
+     "title": "30.4 A 28nm 106.85TOPS/W and 77.68TFLOPS/W CIM Macro with Stage-Wise-Enabled Lossless Compressors Based on Sign-Bit-Embedded Transition-Counting-Lines for Edge-AI Devices",
+     "url": "https://www.semanticscholar.org/paper/0dcb07fcef29ac388190f8ab455d142e8605285f",
+     "abstract": "This paper proposes a bit-parallel digital CIM macro featuring a lossless compressor based on transition-counting-lines (TCLs) for bit-column addition. The bus TCL incorporates signbit extension to support signed 2's-complement MAC operations with minimal area overhead. A stage-wise enabling circuit prevents unnecessary toggling of adders, improving energy efficiency by 42%. Leveraging these techniques, the proposed CIM macro, which is fabricated in 28nm CMOS, achieves 106.85TOPS/W for INT8 operations and 77.68TFLOPS/W for BF16 operations.",
+     "authors": [
+      "Li-Chen Feng",
+      "Yun-Long Liu",
+      "Lin Wu",
+      "Dong Li",
+      "Zhang-Ming Zhu"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "03ee18243866e29cb389c5f61ef5a2722207cc56",
+     "title": "20.5 A 24-to-27.5GHz Self-Adaptive Load-Modulated Balanced Amplifier for Integrated Communication, Sensing, and Power Transfer Scenarios",
+     "url": "https://www.semanticscholar.org/paper/03ee18243866e29cb389c5f61ef5a2722207cc56",
+     "abstract": "A 24-to-27.5GHz self-adaptive load-modulated balanced amplifier (SALMBA) is proposed for 6G integrated communication, sensing, and power-transfer scenarios. Based on the proposed self-adaptive power divider, the power divide ratio can dynamically change according to the input power levels, and the back-off PAE and saturated performance of the SALMBA can be significantly improved. The SALMBA achieves the saturated PAE of 28.5 to 33%, and 10 dB OPBO PAE of 15.3 to 22.1% over 24 to 27.5 GHz.",
+     "authors": [
+      "Lu-Qi Yu",
+      "Peng Chen",
+      "Yu-Cheng Yu",
+      "Gao-Jing Zhang",
+      "Xiao-Yu Lu"
+     ],
+     "more": 5,
+     "cites": 3
+    },
+    {
+     "id": "ff6fd97f2385b45fc9e112f6dd5656d4990d6bf8",
+     "title": "A Quad-Chiplet AI SoC with Full-Chip Scalable Mesh Over 16Gb/s UCIe-Advanced Die-to-Die Interface for Large-Scale AI Inferencing",
+     "url": "https://www.semanticscholar.org/paper/ff6fd97f2385b45fc9e112f6dd5656d4990d6bf8",
+     "abstract": "A 4nm-based quad-chiplet with an advanced packaged LLM accelerator achieving 56.8TPS on LLaMA v3.3 70B with single-batch 2k/2k input/output sequences. The architecture combines chiplet-based design, low-latency die-to-die interfaces, unified mixed-precision compute, holistic synchronization, and HBM3E with advanced power schemes to sustain bandwidth, capacity and thermal stability. The SoC integrates four NPU chiplets, four HBM3E modules, and four ISCs for stable power delivery.",
+     "authors": [
+      "Chang-Hyo Yu",
+      "Jae-Wan Bae",
+      "Jinseok Kim",
+      "Hongyun Kim",
+      "Wongyu Shin"
+     ],
+     "more": 40,
+     "cites": 2,
+     "topics": [
+      "npu",
+      "llm"
+     ]
+    },
+    {
+     "id": "ff505f1873cead998a858c3ef88a3b5bf07f6245",
+     "title": "25.2 A 28nm 0.48mJ/boot Torus FHE Processor for Arbitrary Computation on Encrypted Data",
+     "url": "https://www.semanticscholar.org/paper/ff505f1873cead998a858c3ef88a3b5bf07f6245",
+     "abstract": "This work presents a $3.24 ~\\text{mm}^{2}$ torus fully homomorphic encryption (FHE) processor fabricated in 28 nm CMOS, featuring: 1) a security-preserving low-bit-width torus quantization with keys hints reducing latency by $62 \\%, 2$) a divide-and-conquer innovative polynomial multiplication engine improving energy efficiency by 29%, and 3) a conflict-free atomic swizzling with full-depth pipelining reducing memory size by 96%. It delivers $196 \\times$ higher energy efficiency in bootstrapping compared to a CPU.",
+     "authors": [
+      "Xing-Long Yu",
+      "Yi Sun",
+      "Yi-Fan Zhao",
+      "Hong-Lin Kuang",
+      "Song Wang"
+     ],
+     "more": 2,
+     "cites": 2
+    },
+    {
+     "id": "eff4ea60292a7fbe3db80e64335255c429e49be8",
+     "title": "30.5 A 16nm 72kb 120.5TFLOPS/W Versatile-Format Dual-Representation Gain-Cell CIM Macro for General Purpose AI Tasks",
+     "url": "https://www.semanticscholar.org/paper/eff4ea60292a7fbe3db80e64335255c429e49be8",
+     "abstract": "Diverse AI workloads require flexible data representations and numerical formats. In this work, we present a reconfigurable 2's-complement and sign-magnitude scheme integrated within a versatile-format CIM macro supporting MX, LNS, FP, and INT for MAC operations. Implemented in a 16 nm 72 kb gain-cell array, the macro achieves record energy efficiency (120.5TFLOPS/W) and throughput density $(3.18 \\text{TOPS} / \\text{mm} 2)$ in MXINT8 mode.",
+     "authors": [
+      "Jen-Chun Tien",
+      "W. Khwa",
+      "Le-Jung Hsieh",
+      "Tsung-Han Lou",
+      "Jyun-Cheng Bai"
+     ],
+     "more": 16,
+     "cites": 2
+    },
+    {
+     "id": "ead9143caac8e0b593e64c0b1d193a1b502945e5",
+     "title": "25.6 A 17%/27% Area-/Energy-Overhead Glitch-Transition Secure SHA-3 Engine Fusing Dual-Rail Precharge Logic and Asymmetric Masking",
+     "url": "https://www.semanticscholar.org/paper/ead9143caac8e0b593e64c0b1d193a1b502945e5",
+     "abstract": "This 0.046 mm2 SHA-3 engine demonstrates overheads of only 17% area, 27% energy, and 0% latency while achieving provable glitch- and transition-robust security (power/EM TVLA MTD $>100 \\mathrm{M}$). Glitch-free DPL reduces masked states by $3 \\times$, resulting in a $72,950 \\mu \\mathrm{m}^{2}$ register area reduction and lower logic energy. LMDPL refresh preserves secure asymmetric-share mapping. Masked transitions enable partial replacement of DPL with SRL, saving $50,852 \\mu \\mathrm{m}^{2}$ in registers, precharge gates, and multiplexers.",
+     "authors": [
+      "Cankun Zhao",
+      "Hanyue Shui",
+      "Bo-Han Yang",
+      "Wen-Ping Zhu",
+      "Yuluan Cao"
+     ],
+     "more": 10,
+     "cites": 2
+    },
+    {
+     "id": "e08022f50414ceecfa8e194a194e5bee1017f78d",
+     "title": "Powering the AI Supercycle: Design for AI and AI for Design",
+     "url": "https://www.semanticscholar.org/paper/e08022f50414ceecfa8e194a194e5bee1017f78d",
+     "abstract": "The AI supercycle is rapidly increasing demand for compute performance and scalability across all levels, from data centers to edge devices. By 2030, the semiconductor total addressable market (TAM) is projected to reach $1.2\\ \\mathrm{T}$ with electronic systems at $5.2\\ \\mathrm{T}$. With silicon designs surpassing 200 billion transistors and chiplet-based architectures becoming common, traditional electronic-design-automation (EDA) workflows are insufficient. This plenary discusses how agentic AI can be applied to complex silicon and system design tasks through multi-agent orchestration and iterative reasoning, outlining a framework for its use in EDA solutions, highlighting some of the…",
+     "authors": [
+      "A. Devgan"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "ddc1f3bfad6d079bebe694dae2338b5b668c22b3",
+     "title": "32.2 A PVT-Robust Frequency-Scalable Fully Dynamic ΔΣ ADC with Bottom-Plate Level Shift",
+     "url": "https://www.semanticscholar.org/paper/ddc1f3bfad6d079bebe694dae2338b5b668c22b3",
+     "abstract": "A fully dynamic calibration-free $\\Delta \\Sigma$ ADC using capacitive-degeneration integrators with bottom-plate level shift (BPLS) is presented. BPLS samples negative charge to reduce threshold-voltage dependence, improve settling, and cancel kT/C noise, enabling 0.5pF sampling capacitance. The ADC achieves 91.7dB peak SNDR and 95.6dB DR with $10.1 \\mu \\mathrm{W}$ at 10kHz bandwidth (BW). Up to 40kHz BW, the worst-case DR degradation is $\\leq 2 \\text{dB}$ under $\\pm 10 \\% \\mathrm{V}_{\\text{DD}}$ or −40 to 100°C. $\\text{FoM}_{\\mathrm{S}, \\text{DR}}$ is 185.6 dB (10 kHz BW) and $>184 \\text{dB}$ (1-to-40kHz BW).",
+     "authors": [
+      "T. Kaneko",
+      "Hideaki Ishida",
+      "Yuzuru Yamaki",
+      "Satoshi Takehara",
+      "U. Moon"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "dcd02b3260a538ca2c5f170350479a45cce70ff5",
+     "title": "19.6 A 68%-Peak-Efficiency Single-Transformer Multi-Output Isolated DC-DC Converter with a Regulated Negative Rail",
+     "url": "https://www.semanticscholar.org/paper/dcd02b3260a538ca2c5f170350479a45cce70ff5",
+     "abstract": "This paper presents a single-transformer multi-output isolated DC-DC converter generating three regulated rails $(+15 ~\\mathrm{V},-5 ~\\mathrm{V}$, and +5 V) from wide $12 / 24 ~\\mathrm{V}$ inputs. By sharing a common secondary winding in a dual-doubler rectifier configuration, the design achieves three outputs using only four power transistors. Additionally, a reconfigurable two-mode inverter ensures high efficiency across both input voltage conditions. The converter reaches a peak efficiency of 68% with maximum output power of 2.5W.",
+     "authors": [
+      "Qi'ao Huang",
+      "Dongfang Pan",
+      "Weiwei Xu",
+      "Yong-Le Zhang",
+      "Lin Cheng"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "da137322901e8f24865aa184e2907ff9a2d9985c",
+     "title": "OmniCrypt: A 435.86M-GOPS/W Bootstrappable Multi-Scheme FHE Accelerator with on-Chip Data Generation for Privacy-Preserving Computation",
+     "url": "https://www.semanticscholar.org/paper/da137322901e8f24865aa184e2907ff9a2d9985c",
+     "abstract": "OmniCrypt is a silicon-proven multi-scheme FHE accelerator that supports both bootstrapping and scheme switching. Fabricated in 28nm CMOS (12.96 mm2), it integrates three specialized engines for efficient external product computation, on-chip data generation, and the SAM3 modular multiplier to minimize memory and compute overhead. OmniCrypt achieves 252.8M-GOPS, 19.5M-GOPS/mm2, and 435.9 M-GOPS/W, delivering the highest CKKS bootstrapping throughput and $107 \\times$ CPU speedup in application benchmarks.",
+     "authors": [
+      "Adiwena Putra",
+      "Hyunjun Cho",
+      "Sungwoong Yune",
+      "C. M. Duong",
+      "Jaeho Jeon",
+      "Joo-Young Kim"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "d6e2242b25919dd72f2b679b54499d069b712df4",
+     "title": "22.3 A Multi-Qubit Cryo-CMOS SoC with Polar-Based Electron-Spin and PDM-Based Nuclear-Spin Controllers for Color Centers in Diamond",
+     "url": "https://www.semanticscholar.org/paper/d6e2242b25919dd72f2b679b54499d069b712df4",
+     "abstract": "Co-integrating a cryo-CMOS SoC with nitrogen-vacancy (NV) centers in diamond enables a scalable quantum platform. This work introduces a combined Class-DE RFDAC and classD PDM driver for multi-qubit electron- and nuclear-spin control. A switch allows shared coil driving enabling multi-band 2.5-3.2GHz(1.9-2.1MHz), large-current 70mA(38mA), highRabi frequency 2.31MHz(1.93kHz) and high-fidelity 99.34(3)%(99.78(2)%) electron(nuclear) quantum logic gates with decoupled coherence times >50ms.",
+     "authors": [
+      "Niels Fakkel",
+      "L. Enthoven",
+      "M. A. Elbadry",
+      "H. B. van Ommen",
+      "M. van Riggelen"
+     ],
+     "more": 4,
+     "cites": 2
+    },
+    {
+     "id": "c5c7e310e2c9dbd92a27a916195b8aa230761458",
+     "title": "5.2 A 28GHz Frequency-Diverse Sub-Array TX with Secret Phase Keys and Antenna Subset Modulation for Eavesdropping-Resilient Wireless Communication",
+     "url": "https://www.semanticscholar.org/paper/c5c7e310e2c9dbd92a27a916195b8aa230761458",
+     "abstract": "Prior works on physical-layer eavesdropping protection only addressed off-axis Eve. This paper presents the first TX to defend against both main-beam and off-axis Eves. Incorporating three key components: frequency-diverse sub-arrays, secret phase keys, and antenna subset modulation, the 28 GHz TX demonstrates highly scrambled constellations for all Eves, while the legitimate RX's reception remains intact ($\\sim 6 \\% \\text{EVM}_{\\text {rms }}$), with only 2% DC power overhead compared to a standard phased-array TX.",
+     "authors": [
+      "Qiang Zhou",
+      "Yu-Min Su",
+      "Hao Guo",
+      "Yao-Long Hu",
+      "Kai-Yuan Yang",
+      "Tai-Yun Chi"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "c48c61886d73a2f9a4d068583ce4bdb7dc7717b1",
+     "title": "31.7 LUT-SSM: A 99.3TFLOPS/W LUT-Based State-Space Model Accelerator Using Energy-Efficient Element-Wise Layer Fusion and LUT-Friendly Weight-Only Quantization",
+     "url": "https://www.semanticscholar.org/paper/c48c61886d73a2f9a4d068583ce4bdb7dc7717b1",
+     "abstract": "State-space models (SSMs) and weight-only quantization alleviate huge external memory access with a minimal accuracy degradation. To support both efficiently, we propose LUTSSM, a LUT-based SSM accelerator with a many-to-many LUT-ACC and an element-wise (EW) layer fusion. LUT-SSM efficiently supports INT-FP GEMM and sequential EW operations in the SSM blocks. Fabricated in 28nm FD-SOI, LUT-SSM achieves 99.3TFLOPS/W peak efficiency and 96.1TFLOPS/W on Mamba 1.4B, improving energy efficiency by $1.28 \\times$ over recent designs.",
+     "authors": [
+      "S. Yoo",
+      "D. Kam",
+      "Gunho Park",
+      "Soonhyun Kwon",
+      "Dongsoo Lee",
+      "Youngjoo Lee"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "c1f10416aa2b13136979937181d4d9ba5a4aaabf",
+     "title": "35.2 A 20mg Battery-Free Crystal-Less Miniaturized TX System for Flying Insects Localization with 1.45km Range",
+     "url": "https://www.semanticscholar.org/paper/c1f10416aa2b13136979937181d4d9ba5a4aaabf",
+     "abstract": "A complete, 20mg, battery-free, crystal-less localization tag with a 28nm TX IC, custom antenna, PV cells, and storage cap achieves 0.9m accuracy over 1.45km. Designed for tracking wasps, this system also enables unobtrusive monitoring of other small insects/objects. We deployed a tag on a live wasp and demonstrated full system functionality while the wasp was able to fly normally. The system achieves the longest range, highest long-distance accuracy, and lowest weight, with battery-free operation, among the state-of-the-art entries in the comparison table in Figure 35.2.6.",
+     "authors": [
+      "Yi Shen",
+      "Steve M. Young",
+      "Demba Komma",
+      "R. Strohman",
+      "Rahul Narasimha"
+     ],
+     "more": 6,
+     "cites": 2
+    },
+    {
+     "id": "beb7508ba05f2c5e62d000912c155102b78558a1",
+     "title": "20.11 A 215GHz 8×8 Radiator-Oscillator Array with Robust Coupling Achieving 25.5dBm EIRP and 12.9% FTR",
+     "url": "https://www.semanticscholar.org/paper/beb7508ba05f2c5e62d000912c155102b78558a1",
+     "abstract": "A $215 \\text{GHz} 8 \\times 8$ radiator-oscillator array with robust coupling achieving 25.5dBm average EIRP over a 12.9% continuous frequency tuning range. The proposed coupling scheme, based on distributed coupling through multi-functional networks, achieves robust 2D-scalable coupling over a wide frequency range with sub-nanosecond synchronization. A high-directivity horn-antenna radiation package with a glass superstrate is proposed to achieve a high EIRP and radiation efficiency.",
+     "authors": [
+      "Ahmed Elmenshawi",
+      "Sriram Muralidharan",
+      "M. Hella"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "bc832fb6399e7e1cb49bc23fd01439414c2b0062",
+     "title": "A Sub-Threshold All-NMOS Reconfigurable PUF with Secure Configuration Selection for Stable 6b/Cell",
+     "url": "https://www.semanticscholar.org/paper/bc832fb6399e7e1cb49bc23fd01439414c2b0062",
+     "abstract": "In this work, a reconfigurable PUF featuring secure configuration selection is presented. Without exposing secret PUF data, it achieves 6 stable bits per cell (b/cell) and “zero” bit error $(<6.5 \\mathrm{E}-8 \\text{BER})$ across 0 to $70^{\\circ} \\mathrm{C}$ and 0.6 to 0.8 V. The area per effective bit is only 253F2. Operating in the sub-threshold region, the PUF achieves low energy consumption of $16.8 \\text{fJ} / \\mathrm{b}$. The all-NMOS bitcell structure mitigates long-term NBTI aging, which is verified through a 45-hour accelerated stress test.",
+     "authors": [
+      "Shufan Xu",
+      "Kun-Yang Liu",
+      "Lando Chan",
+      "Hironori Tagawa",
+      "H. Shinohara",
+      "Kiichi Niitsu"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "b8587cbb0adfd9879e1df806e14f07c5dde31df1",
+     "title": "A Radiation-Hardened Self-Healing CMOS Imager with Online Pixel/Logic Annealing and Tile-Adaptive Compression for Space Applications",
+     "url": "https://www.semanticscholar.org/paper/b8587cbb0adfd9879e1df806e14f07c5dde31df1",
+     "abstract": "CMOS imagers in space suffer radiation-induced faults and downlink bandwidth limits. This work presents an 180 nm self-healing imager with localized online thermal annealing for both pixels and logic, as well as adaptive ROI-lossless compression for 75.5% data reduction. Measurements show $4.82 \\times / 3.97 \\times$ reductions in pixel/logic leakage and nearly full image recovery after 20kGy X-ray exposure, enabling continuous, robust space imaging.",
+     "authors": [
+      "Quan Cheng",
+      "Zheng-Ke Yang",
+      "Hao-Yuan Li",
+      "Qiu-Feng Li",
+      "Zhen Kong"
+     ],
+     "more": 6,
+     "cites": 2
+    },
+    {
+     "id": "b7bb6025c10d22bb7f648f179ce5b938a8c19345",
+     "title": "A 3nm 0.167fJ/b 5.27Mb/mm2 Configurable TCAM with Macro-Wise Pipelined Search Methods for Automotive Applications",
+     "url": "https://www.semanticscholar.org/paper/b7bb6025c10d22bb7f648f179ce5b938a8c19345",
+     "abstract": "This paper presents a TCAM design that includes a bank-less small-grain TCAM-macro compiler, a configurable soft-macro generator, selective macro-wise pipelined search techniques, and a split data-bus architecture for ECC. The proposed TCAM achieves 0.167fJ/b search energy and 5.27Mb/mm2 density with a 512-entry and 256b search key configuration in a 3nm bulk Fin-FET process technology for automotive network applications.",
+     "authors": [
+      "Shun Nagata",
+      "Yohei Sawada",
+      "K. Takiguchi",
+      "M. Morimoto",
+      "Shinji Tanaka"
+     ],
+     "more": 4,
+     "cites": 2
+    },
+    {
+     "id": "acc72fe1ad46dc0462bfd361a5b3dda98fcff5f8",
+     "title": "A 77GHz 8-bit CMOS Phase Shifter Adopting a Nested-Vector-Based Error Correction with 0.33°/0.07dB RMS-Error for MIMO Radar Applications",
+     "url": "https://www.semanticscholar.org/paper/acc72fe1ad46dc0462bfd361a5b3dda98fcff5f8",
+     "abstract": "In this paper, we present a 77GHz 8-bit nested vector-sum phase shifter in 28nm CMOS. The architecture performs vector modulation by splitting a single outer vector into two inner vectors generated by a two-stage I/Q coupler. Owing to its insensitivity to I/Q mismatch and the peak error smoothing technique, the phase shifter achieves 0.33° and 0.065dB rms phase and gain errors while occupying a core area of 0.17mm2.",
+     "authors": [
+      "Geon-Ho Park",
+      "Byeong-Taek Moon",
+      "Kyung-Hwan Kim",
+      "Doyoon Kim",
+      "Go-Eun Baek"
+     ],
+     "more": 3,
+     "cites": 2
+    },
+    {
+     "id": "a6dc5ec4a1208bf3a29576633da61be554283f42",
+     "title": "26.5 An Inductor-at-Middle Hybrid Buck Converter with Shared Power-Signal Path for Distributed Vertical Power Delivery",
+     "url": "https://www.semanticscholar.org/paper/a6dc5ec4a1208bf3a29576633da61be554283f42",
+     "abstract": "This work presents an inductor-at-middle hybrid buck converter for high-current density vertical power delivery, reusing the power inductors as signal feedback paths. The proposed switching-bus-multiplexing control reuses the power path to carry a feedback signal, mitigating the challenges in sophisticated signal and power network co-design for pinintensive distributed power delivery networks. The prototype achieves a vertical current density of $3.17 \\mathrm{A} / \\text{mm}^{2}$.",
+     "authors": [
+      "Zhong-Yao Zhu",
+      "Jun-Wei Huang",
+      "Zhibang Song",
+      "Zhe-Wen Yu",
+      "Shou-Sheng Han"
+     ],
+     "more": 2,
+     "cites": 2
+    },
+    {
+     "id": "a5d3e2fd1a0cd3c0573c43d0a924bd6c076a8b02",
+     "title": "21.3 A Temperature- and Aging-Compensated TMR Current Sensor with ±0.13% Sensitivity Variation from −40°C to 120°C",
+     "url": "https://www.semanticscholar.org/paper/a5d3e2fd1a0cd3c0573c43d0a924bd6c076a8b02",
+     "abstract": "This paper presents a TMR-based contactless current sensor that mitigates sensitivity drift due to temperature and aging. The proposed sensitivity stabilization loop continuously adjusts the TMR sensitivity, making residual drift dependent only on the on-chip curvature- corrected current reference (IREF). A built-in stress sensor is used to further compensate the aging-induced drift of IREF. These techniques achieve ± 0.13% sensitivity variation from −40° C to 120° C and reduce the aging drift to 0.1% at 25° C.",
+     "authors": [
+      "Tian-Xiang Qu",
+      "Nan Wang",
+      "Kai-Wen Zhou",
+      "Jia-Yao Liu",
+      "Long-Xi Xiang"
+     ],
+     "more": 4,
+     "cites": 2
+    },
+    {
+     "id": "a23228e26dd63eab57b9f4d38d241978a1a417ed",
+     "title": "14.1 THz-TSI: A 0.33pJ/b 264Gb/s Through-Silicon Interconnect Module for 3D Integration Utilizing Terahertz Coupling",
+     "url": "https://www.semanticscholar.org/paper/a23228e26dd63eab57b9f4d38d241978a1a417ed",
+     "abstract": "A through-silicon interconnect module for 3D integration utilizing THz coupling is presented, which achieves a record high data rate of $264 ~\\text{Gb} / \\mathrm{s}$ and efficiency of $0.33 \\text{pJ} / \\mathrm{b}$. Both bidirectional point-to-point link and broadcast mode are successfully demonstrated. This scheme offers highly competitive bandwidth and density with significantly simpler fabrication and lower cost. Furthermore, its high flexibility enables real-time adjustable interconnect topology to effectively reduce latency.",
+     "authors": [
+      "Chen Jiang",
+      "Xiao-Di Feng",
+      "Xiao-Han Shen",
+      "Chi-Xiao Chen",
+      "Qi Liu"
+     ],
+     "more": 2,
+     "cites": 2
+    },
+    {
+     "id": "a0e5be25a298845826885ec009c166fecd76a203",
+     "title": "A High Back-Off Efficiency Unequal-Stacked Doherty Power Amplifier Achieving 16.7dBm Pavg in a 22nm FDSOI CMOS Technology for 5G FR2 Applications",
+     "url": "https://www.semanticscholar.org/paper/a0e5be25a298845826885ec009c166fecd76a203",
+     "abstract": "This paper proposes an unequal-stacked Doherty power amplifier. The proposed Doherty structure consists of a common-source topology for the carrier amplifier and an N-stacked topology for the peaking amplifier with a theoretically determined quarter-wave line. Thanks to the proposed Doherty structure, the back-off efficiency is enhanced. With a 5 GNR 64-QAM OFDM 100 MHz signal, the $\\mathrm{P}_{\\text{avg }}$ and $\\text{PAE}_{\\text{avg }}$ exceed 15.8 dBm and 16.9%, respectively, from 24 to 28 GHz with the EVM of −25 dB.",
+     "authors": [
+      "Seungwon Park",
+      "Jooseok Lee",
+      "Seungjae Baek",
+      "Taewan Kim",
+      "Yi-Fei Chen"
+     ],
+     "more": 2,
+     "cites": 2
+    },
+    {
+     "id": "976608e51d62b0c6c24678b9c78a5a8df6c7e445",
+     "title": "31.9 Alpha-Vision: A Real-Time Always-on Vision Processor with 787µs Face Detection Latency in <5mW",
+     "url": "https://www.semanticscholar.org/paper/976608e51d62b0c6c24678b9c78a5a8df6c7e445",
+     "abstract": "ALPhA-Vision is an always-on low-power subsystem for DNN-inference-based vision tasks in edge SoCs. Flexible and programmable, the subsystem supports CNN and ViT inference and employs hardware/software co-design to enable fully end-to-end execution with no external memory accesses. Fine-grained power management features to mitigate leakage enable the subsystem to perform face detection with 787µs latency and 99.3% detection accuracy with 4.6 mW average power at 60fps.",
+     "authors": [
+      "Ben Keller",
+      "Rangharajan Venkatesan",
+      "Steve Dai",
+      "Jason Clemons",
+      "Matthew Fojtik"
+     ],
+     "more": 7,
+     "cites": 2
+    },
+    {
+     "id": "93b960b5d8fb7442a02028464c79c92e1c4232e9",
+     "title": "A 0.65-to-1V-VDD 10.5-to-11.85GHz Fractional-N Sampling PLL Achieving 71.47fs Integrated Jitter and <-60dBc Near-Integer Fractional Spur in 40nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/93b960b5d8fb7442a02028464c79c92e1c4232e9",
+     "abstract": "This paper presents a 0.65-to-$1 \\mathrm{V}, 10.5$-to-11.85 GHz wide-$\\mathrm{V}_{\\text{DD}}$-range (WV) fractional-N sampling PLL. The QE-reduction WV SPD, high-linearity 2-stage DTC, and DCC-aided QE dithering method are proposed to address the issue of poor phase noise at low $\\mathrm{V}_{\\text{DD}}$, reliability at regular $\\mathrm{V}_{\\text{DD}}$, nonlinearity, and convergence issues at small fractional FCWs. The 40 nm prototype achieves 71.47fs jitter, −251.8 dB FoM, and $<-60 \\text{dBc}$ near-integer spur.",
+     "authors": [
+      "Yixi Li",
+      "Jun-Jie Chen",
+      "Xinyu Shen",
+      "Jie Yang",
+      "Jian Liu"
+     ],
+     "more": 3,
+     "cites": 2
+    },
+    {
+     "id": "90a93b78c26ee38d669cc4e519baeabbecbcb8f9",
+     "title": "21.4 A Background-Calibrated NPN-Based Temperature Sensor with 0.05°C ($3 \\sigma$) Inaccuracy from −70°C to 125°C",
+     "url": "https://www.semanticscholar.org/paper/90a93b78c26ee38d669cc4e519baeabbecbcb8f9",
+     "abstract": "In this work, an NPN-based temperature sensor is presented that introduces a backgroundcalibration scheme to correct all current-domain errors in its front-end. It achieves an inaccuracy of 0.05° C(3 \\sigma) from −70° C to 125° C (RIA=0.05%) after a one-point trim, which represents the state-of-the-art energy efficiency (100fJ.K2) and power supply sensitivity (PSS) (0.004°C/V).",
+     "authors": [
+      "N. Toth",
+      "K. Makinwa"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "8b23148142a4238c1f787d1bbb920046067aa8e4",
+     "title": "A Simultaneous Wireless Power and Full-Duplex Data Transfer System Over a Single Inductive Link Achieving 17/3.4Mb/s and 61.1% Efficiency for Miniature Biomedical Implants",
+     "url": "https://www.semanticscholar.org/paper/8b23148142a4238c1f787d1bbb920046067aa8e4",
+     "abstract": "A single-link wireless power and full-duplex data transfer system is presented. Operating at 40.68MHz, it delivers >50mW maximum output power with 61.1% peak end-to-end efficiency while supporting 17Mb/s uplink using resonance-length keying (RLK) and 3.4Mb/s downlink using instant-carrier-suspension keying (Instant-CSK). The design removes ASK/LSK trade-offs and achieves an aggregate data rate of half the carrier frequency using 180nm TX/RX chips and 15-/8-mm-diameter coils.",
+     "authors": [
+      "Tian-Qi Lu",
+      "Si-Jun Du"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "810e416755638cc9346f00be72a6f0baeb702125",
+     "title": "A 212Gb/s/λ 0.91pJ/b Direct-Drive O-Band Monolithic Coherent Transmitter Based on Carrier-Injection-Mode Mach-Zehnder Modulator",
+     "url": "https://www.semanticscholar.org/paper/810e416755638cc9346f00be72a6f0baeb702125",
+     "abstract": "This work presents an 0-band coherent direct-drive optical transmitter (OTX) in 45 nm CMOS-SOI using a compact 0.4 mm monolithically integrated forward-biased PIN-MZM. A multistage linear driver with shunt peaking, passive equalization and TX-FIR enables 106Gb/s PAM-4 IMDD and $212 ~\\text{Gb} / \\mathrm{s}$ QAM16 coherent signaling. The OTX achieves $0.91 \\text{pJ} / \\mathrm{b}$ electrical power efficiency with a $2.76 \\times$ lower laser power and $5 \\times$ area reduction versus a conventional reverse-biased TW-MZM fabricated on the same die.",
+     "authors": [
+      "A. R. Chowdhury",
+      "Wahid Rahman",
+      "Ahmed ElShater",
+      "Tamer A. Ali",
+      "V. Stojanović"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "7cd0810d6126da21fc9af01b2dc19633a5f46341",
+     "title": "13.4 An Inverse-Designed Passively Coupled N-Path Filter with gm-Boosted Active HBT Switches",
+     "url": "https://www.semanticscholar.org/paper/7cd0810d6126da21fc9af01b2dc19633a5f46341",
+     "abstract": "A $0.8-\\text{to}-2.6 \\text{GHz} \\mathrm{N}$-path filter with $\\mathrm{g}_{\\mathrm{m}}$-boosted HBT switches and inverse-designed nonresonant passive networks is presented to enhance dynamic range and tunability of passively coupled higher-order N-path filters. A hybrid real-binary inverse design algorithm capable of inserting variable-size MIM capacitors in layouts enables synthesis of compact multilayered low-GHz passives. A BiCMOS filter prototype achieves $>15 \\text{dBm}$ P1dB, $<5 ~\\text{dB}$ noise figure and $<4 ~\\text{dB}$ insertion loss across the full tuning range.",
+     "authors": [
+      "Vinay Chenna",
+      "H. Hashemi"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "7ac1a07321f604d0790c6ba2223056e0bb9e7cf6",
+     "title": "A 112Gb/s PAM-4 SBD Transceiver with Mismatch-Compensated 2×VDD Hybrid and Two-Step Echo Canceller in 28nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/7ac1a07321f604d0790c6ba2223056e0bb9e7cf6",
+     "abstract": "A $112 \\text{Gb} / \\mathrm{s}$ PAM-4 simultaneous bidirectional (SBD) transceiver in 28 nm CMOS is presented. It features a hybrid with a $2 \\times$ VDD stacked driver to restore signal swing, a joint delay and slew-rate matching scheme to eliminate dynamic glitches, and a two-step echo canceller to mitigate reflections. The transceiver achieves BER $<1 \\mathrm{E}$-10 over a 12.7 dB loss channel (equivalent to 24.4 dB at Nyquist), with $1.73 \\text{pJ} / \\mathrm{b}$ energy efficiency and an FoM of $0.14 \\text{pJ} / \\mathrm{b} / \\text{dB}$.",
+     "authors": [
+      "Huan-Fa Sun",
+      "Shang-Jie Wei",
+      "Yu Su",
+      "Chen-Yao Cao",
+      "Yu-Jie Zeng"
+     ],
+     "more": 4,
+     "cites": 2
+    },
+    {
+     "id": "7379d68c5ad1129cb4a3748e4d87cd468079dde9",
+     "title": "A Hybrid Bipolar-Output Isolated Converter with +15V/-5V Outputs for SiC Gate Drivers",
+     "url": "https://www.semanticscholar.org/paper/7379d68c5ad1129cb4a3748e4d87cd468079dde9",
+     "abstract": "This paper presents a hybrid bipolar-output isolated (HBO-I) gate-driver power supply (GDPS) that combines a flyback-based TX with primary-side regulation (PSR) and a switched-capacitor-based RX. Even with a compact 1:1 coupled inductor and all 5 V CMOS devices, the HBO-I GDPS delivers bipolar outputs of $+15 \\mathrm{V} /-5 \\mathrm{V}$ from a 5 V input without additional 5 V regulators. Therefore, the HBO-I GDPS attains $\\approx 1 \\text{kV}$ galvanic isolation barrier, robust high CMTI, and 89.23% peak efficiency at 3 W.",
+     "authors": [
+      "Joo-Mi Cho",
+      "Jeong-Hun Kim",
+      "Yong-Sun Lee",
+      "Sung-Wan Hong"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "71799b267e9c2ee18b7a12bbb03b63b78d38973c",
+     "title": "SMoLPU: 122.1µJ/Token Sparse MoE-Based Speculative Decoding Language Processing Unit with Adaptive-Offload NPU-CIM Core",
+     "url": "https://www.semanticscholar.org/paper/71799b267e9c2ee18b7a12bbb03b63b78d38973c",
+     "abstract": "SMoLPU is an energy-efficient MoE-based speculative decoding LLM processor with an NPU-CIM core. It has 3 features: 1) Token-adaptive expert refinement removes redundant expert activations and schedules expert load order, achieving $2.3 \\times/4.2 \\times$ energy efficiency improvement in prefill/decode; 2) An adaptive-offload NPU-CIM core and a top scheduling unit maintain HW utilization under dynamic INT–FP ratios, achieving $3.3 \\times$ lower latency; 3) A reconfigurable DRAM-based LUT-CIM reduces adder tree power/area, while supporting dynamic input size. The LLM processor achieves 43.5% lower energy per parameter than prior SOTA.",
+     "authors": [
+      "Sangwoo Ha",
+      "Jin-Gu Lee",
+      "Youngjin Moon",
+      "Sunjoo Whang",
+      "Wooyoung Jo"
+     ],
+     "more": 6,
+     "cites": 2,
+     "topics": [
+      "npu",
+      "llm"
+     ]
+    },
+    {
+     "id": "70eb15e821c9c3d83c23018527efd15a622d1a15",
+     "title": "31.5 SoulMate: A 9.8mW Mobile Intelligence System-on-Chip with Mixed-Rank Architecture for On-Device LLM Personalization",
+     "url": "https://www.semanticscholar.org/paper/70eb15e821c9c3d83c23018527efd15a622d1a15",
+     "abstract": "This work presents SoulMate, a fully on-device mobile intelligence system-on-chip, integrating retrieval-augmented generation (RAG) and fine tuning of a personal LLM. SoulMate is fabricated in 28nm CMOS with a novel mixed-rank token processing and similarity-aware sequence processing architecture. It demonstrates real-time user interaction consumining only 9.8-to-180.5mW power, and state-of-the-art energy efficiency, such as $26.3 \\mu \\mathrm{J} /$ token for inference and $56.8 \\mu \\mathrm{J} /$ token for fine-tuning.",
+     "authors": [
+      "Seongyon Hong",
+      "Jiwon Choi",
+      "Jeonggyu So",
+      "Nayeong Lee",
+      "Wooyoung Jo"
+     ],
+     "more": 3,
+     "cites": 2,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "672576134b82291fcf9ba6a5d0bfde8f30ca1ae0",
+     "title": "31.2 Revolver: Low-Bit GenAI Accelerator for Distilled-Model and CoT with Phase-Aware-Quantization and Rotation-Based Integer-Scaled Group Quantization",
+     "url": "https://www.semanticscholar.org/paper/672576134b82291fcf9ba6a5d0bfde8f30ca1ae0",
+     "abstract": "Revolver is a low-bit GenAI accelerator that enables reasoning and multi-turn chat on edge devices under tight memory and power budgets. It introduces Phase-Aware Precision Selection (PAPS) with Multi-Precision Residual Encoding (MPRE) for memory-efficient multi-phase execution, Local Rotation with Harmonic-Aligned Permutation (LR-HAP) for low-cost rotation, and a Sliced Integer-based Dequantization Unit (SIDU) for efficient dequantization, achieving $3.99 \\times$ energy savings and $2.10 \\times$ speedup.",
+     "authors": [
+      "Sang-Jin Kim",
+      "Jungjun Oh",
+      "Byeongcheol Kim",
+      "Yuseon Choi",
+      "Gwangtae Park",
+      "Hoi-Jun Yoo"
+     ],
+     "cites": 2,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "6698ba94885e6f64334a634a9a84d1cc6d0d473a",
+     "title": "A 28nm 47.3TFLOPs/W 894mJ/Inference Visual Autoregressive Accelerator with Differential-Amplifier Speculation and Chain-Reaction-Like Parallel Generation",
+     "url": "https://www.semanticscholar.org/paper/6698ba94885e6f64334a634a9a84d1cc6d0d473a",
+     "abstract": "To accelerate Visual Autoregressive (VAR) applications, this work implements a 28 nm VAR accelerator achieving 47.3TFLOPs/W and <0.6% FID loss. A differential visual attention amplifier speculates critical tokens for selective execution; a full-path optimized MXINT PE adapts to biased data distribution; and, a chain reaction-like parallel generation exploits spatial correlation. The $5.76 \\text{mm}^{2}$ chip runs at 400 MHz, accelerating DeiT/ViT VAR by $37.6 \\times$ with $2.75 \\text{TFLOPs} / \\text{mm}^{2}$ area efficiency.",
+     "authors": [
+      "Zhi-Heng Yue",
+      "Xujiang Xiang",
+      "Jia-Mu Fu",
+      "Shaojun Wei",
+      "Yang Wang"
+     ],
+     "more": 2,
+     "cites": 2
+    },
+    {
+     "id": "64910427fceec5d210ef3d43910cb1031f95ce30",
+     "title": "17.2 the STM32N6 Microcontroller: Enabling Intelligent Edge AI for IoT and Beyond",
+     "url": "https://www.semanticscholar.org/paper/64910427fceec5d210ef3d43910cb1031f95ce30",
+     "abstract": "The STM32N6 microcontroller meets the growing need for intelligent edge devices in IoT, wearables, industrial automation, and smart home systems supporting real-time, energyefficient AI processing at the edge, reducing latency and enhancing data privacy by limiting cloud reliance. At its core, the Neural-ART neural processing unit delivers complex and power efficient AI inference. This paper examines the chip's 16nm FinFET design, performance, computational power and energy efficiency.",
+     "authors": [
+      "G. Desoli",
+      "Jean-Francois Agaesse",
+      "Nitin Chawla",
+      "E. Hilkens",
+      "T. Boesch"
+     ],
+     "more": 5,
+     "cites": 2,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "5b148e78136b6e15fbc75b711ce75ebf61df28ab",
+     "title": "11.5 A Compact 7b 175GS/s Linearized Time-Interleaved Slope ADC with Switched Input Buffers",
+     "url": "https://www.semanticscholar.org/paper/5b148e78136b6e15fbc75b711ce75ebf61df28ab",
+     "abstract": "We present a $2048 \\times$ time-interleaved slope-ADC implementing 7b, 175GS/s conversion. Samplers with switched buffers are proposed to realize wideband sampling in rank 1 driven by a multi-phase clock generated by a delay line with feedforward coupling. Making the slope nonlinear compensates static nonlinearities of the hierarchical sampling network. With only 0.063mm2 in 5nm CMOS, it is the smallest ultra-high-speed ADC reported to date with an excellent energy per sample of less than 2.16pJ.",
+     "authors": [
+      "E. Martens",
+      "A. Parisi",
+      "Anirudh Kankuppe",
+      "A. Cooman",
+      "Hanyue Li"
+     ],
+     "more": 6,
+     "cites": 2
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "known": 340,
+   "from_arxiv": 0,
+   "papers": [
+    {
+     "id": "a0ac3d16bdbbe45aac6da4a49be15371a9f68501",
+     "title": "Slim-Llama: A 4.69mW Large-Language-Model Processor with Binary/Ternary Weights for Billion-Parameter Llama Model",
+     "url": "https://www.semanticscholar.org/paper/a0ac3d16bdbbe45aac6da4a49be15371a9f68501",
+     "abstract": "Recently, multiple ASICs [1]–[6] have been proposed to accelerate large language models (LLMs). However, the enormous number of LLM parameters leads to significant energy consumption due to external memory access (EMA). When normalizing the system energy required to process 1024 input tokens by the number of parameters, previous ASICs [1]–[5] required 79-222pJ/param for small models with 336-682M parameters, as shown in Fig. 23.9.1. Even an ASIC [6] designed to reduce EMA still consumes 26pJ/param for a 708M model. Due to large EMA, prior works [1]–[6] were limited to processing small models like GPT-2 [7] and cannot handle highly accurate AI models with billions of parameters, such as…",
+     "authors": [
+      "Sang-Yeob Kim",
+      "Jung-Hyun Lee",
+      "Hoi-Jun Yoo"
+     ],
+     "cites": 46,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "8521f83342be41c70cf2379b8a74867da3bbcdf4",
+     "title": "14.4 A 51.6TFLOPs/W Full-Datapath CIM Macro Approaching Sparsity Bound and <2-30 Loss for Compound AI",
+     "url": "https://www.semanticscholar.org/paper/8521f83342be41c70cf2379b8a74867da3bbcdf4",
+     "abstract": "Large-language models (LLM) are widely used with exceptional performance, but their prohibitive size and cost limits deployment on edge devices. The compound-AI combines several specialized small models to achieve matched or even superior accuracy on target downstream tasks [1], [2]: e.g., RevCol [3] fuses multiple convolutional models and surpasses the 7.2B-parameter monolithic LLM model [4] on the ImageNet classification task by 1.64%. Therefore, the shift to compound systems opens opportunities for edge deployment in addition to model-size scaling. SRAM-based floating point (FP) CIM promises accelerated edge-AI models [5]–[14]. Figure 14.4.1 shows a conventional FP CIM macro, which faces…",
+     "authors": [
+      "Zhi-Heng Yue",
+      "Xujiang Xiang",
+      "Yang Wang",
+      "Ruiqi Guo",
+      "Hui-Ming Han"
+     ],
+     "more": 3,
+     "cites": 46,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "dc586842cb015f7b0080a5079466751681493cc3",
+     "title": "14.3 A 28nm 17.83-to-62.84TFLOPS/W Broadcast-Alignment Floating-Point CIM Macro with Non-Two's-Complement MAC for CNNs and Transformers",
+     "url": "https://www.semanticscholar.org/paper/dc586842cb015f7b0080a5079466751681493cc3",
+     "abstract": "The rapid advancement of artificial-intelligence (Al) models has increased demand for high-precision and energy-efficient edge-Al chips. Floating-point (FP) support is essential for high-precision neural-network (NN) training and inference; yet FP incurs higher energy and area overhead due to complex FP multiplication and accumulation (MAC) operations. Digital compute-in-memory (DCIM) and floating-point CIM (FP-CIM) [1]–[10] have emerged as promising techniques to improve energy efficiency with higher accuracy. Previous FP-CIM implementations [1]–[7] achieved good performance through various alignment schemes and computing processes. However, as illustrated in Figure 14.3.1, the…",
+     "authors": [
+      "Xing Wang",
+      "Tian-Hui Jiao",
+      "Yi Yang",
+      "Shao-Chen Li",
+      "Dongqi Li"
+     ],
+     "more": 13,
+     "cites": 42
+    },
+    {
+     "id": "b45d7334a2ee3cec5177580bbf2c3834209366b0",
+     "title": "25.3 AI-Enabled Design Space Discovery and End-to-End Synthesis for RFICs with Reinforcement Learning and Inverse Methods Demonstrating mm-Wave/sub-THz PAs Between 30 and 120GHz",
+     "url": "https://www.semanticscholar.org/paper/b45d7334a2ee3cec5177580bbf2c3834209366b0",
+     "abstract": "This paper presents an AI-enabled algorithmic flow for architecture discovery, circuit topology and parameter optimization for RFICs, particularly exploring design spaces beyond human intuition. RF and mmWave IC design is a complex iterative design process that involves co-design of circuits and electromagnetics (EM), including matching networks (MN), combiners, splitters, hybrids, baluns, switches, diplexers, beamforming networks, antennas, and the like. Design of such high-frequency circuits and EM structures has historically relied on intuitive and analytical approaches with starting template architectures. However, there is no reason to believe that such pre-selected topologies are…",
+     "authors": [
+      "Jonathan Zhou",
+      "E. Karahan",
+      "Sherif Ghozzy",
+      "Zheng Liu",
+      "Hossein Jalili",
+      "K. Sengupta"
+     ],
+     "cites": 40
+    },
+    {
+     "id": "ce6af25943353cd11ffca8a0a140f8d64cbfa150",
+     "title": "14.5 A 28nm 192.3TFLOPS/W Accurate/Approximate Dual-Mode-Transpose Digital 6T-SRAM CIM Macro for Floating-Point Edge Training and Inference",
+     "url": "https://www.semanticscholar.org/paper/ce6af25943353cd11ffca8a0a140f8d64cbfa150",
+     "abstract": "SRAM CIM macros have been developed to enhance energy efficiency (EF) in edge-AI applications. However, most research has predominantly focused on inference [1]–[6], with relatively little exploration into the training process. Fine-tuning, during training, is critical for improving the accuracy of neural network models, which directly impacts the user experience. Unlike remote- or cloud-based training, on-device training offers advantages such as real-time response, power saving, and user-privacy protection. The training process primarily involves two phases: feed-forward (FF) and backpropagation (BP). The FF phase resembles the inference process, while BP phase requires the multiplication…",
+     "authors": [
+      "Yi-Yang Yuan",
+      "Bing-Xin Zhang",
+      "Yiming Yang",
+      "Yi Luo",
+      "Qirui Chen"
+     ],
+     "more": 10,
+     "cites": 39
+    },
+    {
+     "id": "b98542d0eae1dbf5de292aef370556e54a95f794",
+     "title": "14.2 A 16nm 216kb, 188.4TOPS/W and 133.5TFLOPS/W Microscaling Multi-Mode Gain-Cell CIM Macro Edge-AI Devices",
+     "url": "https://www.semanticscholar.org/paper/b98542d0eae1dbf5de292aef370556e54a95f794",
+     "abstract": "The evolution of AI workloads demands ever higher resolutions, multiple data-format compatibility, and high-energy efficiency (EEF). Integer (INT) CIM macros [1]–[13], [24] enable high-EEF MAC operations at the cost of limited accuracy. Floating-point (FP) CI Ms [14]–[21] provide higher accuracy but at the cost of reduced EEF due to a higher bit-width and complex pre- and post-operation normalization. Emerging microscaling (MX) data formats [22]–[23] improve the tradeoff between accuracy and EEF by employing a shared-scale (SS) factor across k-elements within a block; thereby, allowing precise control over the dynamic range and resolution with a low bit-width for high EEF. Application-level…",
+     "authors": [
+      "W. Khwa",
+      "P. Wu",
+      "Jian-Wei Su",
+      "Chiao-Yen Cheng",
+      "Jun-Ming Hsu"
+     ],
+     "more": 13,
+     "cites": 39
+    },
+    {
+     "id": "f098624ce48d56a5d22aee9b11fd23670dfd21af",
+     "title": "T-REX: A 68-to-567μs/Token 0.41-to-3.95μJ/Token Transformer Accelerator with Reduced External Memory Access and Enhanced Hardware Utilization in 16nm FinFET",
+     "url": "https://www.semanticscholar.org/paper/f098624ce48d56a5d22aee9b11fd23670dfd21af",
+     "abstract": "Transformer, a recent mainstream model in deep learning, has revolutionized a wide range of AI applications, which motivates a surge in research to develop energy-efficient hardware accelerators. Most prior efforts have concentrated on enhancing on-chip computational energy efficiency through several strategies such as encoder-only models [1]–[7], quantization/sparsity [8]–[18], and layer pruning [19]. However, recent works [20], [21] show that external memory access (EMA) dominates total energy consumption. Our analysis based on [22], [23] also indicates that EMA accounts for up to 81% of the total energy usage (Fig. 23.1.1). Additionally, we recognize that the prior works exhibit low…",
+     "authors": [
+      "Seunghyun Moon",
+      "Mao Li",
+      "Gregory K. Chen",
+      "Phil C. Knag",
+      "Ram K. Krishnamurthy",
+      "M. Seok"
+     ],
+     "cites": 38,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "3ee9fad44f61ac885ec02667bb876cb6b5dbc12b",
+     "title": "14.6 A 28nm 64kb Bit-Rotated Hybrid-CIM Macro with an Embedded Sign-Bit-Processing Array and a Multi-Bit-Fusion Dual-Granularity Cooperative Quantizer",
+     "url": "https://www.semanticscholar.org/paper/3ee9fad44f61ac885ec02667bb876cb6b5dbc12b",
+     "abstract": "Hybrid-domain CIMs [1]–[3] are attracting increasing attention nowadays as they combine the advantages of both digital CIMs (DCIM) [4]–[6] and analog CIMs (ACIM) [7]–[10], offering a more balanced choice. As depicted in Figure 14.6.1, when designing a hybrid CIM (HCIM), the first challenge to address is (1) the definition of boundary between the digital and analog part, which is determined by feature input mode and weight mapping. Prior HCIMs either utilized a bit-parallel in features to obtain high accuracy at the cost of hardware (HW) overhead [1] or realized a low HW overhead but suffered from accuracy loss due to error pollution problem (error of the analog partial sum makes the high…",
+     "authors": [
+      "Xi Chen",
+      "Shao-Chen Li",
+      "Zhi-Can Zhang",
+      "Wen-Tao Zheng",
+      "Xiao Tan"
+     ],
+     "more": 16,
+     "cites": 33
+    },
+    {
+     "id": "3120bd52384e5ebd852063d1a594ab9092c7c9da",
+     "title": "7.1 A 212.5Gb/s DSP-Based PAM-4 Transceiver with 50dB Loss Compensation for Large AI System Interconnects in 4nm FinFET",
+     "url": "https://www.semanticscholar.org/paper/3120bd52384e5ebd852063d1a594ab9092c7c9da",
+     "abstract": "With the escalating demand of data-intensive applications such as artificial intelligence (AI) and high-performance computing (HPC), off-chip data transfer has become a critical bottleneck. Consequently, the data rate of wireline serial links has been propelled beyond 200Gb/s [1]–[2]. The large and complex packaging used in these links presents significant signal integrity challenges, primarily substantial channel loss and reflections. To mitigate these issues, sophisticated digital equalization techniques are required. For instance, the use of extended lengths of feed-forward equalization (FFE), floating taps for reflection cancellation, and maximum likelihood sequence detection (MLSD)…",
+     "authors": [
+      "Ehung Chen",
+      "Henry Park",
+      "Mohammed Abdullatif",
+      "Miguel Gandara",
+      "Ahmed ElShater"
+     ],
+     "more": 20,
+     "cites": 32
+    },
+    {
+     "id": "4aece0bb6bcc7f53b49dbe32dcb27c21b8843134",
+     "title": "23.8 An 88.36TOPS/W Bit-Level-Weight-Compressed Large-Language-Model Accelerator with Cluster-Aligned INT-FP-GEMM and Bi-Dimensional Workflow Reformulation",
+     "url": "https://www.semanticscholar.org/paper/4aece0bb6bcc7f53b49dbe32dcb27c21b8843134",
+     "abstract": "Large language models (LLMs) have shown remarkable performance across a wide range of natural language processing (NLP) tasks, becoming an essential part of modern society [1]–[4]. This exceptional performance can be attributed to huge model size and autoregressive computation [5], [6]. However, these attributes pose challenges for the efficient deployment of LLMs from 3 aspects, as shown in Fig. 23.8.1. First, an LLM has enormous external memory access (EMA) due to its autoregressive feature. During inference, it generates output tokens one by one until all the outputs are complete. In each iteration, the processor reads all model weights and the key-value (KV) cache for computation, while…",
+     "authors": [
+      "Yu-Bin Qin",
+      "Yang Wang",
+      "Jiachen Wang",
+      "Zhi-Wei Lin",
+      "Yu-Shu Zhao"
+     ],
+     "more": 3,
+     "cites": 28,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "f069447d324da576c38f0e8e9b89a82bd9a42c56",
+     "title": "1.78mJ/Frame 373fps 3D GS Processor Based on Shape-Aware Hybrid Architecture Using Earlier Computation Skipping and Gaussian Cache Scheduler",
+     "url": "https://www.semanticscholar.org/paper/f069447d324da576c38f0e8e9b89a82bd9a42c56",
+     "abstract": "3D rendering plays a crucial role in emerging applications like virtual reality and embodied AI. Unlike traditional Neural Radiance Fields (NeRF) [1], the novel 3D Gaussian Splatting approach (3D GS) [2] circumvents NeRF's frequent sampling and intensive network inference. Hence, it demonstrates substantial accuracy and frame rate advantages on high-performance GPUs. However, the variability in Gaussian distribution shapes poses significant challenges on resource-constrained edge devices, as in Fig. 2.6.1. For example, 3D GS achieves only 6.4fps on edge Xavier NX. First, a complicated projection + rasterization dataflow is required to render the vast and diverse Gaussian distributions.…",
+     "authors": [
+      "Xiao-Yu Feng",
+      "He-Di Wang",
+      "Chen Tang",
+      "Tong-Da Wu",
+      "Hua-Zhong Yang",
+      "Yong Liu"
+     ],
+     "cites": 27,
+     "topics": [
+      "npu",
+      "vision"
+     ]
+    },
+    {
+     "id": "7292f597df2269888665d8c1f883768e6bb19928",
+     "title": "MEGA.mini: A Universal Generative AI Processor with a New Big/Little Core Architecture for NPU",
+     "url": "https://www.semanticscholar.org/paper/7292f597df2269888665d8c1f883768e6bb19928",
+     "abstract": "The global AI market is growing explosively with the rise of generative AI applications, such as image manipulation and text-to-text/image/video creation. AI was primarily expected to automate only simple tasks like classification and data analysis. However, the advent of generative AI has transformed it into a creativity assistant, helping people think more creatively by offering new perspectives through deep neural networks (DNNs). As shown in Fig. 23.6.1, there are various types of DNNs used in generative AI, which can be categorized into two groups: non-diffusion models (NDMs) and diffusion models (DMs). NDMs, such as variational autoencoders (VAEs), generative adversarial networks…",
+     "authors": [
+      "Donghyeon Han",
+      "A. Chandrakasan"
+     ],
+     "cites": 27,
+     "topics": [
+      "npu",
+      "vision"
+     ]
+    },
+    {
+     "id": "2512.17555",
+     "title": "A 28nm 0.22μJ/Token Memory-Compute-Intensity-Aware CNN-Transformer Accelerator with Hybrid-Attention-Based Layer-Fusion and Cascaded Pruning for Semantic-Segmentation",
+     "url": "https://arxiv.org/abs/2512.17555",
+     "abstract": "Recently, hybrid models integrating a CNN and a Transformer (ConvFormer), shown in Fig. 23.2.1, have achieved significant advancements in semantic segmentation tasks [1]–[4], which are critical for autonomous driving and embodied intelligence. The CNN enhances the multi-scale feature extraction ability of the Transformer to achieve pixel-level classification, but the large token length (TL) demand of semantic segmentation (> 16K TL) incurs significant computation and memory overheads. Prior NN accelerators [5]–[12] demonstrate that sparse computing and pruning can effectively reduce computation and weight storage, but most of them focus on pure CNN or Transformer models in simpler vision or…",
+     "authors": [
+      "Ping-Cheng Dong",
+      "Yong-Hao Tan",
+      "Xuejiao Liu",
+      "Peng Luo",
+      "Yu Liu"
+     ],
+     "more": 12,
+     "cites": 27,
+     "topics": [
+      "vision",
+      "npu",
+      "robot"
+     ]
+    },
+    {
+     "id": "3afe7a866b5b26083ce1dc01428ba94fcf3c8abf",
+     "title": "24.2 A 14b 1GS/s Single-Channel Pipelined ADC with A Parallel-Operation SAR Sub-Quantizer and A Dynamic-Deadzone Ring Amplifier",
+     "url": "https://www.semanticscholar.org/paper/3afe7a866b5b26083ce1dc01428ba94fcf3c8abf",
+     "abstract": "Pipelined ADCs with high speed (≥1 GS/s) and high resolution (≥14b) are required for wireless communication and instrumentation applications. The conventional pipelined architecture is usually power-hungry due to the substantial use of residue amplifiers (RAs) and flash quantizers. In [1], a low-power ring amplifier (ringamp) is exploited as the RA in a 15b 1GS/s pipelined ADC, achieving excellent power efficiency ( 67dB). However, the ringamp requires bias tuning to track PVT variations, and the five pipelined stages with multi-bit flash are still potential power bottlenecks. [2] adopts current biasing and split MDAC to improve the PVT robustness of the ringamp and utilizes a backend…",
+     "authors": [
+      "Yue Cao",
+      "Yi Shen",
+      "Shu-Bin Liu",
+      "Haolin Han",
+      "Hong-Zhi Liang"
+     ],
+     "more": 4,
+     "cites": 25
+    },
+    {
+     "id": "982f9b84d14e3598218eaf5129575b74a03f9354",
+     "title": "24.1 A 12b 3GS/s Pipelined ADC with Gated-LMS-Based Piecewise-Linear Nonlinearity Calibration",
+     "url": "https://www.semanticscholar.org/paper/982f9b84d14e3598218eaf5129575b74a03f9354",
+     "abstract": "The pipelined ADC is an attractive choice for high-speed and high-resolution applications. Its most important building block is the residue amplifier. Compared with conventional closed-loop amplifiers, open-loop amplifiers are advantageous in speed, energy efficiency, design simplicity, and scaling friendliness [1]. However, they suffer from large gain errors and severe gain nonlinearity. Addressing these nonidealities conventionally requires polynomial-based calibration [1]–[3]. Although the calibration coefficients can be easily extracted in the background through dither injection and gated LMS filters [3], the polynomial computation introduces significant power and area overhead,…",
+     "authors": [
+      "Mingyang Gu",
+      "Yi Zhong",
+      "Lu Jie",
+      "Nan Sun"
+     ],
+     "cites": 24
+    },
+    {
+     "id": "588c9120e64f1361d902277bfca0701cba035779",
+     "title": "23.3 EdgeDiff: 418.4mJ/Inference Multi-Modal Few-Step Diffusion Model Accelerator with Mixed-Precision and Reordered Group Quantization",
+     "url": "https://www.semanticscholar.org/paper/588c9120e64f1361d902277bfca0701cba035779",
+     "abstract": "The increasing demand for image generation on mobile devices [1] highlights the need for high-performing image-generative models, including the diffusion model (DM) [2], [3]. A conventional DM requires numerous UNet-based denoising timesteps (~50), leading to high computation and external memory access (EMA) costs. Recently, the Few-Step Diffusion Model (FSDM) [4] was introduced, as shown in Fig. 23.3.1, to reduce the denoising timesteps to 1–4 through knowledge distillation, while maintaining high image quality, reducing computations and EMA by 22.0× and 42.3×, respectively. However, prior diffusion-model architectures, which accelerated many steps of a DM [5], [6] through inter-timestep…",
+     "authors": [
+      "Sang-Jin Kim",
+      "Jungjun Oh",
+      "Jeonggyu So",
+      "Yuseon Choi",
+      "Sang-Yeob Kim"
+     ],
+     "more": 3,
+     "cites": 24,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "490efe6e7edd5631c13c3db3ab0a5d4e02625f15",
+     "title": "36.1 A 32Gb/s 10.5Tb/s/mm 0.6pJ/b UCIe-Compliant Low-Latency Interface in 3nm Featuring Matched-Delay for Dynamic Clock Gating",
+     "url": "https://www.semanticscholar.org/paper/490efe6e7edd5631c13c3db3ab0a5d4e02625f15",
+     "abstract": "Demand for chiplet integration using 2.5D or 3D packaging has surged due to the AI/MLdriven growth in computing performance. Universal Chiplet Interconnect Express (UCIe) has been developed to standardize chiplet interconnects, focusing on bandwidth density, energy efficiency, and latency. Dynamic clock gating is crucial for reducing power consumption, but transitioning from clock-gated to ungated modes introduces challenges due to the instantaneous current surge (Di/Dt), which can cause significant supply voltage droop. This droop leads to data sampling misalignment and bit errors. This paper presents a 32Gb/s, 64-lane UCIe module with a matched-delay architecture designed to address these…",
+     "authors": [
+      "Mu-Shan Lin",
+      "Chien-Chun Tsai",
+      "Shenggao Li",
+      "Wei-Chih Chen",
+      "Wen-Hung Huang"
+     ],
+     "more": 23,
+     "cites": 22
+    },
+    {
+     "id": "bbabe1869174223402c2dd929e09be8a279dd079",
+     "title": "7.2: A 2.2pJ/b 212.5Gb/s PAM-4 Transceiver with >46dB Reach in 5nm FinFET",
+     "url": "https://www.semanticscholar.org/paper/bbabe1869174223402c2dd929e09be8a279dd079",
+     "abstract": "Given the explosive demand for bandwidth to satisfy new AI requirements, 100G/lane connectivity is transitioning to 200G/lane [1]–[6] to enable 1.6Tb/s Ethernet. Enabling robust operation at this rate necessitates resolution of challenges such as component bandwidth and signal integrity improvements in cables, connectors, and packages. Achieving the $200\\mathrm{G}/\\text{lane}$ objective requires power- and area-efficient approaches. The critical component to enable this connectivity is the $224\\text{Gb}/\\mathrm{s}$ transceiver. This work presents a long-reach low-power $224\\text{Gb}/\\mathrm{s}$ PAM-4 SerDes transceiver capable of compensating for more than $46\\text{dB}$ of loss at 212…",
+     "authors": [
+      "A. Mostafa",
+      "A. Hassan",
+      "A. Hsu",
+      "A. Singh",
+      "C.-H. Wu"
+     ],
+     "more": 44,
+     "cites": 21
+    },
+    {
+     "id": "a08587af04094d0cc7be41c3f16b61314a3def63",
+     "title": "A 0.29pJ/b 5.27Tb/s/mm UCIe Advanced Package Link in 3nm FinFET with 2.5D CoWoS Packaging",
+     "url": "https://www.semanticscholar.org/paper/a08587af04094d0cc7be41c3f16b61314a3def63",
+     "abstract": "Advances in packaging technologies have accelerated heterogenous disaggregation of SoCs by enabling the integration of IPs in different technology nodes within a single package. Such systems-in-package (SiP) require highly bandwidth-efficient, low-power die-to-die (D2D) links with low latency and BER. The Universal Chiplet Interconnect Express (UCle) standard [1] offers a blueprint on building D2D links that provide solutions to these challenges. Recently, proprietary D2D links for 2.5D interposers have been published [2]–[7]. However, such custom solutions limit interoperability across different vendors, which UCle standard enables. This work demonstrates a 4-to-16Gb/s/pin UCle-compliant…",
+     "authors": [
+      "Didem Turker Melek",
+      "R. Navinkumar",
+      "J. Vandersand",
+      "Pyare M. Sarkar",
+      "BS Prakash"
+     ],
+     "more": 18,
+     "cites": 21
+    },
+    {
+     "id": "c55b90dec8c74768a2491a7caa062119695ee81a",
+     "title": "5.5 An Ultra-Compact Wideband Load-Insensitive Complex-Cascode LC-Neutralized Power Amplifier for 4:1-VSWR-Resilient Operations in Large-Scale Phased Arrays",
+     "url": "https://www.semanticscholar.org/paper/c55b90dec8c74768a2491a7caa062119695ee81a",
+     "abstract": "Large-scale mm-wave phased arrays are crucial for the success of next-generation 5G/6G communication. Yet, using a dense array of antennas inevitably leads to mutual coupling between nearby antennas, causing antenna impedance variations that depend on frequency, scanning angle (θ)and antenna location, resulting in a high Voltage Standing-Wave Ratio (VSWR). Wideband arrays with large scanning angles >±60°, such as arrays for airborne platforms, exhibit an exacerbated 4:1 antenna VSWR. This imposes challenges for the power-amplifier (PA) design, affecting OP1dB, power-gain (PG) flatness, and efficiency. Further, the PA PG and output phase are affected by the antenna VSWR. Consequently, these…",
+     "authors": [
+      "Mohamed Eleraky",
+      "Tzu-Yuan Huang",
+      "Hua Wang"
+     ],
+     "cites": 17
+    },
+    {
+     "id": "90e2b612ab9cf66156483e2fc41503109f028d9d",
+     "title": "HOOP: A Scalable Hybrid DC-DC Converter Ring for High-Performance Computing",
+     "url": "https://www.semanticscholar.org/paper/90e2b612ab9cf66156483e2fc41503109f028d9d",
+     "abstract": "In the Al era, demands of computing power grow exponentially, driving the need for power delivery solutions that offer stronger power capability, higher efficiency and faster response, together [1]. To satisfy the enormous current demand, tens or hundreds of point-of-load converters operate in parallel to multiply the output current capability. However, maintaining high efficiency in multi-phase converters requires dedicated current-balance control among each converter phase (Fig. 21.8.1). Traditionally, this is achieved by integrating a global digital controller, which monitors the inductor currents and adjusts the PWM signals to ensure current balancing. However, as the number of phases…",
+     "authors": [
+      "Zhi-Guo Tong",
+      "Zhe-Wen Yu",
+      "Jun-Wei Huang",
+      "Xiang-Yu Mao",
+      "B. Wicht"
+     ],
+     "more": 2,
+     "cites": 17
+    },
+    {
+     "id": "3b2f1bafd59859b5c013c3c3103c9e30a8530779",
+     "title": "34.1 A 65fsrms-Jitter and -272dB-FoMjitter,N 10.1GHz Fractional-N Digital PLL with a Quantization-Error-Compensating BBPD and an Orthogonal-Polynomial LMS Calibration",
+     "url": "https://www.semanticscholar.org/paper/3b2f1bafd59859b5c013c3c3103c9e30a8530779",
+     "abstract": "A digital PLL (DPLL) using a BBPD represents the optimal architecture for designing frequency synthesizers in a nanometer-scale CMOS technology because it minimizes reliance on analog circuits that require large headroom and numerous passive components. However, designing a fractional-N DPLL with low jitter, particularly at the sub-100fs level, is highly challenging due to the diverse quantization errors (Q-errors) that are inherent in digital circuits. To mitigate these Q-errors, various techniques have been proposed [1]–[5]. Recently, a common solution has involved using a digital-to-time converter (DTC) to eliminate the Q-error of the $\\Delta\\Sigma \\mathrm{M}$ [6]–[13], which is the most…",
+     "authors": [
+      "Munjae Chae",
+      "Seheon Jang",
+      "Chanwoong Hwanq",
+      "Ha-Jung Park",
+      "Jaehyouk Choi"
+     ],
+     "cites": 17
+    },
+    {
+     "id": "27d8cb032005799b687eaa972f2f9fd92d0c7fcd",
+     "title": "37.3 Monolithic in-Memory Computing Microprocessor for End-to-End DNN Inferencing in MRAM-Embedded 28nm CMOS Technology with 1.1Mb Weight Storage",
+     "url": "https://www.semanticscholar.org/paper/27d8cb032005799b687eaa972f2f9fd92d0c7fcd",
+     "abstract": "Always-on AI sensor applications–based on deep neural networks (DNNs)–with sparse inference require low power consumption during both computing and idle phases. In-memory computing (IMC) with non-volatile memory crossbar arrays could meet this demand. Concretely, the co-location of memory (DNN weight storage) and computing (analog matrix multiplications (MMs)) in crossbar arrays obviates the need to shuttle weight data, thus reducing the computing power consumption, while the use of the non-volatile memory minimizes the power consumption during idle states. Resistive, phase-change, and magneto-resistive random-access memory (RRAM, PRAM, and MRAM) and flash memory are well-known non-volatile…",
+     "authors": [
+      "Soonwan Kwon",
+      "Sungmeen Myung",
+      "Jangho An",
+      "Hyunsoo Kim",
+      "Minje Kim"
+     ],
+     "more": 11,
+     "cites": 17
+    },
+    {
+     "id": "f9e38f4ac22502625f92973972af587026e385ef",
+     "title": "14.1 A 22nm 104.5TOPS/W µ-NMC-Δ-IMC Heterogeneous STT-MRAM CIM Macro for Noise-Tolerant Bayesian Neural Networks",
+     "url": "https://www.semanticscholar.org/paper/f9e38f4ac22502625f92973972af587026e385ef",
+     "abstract": "Compute-in-memory (CIM) macros [1]–[5] for convolutional neural networks (CNNs) [6]–[7] and vision transformers (ViTs) [8] enable high-performance computing for energy-efficient edge-AI devices. Image recognition applications are constrained by inference accuracy degradation or $\\text{misjudgments}$ due to environmental noise. Bayesian neural networks (BNNs) [9], which represent weights using its mean ($\\mu$-weight) and difference from mean tF $\\Delta$-weight) outperform CNN and $\\text{ViT}$ models in terms of noise tolerance, making them promising candidates for edge-AI devices dealing with noisy inputs. Using digital circuits to implement BNN [10]–[12] imposes a tradeoff between inference…",
+     "authors": [
+      "De-Qi You",
+      "W. Khwa",
+      "Bo Zhang",
+      "Fang-Yi Chen",
+      "Andrew Lee"
+     ],
+     "more": 10,
+     "cites": 16
+    },
+    {
+     "id": "f2ad688a78690bc8f5c7d0ee9362ef2db048da2d",
+     "title": "A 96fsrms-Jitter, -70.6dBc-Fractional-Spur Cascaded PLL Employing Two MMDs with Shared DSM for Quantization Noise Cancellation",
+     "url": "https://www.semanticscholar.org/paper/f2ad688a78690bc8f5c7d0ee9362ef2db048da2d",
+     "abstract": "Suppressing quantization noise (Q-noise) from the delta-sigma modulator (DSM) has consistently been a crucial challenge throughout the development of high-performance fractional-N PLLs required in modern wireless transceivers and FMCW radar systems. As shown in Fig. 19.2.1(top), one of the most widely used architectures in recent years is based on quantization-error cancellation (QEC), either in the time domain (TD) using a digital-to-time converter (DTC) [1], [2] or in the voltage domain (VD) with a digital-to-analog converter (DAC) [3]. These approaches generate a corresponding delay or voltage to compensate for the quantization error (Q-error) appearing at the multi-modulus-divider (MMD)…",
+     "authors": [
+      "Hao-Ming Zhang",
+      "Yu-Yang Zhu",
+      "Masaru Osada",
+      "Tetsuya Iizuka"
+     ],
+     "cites": 16
+    },
+    {
+     "id": "db7009afe706cbc9969d3e04bceb1a32c4bf80ce",
+     "title": "19.4 An 8.1-to-9.9GHz Single-Core Pseudo-Series-Resonance Oscillator Achieving -128.7dBc/Hz PN at 1MHz",
+     "url": "https://www.semanticscholar.org/paper/db7009afe706cbc9969d3e04bceb1a32c4bf80ce",
+     "abstract": "As data-rate requirements in $5\\mathrm{G}$-Advanced and future $6\\mathrm{G}$ communications continue to rise, an RF oscillator with ultra-low phase noise (PN) is a prerequisite for ensuring higher-order modulation schemes and ever-higher throughput. Under the CMOS-limited supply voltage and power-dissipation constraints, the PN in conventional parallel-resonance (PR) LC-tank oscillators is primarily limited by the tank quality factor (Q). To continue the quest for ever-lower PN, $N$ oscillators can be coupled together for an effective PN reduction of $10\\log(N)$ (Fig. 19.4.1, top-right) [1]. However, the practical implementation of multicore oscillators is hampered by 1) mismatches between…",
+     "authors": [
+      "Jiawen Chen",
+      "Kai Xu",
+      "T. Siriburanon",
+      "R. Staszewski"
+     ],
+     "cites": 16
+    },
+    {
+     "id": "57472fa462e68853b4b57a58c932f283054bf911",
+     "title": "22.1 A 0.275pJ/b 42Gb/s/pin Clock-Referenced PAM3 Transceiver Tolerant to Supply Noise, Reference Offset and Crosstalk for Chiplets and Short-Reach Memory Interfaces",
+     "url": "https://www.semanticscholar.org/paper/57472fa462e68853b4b57a58c932f283054bf911",
+     "abstract": "The trend of multi-chip modules (MCMs), die-to-die (D2D), and chiplet interfaces (e.g. UCIe) requires high-bandwidth densities while minimizing power consumption [1], [3], [4], [11]–[13]. Single-ended (SE) PAM3 signaling has been adopted in GDDR7 [2] as a high-bandwidth solution, increasing the data rate by 150%, compared to NRZ (PAM2) using the same baud rate. SE PAM3 signaling can also be applied to chiplet interfaces, but it faces challenges (Fig. 22.1.1): (1) the RX requires large-area reference-voltage $(\\mathrm{V}_{\\text{refp}}$ & $\\mathrm{V}_{\\text{refn}})$ generators. (2) Matching RX and TX references is challenging, and discrepancies result in a TX-RX reference offset. (3) TX…",
+     "authors": [
+      "Ka-Hyun Kim",
+      "Jung-Hun Park",
+      "Ha-Jung Park",
+      "Jia Park",
+      "Jihee Kim",
+      "Woo-Seok Choi"
+     ],
+     "cites": 16
+    },
+    {
+     "id": "46147a91a90ed1376d8f56a7d33865c71524a061",
+     "title": "34.5 An 18.5-to-23.6GHz Quad-Core Class-F23 Oscillator Without 2nd/3rd Harmonic Tuning Achieving 193dBc/Hz Peak FoM and 140-to-250kHz 1/f3PN Corner in 65nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/46147a91a90ed1376d8f56a7d33865c71524a061",
+     "abstract": "Rapid development of wireless communication technology makes low phase-noise (PN) millimeter-wave (mm-wave) oscillators increasingly critical. However, the increasing operation frequency shrinks the physical dimensions of inductors, leading to a destructive coupling among the peripheral edges of the inductors. This inevitably degrades the quality factor (Q-factor) of the resonant tank, thereby deteriorating the PN (Fig. 34.5.1 (top left)) [1]. Coupling multiple oscillators is an effective strategy for optimizing PN (Fig. 34.5.1 (top right)) at mm-wave frequencies. An N-core coupled oscillator theoretically can reduce the PN by $10\\log_{10}(\\mathrm{N})$. Figure 34.5.1 (bottom left) shows a…",
+     "authors": [
+      "Han-Zhang Cao",
+      "Si-Chen Gao",
+      "Jin Jin",
+      "Xiao-Long Liu",
+      "Wen Wu",
+      "Tong-De Huang"
+     ],
+     "cites": 16
+    },
+    {
+     "id": "db4a949f5996866ca6895cb9c1021343aeecbfc8",
+     "title": "35.8 DustNet: A Network of Time-Division Multiplexed Ultrasonic Implants with 16-Level ASK Backscatter Modulation",
+     "url": "https://www.semanticscholar.org/paper/db4a949f5996866ca6895cb9c1021343aeecbfc8",
+     "abstract": "A network of distributed neural implants can give insight into the operation of neurological circuits and provides opportunities to restore function in patients with nerve damage. Real-time activity data from specific, spatially distributed efferent nerves provide motor signals that enhance intuitive control of prostheses [1], [2]. To enable long-term recording with minimal risk of infection, wirelessly networked and powered implants, each with an uplink data rate of 50kb/s, are required to measure a wide range of neural signals, including LFP, AP, and EMG signals. Therefore, multi-implant networks of 4 to 8 implants require total data rates of 200 to 400kb/s. Recent studies have…",
+     "authors": [
+      "Changuk Lee",
+      "Jade Pinkenburg",
+      "M. M. Ghanbari",
+      "Cem Yalcin",
+      "Miguel Montalban",
+      "Rikky Muller"
+     ],
+     "cites": 15
+    },
+    {
+     "id": "d7213d16773dab49096b8984d5fab23341170a4d",
+     "title": "37.4 SHINSAI: A 586mm2 Reusable Active TSV Interposer with Programmable Interconnect Fabric and 512Mb 3D Underdeck Memory",
+     "url": "https://www.semanticscholar.org/paper/d7213d16773dab49096b8984d5fab23341170a4d",
+     "abstract": "As high-density 3D integration technology progresses, active TSV interposers are emerging as a critical component in More-than-Moore strategies [1],,[3], enabling the transformation of traditional multicore monolithic systems into compact two-layer stacking architectures. These active interposers, often referred to as base dies, typically occupy several hundred square millimeters and provide advantages, facilitating integrated power management, mature-technology-friendly system 10s, and efficient inter-chiplet communication through active buffers. Developing large-area silicon with TSV/bumping technology for dedicated designs is both costly and inefficient, analogous to reinventing the…",
+     "authors": [
+      "Bo Jiao",
+      "Hao-Zhe Zhu",
+      "Yu-Man Zeng",
+      "Yongjiang Li",
+      "Jie Liao"
+     ],
+     "more": 13,
+     "cites": 15
+    },
+    {
+     "id": "c57e0ef4695b79e2a34db887a938dd3ccc55c073",
+     "title": "A 1.11pJ/b 224Gb/s XSR Receiver with Slice-Based CTLE and PI-Based Clock Generator in 12nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/c57e0ef4695b79e2a34db887a938dd3ccc55c073",
+     "abstract": "Over the past few decades, process scaling and architecture advancements have led to an exponential increase in transceiver data rates. Recently, 224Gb/s DSP-based receivers (RXs) targeting long-reach electrical and optical transmission have been demonstrated [1]–[3]. For extra-short reach (XSR) communication at 112Gb/s, analog RXs employing continuous time linear equalizers (CTLEs) and quarter-rate slicers have shown superior energy efficiency [4]–[5]. However, doubling CTLE bandwidth and sampling frequency is challenging, particularly when the power and area are limited. This paper presents a 224Gb/s XSR RX that overcomes these challenges using a slice-based CTLE and a PI-based…",
+     "authors": [
+      "Bing-Yi Ye",
+      "Tianchen Ye",
+      "Tianyuan Zhong",
+      "Zhiwen Huang",
+      "Lei Shen"
+     ],
+     "more": 4,
+     "cites": 15
+    },
+    {
+     "id": "bd32c5312df3c69cfe152bc1c34d0c8ac736bb07",
+     "title": "6.5 A 25.2Mpixel 120frames/s Full-Frame Global-Shutter CMOS Image Sensor with Pixel-Parallel ADC",
+     "url": "https://www.semanticscholar.org/paper/bd32c5312df3c69cfe152bc1c34d0c8ac736bb07",
+     "abstract": "CMOS image sensors with rolling shutters (RS) currently dominate the market for consumer cameras, particularly interchangeable lens cameras (ILCs). Despite their widespread use, conventional sensors with RS, such as [1], have limitations in image expression due to the distortion of moving objects, flicker effects, and flash bands. To address these issues, previous studies have proposed various global shutter (GS) technologies, including charge-domain GS [2]–[5] and voltage-domain GS [6]–[8]. While these technologies have been successfully implemented in broadcasting and industrial cameras, they have not yet met the image quality requirements for consumer cameras, especially ILCs, owing to…",
+     "authors": [
+      "Toshiki Kainuma",
+      "R. Wakamatsu",
+      "Kimitaka Wada",
+      "Tohru Takeda",
+      "Shota Ueyama"
+     ],
+     "more": 6,
+     "cites": 15
+    },
+    {
+     "id": "af138392ee52ea078f298cf43fae052e2be0e567",
+     "title": "AI Revolution Driven by Memory Technology Innovation",
+     "url": "https://www.semanticscholar.org/paper/af138392ee52ea078f298cf43fae052e2be0e567",
+     "abstract": "The memory industry is facing unprecedented challenges as it enters the AI era. The “memory wall” phenomenon, which impedes the speed of system improvements and the evolution of AI algorithms, is intensifying due to existing memory solutions. This limitation restricts the development of AI algorithms. As a result, memory companies have been preparing numerous solutions for several years, gradually applying them to systems, and ultimately providing various products and technologies to meet the future AI industry's power, performance, and capacity requirements.",
+     "authors": [
+      "Jaihyuk Song"
+     ],
+     "cites": 15
+    },
+    {
+     "id": "2a48848d41529842b3ef6c5a5bb858d974faa0f3",
+     "title": "22.3 A 42Gb/s Single-Ended Hybrid-DFE PAM-3 Receiver for GDDR7 Memory Interfaces",
+     "url": "https://www.semanticscholar.org/paper/2a48848d41529842b3ef6c5a5bb858d974faa0f3",
+     "abstract": "Demand for high-bandwidth graphics memory is rapidly increasing for various applications such as AI, deep learning, autonomous cars, etc. To meet this demand, $\\text{GDDR}6\\mathrm{X}$ uses multilevel signaling (PAM4) for the first time in DRAM [1], while GDDR7 targets data-rates $28\\text{Gb}/\\mathrm{s}$ or higher using PAM3 signaling. However, the increased data rate incurs higher inter-symbol interference (ISI), while PAM3 is more vulnerable to ISI than PAM2 signaling. Decision feedback equalizers (DFEs) are widely used in receivers (RX) to remove post-cursor ISI without amplifying noise. A PAM3 RX, with an analog DFE, typically employs a direct feedback (DF) implementation, which must…",
+     "authors": [
+      "Boram Kim",
+      "Hankyu Chi",
+      "Hyeongjun Ko",
+      "Sang-Yeon Byeon",
+      "Sung-Kwon Lee"
+     ],
+     "more": 13,
+     "cites": 15
+    },
+    {
+     "id": "1c376b7b0f911e7b06fd93d282e5bf3e2a5921da",
+     "title": "A 12A 89.3% Peak Efficiency and 26mV Undershoot 12-to-1V Two-Stage Converter with Regulated Resonant Switched-Capacitor Regulators",
+     "url": "https://www.semanticscholar.org/paper/1c376b7b0f911e7b06fd93d282e5bf3e2a5921da",
+     "abstract": "The ever-hungry computing needs for data centers and automotive applications require a large output current at sub-1 V voltages. On the other hand, the input voltage of power converters must be raised to ease the 12R loss on the system voltage bus. The high input voltage and large output current requirements impose significant challenges on the converter efficiency, density, and speed, which are all crucially important for high performance computing devices. The two-stage-regulator approach emerges as a promising solution which interfaces the high input voltage with an intermediate bus converter (IBC) and supplies the processors with a high-density point of load converter (PoL), as is shown…",
+     "authors": [
+      "Sheng Ren",
+      "Yu-Kan Du",
+      "Meng-Lian Zhao",
+      "Zhi-Chao Tan",
+      "Chu-Shan Li"
+     ],
+     "more": 3,
+     "cites": 15
+    },
+    {
+     "id": "b68eb8e8091a3eafe6c41189169e9c958aaf4577",
+     "title": "A 38.1Mb/mm2 SRAM in a 2nm-CMOS-Nanosheet Technology for High-Density and Energy-Efficient Compute",
+     "url": "https://www.semanticscholar.org/paper/b68eb8e8091a3eafe6c41189169e9c958aaf4577",
+     "abstract": "Embedded memories are crucial SoC design components; among these, SRAM plays a vital role in enhancing system performance across various applications. The ongoing demand for high-capacity on-die SRAM necessitates optimal-density scaling as we transition technology nodes. In mature technology nodes, reducing the bit cell area significantly contributed to SRAM scaling. However, as we move into more advanced technology nodes, scaling the cell area becomes increasingly challenging. Design-technology co-optimization (DTCO) becomes essential to achieving further area scaling at the chip level. We focus on optimizing both cell and peripheral designs to improve memory density. Our SRAM design…",
+     "authors": [
+      "T. Chang",
+      "Yen-Huei Chen",
+      "K. Reddy",
+      "N. Puri",
+      "Teja Masina"
+     ],
+     "more": 15,
+     "cites": 14
+    },
+    {
+     "id": "97ff2de22ae3251cecd39b177fd7b0d01542d773",
+     "title": "A 64Gb/s/wire 10.5Tb/s/mm/Layer Single-Ended Simultaneous Bi-Directional Transceiver with Echo and Crosstalk Cancellation for a Die-to-Die Interface in 28nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/97ff2de22ae3251cecd39b177fd7b0d01542d773",
+     "abstract": "The development of artificial intelligence and high-performance computing has fueled the demand for increased edge density and reduced bit error rate (BER) in die-to-die interfaces. One approach to improving the edge density is increasing the per-wire data rate [1]–[5]. Four-level pulse amplitude modulation (PAM-4) is adopted to double the data rate; however, the degraded SNR makes it challenging to achieve an extremely low BER [2]. Simultaneous bi-directional (SBD) signaling is another effective method to double the data rate, but it is vulnerable to echo and crosstalk. An echo cancellation (EC) circuit is presented in [6], but it consumes significant power, making it unsuitable for…",
+     "authors": [
+      "Zhi-Fei Wang",
+      "Zhiwen Huang",
+      "Tianchen Ye",
+      "Bing-Yi Ye",
+      "Fangzhu Li"
+     ],
+     "more": 3,
+     "cites": 14
+    },
+    {
+     "id": "97319859f2db5e8810c908a58536420f0239678e",
+     "title": "SPAD Flash LiDAR with Chopped Analog Counter for 76m Range and 120klx Background Light",
+     "url": "https://www.semanticscholar.org/paper/97319859f2db5e8810c908a58536420f0239678e",
+     "abstract": "Flash LiDAR sensors are becoming increasingly important in many automotive, space, and robotic applications. However, achieving long range, high depth resolution, and high frame rates simultaneously remains challenging, particularly under strong background light (BGL), as these requirements often conflict with each other [1], [2]. To address the requirements, direct time-of-flight (dToF) sensors using single-photon avalanche diodes (SPADs) and integrated histogramming have been actively investigated, achieving good spatial resolution and moderate frame rate, but only under limited BGL conditions (10″,,30klx in [2], [3]). In addition, the complexity of histogramming often results in large…",
+     "authors": [
+      "Hyun-Seung Choi",
+      "In-Jun Park",
+      "Byungchoul Park",
+      "Dongseok Cho",
+      "Myung-Jae Lee",
+      "Young-Cheol Chae"
+     ],
+     "cites": 14
+    },
+    {
+     "id": "8fa1771f2b96a53c926b39db049dadc5606c798b",
+     "title": "A Differential Series-Resonance CMOS VCO with Pole-Convergence Technique Achieving 202.1 dBc/Hz FoMTA at 10MHz Offset",
+     "url": "https://www.semanticscholar.org/paper/8fa1771f2b96a53c926b39db049dadc5606c798b",
+     "abstract": "Voltage-controlled oscillators with ultra-low phase noise (PN) are extensively sought for various applications, such as high-speed wireless/wireline communications, high-speed ADC/DACs, etc. According to Leeson's formula (Fig. 19.5.1 top-left), achieving lower PN requires a larger $V_{TANK}$ or a smaller $L$. Since the maximum $V_{TANK}$ is constrained by technology and minimum $L$ is limited by the ‘small-inductor’ issue [1], the multicore technique can be employed. By coupling $N$ VCO cores, the equivalent parallel resistance $R_{P}$ is scaled down by $N$, and the PN is improved by $10\\log(N)$, while the FoM is kept unchanged ideally. However, as the number of cores increases, so do the…",
+     "authors": [
+      "Jin-Hua Guo",
+      "Pei Qin",
+      "Hao-Shen Zhu",
+      "Xiang Yi",
+      "W. Feng"
+     ],
+     "more": 2,
+     "cites": 14
+    },
+    {
+     "id": "7755516ab24a118c9740ef9f07a590364dc7fa98",
+     "title": "IRIS: A 8.55mJ/frame Spatial Computing SoC for Interactable Rendering and Surface-Aware Modeling with 3D Gaussian Splatting",
+     "url": "https://www.semanticscholar.org/paper/7755516ab24a118c9740ef9f07a590364dc7fa98",
+     "abstract": "Interactive Spatial Computing (ISC) enables immersive mixed reality (MR) applications, which demand a real-time and user-interactive 3D graphics system [1]–[3]. This requires real-time surface-aware modeling (SAM) to transfer a physical object to the virtual world, and interactive photorealistic rendering (IPR) is required to present the deformed virtual 3D object, as shown in Fig. 2.7.1 [4]–[5]. Neural Radiance Field (NeRF) accelerators [7]–[8] are unable to realize ISC since they cannot support surface extraction and deformation [9].30 Gaussian Splatting (3DGS) with free-deforming algorithms [10]–[11] enables high-quality rendering for deformed objects, but its realization on a…",
+     "authors": [
+      "Seok-Chan Song",
+      "Seryeong Kim",
+      "Wonhoon Park",
+      "Jongjun Park",
+      "Sanghyuk An"
+     ],
+     "more": 3,
+     "cites": 14,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "7344f7f31fa6ec88ea260a0f182177bef097871e",
+     "title": "18.1 A Fully Dynamic Noise-Shaping SAR ADC Achieving 120dB SNDR and 189dB FoMs in 1kHz BW",
+     "url": "https://www.semanticscholar.org/paper/7344f7f31fa6ec88ea260a0f182177bef097871e",
+     "abstract": "High-resolution ADCs with micro power and kHz-level BW have wide applications in portable instrumentation, implantable devices and smart sensors. To enhance flexibility and improve energy efficiency, many systems require duty-cycled operation and expect power scaling with speed. State-of-the-art high-resolution ADC solutions include DSMs, zoom, SAR and noise-shaping (NS) SAR ADCs. The DSM in [1] achieves a high DR of 136dB but limited THD of -116dB, and it consumes high power due to the 4th-order loop filter. The zoom ADC in [2] combining with a coarse SAR and a fine DSM achieves 119.8dB SNR, but it can only process DC signals. The dynamic zoom ADCs [3]–[5] solve the signal BW issue by…",
+     "authors": [
+      "Han Zhao",
+      "Xuan-Hao Zhang",
+      "Qi-Jin Deng",
+      "Jia-Lin Hu",
+      "Zhen-Bing Li"
+     ],
+     "more": 2,
+     "cites": 14
+    },
+    {
+     "id": "d1d2e71e5bf501575880b78a3f0e953a5e404fda",
+     "title": "32.1 A 180MHz 45.3%-Peak-Efficiency Isolated Converter Using Q-Downsize Class-D Power Amplifier with Inherent Shoot-Through Current Blocking and High Tolerance for Efficiency Despite Frequency Misalignments",
+     "url": "https://www.semanticscholar.org/paper/d1d2e71e5bf501575880b78a3f0e953a5e404fda",
+     "abstract": "Isolated DC-DC converters [1]–[8] with low electromagnetic interference (EMI) are crucial for system safety and reliability in harsh industrial environments. Typically, input-to-output dipole radiation caused by the common-mode (CM) current $I_{CM}$ across the isolation barrier leads to EMI issues (Fig. 32.1.1) [9]. A common practice to reduce dipole radiation is to suppress the variation of CM voltages $(\\Delta V_{CM})$ on the transformer [1], [2], which is achieved by fully symmetrical transmitter (TX) topologies. Meanwhile, a transformer pair with coils routed in opposite directions cancels magnetic field, further improving EMI performance [3].",
+     "authors": [
+      "Tian Xia",
+      "Qiu-Jin Chen",
+      "Shujing Wang",
+      "R. P. Martins",
+      "Mo Huang"
+     ],
+     "cites": 13
+    },
+    {
+     "id": "c5dc568ef9c6dcab599a34efd703e9a2268222dc",
+     "title": "A 0.9pJ/b 108Gb/s PAM-4 VCSEL-Based Direct-Drive Optical Engine",
+     "url": "https://www.semanticscholar.org/paper/c5dc568ef9c6dcab599a34efd703e9a2268222dc",
+     "abstract": "The surge in high-throughput applications necessitates advancements in data transmission. Increasingly complex, power-hungry equalization and digital signal processing (DSP) techniques limit electrical interconnect scalability and reach. Pluggable optical modules extend the reach, but at the cost of scalability/power challenges, due to their integrated re-timer (or DSP) which cleans up the received signal before sending it to the optical engine (OE). By directly connecting computing (XPU) systems to OEs, emerging co-packaged optics (CPO) [1]–[2] can address these challenges by eliminating the re-timer. Multi-mode vertical-cavity surface-emitting lasers (VCSEls) continue to improve their…",
+     "authors": [
+      "S. Krishnamurthy",
+      "Susnata Mondal",
+      "Jun-Yi Qiu",
+      "T. Acikalin",
+      "Soumya Bose"
+     ],
+     "more": 3,
+     "cites": 13
+    },
+    {
+     "id": "8a18be3728e128ae9dc493f1299538157253af34",
+     "title": "25.1 A Physics-Inspired Oscillator-Based Mixed-Signal Optimization Engine for Solving 50-Variable 218-Clause 3-SAT Problems with 100% Solvability and 31.7μs Solution Time",
+     "url": "https://www.semanticscholar.org/paper/8a18be3728e128ae9dc493f1299538157253af34",
+     "abstract": "The Boolean satisfiability (SAT) problem is a fundamental NP-complete problem, and efficiently solving it would revolutionize fields like optimization, artificial intelligence, cryptography, software, and hardware verification. Physics-inspired computers offer significant advantages, including continuous-time (CT) operation, massive parallelism, and increased energy efficiency. Solvers that map the optimization objective to a dynamical system of spins [1] have been shown to outperform classical discrete optimization solvers. Recent work maps 3-SAT to systems of coupled spins but suffers from long solution times or low solvability [2], [3], and is limited to problems with only 20 variables…",
+     "authors": [
+      "E. Dikopoulos",
+      "Ying-Tuan Hsu",
+      "L. Wormald",
+      "Wei Tang",
+      "Zheng-Ya Zhang",
+      "Michael P. Flynn"
+     ],
+     "cites": 13
+    },
+    {
+     "id": "6e6ca2de9bd945add39a5b9613c3187efb77deb2",
+     "title": "37.6 A 22nm 60.81TFLOPS/W Diffusion Accelerator with Bandwidth-Aware Memory Partition and BL-Segmented Compute-in-Memory for Efficient Multi-Task Content Generation",
+     "url": "https://www.semanticscholar.org/paper/6e6ca2de9bd945add39a5b9613c3187efb77deb2",
+     "abstract": "Initially applied for image synthesis [1], Diffusion Models (DMs) have been rapidly expanded into many content-generation tasks, e.g. 3D scenes [2]–[3] or video [4], and deliver exceptional performance. Figure 37.6.1 provides an overview of DM architecture, which typically processes random noisy input through multiple, i.e. 20–50, denoising steps to generate the desired output content. Each denoising step incorporates a U-Net structure with a down-sampling encoder and an up-sampling decoder, which contains repetitive transformer blocks. To support diverse content generation, multi-view [5] or temporal attention blocks [6] are integrated to enhance 3D scene or video-frame consistency. Due to…",
+     "authors": [
+      "Yi-Qi Jing",
+      "Jia-Qi Zhou",
+      "Yi-Yang Sun",
+      "Si-Yuan He",
+      "Pei-Yu Chen"
+     ],
+     "more": 3,
+     "cites": 13,
+     "topics": [
+      "npu",
+      "vision"
+     ]
+    },
+    {
+     "id": "4435a8f1d097d118250ef4eee9f54c9116d05618",
+     "title": "A 3.47 NEF 175.2dB FOMs Direct Digitization Front-End Featuring Delta Amplification for Enhanced Dynamic Range and Energy Efficiency in Bio-Signal Acquisition",
+     "url": "https://www.semanticscholar.org/paper/4435a8f1d097d118250ef4eee9f54c9116d05618",
+     "abstract": "Bio-signal monitoring systems have recently been widely applied to implantable and wearable devices for healthcare applications. However, they require extremely low-noise front-end circuits to ensure reliable recording while receiving a very small signal (e.g., the amplitude of the EEG ranging from 1 to 100µV [1]). A conventional analog front-end typically achieves a low input-referred noise (IRN) of $50-60\\text{nV}/\\sqrt{\\text{Hz}}$ and a low noise efficiency factor (NEF) around 3 to 5 by adopting a low-noise amplifier (LNA) with a low NEF and large gain, followed by the rest of amplifier chain and an ADC [2]–[5]. Nevertheless, a high LNA gain significantly reduces input range, making…",
+     "authors": [
+      "Kyeongwon Jeong",
+      "Can Livanelioglu",
+      "Jiawei Liao",
+      "In-Hee Lee",
+      "T. Jang"
+     ],
+     "cites": 13
+    },
+    {
+     "id": "2d6ff0b7de3a270b64550f66b086be03e8a92bf9",
+     "title": "23.7 BROCA: A 52.4-to-559.2mW Mobile Social Agent System-on-Chip with Adaptive Bit-Truncate Unit and Acoustic-Cluster Bit Grouping",
+     "url": "https://www.semanticscholar.org/paper/2d6ff0b7de3a270b64550f66b086be03e8a92bf9",
+     "abstract": "On-device artificial intelligence (AI) enables human-like conversations with memory-constrained personal devices, or personalized mobile agents [1]. Users can collaborate with AI devices that comprehend the user's multimodal states, including utterances and emotions based on facial images. These devices generate responses with appropriate emotions and conversational context as their voice feedback. Figure 23.7.1 shows the proposed four-stage personalized mobile social agent system. The user perception (UP) stage converts the user's multimodal inputs into the user state using a multimodal encoder [2], [3]. Retrieval-augmented generation (RAG) [4], [5] is used to retrieve dialogue context…",
+     "authors": [
+      "Wooyoung Jo",
+      "Seongyon Hong",
+      "Jiwon Choi",
+      "Beomseok Kwon",
+      "Hao-Yang Sang"
+     ],
+     "more": 5,
+     "cites": 13,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "27e4a9172097af688ba3a3ae50b701612a2db833",
+     "title": "A PVT-Robust 5.5GHz Fractional-N Cascaded RO-Based Digital PLL with Voltage-Domain Feedforward Noise Cancellation",
+     "url": "https://www.semanticscholar.org/paper/27e4a9172097af688ba3a3ae50b701612a2db833",
+     "abstract": "Ring-oscillator (RO)-based digital PLLs (DPLLs) are well-suited for multi-PLL -integrated SoC designs owing to their compactness and immunity to magnetic coupling. However, their inferior phase noise (PN) limits their utilization in low-jitter applications. To tackle this, both the quantization noise (Q-noise) and RO PN $(\\mathsf{PN}_{\\mathsf{R}0})$ need to be well suppressed. Previous techniques reported in the literature to address these limitations are often prone to process, voltage, and temperature (PVT) variations or are energy inefficient. Figure 19.1.1 reviews popular PN-quantization and $\\mathsf{PN}_{\\mathsf{R}0}$ -suppression schemes. The classic time-to-digital-converter (TDC)…",
+     "authors": [
+      "Yu Duan",
+      "Yan Zhu",
+      "R. P. Martins",
+      "Chi-Hang Chan"
+     ],
+     "cites": 13
+    },
+    {
+     "id": "f986e124a714c2bb7abf2fb893222bd1bfc87a79",
+     "title": "5.4 A 22nm FDSOI CMOS-Based Compact 3-Stack Doherty Power Amplifier with a Stacked OPA-Based Bias Scheme Achieving >16.5dBm Pavg for 5G FR2 Applications",
+     "url": "https://www.semanticscholar.org/paper/f986e124a714c2bb7abf2fb893222bd1bfc87a79",
+     "abstract": "The increasing demand for wireless communication has generated significant interest in the millimeter-wave (mm-wave) band. In this frequency range, phased-array systems are crucial for sustaining communication performance despite high propagation loss. In highly integrated phased-array systems, multiple power amplifiers (PAs) need to be integrated within a transceiver chip, requiring compact PA designs. As a result, silicon-based CMOS technology offers benefits in terms of miniaturization and integration, making it appropriate for phased-array-system PAs. Meanwhile, emerging applications, such as fixed wireless access (FWA), require an equivalent isotropic radiated power (EIRP) of over…",
+     "authors": [
+      "Jooseok Lee",
+      "Hansik Oh",
+      "Seungjae Baek",
+      "Seungwon Park",
+      "Dongsoo Lee"
+     ],
+     "more": 4,
+     "cites": 12
+    },
+    {
+     "id": "d7b816aeb76fb74c3d0153ebf066529ab5d55022",
+     "title": "15.4 A Neuroprosthetic SoC with Sensory Feedback Featuring Frequency-Splitting-Based Wireless Power Transfer with 200Mb/s 0.67pJ/b Backscatter Data Uplink and Unsupervised Multi-Class Spike Sorting",
+     "url": "https://www.semanticscholar.org/paper/d7b816aeb76fb74c3d0153ebf066529ab5d55022",
+     "abstract": "Neuroprosthetic technology has made significant strides in restoring movement for paralyzed individuals by decoding motor cortex signals into commands for prosthetic limbs or exoskeletons. Although high-channel neural implants have enhanced prosthetic control and freedom of movement, the benefits of channel scaling are restricted by the absence of feedback and the steep learning curves required for users. To address this, sensory feedback from prosthetic sensors has been used to modulate the sensory cortex for more stable and accurate prosthetic control [1]. However, latency in data transmission, decoding, and feedback mapping hinders the system's effectiveness as a true closed-loop. To…",
+     "authors": [
+      "Yu Huang",
+      "Bo-Wen Liu",
+      "Yu-Han Hou",
+      "Jian-Xiong Xu",
+      "Hao You"
+     ],
+     "more": 13,
+     "cites": 12
+    },
+    {
+     "id": "bcc040360550d04d61eeb7c1c1de589728747dbb",
+     "title": "A 321-Layer 2Tb 4b/cell 3D-NAND-Flash Memory with a 75MB/s Program Throughput",
+     "url": "https://www.semanticscholar.org/paper/bcc040360550d04d61eeb7c1c1de589728747dbb",
+     "abstract": "The rising demand for high-density and high-performance NAND Flash is unprecedented, due to the expansion of data within enterprise SSDs, which fueled by the growth of the artificial intelligence industry. Both sequential- and random-access performance must improve to accommodate high-speed and large data transfers between a NAND Flash and its controller. Furthermore, improved reliability, and effective read and write performance continue to be crucial factors for QLC NAND Flash.",
+     "authors": [
+      "Wanik Cho",
+      "Chanhui Jeong",
+      "Jongwoo Kim",
+      "Jongseok Jung",
+      "Keun-Seon Ahn"
+     ],
+     "more": 44,
+     "cites": 12
+    },
+    {
+     "id": "b8e1a0d33c10ff30a68e8a18bbbf963c558ea881",
+     "title": "12.2 p-Circuits: Neither Digital Nor Analog",
+     "url": "https://www.semanticscholar.org/paper/b8e1a0d33c10ff30a68e8a18bbbf963c558ea881",
+     "abstract": "Custom integrated circuits aim to solve important problems with ultra-high efficiency, making use of analog and digital circuits, with well-known tradeoffs. This work is about a new paradigm which is neither analog nor digital, we call it a p-circuit [See for example, 1–12]. In terms of inputs and outputs, our p-circuits look-like digital circuits (Fig. 12.2.1), thus requiring no ADC's or DAC's. However, the output is not a Boolean function of the inputs. It is a random binary variable whose probability P(B=1) of being 1 is given by an analog function A of the inputs which takes on values continuously between 0 and 1.",
+     "authors": [
+      "Ming-Che Li",
+      "Archisman Ghosh",
+      "Risi Jaiswal",
+      "Lakshmi A. Ghantasala",
+      "B. Behin-Aein"
+     ],
+     "more": 2,
+     "cites": 12
+    },
+    {
+     "id": "80fc6d31cdcf9b77543ff9b3029b4d258d9a424b",
+     "title": "A 1Tb 3b/cell 3D-Flash Memory with a 29%-Improved-Energy-Efficiency Read Operation and 4.8Gb/s Power-Isolated Low-Tapped-Termination I/Os",
+     "url": "https://www.semanticscholar.org/paper/80fc6d31cdcf9b77543ff9b3029b4d258d9a424b",
+     "abstract": "3D Flash memory [1]–[8] is expanding into AI applications, where high-speed I/O and high read performance is essential, particularly for big data applications [1], [4]. It is critical for high-speed circuits to be small enough and to not overhang the memory array of a CMOS directly bonded to the array (CBA) [1], [2] or CMOS under array (CUA) [3]–[8] due to the stacking nature of the CMOS circuits and memory array. Reducing circuit overhang, from the memory array, is crucial to the design of an areaefficient chip. On the other hand, energy consumption is a critical issue for these big systems, specifically when demand for energy efficiency is increasing [8]. In this paper, we introduce an…",
+     "authors": [
+      "K. Yanagidaira",
+      "Mario Sako",
+      "Yasuhiro Hirashima",
+      "Junya Matsuno",
+      "Yumi Higashi"
+     ],
+     "more": 29,
+     "cites": 12
+    },
+    {
+     "id": "7d40b56409a7d6d9a4a6e31dee3e4b3099ae7f38",
+     "title": "33.3 A 125-to-170GHz Power-Efficient Phase Shifter in SiGe BiCMOS with Outphasing Gain and Phase Corrections",
+     "url": "https://www.semanticscholar.org/paper/7d40b56409a7d6d9a4a6e31dee3e4b3099ae7f38",
+     "abstract": "Advancements in silicon technologies are opening the way to sub-THz phased-array transceivers, enabling high-resolution radar sensors, and wireless communications with a fiber-like transport capacity.",
+     "authors": [
+      "Lorenzo Piotto",
+      "G. De Filippi",
+      "A. Mazzanti"
+     ],
+     "cites": 12
+    },
+    {
+     "id": "62d70c745a6fcc590abd6b673efd1578a21a66e0",
+     "title": "37.2 A 2-Dimensional mm-Scale Network-on-Textiles (kNOTs) for Wearable Computing with Direct Die-to-Yarn Integration of 0.6×2.15mm2 SoC and bySPI Chiplets",
+     "url": "https://www.semanticscholar.org/paper/62d70c745a6fcc590abd6b673efd1578a21a66e0",
+     "abstract": "This paper proposes a scalable, 2-dimensional network-on-textiles (kNOT) comprised of systems-on-chip (SoCs) and “bySPI” networking chiplets that are jointly capable of supporting heterogeneous programming, multiple sensing modalities, and a distributed memory system. Emerging e-textiles must retain the flexibility and comfort of their host garment to be viable in wearable applications for healthcare, virtual reality, and sports [1]–[4]. Prior integration efforts have demonstrated textile computing by weaving flexible filament circuits [5]–[7], embroidering conductive yarns [8], and fabricating electronic fibers [9]–[10]. Still, these works suffer from a combination of bulky, rigid…",
+     "authors": [
+      "Anjali Agrawal",
+      "Zhenghong Chen",
+      "Braden E. Desman",
+      "Jin-Hua Wang",
+      "Akiyoshi Tanaka"
+     ],
+     "more": 6,
+     "cites": 12
+    },
+    {
+     "id": "5bc4a1a959f91e006e83e611d0ed7a68e531e9a9",
+     "title": "21.3 A Segmented-Interlacing Multi-Phase Hybrid Converter with Inherently Auto-Balanced ILs and Boosted IL Slew Rate During Load Transients",
+     "url": "https://www.semanticscholar.org/paper/5bc4a1a959f91e006e83e611d0ed7a68e531e9a9",
+     "abstract": "In datacenters, direct conversion from a $12\\mathrm{V}$ input voltage $V_{\\text{IN}}$ intermediate bus to point-of-load $(\\text{PoL})$ is a common practice for powering computing chips [1], [2]. The increasing computing power necessitates multiple-phase (MP) converters. To reduce power loss, it is crucial to minimize the guard band (between $V_{\\text{MIN}}$ and $V_{\\text{LOAD}}$) that accommodates the output voltage undershoot during-load transients. This can be achieved by instantaneously increasing the inductor current $(I_{\\mathrm{L}})$ slew rate (SR) by energizing all inductors simultaneously in a MP converter [3], [4]. Furthermore, balancing the $I_{\\mathrm{L}}\\mathrm{s}$ of a MP…",
+     "authors": [
+      "Jia-Cheng Yang",
+      "R. P. Martins",
+      "Mo Huang"
+     ],
+     "cites": 12
+    },
+    {
+     "id": "3320ec0e4793feeb4f54fb9c592b91468d96f083",
+     "title": "A 232-to-260GHz CMOS Amplifier-Multiplier Chain With a Low-Cost, Matching-Sheet-Assisted Radiation Package and 11.1dBm Total Radiated Power",
+     "url": "https://www.semanticscholar.org/paper/3320ec0e4793feeb4f54fb9c592b91468d96f083",
+     "abstract": "Terahertz (THz) signal sources and radiators are essential for a variety of future applications, such as high-resolution radar imaging [1], molecular spectroscopy, and clocks [2], as well as high-speed or miniature-platform communications [3]. For over a decade, the growing interest in CMOS-based compact THz radiation sources has been driven by their small form factor and integration with other analog/digital systems. However, the total radiated power of prior CMOS THz sources was still only several mW, not only due to the limited $f_{\\mathrm{m}\\mathrm{a}\\mathrm{x}}$ and breakdown voltages of the CMOS transistors, but also due to the inefficient on-chip radiation approaches. Front-side…",
+     "authors": [
+      "Jin-Chen Wang",
+      "D. Sheen",
+      "Xibi Chen",
+      "S. Nagle",
+      "R. Han"
+     ],
+     "cites": 12
+    },
+    {
+     "id": "0c04ade91b43139054aa96c5296b908ba0b01f13",
+     "title": "32.4 A Dual-LC-Resonant Isolated DC-DC Converter Achieving 65.4% Peak Efficiency and Inherent Backscattering",
+     "url": "https://www.semanticscholar.org/paper/0c04ade91b43139054aa96c5296b908ba0b01f13",
+     "abstract": "Power delivery with galvanic isolation is crucial for ensuring safety and reliability in harsh industrial environments, where isolated DC-DC converters are widely used to meet stringent operational requirements. Compared with isolated DC-DC converters that use discrete transformers and components, integrated DC-DC isolated converters with on-chip or in-package transformers can significantly reduce both cost and volume. However, these converters often suffer from low efficiency. Figure 32.4.1 shows a typical isolated DC-DC converter, which consists of a transmitter (TX), a transformer (TF), and a receiver (RX). In existing designs, an LC oscillator is typically employed in the TX [1]–[3],…",
+     "authors": [
+      "Qi'ao Huang",
+      "Dongfang Pan",
+      "Zheng-Yu Chen",
+      "Lin Cheng"
+     ],
+     "cites": 12
+    },
+    {
+     "id": "07e739219867cc1967ce424a86e0f05a78d9a0ed",
+     "title": "A Single-Link Multi-Domain-Output (SLiMDO) Isolated DC-DC Converter with Passive Magnetic Flux Sharing for Local Energy Distribution and Rx Behavior Sensing-Based Global Power Modulation",
+     "url": "https://www.semanticscholar.org/paper/07e739219867cc1967ce424a86e0f05a78d9a0ed",
+     "abstract": "Galvanically isolated DC-DC converters are gaining more attention in industry for industrial automation and electrical vehicles (e.g., motor drives, battery management systems), consumer electronics (e.g., power adapters, gate drivers for hybrid converters), grid-tied devices, and medical applications. They are used to provide protection between domains while being able to transmit power through the isolation barrier. With the increase of system complexity, multiple outputs with each operating at a dedicated domain are widely used, e.g. for high-/low-side/floating gate drivers for converters or motor drivers, and sensor/control/communication circuits at different modules/packs for battery…",
+     "authors": [
+      "Jian-Qiang Jiang",
+      "Lei Zhao",
+      "Jun-Yao Tang",
+      "Cheng Huang"
+     ],
+     "cites": 12
+    },
+    {
+     "id": "bcda6ff385c0788086e3d8928f0111670c5ce76d",
+     "title": "19.3 A Fractional-N PLL with 34fsrms Jitter and −255.5dB FoM Based on a Multipath Feedback Technique",
+     "url": "https://www.semanticscholar.org/paper/bcda6ff385c0788086e3d8928f0111670c5ce76d",
+     "abstract": "State-of-the-art advanced-communication standards adopt sophisticated modulation schemes, such as $4\\mathrm{K}$ -QAM, and impose stringent phase-noise requirements on frequency synthesizers. In the past few years, an increasing number of frac-N PLLs with excellent jitter performance, i.e., sub-100fs, have been reported [1]–[6]. Some prior works utilize relatively high reference frequencies and benefit from lower noise multiplication ratios, which can help improve jitter performance. However, high reference frequencies of 150 to $500\\text{MHz}$ are not practical for cost-effective mass deployment. This work is based on an analog PLL with several developed techniques to achieve competitive…",
+     "authors": [
+      "Chao-Ching Hung",
+      "Chih-Hsien Shen",
+      "Chien-Li Lin",
+      "Mou Tzou",
+      "Kevin Fong",
+      "Yu-Li Hsueh"
+     ],
+     "cites": 11
+    },
+    {
+     "id": "82de57227471248769402c09187227204deb7ad5",
+     "title": "An Asynchronous 160×90 Flash LiDAR Sensor with Dynamic Frame Rates of 5 to 250fps Based on Pixelwise ToF Validation via a Background-Light-Adaptive Threshold",
+     "url": "https://www.semanticscholar.org/paper/82de57227471248769402c09187227204deb7ad5",
+     "abstract": "Over the past few decades, LiDAR technology has become a cornerstone in various fields, including autonomous vehicles, augmented reality, and robotics. Unlike traditional scanning LiDAR systems, flash LiDAR technology captures the entire field of view in a single frame, enabling faster 3D mapping with fewer optical components. To manage the large influx of photons received by the sensor, on-chip histogramming time-to-digital converters (hTDC) are widely employed, facilitating time-correlated single-photon counting techniques [1]–[5]. However, their physical size imposes constraints on spatial resolution. Partial histogramming techniques [1]–[3] or shared hTDC architectures leveraging…",
+     "authors": [
+      "Seonghyeok Park",
+      "Su Han",
+      "Jongbeom Kim",
+      "Ju-Bin Kang",
+      "Jung-Hoon Chun"
+     ],
+     "more": 2,
+     "cites": 11
+    },
+    {
+     "id": "787f7a27b694eb9f865abc8f11aaf1ce6c3a38da",
+     "title": "An Easy-Drive 16MS/s Pipelined-SAR ADC Using Split Coarse-Fine Input-Buffer-Sampling Scheme and Fast Robust Background Inter-Stage Gain Calibration",
+     "url": "https://www.semanticscholar.org/paper/787f7a27b694eb9f865abc8f11aaf1ce6c3a38da",
+     "abstract": "High-resolution ADCs operating at medium speed (1-20MS/s) can be effectively realized utilizing the energy-efficient pipelined-SAR architecture [1]–[2]. However, a large sampling capacitance is required to suppress the thermal noise, making ADCs challenging to drive. Although the integrated driving techniques have been explored, they still require either a higher supply [3]–[6] or a predictor [7]–[8], limiting its application scenarios. Another factor that may limit the energy efficiency is the residue amplifier, which costs substantial power to achieve a sufficient bandwidth for settling. The use of an energy-efficient dynamic amplifier can address this problem [9]–[11], but it often…",
+     "authors": [
+      "Zhuo-Yi Chen",
+      "Si-Yuan Ye",
+      "Ji-Hang Gao",
+      "Jie Li",
+      "Jia-Jia Cui"
+     ],
+     "more": 4,
+     "cites": 11
+    },
+    {
+     "id": "73b70bf4ae4f6bfe5dbe1c90430766852caf88c2",
+     "title": "2.5 A 16nm 5.7TOPS CNN Processor Supporting Bi-Directional FPN for Small-Object Detection on High-Resolution Videos",
+     "url": "https://www.semanticscholar.org/paper/73b70bf4ae4f6bfe5dbe1c90430766852caf88c2",
+     "abstract": "Object detection is vital in intelligent systems like autonomous vehicles, UAVs, VR/AR, and smart robots. Detecting small objects is particularly crucial and can be life-saving for ADAS, as it helps maintain awareness of distant objects to ensure safe following distances. As illustrated in Fig. 2.5.1, distant pedestrians may appear as less than one thousand pixels in a 2M-resolution image, making them hard to detect with low-resolution inputs and shallow networks as supported in prior works. EfficientDet-D3 [6] significantly improves detection precision of small objects by using a high-resolution 896×896 input with its deep 77-layer backbone and advanced multi-layer stacked bidirectional…",
+     "authors": [
+      "Yu-Chun Ding",
+      "Chia-Yu Chang",
+      "Chun-Yeh Lin",
+      "Hui-Yun Tsai",
+      "Hao-Jiun Tu"
+     ],
+     "more": 9,
+     "cites": 11,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "71240cf5c54c97bbc41eaff6efff65d5a2303e9d",
+     "title": "A Wireless Adiabatic Stimulator System with Current-Mode Power Reception and Stimulus Current Regulation Achieving Precise Charge Delivery and Electrode Scalability for Miniaturized Electroceuticals",
+     "url": "https://www.semanticscholar.org/paper/71240cf5c54c97bbc41eaff6efff65d5a2303e9d",
+     "abstract": "Electroceuticals that directly stimulate nerves are attracting attention as their effectiveness on various intractable diseases has been verified [1]. In such wireless implantable neurostimulators, miniaturizing the receiver (RX) module and downsizing the electrodes are essential (Fig. 35.5.1). However, reducing the RX coil size for miniaturization decreases the received power significantly. Thus, an energy-efficient stimulator that delivers a proper amount of charge with both a high power conversion efficiency (PCE) and a high stimulation efficiency factor (SEF) [4] is required. As the electrode size decreases and thus electrode-tissue-impedance (ETI) becomes high, achieving high PCE when…",
+     "authors": [
+      "Ye-Chan Park",
+      "Chul Kim",
+      "M. Je"
+     ],
+     "cites": 11
+    },
+    {
+     "id": "61b1bda3d3b1128a7d3c286f636ea91aaa8c1b40",
+     "title": "10.1 A 77GHz Hybrid TDMA-MIMO Phased-Array Radar with 186m Detection Range and 3cm Range Resolution",
+     "url": "https://www.semanticscholar.org/paper/61b1bda3d3b1128a7d3c286f636ea91aaa8c1b40",
+     "abstract": "Millimeter-wave radar has been a crucial component in advanced driver assistance systems (ADAS), overcoming the limitations of cameras and LiDARs under adverse weather conditions [1], [2]. As ADAS applications advance to higher levels of autonomous driving, there are more stringent requirements for radar sensors in terms of maximum detection range, range resolution and angular resolution. Long-range radar (LRR) needs a longer detection range within a narrow beam, while medium-range radar (MRR) and short-range radar (SRR) require a broader field of view (FoV) and more precise range and angle resolution capabilities. Current MIMO and RF phased-array architectures shown in Fig. 10.1.1 (top)…",
+     "authors": [
+      "Zi-Tong Zhang",
+      "Yuri Lu",
+      "Wentao Xu",
+      "Bo Cui",
+      "Chen-Ge Hu"
+     ],
+     "more": 10,
+     "cites": 11
+    },
+    {
+     "id": "61118e3c8d44cf01c315b01322061584e9ae02be",
+     "title": "15.2 A 1024-Channel 0.00029mm2/ch 74nW/ch Online Spatial Spike-Sorting Chip with Event-Driven Spike Detection and Self-Organizing Map Clustering",
+     "url": "https://www.semanticscholar.org/paper/61118e3c8d44cf01c315b01322061584e9ae02be",
+     "abstract": "Next-generation brain-computer interfaces will enable motor and speech decoding in humans [1]–[3] and improve our understanding of brain function [4]. To achieve this requires high-density multi-electrode arrays (HD-MEA) [5], [6]. This leads to massive amounts of raw data that must be reduced on-chip to enable wireless operation [7]. Spike sorting (SS) assigns spikes to putative neurons and can reduce the data rate substantially because only the neuron ID needs to be transmitted when a spike occurs. Prior art focuses on improving the scalability and power efficiency of on-chip SS [8]–[15]. However, they either require a large input buffer [12]–[14], use temporal features (TF) that do not…",
+     "authors": [
+      "Arash Akhoundi",
+      "Yawende Landbrug",
+      "Pumiao Yan",
+      "E. Chichilnisky",
+      "B. Murmann",
+      "D. Muratore"
+     ],
+     "cites": 11
+    },
+    {
+     "id": "57474de3b47880ead72aeb83895b77101c115b80",
+     "title": "10.3 A D-Band 2D-Scalable 4×4 Active Reflective Relay with Orthogonally Polarized on-Chip TX/RX Antennas and in-Front-End Common-Centroid Fast Azimuth/Elevation Angle-of-Arrival Detection",
+     "url": "https://www.semanticscholar.org/paper/57474de3b47880ead72aeb83895b77101c115b80",
+     "abstract": "With the increasing demand for data rates, the mm-Wave and sub- THz spectrums have been actively explored for 6G wireless communication and sensing [1], [2]. Although utilizing phased arrays with pencil-sharp beams overcomes the free-space path loss (FSPL) over 100GHz [3]–[5], these high-frequency links are mostly limited to line-of-sight (LOS) and highly susceptible to blockage. To enhance their reliability in dynamic and practical channels, reflective relay arrays are envisioned to enable non-line-of-sight (NLOS) links [6]–[8]. A growing number of CMOS passive and active relays at mm-Wave/sub-THz are reported [9]–[12]. However, all these relays operate in open-loop and assume the incident…",
+     "authors": [
+      "B. A. Abdelmagid",
+      "Bo-Ce Lin",
+      "Hua Wang"
+     ],
+     "cites": 11
+    },
+    {
+     "id": "52a888fbb83e46e60fb6e6ab5ee709f81e944fd8",
+     "title": "37.5 SKADI: A 28nm Complete K-SAT Solver Featuring Dual-Path SRAM-Based Macro and Incremental Update with 100% Solvability",
+     "url": "https://www.semanticscholar.org/paper/52a888fbb83e46e60fb6e6ab5ee709f81e944fd8",
+     "abstract": "Boolean satisfiability (K-SAT, K≥3) is an NP-complete problem that has applications in various fields, including electronic design automation [1], formal verification [2], and fault diagnosis [3]. The objective of the K-SAT problem is to determine whether a truth assignment exists for n Boolean variables $\\mathrm{X}_{\\mathrm{i}}$ to satisfy all clauses that typically are in conjunctive normal form F(x). Given its NP-complete nature, solving K-SAT problems on Von Neumann machines consumes extensive energy and time. To address this challenge, several ASIC solvers have been proposed, employing diverse methods such as continuous-time dynamics [4], Ising machines [5], and recurrent neural…",
+     "authors": [
+      "Zi-Han Wu",
+      "Xi-Yuan Tang",
+      "Tao Zhang",
+      "Lishan Lin",
+      "Hao-Yang Luo"
+     ],
+     "more": 6,
+     "cites": 11
+    },
+    {
+     "id": "0e8833f24c856912dba203cbaade18c649be6a68",
+     "title": "30.1 A 28Gb/mm24XX-Layer 1Tb 3b/Cell WF-Bonding 3D-NAND Flash with 5.6Gb/s/Pin IOs",
+     "url": "https://www.semanticscholar.org/paper/0e8833f24c856912dba203cbaade18c649be6a68",
+     "abstract": "With the ever-increasing demand for AI and data-intensive applications, $3\\mathrm{D}$ NAND Flash memories [1]–[6] need to achieve both high-density and high-speed IOS. Higher density can be attained by removing dummy holes in the cell array and increasing the number of stacked WLs. However, removal of dummy holes renders the GSL-cut process inapplicable [3]; thus, increasing power consumption due to the capacitance of unselected strings. Moreover, as the number of WLs increases, the amount of pass-voltage disturbance, which is directly related to the number of unselected WL, thereby deteriorating cell reliability. In addition, increased WL capacitance result in degradation of the program…",
+     "authors": [
+      "Sangsoo Park",
+      "Jaedoeg Lyu",
+      "Myungjun Kim",
+      "Jae-Yun Lee",
+      "Y. Song"
+     ],
+     "more": 51,
+     "cites": 11
+    },
+    {
+     "id": "fdc54e395efa656040b12aa9a6cc100f7e70e471",
+     "title": "7.10 An 8-to-28GHz 8-Phase Clock Generator Using Dual-Feedback Ring Oscillator in 28nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/fdc54e395efa656040b12aa9a6cc100f7e70e471",
+     "abstract": "Multi-phase clock generation is among the most critical building blocks in high-speed wireline transceivers. The integrated jitter and phase error of the clocks often dictate the maximum available SNDR at higher frequencies. While the classic method of dividing the differential clocks from a phase locked loop provides excellent phase accuracy with low jitter [1]–[8], it requires the phase locked loop to generate high frequency clocks at multiples of the output frequency $(\\mathrm{f}_{\\text{out}}\\times \\mathrm{N})$. In CMOS processes with $\\mathrm{f}_{\\mathrm{T}}$ of around 200-300GHz, the combination of phase locked loop and divider becomes increasingly costly, if not infeasible, in 224Gb/s…",
+     "authors": [
+      "Ye-Chen Tian",
+      "Jun-Jie Gu",
+      "Weitao He",
+      "Shuai Liu",
+      "Hao Xu",
+      "Na Yan"
+     ],
+     "cites": 10
+    },
+    {
+     "id": "d1df755bc1edb91878902365707e53ab2d7d4984",
+     "title": "8.1 Dynamic Guard-Band Features of the IBM zNext System",
+     "url": "https://www.semanticscholar.org/paper/d1df755bc1edb91878902365707e53ab2d7d4984",
+     "abstract": "Computer systems strive for higher performance, improved energy efficiency, reliability, fault tolerance, and sustainability. Dynamically optimizing guard bands can help achieve all these goals with small design and chip area cost, using on-chip sensors and targeted investments in test and firmware. Many chips use fixed voltage guard bands at each supported frequency to cover all variation sources threatening correct operation in the field, including $\\mathrm{V}_{\\text{DD}}$ power-supply droops from sudden workload changes, temperature excursions, and device aging. Advances in robust error recovery and power-supply droop mitigation techniques have been used separately to reduce required…",
+     "authors": [
+      "Tobias Webel",
+      "P. Restle",
+      "Ramon Bertran",
+      "A. Buyuktosunoglu",
+      "S. Carey"
+     ],
+     "more": 10,
+     "cites": 10
+    },
+    {
+     "id": "cc39b99c22beb77a18b5eaf4070d0138951dabb9",
+     "title": "34.4 A 9.05-to-37.0GHz LO Generator with Magnetic Mode Switching and Tuning-Free Octave-Bandwidth Common-Mode Resonator Achieving >190.7dBc/Hz FoM",
+     "url": "https://www.semanticscholar.org/paper/cc39b99c22beb77a18b5eaf4070d0138951dabb9",
+     "abstract": "VCOs with a wide tuning range (TR) are crucial for achieving universal frequency coverage in multi-band communications, software-defined radios, and electronic warfare applications. A TR exceeding one octave is particularly desirable, as it enables seamless frequency synthesis through cascade 72 dividers or x2 multipliers [1]. To enhance both TR and phase noise (PN), VCO architectures have evolved from single-core single-mode to multi-core multi-mode configurations [2]–[15]. Despite these advancements, octave-TR VCOs operating at >10GHz still face two major bottlenecks (Fig. 34.4.1, top).",
+     "authors": [
+      "Hao Guo",
+      "Yao-Long Hu",
+      "Tai-Yun Chi"
+     ],
+     "cites": 10
+    },
+    {
+     "id": "c017508cc4e5a5cf2aa32cd0bdd6280c51629a0f",
+     "title": "A 132-to-148GHz CMOS 4TX-4RX FMCW Radar Transceiver Array with Cavity-Backed Antenna-in-Package Achieving 28dBm EIRP",
+     "url": "https://www.semanticscholar.org/paper/c017508cc4e5a5cf2aa32cd0bdd6280c51629a0f",
+     "abstract": "Due to the large available bandwidth, the D-band (110 to 170GHz) spectrum is promising for future high-resolution radars and high-data-rate wireless communications [1]–[3]. To compensate for the substantial free-space loss, D-band radar transceivers are required to generate a large equivalent isotropic radiated power (EIRP); however, the EIRPs of latest reported CMOS/SiGe D-band FMCW radar transceivers [4]–[8] were less than 11.6/18dBm without adopting lenses. ERIP is limited by three constraints: 1) array size of the reported single-chip FMCW radar transceivers [4]–[8] was only 1TX-1RX; 2) the low output power of the frequency multiplier and power amplifier (PA), which is due to the low…",
+     "authors": [
+      "Bing Liu",
+      "Jian-Cheng Huang",
+      "Zhen Yang",
+      "Xuguang Li",
+      "Jin Zhang"
+     ],
+     "more": 11,
+     "cites": 10
+    },
+    {
+     "id": "be10ea35eb46d072f34f61421bf3a9863df0de57",
+     "title": "37.8 A 13.5µW 35-Keyword End-to-End Keyword Spotting System Featuring Personalized On-Chip Training in 28nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/be10ea35eb46d072f34f61421bf3a9863df0de57",
+     "abstract": "Modern IT devices offer personalized features that can be customized to individual users. However, keyword spotting (KWS), a feature that is gaining widespread adoption in many personal devices, remains largely non-user-configurable as it is designed for the general public. While user-specific training can enable a personalized KWS system tailored to individual users' accents, the large power consumption and high complexity required in training have hindered its adoption. Thus, existing KWS systems often suffer from missed commands, especially for users with accents, leading to increased energy consumption and an undesirable user experience. Furthermore, existing KWS systems usually…",
+     "authors": [
+      "Hyuk-Jin Lee",
+      "Kyunghoon Pyo",
+      "T. Jang",
+      "M. Seok",
+      "SeongHwan Cho"
+     ],
+     "cites": 10
+    },
+    {
+     "id": "b555f3a259264fc6411dacd59252efd6d5b58f6b",
+     "title": "7.5 A 353mW 112Gb/s Discrete Multitone Wireline Receiver Datapath with Time-Based ADC in 5nm FinFET",
+     "url": "https://www.semanticscholar.org/paper/b555f3a259264fc6411dacd59252efd6d5b58f6b",
+     "abstract": "The growing demand for higher communication bandwidth between processors through wired interconnects in large-scale servers has been driving the need to increase the per-lane data rate beyond the current 112Gb/s. Recently demonstrated analog-to-digital converter (ADC)-based receiver (RX) prototypes with>100Gb/s data rate typically employ a parallel feed-forward equalizer (FFE) with a large number of taps, 1-tap decision feedback equalizer (DFE) [1]–[5], and maximum likelihood sequence estimator (MLSE) as option [6]–[8]. As the data rate grows exponentially, the pulse response length and the number of corresponding inter-symbol interference (lSl) cursors increase accordingly [5], [8]. As the…",
+     "authors": [
+      "Jae-Won Lee",
+      "P. Francese",
+      "M. Brändli",
+      "T. Morf",
+      "M. Kossel"
+     ],
+     "more": 2,
+     "cites": 10
+    },
+    {
+     "id": "b06a7d041f62a072f288216975517a38fc5fbd96",
+     "title": "A 0.4μW/MHz Reference-Replication-Based RC Oscillator with Path-Delay and Comparator-Offset Cancellation Achieving 9.83ppm/°C from -40 to 125°C",
+     "url": "https://www.semanticscholar.org/paper/b06a7d041f62a072f288216975517a38fc5fbd96",
+     "abstract": "RC oscillators as timers have shown improved frequency stability in recent years [1]–[23]. However, controlling their robustness against PVT variations often incurs extra area and power budgets. The closed-loop RC oscillators ([4]–[13]), aided by a frequency-locked loop (FLL), can outperform their open-loop counterparts in terms of frequency stability, but at the expense of area, power and circuit complexity (e.g. switched resistors [8]–[12] and polynomial calibration [4], [6], [7], [13]). For open-loop RC oscillators ([1]–[3], [14]–[23]), improving their free-running frequency stability is the crux. In [1], the open-loop R-RC oscillator compensates the resistor's 2nd-order temperature…",
+     "authors": [
+      "Yueduo Liu",
+      "Zihao Zhu",
+      "Xinyu Yang",
+      "Rongxin Bao",
+      "Zehao Zhang"
+     ],
+     "more": 8,
+     "cites": 10
+    },
+    {
+     "id": "80366ce438aab6a55848509077511e1ca6227af5",
+     "title": "An Eye-Opening Arbiter PUF for Fingerprint Generation Using Auto-Error Detection for PVT-Robust Masking and Bit Stabilization Achieving a BER of 2e-8 in 28nm CMOS",
+     "url": "https://www.semanticscholar.org/paper/80366ce438aab6a55848509077511e1ca6227af5",
+     "abstract": "Physically Unclonable Functions (PUFs) enable hardware identification and security key generation without storing them in non-volatile memory or exposing them to the public. They rely on translation of inherent manufacturing variations as source of entropy into a digital fingerprint that should remain constant across varying voltage, temperature and time. (IC-) PUFs have mostly been implemented using bi-stable circuits [1]–[4], ring-oscillators (ROs) [5], (pre-)amplifiers [6], or delay-based arbiters [7]. Since every approach has different advantages, recent work combined different PUF archetypes, e.g., in [4] for high readout speed and small area/bit or [3] to achieve a low bit error rate…",
+     "authors": [
+      "Bjoern Driemeyer",
+      "Holger Mandry",
+      "David-Peter Wiens",
+      "J. Becker",
+      "John G. Kauffman",
+      "M. Ortmanns"
+     ],
+     "cites": 10
+    },
+    {
+     "id": "7de7f433a9a72153f6d7dc43a118a41f04e1a307",
+     "title": "19.9 An 11-to-16.4GHz, 3.4GHz/µs-Slope, 5.32GHz-Chirp-Bandwidth, 0.043%-RMS-Frequency-Error FMCW Digital PLL with Posterior-Segment DPD Featuring 5-Chirp-Cycle Convergence Time",
+     "url": "https://www.semanticscholar.org/paper/7de7f433a9a72153f6d7dc43a118a41f04e1a307",
+     "abstract": "FMCW radars play an important role in autonomous driving and emerging applications, such as motion sensing and healthcare. To achieve accurate and precise target detection, FMCW signals with wider bandwidths, larger chirp slopes, and better linearity are preferred. In the context of autonomous driving, multiple vehicles may occupy the same radar band, causing interference. A frequency-hopping strategy inspired by bats has been proposed to mitigate the interference between different FMCW radars [1]. For loT applications, a multi-mode FMCW radar that supports various detection modes (e.g., a long-range, low-resolution mode, and a short-range, high-resolution mode) within a burst frame is…",
+     "authors": [
+      "Ang-Xiao Yan",
+      "Wei Deng",
+      "Hai-Kun Jia",
+      "Yu-Meng Yang",
+      "Chao Tang"
+     ],
+     "more": 3,
+     "cites": 10
+    },
+    {
+     "id": "687c0a5b6fa9557c72bc41284e63870cdbaa3338",
+     "title": "A 300MB SRAM, 20Tb/s Bandwidth Scalable Heterogenous 2.5D System Inferencing Simultaneous Streams Across 20 Chiplets with Workload-Dependent Configurations",
+     "url": "https://www.semanticscholar.org/paper/687c0a5b6fa9557c72bc41284e63870cdbaa3338",
+     "abstract": "Disaggregating large systems has shown multifold advantages especially with current application trends prompting a shift towards chiplet-based architectures [1]–[3]. To meet increasing computing demands, 2.5D systems should allow greater interoperability across advanced technology nodes from multiple foundries, higher system memory capacity, higher 10 counts and scalable interconnect pitches. To further address the escalating memory capacity demands and mitigate the bandwidth bottleneck prevalent in AI applications, chiplet systems should be capable of workload-tailored configurations at assembly time. This adaptability enables optimal resource allocation and facilitates processing of…",
+     "authors": [
+      "Srivatsa Srinivasa",
+      "D. Kurian",
+      "Paolo A. Aseron",
+      "Prerna Budhkar",
+      "A. Radhakrishnan"
+     ],
+     "more": 25,
+     "cites": 10
+    },
+    {
+     "id": "14b41e6aa2d80a704a8a62af2a724c95499d9400",
+     "title": "24.5 A 72GS/s 9b Time-Interleaved Pipeline-SAR ADC Achieving 55.3/49.3dB SFDR at 20GHz/Nyquist Inputs in 16nm FinFET",
+     "url": "https://www.semanticscholar.org/paper/14b41e6aa2d80a704a8a62af2a724c95499d9400",
+     "abstract": "The ever-increasing demands of communication traffic have driven optical modules to scale beyond 100Gb/s. This evolves aggressive bandwidth and SNDR frontiers for their ADCs in the receiver to cope with advanced modulations and oversampling rates. Time-interleaving (TI) is indispensable for such the near-hundred GS/s envelope, but a massive TI factor confines the achievable SFDR as well as ENOB at wideband inputs over 20GHz [1]. The constraint primarily stems from two regimes, which are the bandwidth mismatch and implicit distortion in the interleaver. Relying solely on timing skew calibration [1]–[3] for skew-associated impairments is not sufficient since it only provides first-order…",
+     "authors": [
+      "Yannan Zhang",
+      "Ming-Lei Zhang",
+      "Zehang Wu",
+      "Yan Zhu",
+      "R. P. Martins",
+      "Chi-Hang Chan"
+     ],
+     "cites": 10
+    }
+   ]
+  }
+ ]
+}

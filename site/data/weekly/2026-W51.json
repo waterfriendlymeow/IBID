@@ -1,0 +1,781 @@
+{
+ "week": "2026-W51",
+ "start": "2026-12-14",
+ "end": "2026-12-20",
+ "keywords": [
+  {
+   "word": "coding agents",
+   "now": 6,
+   "before": 2
+  },
+  {
+   "word": "world action models",
+   "now": 5,
+   "before": 1
+  },
+  {
+   "word": "zero-shot",
+   "now": 4,
+   "before": 0
+  },
+  {
+   "word": "vision-language models (vlms)",
+   "now": 4,
+   "before": 1
+  },
+  {
+   "word": "vision-language-action models",
+   "now": 4,
+   "before": 1
+  },
+  {
+   "word": "world model",
+   "now": 4,
+   "before": 1
+  },
+  {
+   "word": "latent reasoning",
+   "now": 3,
+   "before": 0
+  },
+  {
+   "word": "policy",
+   "now": 3,
+   "before": 0
+  },
+  {
+   "word": "qwen3.5-9b",
+   "now": 3,
+   "before": 0
+  },
+  {
+   "word": "visual tokens",
+   "now": 3,
+   "before": 0
+  },
+  {
+   "word": "post-training",
+   "now": 6,
+   "before": 4
+  },
+  {
+   "word": "action generation",
+   "now": 3,
+   "before": 1
+  }
+ ],
+ "papers": {
+  "2612.22396": {
+   "id": "2612.22396",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+   "url": "https://arxiv.org/abs/2612.22396",
+   "abstract": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
+   "authors": [
+    "Hao Ai",
+    "Qi Cai",
+    "Jingwen Chen",
+    "Yang Chen",
+    "Chengmin Gao"
+   ],
+   "published": "2026-12-14T00:00:00+00:00",
+   "featured": "2026-12-15",
+   "topics": [
+    "llm",
+    "vision"
+   ],
+   "score": 61.6,
+   "up": 143,
+   "stars": 259,
+   "code": "https://github.com/HiDream-ai/API-World",
+   "more": 18
+  },
+  "2612.22573": {
+   "id": "2612.22573",
+   "title": "360°-JEPA: Latent Prediction Is All You Need",
+   "url": "https://arxiv.org/abs/2612.22573",
+   "abstract": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
+   "authors": [
+    "Yao Zhang",
+    "Shijie Lian",
+    "Bin Yu",
+    "Haishan Liu",
+    "Changti Wu"
+   ],
+   "published": "2026-12-14T00:00:00+00:00",
+   "featured": "2026-12-16",
+   "topics": [
+    "vision"
+   ],
+   "score": 59.4,
+   "up": 287,
+   "stars": 1280,
+   "code": "https://github.com/DeepCybo-PhysAI/360-JEPA",
+   "tldr": "A simple latent-prediction objective adapts frozen pretrained visual encoders to 360° panoramas, improving geometric and semantic performance without changing inference cost.",
+   "more": 8
+  },
+  "2612.25958": {
+   "id": "2612.25958",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "url": "https://arxiv.org/abs/2612.25958",
+   "abstract": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality. PixVerse-Omni supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. These controls combine detailed instruction following, character and product consistency, text rendering, and joint audiovisual generation with multilingual speech for cinematic and commercial creation. On the December 15, 2026 Artificial Analysis leaderboards, PixVerse-Omni, listed as PixVerse V7, ranks first in both text-to-video tracks and in the top two across all four video tracks. We introduce V-Pitfalls to evaluate physical plausibility and causal event progression. PixVerse-Omni ranks first on all six V-Pitfalls dimensions under the three-judge aggregate and achieves the highest overall score in the reported RBench comparison.",
+   "authors": [
+    "Lionel Deng",
+    "Muyuan Lin",
+    "Jason Chen",
+    "Muyao Chen",
+    "Xiran Chen"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "featured": "2026-12-17",
+   "topics": [
+    "vision"
+   ],
+   "score": 56.3,
+   "up": 60,
+   "stars": 22,
+   "code": "https://github.com/DAGroup-PKU/PixVerse-Omni",
+   "more": 38
+  },
+  "2612.27404": {
+   "id": "2612.27404",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+   "url": "https://arxiv.org/abs/2612.27404",
+   "abstract": "Are current embodied policies ready to collaborate with real humans? While reliable human-robot collaboration (HRC) requires the joint evaluation of robot manipulation, planning, communication, and latency, existing benchmarks typically evaluate these capabilities in human-free environments, with scripted partners, or in simplified setups, and they neglect inference latency. Consequently, the ability of current embodied policies to collaborate with humans in practice remains unclear. We introduce COOK-E (COllaborative Open Kitchen-Evaluation), an HRC benchmark comprising five long-horizon kitchen tasks designed to capture the diverse challenges of real-world collaboration, including sequential and parallel collaboration, fine-grained manipulation, time-dependent constraints, and shared-resource constraints. We develop an adaptive human partner that integrates a vision-language model (VLM) with a custom-built state engine to facilitate dynamic collaboration. Evaluations of frontier generalist embodied agents, including GPT-6 Astra, Gemini 4 Argon, Claude Opus 5.5, and Claude Fable 5.2, as well as vision-language-action (VLA) models, show that, on average, human-robot teams perform worse than humans working alone in both simulation and the real world. These robot failures do not arise from a single capability bottleneck but rather from the compounding effects of imprecise manipulation, insufficient planning, and high inference latency, which collectively obstruct shared workspaces and require human recovery. Our metrics capture episode completion, team efficiency, human burden, human delayed time, robot contribution, and robot response, providing a comprehensive assessment of collaborative performance.",
+   "authors": [
+    "Jin Hyeon Kim",
+    "Seonghu Jeon",
+    "Hyunkoo Lee",
+    "Tongmin Kim",
+    "Junsu Kim"
+   ],
+   "published": "2026-12-16T19:04:53+00:00",
+   "featured": "2026-12-18",
+   "topics": [
+    "robot",
+    "llm",
+    "vision"
+   ],
+   "score": 56.2,
+   "up": 51,
+   "stars": 23,
+   "code": "https://github.com/worv-ai/COOK-E",
+   "more": 18
+  },
+  "2612.22951": {
+   "id": "2612.22951",
+   "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+   "url": "https://arxiv.org/abs/2612.22951",
+   "abstract": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
+   "authors": [
+    "Canyu Zhao",
+    "Xunzhi Xiang",
+    "Zhu Yu",
+    "Wenbo Hu",
+    "Kunhao Liu"
+   ],
+   "published": "2026-12-14T00:00:00+00:00",
+   "featured": "2026-12-16",
+   "topics": [
+    "llm",
+    "vision"
+   ],
+   "score": 54.7,
+   "up": 76,
+   "stars": 133,
+   "code": "https://github.com/TencentARC/JiT-World",
+   "tldr": "JiT-World connects coding agents and a streaming video model through 2D boxes to enable on-demand, persistent, and continuously evolving interactive worlds without costly 3D annotations.",
+   "more": 8
+  },
+  "2612.19038": {
+   "id": "2612.19038",
+   "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+   "url": "https://arxiv.org/abs/2612.19038",
+   "abstract": "Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These paradigms are insufficient for spatial intelligence systems that must interact with the physical world, where instructions should relate to objects in 3D. We present ArcheOne-3D, a 3D-native MLLM that extends the MLLM paradigm from 2D image-language understanding to instruction-guided 3D object grounding. Given an image and a natural-language instruction, ArcheOne-3D identifies the objects referred to by the instruction and directly outputs structured 3D bounding boxes. Moreover, it can interpret depth input to further enhance spatial perception. To support this capability, we introduce four natural language instruction-based 3D grounding tasks alongside conventional tasks using labels and 2D prompts, covering semantic reasoning and spatial understanding. We build a large-scale dataset spanning these tasks, containing 858K images and depth maps, 4.69M 3D boxes, and 8.50M instruction-response pairs, with an average of 5.47 boxes per image. Extensive experiments across seven instruction types and four grounding benchmarks show that ArcheOne-3D outperforms specialist monocular 3D grounding models and spatial understanding models, demonstrating strong instruction understanding and spatial localization capabilities. Notably, VLA models built on ArcheOne-3D improve the success rate on RoboTwin2.0 by 4.2%, highlighting its potential for downstream task transformation. The code is available at https://github.com/ArcheOne-AI/ArcheOne-3D.",
+   "authors": [
+    "Dingkang Liang",
+    "Sifan Tu",
+    "Yilin Zhao",
+    "Luofei Tan",
+    "Xin Zhou"
+   ],
+   "published": "2026-12-11T00:00:00+00:00",
+   "featured": "2026-12-15",
+   "topics": [
+    "vision",
+    "robot",
+    "llm"
+   ],
+   "score": 54.6,
+   "up": 73,
+   "stars": 238,
+   "code": "https://github.com/ArcheOne-AI/ArcheOne-3D",
+   "tldr": "ArcheOne-3D is a 3D-native multimodal large language model that performs instruction-guided 3D object grounding with structured 3D bounding boxes and depth-enhanced spatial perception, outperforming specialist monocular 3D grounding and spatial understanding models.",
+   "more": 3
+  },
+  "2612.11568": {
+   "id": "2612.11568",
+   "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+   "url": "https://arxiv.org/abs/2612.11568",
+   "abstract": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.",
+   "authors": [
+    "Yang Liu",
+    "Bo Wang",
+    "Enxi Wang",
+    "Luozhijie Jin",
+    "Yuqian Yao"
+   ],
+   "published": "2026-12-07T00:00:00+00:00",
+   "featured": "2026-12-17",
+   "topics": [
+    "llm"
+   ],
+   "score": 53.7,
+   "up": 110,
+   "stars": 59,
+   "code": "https://github.com/Linxi000/attention-misalignment",
+   "tldr": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
+   "more": 8
+  },
+  "2612.26075": {
+   "id": "2612.26075",
+   "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+   "url": "https://arxiv.org/abs/2612.26075",
+   "abstract": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-term recall but interferes with real-time perception. Through systematic analysis, we find that compact clip captions effectively distill past event semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for present perception. Such complementary input representations naturally provide two orthogonal sources of privileged information for self-improvement. To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding. Specifically, StreamDuo constructs two views of privileged information: a History teacher conditioned on compact semantic captions for explicit past recall, and a Realtime teacher conditioned on recent frames for focused present perception. We then distill their specialized guidance into a unified student via evidence-based routing. Experiments demonstrate that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench.",
+   "authors": [
+    "Junwei Chen",
+    "Jinrui Zhang",
+    "Zhiyuan Qi",
+    "Lei Zhang"
+   ],
+   "published": "2026-12-16T00:00:00+00:00",
+   "featured": "2026-12-17",
+   "topics": [
+    "vision",
+    "llm"
+   ],
+   "score": 53.3,
+   "up": 44,
+   "stars": 41,
+   "code": "https://github.com/PolyU-VCLab/StreamDuo",
+   "tldr": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory."
+  },
+  "2612.21936": {
+   "id": "2612.21936",
+   "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+   "url": "https://arxiv.org/abs/2612.21936",
+   "abstract": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct ESW-Vista for behavior generation and ESW-Arena for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+   "authors": [
+    "Chaozhuo Li",
+    "Xin Yao",
+    "Yuhui Wang",
+    "Zihao Xiao",
+    "Zelong Yu"
+   ],
+   "published": "2026-12-14T00:00:00+00:00",
+   "featured": "2026-12-17",
+   "topics": [
+    "robot"
+   ],
+   "score": 52.9,
+   "up": 263,
+   "more": 12
+  },
+  "2612.29238": {
+   "id": "2612.29238",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "url": "https://arxiv.org/abs/2612.29238",
+   "abstract": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.",
+   "authors": [
+    "Juanxi Tian",
+    "Jiadong Hou",
+    "Xin Lin",
+    "Baiang Li",
+    "Boxue Yang"
+   ],
+   "published": "2026-12-17T17:43:42+00:00",
+   "featured": "2026-12-18",
+   "topics": [
+    "vision"
+   ],
+   "score": 52.9,
+   "up": 61,
+   "stars": 181,
+   "code": "https://github.com/OpenEnvision/WorldAtlas",
+   "more": 12
+  },
+  "2612.29408": {
+   "id": "2612.29408",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "url": "https://arxiv.org/abs/2612.29408",
+   "abstract": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
+   "authors": [
+    "Hanoona Rasheed",
+    "Mohammed Irfan Kurpath",
+    "Mohamed Atef Abouelhadid",
+    "Ankan Deria",
+    "Diaa Addeen Abuhani"
+   ],
+   "published": "2026-12-17T18:54:49+00:00",
+   "featured": "2026-12-18",
+   "topics": [
+    "llm",
+    "vision"
+   ],
+   "score": 52.2,
+   "up": 51,
+   "stars": 50,
+   "code": "https://github.com/mbzuai-oryx/autocv-bench",
+   "more": 10
+  },
+  "2612.18501": {
+   "id": "2612.18501",
+   "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+   "url": "https://arxiv.org/abs/2612.18501",
+   "abstract": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.",
+   "authors": [
+    "Yixiong Chen",
+    "Yue Ma",
+    "Shujia Liang",
+    "Bo Liu",
+    "Yichen Feng"
+   ],
+   "published": "2026-12-11T00:00:00+00:00",
+   "featured": "2026-12-15",
+   "topics": [
+    "llm"
+   ],
+   "score": 51.5,
+   "up": 158,
+   "stars": 15,
+   "code": "https://github.com/OpenRSI-Foundation/openphysics-bench",
+   "more": 68
+  },
+  "2612.17072": {
+   "id": "2612.17072",
+   "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+   "url": "https://arxiv.org/abs/2612.17072",
+   "abstract": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost (0.88 vs. 192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
+   "authors": [
+    "Peiyan Li",
+    "Tianyi Xia",
+    "Yunfan Lou",
+    "Yutao Wang",
+    "Xiyu Zhu"
+   ],
+   "published": "2026-12-11T00:00:00+00:00",
+   "featured": "2026-12-14",
+   "topics": [
+    "robot",
+    "llm",
+    "vision"
+   ],
+   "score": 49.5,
+   "up": 80,
+   "tldr": "OpenSauce separates platform-agnostic task skills from platform-specific environment interfaces, allowing coding agents to transfer robot experience across embodiments and scenes without new data or retraining.",
+   "more": 32
+  },
+  "2612.29072": {
+   "id": "2612.29072",
+   "title": "PEAR-Go: Learning to Use Robots Efficiently",
+   "url": "https://arxiv.org/abs/2612.29072",
+   "abstract": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabilities while substantially reducing training costs. Specifically, Atomic-Task Training addresses the first limitation by splitting demonstrations into short and verifiable tasks. The Thinking Allowance Reward addresses the second by discounting a success only for thinking beyond a per-turn allowance. At inference, we propose Action-aware Context Dropping to keep the context short by removing the reasoning and images of finished subtasks. On LIBERO, PEAR-Go reduces training costs by over 80% and inference token costs by 78%, while improving success rates from 73.4% to 76.5%. On the zero-shot RoboLab benchmark, it reduces inference token costs by 80% while improving success rates from 20.4% to 26.8%.",
+   "authors": [
+    "Zigeng Chen",
+    "Zhenxiong Tan",
+    "Ruonan Yu",
+    "Xinchao Wang"
+   ],
+   "published": "2026-12-17T16:26:37+00:00",
+   "featured": "2026-12-18",
+   "topics": [
+    "robot",
+    "llm"
+   ],
+   "score": 48.6,
+   "up": 49,
+   "stars": 78,
+   "code": "https://github.com/czg1225/PEAR-Go",
+   "tldr": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping."
+  },
+  "2612.29037": {
+   "id": "2612.29037",
+   "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+   "url": "https://arxiv.org/abs/2612.29037",
+   "abstract": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) models, Fast-WAM and a π-style VLA based on π_{0.5}. We match training data and budgets within each setting and retain the video prediction objective in Fast-WAM. On Fast-WAM/RoboTwin, both one-step integration of conventional flow matching and MeanFlow trail the ten-step baseline by over 12 percentage points in mean success rate, whereas DirectAct falls short by less than 0.25 points. On π-style VLA/LIBERO, DirectAct trails the best method by just 0.5 percentage points. With Fast-WAM, DirectAct and ten-step flow matching achieve similar mean success rates across four real-world Franka tasks. On RoboTwin, DirectAct also reaches high closed-loop success rates earlier in training than the ten-step baseline. In controlled multi-route tests, DirectAct achieves comparable or higher closed-loop success than ten-step flow matching when each scene has one demonstrated route. Relative to ten-step flow matching, DirectAct speeds up the action expert by 7.74 to 9.47times and the full policy by 1.19 to 1.98times at a similar cost per training update. In both architectures, direct prediction combines strong control performance with efficient learning and inference without iterative denoising.",
+   "authors": [
+    "Yuanhao Guo",
+    "Junhao Tan",
+    "Hejun Zhang",
+    "Boxuan Dong",
+    "Bin Xiao"
+   ],
+   "published": "2026-12-17T16:11:43+00:00",
+   "featured": "2026-12-18",
+   "topics": [
+    "robot",
+    "vision"
+   ],
+   "score": 45.0,
+   "up": 22,
+   "stars": 16,
+   "code": "https://github.com/iPPLab/DirectAct",
+   "more": 3
+  },
+  "2612.33741": {
+   "id": "2612.33741",
+   "title": "Bit-Level Characterization of Matrix Arithmetic in Google TPUs and AWS Trainium3",
+   "url": "https://arxiv.org/abs/2612.33741",
+   "abstract": "While a matrix-multiply unit specifies the floating-point formats of its inputs and outputs, its internal arithmetic is typically not disclosed. This arithmetic can differ in the accumulation width, in the order of accumulation and in the stages at which partial results are rounded, which affects the output bits and can in turn affect model training and inference. Previous work has studied the internal arithmetic of GPU tensor cores, while that of commonly used systolic-array-based AI accelerators remains unclear. This work fills the gap by characterizing representative ones, the Google TPU series (v5e, v6e and v7) and AWS Trainium3. From numerical probes on the devices, we recover the arithmetic microarchitecture of their processing elements and model it bit-exactly at the instruction level for the BF16 and FP8 formats. Like GPU tensor cores, the TPU processing elements are dot-product units, but with fewer products. For BF16, the TPU processing element has evolved from two four-product dot products on TPU v5e to four on TPU v6e and to two eight-product dot products on TPU v7, while Trainium3 adds one product at a time like a fused multiply-add. In our evaluation, their BF16 layer error is five to six times lower than that of a Blackwell-style tensor-core unit, mostly because they round to nearest, but no BF16 arithmetic meaningfully changes language-model perplexity (within 0.05%), and their area per FLOP is 1.6x to 3.1x that of the Blackwell-style unit. For FP8, a TPU v7 processing element adds up to eight products to a running sum of only nine significant bits, while a Trainium3 processing element adds two products to one of 24 bits. The TPU v7 arithmetic raises the perplexity of GPT-2 by 2.2% in emulated inference, while the Trainium3 arithmetic preserves it at 2.1x the area and 1.7x the energy per FLOP.",
+   "authors": [
+    "Jiayi Wang",
+    "Zhichen Zeng",
+    "Jingqun Zhang",
+    "Ang Li"
+   ],
+   "published": "2026-12-20T23:36:02+00:00",
+   "topics": [
+    "npu"
+   ],
+   "score": 30.0
+  },
+  "2612.32631": {
+   "id": "2612.32631",
+   "title": "Composable Performance Modeling for Coupled Program Transformation and Kernel Scheduling on Multi-Engine NPUs",
+   "url": "https://arxiv.org/abs/2612.32631",
+   "abstract": "Multi-engine NPUs expose explicit DMA, software-managed scratchpad, and tensor, vector, and scalar engines. Scheduling directly controls movement overlap and engine utilization, yet its best choice depends on program transformations-tiling, loop order, hoisting, and mapping-that determine operations, dependencies, and buffer lifetimes. On Trainium 2, legal schedules for one transformation span 3.3x in latency, and transformation rankings change with scheduling policy. Existing search typically scores transformations without optimizing their induced schedules, while profiling every transformation-schedule pair requires generation, compilation, and device execution. We present STEP, a framework that couples program transformation and kernel scheduling through a composable performance model. For each transformed kernel, STEP constructs a directed acyclic graph (DAG) of DMA and compute operations, synthesizes a legal multi-engine schedule, and derives full-kernel latency, engine utilization, and scratchpad pressure by composing pre-characterized operation costs under dependency and capacity constraints. The modeled operations retain their transformation provenance, allowing attributed bottlenecks to guide the next transformation update. Across validation workloads, the model preserves candidate rankings while evaluating candidates 859x faster than profiling on geometric mean (485-1,642x). A shared optimization core supports AWS Trainium 2 and Google TPU v5e/v6e through compact performance-and-constraints tables and thin code-generation backends. STEP outperforms vendor compilers by 2.1x, 1.4x, and 1.3x geomean, exceeds NKI-ported academic baselines by 1.2x to 2.5x, and on full-model Qwen-8B serving improves TTFT by up to 2.3x and decode throughput by up to 1.8x.",
+   "authors": [
+    "Yufan Du",
+    "Chengyue Wang",
+    "Zifan He",
+    "Jason Cong"
+   ],
+   "published": "2026-12-19T22:38:57+00:00",
+   "topics": [
+    "npu"
+   ],
+   "score": 22.4
+  },
+  "2612.31869": {
+   "id": "2612.31869",
+   "title": "Characterizing Grouped-Query Attention on Bank-Level Processing-in-Memory",
+   "url": "https://arxiv.org/abs/2612.31869",
+   "abstract": "Bank-level processing-in-memory (PIM) accelerates the attention layers of large language model (LLM) inference by computing next to the DRAM banks, but existing PIM designs were evaluated with multi-head attention, in which every query head has its own key/value head. Most current LLMs use grouped-query attention (GQA), in which several query heads share one key/value head, and many add mixture-of-experts layers. This paper determines how these two changes affect the performance and benefit of bank-level PIM for LLM inference, in order to identify when PIM remains beneficial and to derive guidance for future PIM architectures, compiler mapping strategies and the placement of model layers across hardware. We characterize these layers on two bank-level PIM designs with command-level simulation and the tiling search of a PIM compiler, which separates the cost set by the hardware from the cost set by the data mapping. The cost of GQA depends less on the group size than on how many key/value heads each device holds. With enough of them to occupy every group of banks, attention stays within 9% of its multi-head time. With fewer, every query needs its own pass over the same bank rows at short context, which no mapping avoids, and its own copies across the device at long context, where a tuned mapping is up to 2.01x faster than a fixed one. A predictor trained on multi-head shapes picks the best mapping for at most 46% of GQA kernels. Against a GPU that reuses the key/value data, PIM attention is only slightly faster, and expert layers gain from PIM only up to 4 to 8 tokens per expert, depending on the GPU baseline.",
+   "authors": [
+    "Gunjan Jha",
+    "Anshul Jha",
+    "Jeeho Ryoo",
+    "Eugene John"
+   ],
+   "published": "2026-12-19T03:02:25+00:00",
+   "topics": [
+    "npu",
+    "llm"
+   ],
+   "score": 18.9
+  },
+  "2612.31236": {
+   "id": "2612.31236",
+   "title": "SURE-AI: Single-pass Uncertainty Estimation for Reliable Edge AI Accelerators",
+   "url": "https://arxiv.org/abs/2612.31236",
+   "abstract": "Edge artificial intelligence systems require both efficient inference and reliable prediction. Existing Bayesian uncertainty methods provide reliable predictions, but they often rely on repeated inference passes or model ensembles, making them inapplicable for real-time safety-critical edge inference. This work proposes SURE-AI, a hardware-aware quantized framework for single-pass uncertainty estimation on multi-pillar spin-orbit torque magnetic random-access memory-based compute-in-memory (CiM) accelerators. The framework estimates last-layer weight uncertainty using a Kronecker-factored (KFAC) Laplace approximation and obtains predictive uncertainty through linearized predictive inference. Network weights and KFAC factors are quantized to the conductance states and incorporate process- and voltage-induced conductance variation during estimation. The proposed framework is evaluated on a CiM-based edge system with an ARM host processor, where it maintains stable uncertainty calibration under device variation and achieves uncertainty quality comparable to Deep Ensembles, while reducing area-delay-energy product by 14.6$\\times$ over Monte Carlo Dropout and 9.1$\\times$ over Deep Ensemble on ResNet-56.",
+   "authors": [
+    "Shanmukha Mangadahalli Siddaramu",
+    "Johannes Reibold",
+    "Kamel-Eddine Sadadou",
+    "Jonathan Miquel",
+    "Guillaume Prenat"
+   ],
+   "published": "2026-12-18T17:59:05+00:00",
+   "topics": [
+    "npu"
+   ],
+   "score": 18.0,
+   "more": 3
+  },
+  "2612.32694": {
+   "id": "2612.32694",
+   "title": "Same Answer, Different Path: Tolerance-Free, Single-Device Oracles for Silent Data Corruption on AI Accelerators",
+   "url": "https://arxiv.org/abs/2612.32694",
+   "abstract": "A GPU with a defect can return wrong numbers without any error signal, and the stress tests that fleets run before deployment miss most such devices. Screening for this silent data corruption is a testing problem whose hard part is the oracle: floating-point kernels are not exact, so a check needs a healthy peer device or a tolerance, which either raises false alarms or hides small corruptions, and re-running a test on the same device cannot see a fault that corrupts every run alike. We screen with qualified exact transformations: changes to a test's input, such as permuting or duplicating rows or shifting exponents along the reduction dimension, that alter where and on which bit patterns a kernel computes but, on healthy hardware, not a single output bit. Because this depends on the library's kernels, each transformation is admitted per operator and data type only after it has held on healthy GPUs. On A100, H100 and L40S GPUs, where the textbook error bound raised false alarms, the admitted oracles stayed silent on 12,810 held-out healthy tests and, after a soak withdrew one oracle from two (operator, data type) cells, on 865,280 fresh tests of the deployable suite. With faults injected into the machine code of library kernels, re-running caught almost none of the corrupt outputs, while the exact single-device oracles caught three in four. A frozen test suite built from them detected all 21 instruction-level fault scenarios it was run on.",
+   "authors": [
+    "Sneh Patel",
+    "Yuvraj Sehgal",
+    "Mahsa Panahandeh",
+    "Naser Ezzati-Jivan"
+   ],
+   "published": "2026-12-20T00:59:05+00:00",
+   "topics": [
+    "npu"
+   ],
+   "score": 17.6
+  }
+ },
+ "news": [
+  {
+   "id": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "published": "2026-12-20T02:44:21+00:00",
+   "topics": [
+    "llm"
+   ],
+   "score": 68.4,
+   "hn": {
+    "points": 474,
+    "comments": 235,
+    "url": "https://news.ycombinator.com/item?id=50972876"
+   },
+   "source": "Hacker News"
+  },
+  {
+   "id": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "title": "Don't pay Claude API rates",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "published": "2026-12-19T22:47:07+00:00",
+   "topics": [
+    "llm"
+   ],
+   "score": 66.5,
+   "hn": {
+    "points": 991,
+    "comments": 457,
+    "url": "https://news.ycombinator.com/item?id=50971112"
+   },
+   "source": "Hacker News"
+  },
+  {
+   "id": "https://github.com/the-shop/mitnc",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "published": "2026-12-19T16:14:51+00:00",
+   "topics": [
+    "llm"
+   ],
+   "score": 62.9,
+   "hn": {
+    "points": 2161,
+    "comments": 540,
+    "url": "https://news.ycombinator.com/item?id=50966598"
+   },
+   "source": "Hacker News"
+  },
+  {
+   "id": "https://dumpclaude.com/",
+   "title": "Cancel Claude and Keep AI Research Open",
+   "url": "https://dumpclaude.com/",
+   "published": "2026-12-19T21:29:21+00:00",
+   "topics": [
+    "llm"
+   ],
+   "score": 62.1,
+   "hn": {
+    "points": 290,
+    "comments": 65,
+    "url": "https://news.ycombinator.com/item?id=50970379"
+   },
+   "source": "Hacker News"
+  },
+  {
+   "id": "https://www.irobotnews.com/news/articleView.html?idxno=50204",
+   "title": "美 테라다인 로보틱스, 인도 벵갈루루에 로봇·피지컬 AI 연구개발센터 개소",
+   "url": "https://www.irobotnews.com/news/articleView.html?idxno=50204",
+   "published": "2026-12-20T13:11:18+00:00",
+   "topics": [
+    "robot"
+   ],
+   "score": 58.5,
+   "source": "로봇신문",
+   "excerpt": "협동로봇 전문기업 유니버설로봇(UR)과 자율이동로봇(AMR) 전문기업 모바일 인더스트리얼 로봇(MiR)의 모기업인 미국 테라다인 로보틱스가 인도 로봇 시장 공략에 속도를 내고 있다.테라다인 로보틱스는 18일 인도 벵갈루루 마냐타 테크파크에 새로운 연구개발(R&D) 및 고객지원센터를…"
+  },
+  {
+   "id": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "title": "Google releases an open-source tool that reduces coding agent token usage",
+   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+   "published": "2026-12-19T16:58:16+00:00",
+   "topics": [
+    "llm"
+   ],
+   "score": 57.8,
+   "hn": {
+    "points": 117,
+    "comments": 34,
+    "url": "https://news.ycombinator.com/item?id=50967147"
+   },
+   "source": "Hacker News"
+  },
+  {
+   "id": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "title": "GPT‑Live‑1.2 with full-duplex video",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "published": "2026-12-18T16:04:39+00:00",
+   "topics": [
+    "llm"
+   ],
+   "score": 57.4,
+   "hn": {
+    "points": 482,
+    "comments": 213,
+    "url": "https://news.ycombinator.com/item?id=50953208"
+   },
+   "source": "Hacker News",
+   "also": [
+    {
+     "source": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    }
+   ]
+  },
+  {
+   "id": "https://www.irobotnews.com/news/articleView.html?idxno=50203",
+   "title": "구글, ‘제미나이 헬륨’ 공개…로봇 개발 플랫폼 대폭 강화",
+   "url": "https://www.irobotnews.com/news/articleView.html?idxno=50203",
+   "published": "2026-12-20T13:07:35+00:00",
+   "topics": [
+    "llm",
+    "robot"
+   ],
+   "score": 54.5,
+   "source": "로봇신문",
+   "excerpt": "구글이 차세대 인공지능 모델을 기반으로 로봇의 소프트웨어 개발부터 하드웨어 설계, 시뮬레이션, 실제 로봇 제어에 이르는 전 과정을 지원하는 통합 개발 환경을 강화한다.구글은 18일 개발자 공식 블로그를 통해 새로운 AI 모델인 ‘제미나이 헬륨(Gemini Helium)’을 공개하고,…"
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "title": "Gemini Helium",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "published": "2026-12-18T16:33:12+00:00",
+   "topics": [
+    "llm"
+   ],
+   "score": 53.2,
+   "hn": {
+    "points": 829,
+    "comments": 673,
+    "url": "https://news.ycombinator.com/item?id=50953587"
+   },
+   "source": "Hacker News"
+  },
+  {
+   "id": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+   "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+   "published": "2026-12-16T16:53:55+00:00",
+   "topics": [
+    "llm"
+   ],
+   "score": 47.8,
+   "hn": {
+    "points": 239,
+    "comments": 100,
+    "url": "https://news.ycombinator.com/item?id=50922254"
+   },
+   "source": "Hacker News"
+  },
+  {
+   "id": "https://www.anthropic.com/conjectures",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "published": "2026-12-17T17:05:34+00:00",
+   "topics": [
+    "llm"
+   ],
+   "score": 47.3,
+   "hn": {
+    "points": 678,
+    "comments": 410,
+    "url": "https://news.ycombinator.com/item?id=50938868"
+   },
+   "source": "Hacker News"
+  },
+  {
+   "id": "https://www.irobotnews.com/news/articleView.html?idxno=50205",
+   "title": "금주의 로봇 캘린더(2026. 12. 21~ 12. 27)",
+   "url": "https://www.irobotnews.com/news/articleView.html?idxno=50205",
+   "published": "2026-12-20T13:36:00+00:00",
+   "topics": [
+    "robot"
+   ],
+   "score": 46.9,
+   "source": "로봇신문",
+   "excerpt": "★ 금주의 로봇 캘린더(2026. 12. 21~ 12. 27) ★ ◇ 2026 올해의 대한민국 로봇기업 시상식 및 로봇기업 간담회일시 : 2026년 12월 23일(수) 10:00~14:00주최/주관 : 로봇신문장소 : 서울 양재 엘타워 8층 엘하우스홀"
+  },
+  {
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "title": "Gemini Decision 2",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+   "published": "2026-12-15T22:07:20+00:00",
+   "topics": [
+    "llm"
+   ],
+   "score": 46.8,
+   "hn": {
+    "points": 617,
+    "comments": 184,
+    "url": "https://news.ycombinator.com/item?id=50911482"
+   },
+   "source": "Hacker News",
+   "also": [
+    {
+     "source": "Google DeepMind",
+     "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/"
+    }
+   ]
+  },
+  {
+   "id": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "published": "2026-12-18T00:00:00+00:00",
+   "topics": [
+    "llm"
+   ],
+   "score": 28.8,
+   "source": "Hugging Face Blog"
+  },
+  {
+   "id": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+   "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+   "url": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+   "published": "2026-12-16T15:00:02+00:00",
+   "topics": [
+    "robot"
+   ],
+   "score": 21.4,
+   "source": "IEEE Spectrum Robotics",
+   "excerpt": "In a breakthrough demonstration, the first humanoid robot that plays table tennis relying solely on onboard cameras could pave the way for massive cost…"
+  }
+ ],
+ "by_topic": {
+  "npu": [
+   "2612.33741",
+   "2612.32631",
+   "2612.31869",
+   "2612.31236",
+   "2612.32694"
+  ],
+  "llm": [
+   "2612.22396",
+   "2612.22951",
+   "2612.11568",
+   "2612.29408",
+   "2612.18501"
+  ],
+  "vision": [
+   "2612.22573",
+   "2612.25958",
+   "2612.19038",
+   "2612.26075",
+   "2612.29238"
+  ],
+  "robot": [
+   "2612.27404",
+   "2612.21936",
+   "2612.17072",
+   "2612.29072",
+   "2612.29037"
+  ]
+ },
+ "counts": {
+  "papers": 239,
+  "before": 304
+ }
+}

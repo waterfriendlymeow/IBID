@@ -1,0 +1,136 @@
+{
+ "venues": [
+  {
+   "id": "isca",
+   "name": "ISCA",
+   "full": "International Symposium on Computer Architecture",
+   "group": "NPU·컴퓨터 구조"
+  },
+  {
+   "id": "micro",
+   "name": "MICRO",
+   "full": "International Symposium on Microarchitecture",
+   "group": "NPU·컴퓨터 구조"
+  },
+  {
+   "id": "hpca",
+   "name": "HPCA",
+   "full": "International Symposium on High-Performance Computer Architecture",
+   "group": "NPU·컴퓨터 구조"
+  },
+  {
+   "id": "asplos",
+   "name": "ASPLOS",
+   "full": "International Conference on Architectural Support for Programming Languages and Operating Systems",
+   "group": "NPU·컴퓨터 구조"
+  },
+  {
+   "id": "isscc",
+   "name": "ISSCC",
+   "full": "IEEE International Solid-State Circuits Conference",
+   "group": "NPU·컴퓨터 구조"
+  },
+  {
+   "id": "dac",
+   "name": "DAC",
+   "full": "Design Automation Conference",
+   "group": "NPU·컴퓨터 구조"
+  },
+  {
+   "id": "neurips",
+   "name": "NeurIPS",
+   "full": "Neural Information Processing Systems",
+   "group": "AI 전반"
+  },
+  {
+   "id": "icml",
+   "name": "ICML",
+   "full": "International Conference on Machine Learning",
+   "group": "AI 전반"
+  },
+  {
+   "id": "iclr",
+   "name": "ICLR",
+   "full": "International Conference on Learning Representations",
+   "group": "AI 전반"
+  },
+  {
+   "id": "acl",
+   "name": "ACL",
+   "full": "Annual Meeting of the Association for Computational Linguistics",
+   "group": "LLM·언어"
+  },
+  {
+   "id": "emnlp",
+   "name": "EMNLP",
+   "full": "Conference on Empirical Methods in Natural Language Processing",
+   "group": "LLM·언어"
+  },
+  {
+   "id": "cvpr",
+   "name": "CVPR",
+   "full": "Computer Vision and Pattern Recognition",
+   "group": "비전"
+  },
+  {
+   "id": "iccv",
+   "name": "ICCV",
+   "full": "IEEE International Conference on Computer Vision",
+   "group": "비전"
+  },
+  {
+   "id": "eccv",
+   "name": "ECCV",
+   "full": "European Conference on Computer Vision",
+   "group": "비전"
+  },
+  {
+   "id": "corl",
+   "name": "CoRL",
+   "full": "Conference on Robot Learning",
+   "group": "로보틱스"
+  },
+  {
+   "id": "icra",
+   "name": "ICRA",
+   "full": "IEEE International Conference on Robotics and Automation",
+   "group": "로보틱스"
+  },
+  {
+   "id": "iros",
+   "name": "IROS",
+   "full": "IEEE/RSJ International Conference on Intelligent Robots and Systems",
+   "group": "로보틱스"
+  },
+  {
+   "id": "rss",
+   "name": "RSS",
+   "full": "Robotics: Science and Systems",
+   "group": "로보틱스"
+  }
+ ],
+ "days": [
+  "2026-12-24"
+ ],
+ "weeks": [
+  "2026-W51"
+ ],
+ "topics": [
+  {
+   "id": "npu",
+   "name": "NPU"
+  },
+  {
+   "id": "llm",
+   "name": "LLM·에이전트"
+  },
+  {
+   "id": "vision",
+   "name": "비전·멀티모달"
+  },
+  {
+   "id": "robot",
+   "name": "로보틱스·피지컬 AI"
+  }
+ ]
+}

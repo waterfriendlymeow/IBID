@@ -1,0 +1,6 @@
+[project]
+name = "ibid-collector"
+version = "0.1.0"
+description = "Collects the papers and news shown on IBID"
+requires-python = ">=3.11"
+dependencies = []

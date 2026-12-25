@@ -1,0 +1,101 @@
+# 자동으로 읽을 수 없는 학회의 수상작. 공식 페이지(source)를 보고 적는다. 새 수상작이 나오면 아래에 더한다.
+
+[[award]]
+venue = "ISCA"
+topic = "npu"          # 키워드로 분류되지 않아도 이 분야로 싣는다
+year = 2026
+prize = "Best Paper"
+title = "Patterns Behind Chaos: Forecasting Data Movement for Efficient Large-Scale MoE LLM Inference"
+authors = ["Zhongkai Yu", "Yue Guan", "Zihao Yu", "Chenyang Zhou", "Zhengding Hu", "Shuyi Pei", "Yangwook Kang", "Yufei Ding", "Po-An Tsai"]
+source = "https://iscaconf.org/isca2026/"
+
+[[award]]
+venue = "ISCA"
+topic = "npu"          # 키워드로 분류되지 않아도 이 분야로 싣는다
+year = 2026
+prize = "Best Paper"
+title = "Cerberus: Cross-Layer ECC Co-Design for Robust and Efficient Memory Protection"
+authors = ["Junhwan Kim", "Seunghyun Kim", "Yesin Ryu", "Saeid Gorgin", "Jungrae Kim"]
+source = "https://iscaconf.org/isca2026/"
+
+[[award]]
+venue = "ASPLOS"
+topic = "npu"          # 키워드로 분류되지 않아도 이 분야로 싣는다
+year = 2026
+prize = "Best Paper"
+title = "PF-LLM: Large Language Model Hinted Hardware Prefetching"
+authors = ["Ceyu Xu", "Xiangfeng Sun", "Weihang Li", "Chen Bai", "Bangyan Wang", "Mengming Li", "Zhiyao Xie", "Yuan Xie"]
+source = "https://www.acm.org/conferences/best-paper-awards/best-paper-awards"
+
+[[award]]
+venue = "ASPLOS"
+topic = "npu"          # 키워드로 분류되지 않아도 이 분야로 싣는다
+year = 2026
+prize = "Best Paper"
+title = "Finding Reusable Instructions via E-Graph Anti-Unification"
+authors = ["Youwei Xiao", "Chenyun Yin", "Yitian Sun", "Yuyang Zou", "Yun Liang"]
+source = "https://www.acm.org/conferences/best-paper-awards/best-paper-awards"
+
+[[award]]
+venue = "ACL"
+year = 2026
+prize = "Best Paper"
+title = "The Imperfective Paradox in Large Language Models"
+authors = ["Bolei Ma", "Yusuke Miyao"]
+source = "https://2026.aclweb.org/program/best_papers/"
+
+[[award]]
+venue = "ACL"
+year = 2026
+prize = "Best Paper"
+title = "Memory Efficiency and Resource-Rational Encoding in Sentence Processing"
+authors = ["Weijie Xu", "Brian Dillon", "Richard Futrell"]
+source = "https://2026.aclweb.org/program/best_papers/"
+
+[[award]]
+venue = "ACL"
+year = 2026
+prize = "Best Paper"
+title = "Characterizing the Expressivity of Local Attention in Transformers"
+authors = ["Jiaoda Li", "Ryan Cotterell"]
+source = "https://2026.aclweb.org/program/best_papers/"
+
+[[award]]
+venue = "ACL"
+year = 2026
+prize = "Best Theme Paper"
+title = "CoSToM: Causal-oriented Steering for Intrinsic Theory-of-Mind Alignment in Large Language Models"
+authors = ["Mengfan Li", "Xuanhua Shi", "Yang Deng"]
+source = "https://2026.aclweb.org/program/best_papers/"
+
+[[award]]
+venue = "ACL"
+year = 2026
+prize = "Best Theme Paper"
+title = "Mapping the Circumplex of Affect: Geometric Analysis of Emotion Representations via Hyperspherical Contrastive Learning"
+authors = ["Yusuke Yamauchi", "Akiko Aizawa"]
+source = "https://2026.aclweb.org/program/best_papers/"
+
+[[award]]
+venue = "ICLR"
+year = 2026
+prize = "Outstanding Paper"
+title = "Transformers are Inherently Succinct"
+authors = ["Pascal Bergsträßer", "Ryan Cotterell", "Anthony Widjaja Lin"]
+source = "https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/"
+
+[[award]]
+venue = "ICLR"
+year = 2026
+prize = "Outstanding Paper"
+title = "LLMs Get Lost In Multi-Turn Conversation"
+authors = ["Philippe Laban", "Hiroaki Hayashi", "Yingbo Zhou", "Jennifer Neville"]
+source = "https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/"
+
+[[award]]
+venue = "ICLR"
+year = 2026
+prize = "Honorable Mention"
+title = "The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm"
+authors = ["Noah Amsel", "David Persson", "Christopher Musco", "Robert M. Gower"]
+source = "https://blog.iclr.cc/2026/04/23/announcing-the-iclr-2026-outstanding-papers/"

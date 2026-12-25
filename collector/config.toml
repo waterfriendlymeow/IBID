@@ -1,0 +1,185 @@
+# 여기만 고치면 분야·키워드·소스를 바꿀 수 있어요.
+# strong/weak은 정규식이고 대소문자를 구분하지 않아요.
+
+[limits]
+picks = 6
+per_list = 40
+news = 60
+per_source = 10
+venue_seconds = 240         # 하루에 학회 갱신에 쓸 최대 시간
+
+[[topics]]
+id = "npu"
+name = "NPU"
+arxiv = 'cat:cs.AR OR abs:"neural processing unit" OR abs:"AI accelerator"'
+category = "cs.AR"
+strong = ['\bNPUs?\b', 'neural processing unit', '(AI|DNN|LLM|ML|neural network|transformer|inference|hardware|deep learning) accelerat(or|ors)\b', '\bTPUs?\b', 'systolic', '(processing|compute|computing)[- ]in[- ]memory', '\bPIM\b', '\bHBM\d?E?\b', 'AI (chip|semiconductor|silicon)s?', 'AI ?(반도체|칩)', 'Trainium', '\bLPUs?\b', 'LLM Processing Unit', '신경망처리장치', '가속기', '리벨리온', '퓨리오사', '딥엑스', '하이퍼엑셀', '모빌린트', 'Tenstorrent', 'Cerebras', '\bGroq\b', 'Hailo']
+weak = ['quantiz', '\bGPUs?\b', '\bFPGA', '\bASIC', 'compiler', 'memory bandwidth', 'on-device', 'edge (AI|inference|device)', 'dataflow', '온디바이스', '엔비디아', 'Nvidia']
+
+[[topics]]
+id = "llm"
+name = "LLM·에이전트"
+arxiv = "cat:cs.CL"
+category = "cs.CL"
+strong = ['\bLLMs?\b', 'language models?', '\bagentic\b', '\b(AI|LLM|coding|autonomous|language) agents?\b', 'multi-agent', '(?-i:\bRAG\b)', 'retrieval-augmented', '\bGPT', '\bClaude\b', '\bGemini\b', '\bLlama\b', '\bQwen', 'DeepSeek', '언어 ?모델', '에이전트', '챗GPT', '클로드', '제미나이', '오픈AI', '앤트로픽']
+weak = ['\bagents?\b', 'reasoning', 'reinforcement learning', 'post-training', 'alignment', 'chatbot', 'mixture-of-experts', '\bMoE\b', 'OpenAI', 'Anthropic', '생성형', '파운데이션 모델']
+
+[[topics]]
+id = "vision"
+name = "비전·멀티모달"
+arxiv = "cat:cs.CV"
+category = "cs.CV"
+strong = ['multi-?modal', 'vision[- ]language', '\bVLMs?\b', '\bMLLMs?\b', 'computer vision', '(image|video) (generation|editing|understanding|restoration|synthesis|model)', 'text-to-(image|video)', 'gaussian splat', 'segmentation', 'object detection', '멀티모달', '컴퓨터 비전', '(이미지|영상|비디오) ?(생성|편집|인식)']
+weak = ['\bvisual', '\bvision\b', '\bimages?\b', '\bvideos?\b', 'diffusion', '\b3D\b', '이미지', '영상']
+
+[[topics]]
+id = "robot"
+name = "로보틱스·피지컬 AI"
+arxiv = "cat:cs.RO"
+category = "cs.RO"
+strong = ['\brobot', 'humanoid', 'embodied', 'vision-language-action', '\bVLAs?\b', 'physical AI', 'locomotion', 'autonomous driving', 'self-driving', 'world action model', '로봇', '휴머노이드', '피지컬 ?AI', '자율주행', '로보틱스']
+weak = ['manipulation', 'world models?', 'egocentric', 'sim-to-real', '\bdrones?\b', 'grasp', '드론']
+
+[[feeds]]
+name = "디일렉"
+url = "https://www.thelec.kr/rss/allArticle.xml"
+[[feeds]]
+name = "AI타임스"
+url = "https://www.aitimes.com/rss/allArticle.xml"
+[[feeds]]
+name = "로봇신문"
+url = "https://www.irobotnews.com/rss/allArticle.xml"
+[[feeds]]
+name = "GeekNews"
+url = "https://news.hada.io/rss/news"
+[[feeds]]
+name = "Semiconductor Engineering"
+url = "https://semiengineering.com/feed/"
+[[feeds]]
+name = "EE Times"
+url = "https://www.eetimes.com/feed/"
+[[feeds]]
+name = "ServeTheHome"
+url = "https://www.servethehome.com/feed/"
+[[feeds]]
+name = "IEEE Spectrum Robotics"
+url = "https://spectrum.ieee.org/feeds/topic/robotics.rss"
+[[feeds]]
+name = "TechCrunch AI"
+url = "https://techcrunch.com/category/artificial-intelligence/feed/"
+[[feeds]]
+name = "NVIDIA Blog"
+url = "https://blogs.nvidia.com/feed/"
+[[feeds]]
+name = "OpenAI"
+url = "https://openai.com/news/rss.xml"
+[[feeds]]
+name = "Google DeepMind"
+url = "https://deepmind.google/blog/rss.xml"
+[[feeds]]
+name = "Hugging Face Blog"
+url = "https://huggingface.co/blog/feed.xml"
+
+# 학회: venue는 Semantic Scholar에 등록된 이름, short는 arXiv 코멘트에서 찾을 약칭.
+# site가 있으면 공식 홈페이지에서 수상작과 발표 등급을 읽는다.
+# parity는 격년 학회(odd/even). group은 화면에서 묶는 이름.
+[[venues]]
+id = "isca"
+short = "ISCA"
+group = "NPU·컴퓨터 구조"
+venue = "International Symposium on Computer Architecture"
+[[venues]]
+id = "micro"
+short = "MICRO"
+group = "NPU·컴퓨터 구조"
+venue = "Micro"
+full = "International Symposium on Microarchitecture"
+only_topics = true          # 이름이 같은 저널이 섞여 있어 우리 분야 논문만 남긴다
+[[venues]]
+id = "hpca"
+short = "HPCA"
+group = "NPU·컴퓨터 구조"
+venue = "International Symposium on High-Performance Computer Architecture"
+[[venues]]
+id = "asplos"
+short = "ASPLOS"
+group = "NPU·컴퓨터 구조"
+venue = "International Conference on Architectural Support for Programming Languages and Operating Systems"
+[[venues]]
+id = "isscc"
+short = "ISSCC"
+group = "NPU·컴퓨터 구조"
+venue = "IEEE International Solid-State Circuits Conference"
+[[venues]]
+id = "dac"
+short = "DAC"
+group = "NPU·컴퓨터 구조"
+venue = "Design Automation Conference"
+[[venues]]
+id = "neurips"
+site = "https://neurips.cc"
+short = "NeurIPS"
+group = "AI 전반"
+venue = "Neural Information Processing Systems"
+[[venues]]
+id = "icml"
+site = "https://icml.cc"
+short = "ICML"
+group = "AI 전반"
+venue = "International Conference on Machine Learning"
+[[venues]]
+id = "iclr"
+site = "https://iclr.cc"
+short = "ICLR"
+group = "AI 전반"
+venue = "International Conference on Learning Representations"
+[[venues]]
+id = "acl"
+short = "ACL"
+group = "LLM·언어"
+venue = "Annual Meeting of the Association for Computational Linguistics"
+[[venues]]
+id = "emnlp"
+short = "EMNLP"
+group = "LLM·언어"
+venue = "Conference on Empirical Methods in Natural Language Processing"
+[[venues]]
+id = "cvpr"
+site = "https://cvpr.thecvf.com"
+short = "CVPR"
+group = "비전"
+venue = "Computer Vision and Pattern Recognition"
+[[venues]]
+id = "iccv"
+short = "ICCV"
+group = "비전"
+venue = "IEEE International Conference on Computer Vision"
+parity = "odd"
+[[venues]]
+id = "eccv"
+site = "https://eccv.ecva.net"
+short = "ECCV"
+group = "비전"
+venue = "European Conference on Computer Vision"
+parity = "even"
+[[venues]]
+id = "corl"
+short = "CoRL"
+group = "로보틱스"
+venue = "Conference on Robot Learning"
+[[venues]]
+id = "icra"
+short = "ICRA"
+group = "로보틱스"
+venue = "IEEE International Conference on Robotics and Automation"
+[[venues]]
+id = "iros"
+short = "IROS"
+group = "로보틱스"
+full = "IEEE/RSJ International Conference on Intelligent Robots and Systems"
+venue = "IEEE/RJS International Conference on Intelligent RObots and Systems"
+[[venues]]
+id = "rss"
+short = "RSS"
+group = "로보틱스"
+venue = "Robotics: Science and Systems"

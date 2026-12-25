@@ -1,0 +1,46 @@
+/* 기본 디자인: 사이트가 논문 한 편처럼 보인다. style.css 위에 덧입힌다. 상자와 옆 칸 없이 흰 종이 한 장. */
+[data-look=paper]{--page:#fff}[data-look=paper][data-theme=dark]{--page:#141618;--bg:#141618}
+[data-look=paper] .side{display:none}
+[data-look=paper] .app{display:block;max-width:920px;margin:0 auto 96px;padding-inline:32px}
+[data-look=paper] main{border:0;border-radius:0;padding:56px 0 0;background:none}[data-look=paper] .narrow{max-width:none}
+[data-look=paper] header.top{padding:34px 24px 20px}[data-look=paper] .brand{font-size:44px}[data-look=paper] header.top p{font-size:13.5px;margin-top:6px}
+[data-look=paper] .tools{gap:4px}[data-look=paper] .tools button{border:0;color:var(--sub);padding:0 10px}[data-look=paper] .tools button:hover{color:var(--key)}
+[data-look=paper] body>nav{gap:34px;border-top:0;max-width:856px;margin:0 auto}[data-look=paper] body>nav a{padding:10px 0;font-weight:400;font-size:15px}
+/* 첫 논문: 가운데 제목, 저자, 두 단 초록 */
+.front{text-align:center}.front .at{justify-content:center}
+.front h1{max-width:19em;margin:12px auto 0;font-size:clamp(30px,3.6vw,42px)}.front h1 .t{font:450 1em/1.2 var(--head);font-stretch:82%;letter-spacing:-.01em;text-align:center;text-wrap:balance}
+.front .au{margin-top:18px;font-size:15px}
+.abs{margin-top:34px;text-align:left}.abs h2{font:600 15px/1.6 var(--serif);font-stretch:86%}
+.abs p{column-count:2;column-gap:40px;font:400 15px/1.72 var(--serif);font-stretch:86%;color:var(--text);hyphens:auto;word-break:normal}
+/* 글 하나 */
+.au{font:400 13.5px/1.5 var(--serif);font-stretch:86%;color:var(--sub)}
+.at{display:flex;flex-wrap:wrap;gap:0 14px;font:400 13px/1.5 var(--serif);font-stretch:86%;color:var(--sub)}.at span:first-child{color:var(--key)}
+[data-look=paper] .story .au{margin-top:6px;color:var(--sub)}[data-look=paper] .story .at{margin-top:2px;color:var(--sub)}[data-look=paper] .front .au{margin-top:18px}
+[data-look=paper] .story .ab{margin-top:10px;font:400 14px/1.65 var(--serif);font-stretch:86%;color:var(--text);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;word-break:normal}
+[data-look=paper] .ic .keep{color:var(--rule)}[data-look=paper] .ic .keep:hover,[data-look=paper] .ic .keep[aria-pressed=true]{color:var(--key)}
+/* 논문의 Keywords 줄 */
+.kw{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin-top:30px;padding-block:12px;border-block:1px solid var(--line)}
+.kw h2{font:600 14px/1.4 var(--serif);font-stretch:86%}.kw .keys{order:3;margin:0 0 0 auto}.kw .chips{margin:0;flex:1 1 200px}
+.kw .keys input{width:150px;height:36px;border:0;border-bottom:1px solid var(--rule);border-radius:0;padding:0 2px;background:none}.kw .keys .btn{min-height:36px;border:0;padding:0 8px;color:var(--key)}
+.kw .chips button{border:0;padding:0 4px;min-height:32px;border-radius:4px}.kw .chips button:hover{color:var(--key)}
+/* 번호 붙은 절, 두 단 */
+.part{margin-top:56px}.part .h{padding-bottom:0;margin-bottom:20px}.part .h h2{font:500 22px/1.3 var(--head);font-stretch:84%}.part .h i{font-style:normal;margin-right:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px}.two .t{font-size:19px;line-height:1.3}
+.refs{border-top:1px solid var(--rule);padding-top:22px}.refs ol{counter-reset:r}.refs .story{counter-increment:r;position:relative;padding-left:38px}.refs .story+.story{margin-top:14px}
+.refs .story::before{content:"[" counter(r) "]";position:absolute;left:0;top:1px;font:400 14px/1.6 var(--serif);color:var(--sub)}.refs .t{font:400 15.5px/1.5 var(--serif);font-stretch:86%}
+.foot{margin-top:52px;font-size:13px;line-height:1.7;color:var(--sub)}.foot::before{content:"";display:block;width:120px;border-top:1px solid var(--rule);margin-bottom:12px}
+/* 목록 쪽 */
+[data-look=paper] .narrow>h1,[data-look=paper] .wk>h1,[data-look=paper] .narrow>p,[data-look=paper] .wk>p{text-align:center}[data-look=paper] .tabs{justify-content:center}[data-look=paper] .sec{border-top:0}[data-look=paper] .sec>h2{font:500 22px/1.3 var(--head);font-stretch:84%}
+[data-look=paper] .cols .story::before{display:none}[data-look=paper] article{max-width:760px}[data-look=paper] article .kind,[data-look=paper] article h2,[data-look=paper] article .by{text-align:center}[data-look=paper] article .act{justify-content:center}
+@media(max-width:760px){[data-look=paper] .app{padding-inline:20px}[data-look=paper] main{padding-top:30px}[data-look=paper] header.top{padding:20px 20px 10px}[data-look=paper] .tools{margin-top:4px}
+[data-look=paper] body>nav{gap:22px}.front h1{font-size:28px}.abs p{columns:auto;font-size:15.5px}.two{grid-template-columns:minmax(0,1fr);gap:24px}.part{margin-top:44px}.kw .keys{margin:0;flex:1 1 100%}.kw .keys input{flex:1;height:44px}.kw .keys .btn{min-height:44px}.kw .chips button{min-height:44px}
+[data-look=paper] .cols .story p{display:block}}
+.kw .btn{flex:none;white-space:nowrap}
+@media(max-width:760px){.abs p{display:-webkit-box;-webkit-line-clamp:9;-webkit-box-orient:vertical;overflow:hidden}}
+/* 대표 논문의 이름표와 설명 */
+.front .label{display:inline-block;font:500 14px/1.4 var(--sans);padding-bottom:7px;border-bottom:1px solid var(--key);color:var(--key)}.front h1{margin-top:20px}
+[data-look=paper] .front .at{margin-top:6px;font-size:14px}.abs{margin-top:30px}
+.go{display:flex;justify-content:center;gap:8px;margin-top:24px}.go button,.go a{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid var(--rule);border-radius:6px;background:none;font-size:14px;text-decoration:none}.go>:first-child{background:var(--key);border-color:var(--key);color:var(--bg)}.go>:hover{border-color:var(--key)}
+.how{max-width:44em;margin:18px auto 0;font-size:13px;line-height:1.7;color:var(--sub);text-wrap:balance}
+.part .h{margin-bottom:0}.part .note{font-size:13.5px;color:var(--sub);margin:4px 0 20px}.part.refs .h{margin-bottom:18px}
+@media(max-width:760px){.go button,.go a{min-height:44px}}

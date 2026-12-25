@@ -1,0 +1,2548 @@
+{
+ "id": "hpca",
+ "updated": "2026-12-24T02:37:57+00:00",
+ "years": [
+  {
+   "year": 2026,
+   "known": 110,
+   "from_arxiv": 17,
+   "papers": [
+    {
+     "id": "6224f798e75808dfeeb23fabe70b4d167a8ad87d",
+     "title": "SALT: Track-and-Mitigate Subarrays, Not Rows, for Blast-Radius-Free Rowhammer Defense",
+     "url": "https://www.semanticscholar.org/paper/6224f798e75808dfeeb23fabe70b4d167a8ad87d",
+     "abstract": "Typical in-DRAM Rowhammer mitigation operates by identifying aggressor rows and refreshing a limited number of victim rows on either side of the aggressor row. The number of victim rows is specified by the Blast Radius. JEDEC recently introduced state-of-the-art Rowhammer defense, which includes Per-Row-Activation-Counting (PRAC) to identify aggressor rows and Alert-Back-Off (ABO) to allow the DRAM chip to obtain time to refresh two victim rows on either side of the aggressor row. The implicit assumption in PRAC is that charge loss beyond the two victim rows is negligibly small and does not represent a threat to the security of PRAC. In this paper, we develop Ripple Attack that can amplify…",
+     "authors": [
+      "Moinuddin K. Qureshi"
+     ],
+     "cites": 18
+    },
+    {
+     "id": "2512.12284",
+     "title": "V-Rex: Real-Time Streaming Video LLM Acceleration via Dynamic KV Cache Retrieval",
+     "url": "https://arxiv.org/abs/2512.12284",
+     "abstract": "Streaming video large language models (LLMs) are increasingly used for real-time multimodal tasks such as video captioning, question answering, conversational agents, and augmented reality. However, these models face fundamental memory and computational challenges because their key-value (KV) caches grow substantially with continuous streaming video input. This process requires an iterative prefill stage, which is a unique feature of streaming video LLMs. Due to its iterative prefill stage, it suffers from significant limitations, including extensive computation, substantial data transfer, and degradation in accuracy. Crucially, this issue is exacerbated for edge deployment, which is the…",
+     "authors": [
+      "Donghyuk Kim",
+      "Sejeong Yang",
+      "Wonjin Shin",
+      "Joo-Young Kim"
+     ],
+     "cites": 16,
+     "topics": [
+      "llm",
+      "npu",
+      "vision"
+     ]
+    },
+    {
+     "id": "7c95bb4bb8a4e794779bedcf9687a187447cbecd",
+     "title": "MIRZA: Efficiently Mitigating Rowhammer with Randomization and ALERT",
+     "url": "https://www.semanticscholar.org/paper/7c95bb4bb8a4e794779bedcf9687a187447cbecd",
+     "abstract": "In-DRAM Rowhammer mitigation requires three resources: space (to track aggressor rows), time (to perform mitigation), and energy (to refresh victim rows). An ideal in-DRAM mitigation must minimize all three overheads. Recent randomized trackers, such as MINT, can perform tracking with negligible storage overheads. However, they perform mitigation proactively and frequently, which incurs significant performance and energy overheads at low thresholds. Recently, JEDEC introduced Per-Row Activation Counters (PRAC) and ALERT Back Off (ABO) protocol to obtain the time for mitigation reactively, as needed. While PRAC+ABO minimizes the time and energy overheads of mitigation, PRAC incurs…",
+     "authors": [
+      "Hritvik Taneja",
+      "Ali Hajiabadi",
+      "Michele Marazzi",
+      "Kaveh Razavi",
+      "Moinuddin K. Qureshi"
+     ],
+     "cites": 14
+    },
+    {
+     "id": "2601.20429",
+     "title": "GRTX: Efficient Ray Tracing for 3D Gaussian-Based Rendering",
+     "url": "https://arxiv.org/abs/2601.20429",
+     "abstract": "3D Gaussian Splatting has gained widespread adoption across diverse applications due to its exceptional rendering performance and visual quality. While most existing methods rely on rasterization to render Gaussians, recent research has started investigating ray tracing approaches to overcome the fundamental limitations inherent in rasterization. However, current Gaussian ray tracing methods suffer from inefficiencies such as bloated acceleration structures and redundant node traversals, which greatly degrade ray tracing performance. In this work, we present GRTX, a set of software and hardware optimizations that enable efficient ray tracing for 3D Gaussian-based rendering. First, we…",
+     "authors": [
+      "Junseo Lee",
+      "S. Jeon",
+      "Jun-Gi Lee",
+      "Junyong Park",
+      "Jaewoong Sim"
+     ],
+     "cites": 12,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2501.07047",
+     "title": "Leveraging ASIC AI Chips for Homomorphic Encryption",
+     "url": "https://arxiv.org/abs/2501.07047",
+     "abstract": "Homomorphic Encryption (HE) provides strong data privacy for cloud services but at the cost of prohibitive computational overhead. While GPUs have emerged as a practical platform for accelerating HE, there remains an order-of-magnitude energy-efficiency gap compared to specialized (but expensive) HE ASICs. This paper explores an alternate direction: leveraging existing AI accelerators, like Google's TPUs with coarse-grained compute and memory architectures, to offer a path toward ASIC-level energy efficiency for HE. However, this architectural paradigm creates a fundamental mismatch with SoTA HE algorithms designed for GPUs. These algorithms rely heavily on: (1) high-precision (32-bit)…",
+     "authors": [
+      "Jianming Tong",
+      "Tianhao Huang",
+      "Jingtian Dang",
+      "Leo de Castro",
+      "Anirudh Itagi"
+     ],
+     "more": 7,
+     "cites": 11,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2601.17633",
+     "title": "Conduit: Programmer-Transparent Near-Data Processing Using Multiple Compute-Capable Resources in Solid State Drives",
+     "url": "https://arxiv.org/abs/2601.17633",
+     "abstract": "Near-data processing (NDP) mitigates the data movement bottleneck in modern computing systems by performing computation close to where the data resides. Solid-state drives (SSDs) are well suited for NDP because they: (1) store large application datasets that exceed main memory capacity, and (2) contain multiple heterogeneous computation resources, e.g., general-purpose embedded cores in the SSD controller, DRAM chips, and NAND flash chips, which enable three NDP paradigms: in-storage processing (ISP), processing using DRAM in the SSD (PuD-SSD), and in-flash processing (IFP). These resources offer massive internal parallelism and enable in-place computation, which reduces data movement…",
+     "authors": [
+      "Rakesh Nadig",
+      "Vamanan Arulchelvan",
+      "Mayank Kabra",
+      "Harshita Gupta",
+      "Rahul Bera"
+     ],
+     "more": 7,
+     "cites": 10
+    },
+    {
+     "id": "2512.14256",
+     "title": "TEMP: A Memory Efficient Physical-aware Tensor Partition-Mapping Framework on Wafer-scale Chips",
+     "url": "https://arxiv.org/abs/2512.14256",
+     "abstract": "Large language models (LLMs) demand significant memory and computation resources. Wafer-scale chips (WSCs) provide high computation power and die-to-die (D2D) bandwidth but face a unique trade-off between on-chip memory and compute resources due to limited wafer area. Therefore, tensor parallelism strategies for wafer should leverage communication advantages while maintaining memory efficiency to maximize WSC performance. However, existing approaches fail to address these challenges. To address these challenges, we propose the tensor stream partition paradigm (TSPP), which reveals an opportunity to leverage WSCs' abundant communication bandwidth to alleviate stringent on-chip memory…",
+     "authors": [
+      "Huizheng Wang",
+      "Taiquan Wei",
+      "Zichuan Wang",
+      "Dingcheng Jiang",
+      "Qize Yang"
+     ],
+     "more": 6,
+     "cites": 10,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2512.12279",
+     "title": "WATOS: Efficient LLM Training Strategies and Architecture Co-exploration for Wafer-scale Chip",
+     "url": "https://arxiv.org/abs/2512.12279",
+     "abstract": "Training large language models (LLMs) imposes extreme demands on computation, memory capacity, and interconnect bandwidth, driven by their ever-increasing parameter scales and intensive data movement. Wafer-scale integration offers a promising solution by densely integrating multiple single-die chips with high-speed die-to-die (D2D) interconnects. However, the limited wafer area necessitates trade-offs among compute, memory, and communication resources. Fully harnessing the potential of wafer-scale integration while mitigating its architectural constraints is essential for maximizing LLM training performance. This imposes significant challenges for the co-optimization of architecture and…",
+     "authors": [
+      "Huizheng Wang",
+      "Zichuan Wang",
+      "Hongbin Wang",
+      "Jingxiang Hou",
+      "Taiquan Wei"
+     ],
+     "more": 3,
+     "cites": 10,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2512.01541",
+     "title": "RoMe: Row Granularity Access Memory System for Large Language Models",
+     "url": "https://arxiv.org/abs/2512.01541",
+     "abstract": "Modern HBM-based memory systems have evolved over generations while retaining cache line granularity accesses. Preserving this fine granularity necessitated the introduction of bank groups and pseudo channels. These structures expand timing parameters and control overhead, significantly increasing memory controller scheduling complexity. Large language models (LLMs) now dominate deep learning workloads, streaming contiguous data blocks ranging from several kilobytes to megabytes per operation. In a conventional HBM-based memory system, these transfers are fragmented into hundreds of 32B cache line transactions. This forces the memory controller to employ unnecessarily intricate scheduling,…",
+     "authors": [
+      "Hwayong Nam",
+      "Seungmin Baek",
+      "Jumin Kim",
+      "Michael Jaemin Kim",
+      "Jung Ho Ahn"
+     ],
+     "cites": 10,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "0265614a97eadf64fe6b574fde2cd8c0453c9345",
+     "title": "ORANGE: Exploring Ockham's Razor for Neural Rendering by Accelerating 3DGS on NPUs with GEMM-Friendly Blending and Balanced Workloads",
+     "url": "https://www.semanticscholar.org/paper/0265614a97eadf64fe6b574fde2cd8c0453c9345",
+     "abstract": "3D Gaussian Splatting (3DGS) is an emerging neural rendering technique that delivers efficient and high-fidelity rendering, meeting the growing demands of applications such as AR/VR. As 3DGS is increasingly integrated into diverse applications, DNNs are often deployed alongside it to support tasks such as skeletal pose estimation for human avatars or semantic processing for 3D perception. Unfortunately, existing domain-specific accelerators (DSAs) designed for 3DGS excel at rendering but struggle to execute DNN workloads efficiently. Moreover, these DSAs incur significant design and fabrication costs, limiting their practicality. To address these challenges, we propose ORANGE, a novel…",
+     "authors": [
+      "Haomin Li",
+      "Yue Liang",
+      "Fang-Xin Liu",
+      "Bo-Wen Zhu",
+      "Zong-Wu Wang"
+     ],
+     "more": 4,
+     "cites": 9,
+     "topics": [
+      "npu",
+      "vision"
+     ]
+    },
+    {
+     "id": "2511.23011",
+     "title": "Cohet: A CXL-Driven Coherent Heterogeneous Computing Framework with Hardware-Calibrated Full-System Simulation",
+     "url": "https://arxiv.org/abs/2511.23011",
+     "abstract": "Conventional heterogeneous computing systems built on PCIe interconnects suffer from inefficient fine-grained host-device interactions and complex programming models. In recent years, many proprietary and open cache-coherent interconnect standards have emerged, among which compute express link (CXL) prevails in the open-standard domain after acquiring several competing solutions. Although CXL-based coherent heterogeneous computing holds the potential to fundamentally transform the collaborative computing mode of CPUs and XPUs, research in this direction remains hampered by the scarcity of available CXL-supported platforms, immature software/hardware ecosystems, and unclear application…",
+     "authors": [
+      "Yanjing Wang",
+      "Lizhou Wu",
+      "Sunfeng Gao",
+      "Yibo Tang",
+      "Junhui Luo"
+     ],
+     "more": 5,
+     "cites": 9
+    },
+    {
+     "id": "2512.14322",
+     "title": "PADE: A Predictor-Free Sparse Attention Accelerator via Unified Execution and Stage Fusion",
+     "url": "https://arxiv.org/abs/2512.14322",
+     "abstract": "Attention-based models have revolutionized AI, but the quadratic cost of self-attention incurs severe computational and memory overhead. Sparse attention methods alleviate this by skipping low-relevance token pairs. However, current approaches lack practicality due to the heavy expense of added sparsity predictor, which severely drops their hardware efficiency. This paper advances the state-of-the-art (SOTA) by proposing a bit-serial enable stage-fusion (BSF) mechanism, which eliminates the need for a separate predictor. However, it faces key challenges: 1) Inaccurate bit-sliced sparsity speculation leads to incorrect pruning; 2) Hardware under-utilization due to fine-grained and imbalanced…",
+     "authors": [
+      "Huizheng Wang",
+      "Hongbin Wang",
+      "Zichuan Wang",
+      "Zhiheng Yue",
+      "Yang Wang"
+     ],
+     "more": 3,
+     "cites": 8,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2512.09807",
+     "title": "Pinball: A Cryogenic Predecoder for Surface Code Decoding Under Circuit-Level Noise",
+     "url": "https://arxiv.org/abs/2512.09807",
+     "abstract": "Scaling fault tolerant quantum computers, especially cryogenic systems based on the surface code, to millions of qubits is challenging due to poorly-scaling data processing and power consumption overheads. One key hurdle is the design of real-time quantum error correction (QEC) decoders, which demands high data rates for error processing; this is particularly apparent in systems with cryogenic qubits and room temperature (RT) decoders. In response, cryogenic predecoding using lightweight logic has been proposed to handle sparse errors in the cryogenic domain. However, prior work only accounts for a subset of error sources in real-world quantum systems with limited accuracy, often degrading…",
+     "authors": [
+      "Alexander Knapen",
+      "Guanchen Tao",
+      "Jacob Mack",
+      "Tomas Bruno",
+      "Mehdi Saligane"
+     ],
+     "more": 3,
+     "cites": 8
+    },
+    {
+     "id": "2507.00507",
+     "title": "Towards Resource-Efficient Serverless LLM Inference with SLINFER",
+     "url": "https://arxiv.org/abs/2507.00507",
+     "abstract": "The rise of LLMs has driven demand for private serverless deployments, characterized by moderate-sized models and infrequent requests. While existing serverless solutions follow exclusive GPU allocation, we take a step back to explore modern platforms and find that: Emerging CPU architectures with built-in accelerators are capable of serving LLMs but remain underutilized, and both CPUs and GPUs can accommodate multiple LLMs simultaneously. We propose SLINFER, a resource-efficient serverless inference scheme tailored for small- to mid-sized LLMs that enables elastic and on-demand sharing across heterogeneous hardware. SLINFER tackles three fundamental challenges: (1) precise, fine-grained…",
+     "authors": [
+      "Chuhao Xu",
+      "Zijun Li",
+      "Quan Chen",
+      "Han Zhao",
+      "Xueyan Tang",
+      "Minyi Guo"
+     ],
+     "cites": 8,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.18137",
+     "title": "AQPIM: Breaking the PIM Capacity Wall for LLMs with in-Memory Activation Quantization",
+     "url": "https://arxiv.org/abs/2604.18137",
+     "abstract": "Processing-in-Memory (PIM) architectures offer a promising solution to the memory bottlenecks in data-intensive machine learning, yet often overlook the growing challenge of activation memory footprint. Conventional PIM approaches struggle with massive KV cache sizes generated in long-context scenarios by Transformer-based models, frequently exceeding PIM's limited memory capacity, while techniques like sparse attention can conflict with PIM's need for data locality. Existing PIM approaches and quantization methods are often insufficient or poorly suited for leveraging the unique characteristics of activations. This work identifies an opportunity for PIMspecialized activation quantization…",
+     "authors": [
+      "Kosuke Matsushima",
+      "Yasuyuki Okoshi",
+      "M. Motomura",
+      "D. Fujiki"
+     ],
+     "cites": 7,
+     "topics": [
+      "npu",
+      "llm"
+     ]
+    },
+    {
+     "id": "c5ac30e30dedcfdf05afe6e4f5d4c3876b941192",
+     "title": "ARIADNE: Adaptive UVM Management for Efficient GPU Memory Oversubscription",
+     "url": "https://www.semanticscholar.org/paper/c5ac30e30dedcfdf05afe6e4f5d4c3876b941192",
+     "abstract": "Unified Virtual Memory (UVM) simplifies GPU programming and supports memory oversubscription, but suffers from severe performance degradation under high memory pressure due to page fault overhead and thrashing. Existing approaches such as prefetching, access counter-based migration, and dynamic Zero-copy offer limited benefits and often require hardware or compiler modifications, undermining UVM's portability and ease of deployment. We present ARIADNE, a runtime UVM management framework that preserves UVM's GPU memory abstraction while ensuring high and robust performance under memory oversubscription. ARIADNE is guided by three principles: (1) pipelined fault handling to hide migration…",
+     "authors": [
+      "Hyunkyu Shin",
+      "Seong-Tae Bang",
+      "Hyun-moon Park",
+      "Dae-Hoon Kim"
+     ],
+     "cites": 7,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2512.14661",
+     "title": "Focus: A Streaming Concentration Architecture for Efficient Vision-Language Models",
+     "url": "https://arxiv.org/abs/2512.14661",
+     "abstract": "Vision-Language Models (VLMs) have demonstrated strong performance on tasks such as video captioning and visual question answering. However, their growing scale and video-level inputs lead to significant computational and memory overhead, posing challenges for real-time deployment on hardware accelerators. While prior work attempts to reduce redundancy via token pruning or merging, these methods typically operate at coarse granularity and incur high runtime overhead due to global token-level operations. In this study, we propose Focus, a Streaming Concentration Architecture that efficiently accelerates VLM inference through progressive, fine-grained redundancy elimination. Focus introduces…",
+     "authors": [
+      "Chiyue Wei",
+      "Cong Guo",
+      "Junyao Zhang",
+      "Haoxuan Shan",
+      "Yifan Xu"
+     ],
+     "more": 6,
+     "cites": 7,
+     "topics": [
+      "vision",
+      "npu",
+      "llm"
+     ]
+    },
+    {
+     "id": "2602.18568",
+     "title": "RPU – A Reasoning Processing Unit",
+     "url": "https://arxiv.org/abs/2602.18568",
+     "abstract": "Large language model (LLM) inference performance is increasingly bottlenecked by the memory wall. While GPUs continue to scale raw compute throughput, they struggle to deliver scalable performance for memory bandwidth bound workloads. This challenge is amplified by emerging reasoning LLM applications, where long output sequences, low arithmetic intensity, and tight latency constraints demand significantly higher memory bandwidth. As a result, system utilization drops and energy per inference rises, highlighting the need for an optimized system architecture for scalable memory bandwidth. To address these challenges we present the Reasoning Processing Unit (RPU), a chiplet-based architecture…",
+     "authors": [
+      "M. Adiletta",
+      "Gu-Yeon Wei",
+      "David Brooks"
+     ],
+     "cites": 6,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "7210609c53b9b1ac8ee0ae8129d2fa0f25ed472e",
+     "title": "Adaptive Draft Sequence Length: Enhancing Speculative Decoding Throughput on PIM-Enabled Systems",
+     "url": "https://www.semanticscholar.org/paper/7210609c53b9b1ac8ee0ae8129d2fa0f25ed472e",
+     "abstract": "Transformer-based large language models (LLMs) exhibit remarkable generative capabilities, but their inference throughput is limited by the autoregressive decoding process, which generates only one token per iteration. Speculative decoding mitigates this bottleneck by using a lightweight draft language model (DLM) to generate multiple draft tokens, which are then verified in parallel by a more accurate target language model (TLM). To accommodate the differing computational patterns of the DLM and TLM, prior work has leveraged heterogeneous systems combining xPUs and processing-in-memory (PIM) units to offload compute- and memory-intensive operators, respectively. However, existing systems…",
+     "authors": [
+      "Runze Wang",
+      "Qing-Gang Wang",
+      "Hai-Feng Liu",
+      "Long Zheng",
+      "Xiao-Fei Liao"
+     ],
+     "more": 2,
+     "cites": 6,
+     "topics": [
+      "npu",
+      "llm"
+     ]
+    },
+    {
+     "id": "439703c670a9080ab7648ca5e3a02dbf42857358",
+     "title": "An Efficient and Scalable Hardware Architecture for Number Theoretic Transform on FPGA with Design Automation",
+     "url": "https://www.semanticscholar.org/paper/439703c670a9080ab7648ca5e3a02dbf42857358",
+     "abstract": "Fully Homomorphic Encryption (FHE) has become a promising approach to protecting data privacy in emerging application scenarios. Unfortunately, FHE suffers from significant processing speed degradation compared to plaintext computation, with one of the primary bottlenecks being the time-consuming Number Theoretic Transform (NTT). Therefore, accelerating NTT to accommodate various FHE parameters is crucial to advancing FHE towards practical use. With highly reconfigurable and performant logical fabrics, Field Programmable Gate Arrays (FPGAs) have exhibited great potential in NTT acceleration. By decomposing large-point NTT with strong data dependency into independent and simple small-point…",
+     "authors": [
+      "Yi-Lan Zhu",
+      "Geng Yang",
+      "Xingyu Tian",
+      "Dilshan Kumarathunga",
+      "Liang Kong"
+     ],
+     "more": 10,
+     "cites": 6
+    },
+    {
+     "id": "2601.17615",
+     "title": "Athena: Synergizing Data Prefetching and Off-Chip Prediction via Online Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2601.17615",
+     "abstract": "Prefetching and off-chip prediction are two techniques proposed to hide long memory access latencies in high-performance processors. In this work, we demonstrate that: (1) prefetching and off-chip prediction often provide complementary performance benefits, yet (2) naively combining these two mechanisms often fails to realize their full performance potential, and (3) existing prefetcher control policies (both heuristic- and learning-based) leave significant room for performance improvement behind. Our goal is to design a holistic framework that can autonomously learn to coordinate an off-chip predictor with multiple prefetchers employed at various cache levels, delivering consistent…",
+     "authors": [
+      "Rahul Bera",
+      "Zhenrong Lang",
+      "Caroline Hengartner",
+      "Konstantinos Kanellopoulos",
+      "Rakesh Kumar"
+     ],
+     "more": 2,
+     "cites": 6
+    },
+    {
+     "id": "ec92410c25b6995143233bdbf374dbcbc327416f",
+     "title": "ELORA: Efficient LoRA and KV Cache Management for Multi-LoRA LLM Serving",
+     "url": "https://www.semanticscholar.org/paper/ec92410c25b6995143233bdbf374dbcbc327416f",
+     "abstract": "Multiple Low-Rank Adapters (Multi-LoRA) are gaining popularity for task-specific Large Language Model (LLM) applications. For Multi-LoRA serving, caching hot LoRAs and KV caches in the GPU memory can improve inference performance. However, existing Multi-LoRA inference systems fail to optimize serving performance like Time-To-First-Token (TTFT), neglecting usage dependencies when caching LoRAs and KV caches. We therefore propose ELORA, a Multi-LoRA caching system to optimize the serving performance. ELORA comprises a dependency-aware cache manager and a performancedriven cache swapper. The cache manager maintains the usage dependencies between LoRAs and KV caches during inference with a…",
+     "authors": [
+      "Jiu-Chen Shi",
+      "Hang Zhang",
+      "Yixiao Wang",
+      "Quan Chen",
+      "Yizhou Shan"
+     ],
+     "more": 3,
+     "cites": 5,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "d6b6033eccd07eeb142a1fee0669705728e2706f",
+     "title": "Cambricon-GS: An Accelerator for 3D Gaussian Splatting Training With Gaussian-Pixel Hybrid Parallelism",
+     "url": "https://www.semanticscholar.org/paper/d6b6033eccd07eeb142a1fee0669705728e2706f",
+     "abstract": "3D Gaussian Splatting (3DGS) is a breakthrough in 3D reconstruction using 3D Gaussians. However, even on highend GPUs like the NVIDIA A100, reconstructing complex scenes remains time-consuming, taking over 15 minutes. The main bottleneck is α-computation, which accounts for 71.25 % of training workload, yet 93.03 % of it is invalid due to the localized influence of Gaussians. To address this issue, we propose Cambricon-GS, an accelerator for 3DGS training with Gaussian-Pixel hybrid parallelism. At the software level, we introduce a hybrid parallel workflow that breaks the limitation of conventional pixel-only parallelism through two key techniques: Center-Pixel Gaussian Culling (CPGC),…",
+     "authors": [
+      "Rui Wen",
+      "Zhi-Fei Yue",
+      "Tian-Bo Liu",
+      "Xin-Kai Song",
+      "Jin Li"
+     ],
+     "more": 6,
+     "cites": 5,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2604.04523",
+     "title": "LoCaLUT: Harnessing Capacity–Computation Tradeoffs for LUT-Based Inference in DRAM-PIM",
+     "url": "https://arxiv.org/abs/2604.04523",
+     "abstract": "Lookup tables (LUTs) have recently gained attention as an alternative compute mechanism that maps input operands to precomputed results, eliminating the need for arithmetic logic. LUTs not only reduce logic complexity, but also naturally support diverse numerical precisions without requiring separate circuits for each bitwidth—an increasingly important feature in quantized DNNs. This creates a favorable tradeoff in PIM: memory capacity can be used in place of logic to increase computational throughput, aligning well with DRAM-PIM architectures that offer high bandwidth and easily available memory but limited logic density. In this work, we explore this capacity-computation tradeoff in…",
+     "authors": [
+      "Junguk Hong",
+      "Chang-Min Shin",
+      "Sukjin Kim",
+      "Si Ung Noh",
+      "Taehee Kwon"
+     ],
+     "more": 4,
+     "cites": 5,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "55efbce0b9e3252d69ba3b2827b772476db71a5c",
+     "title": "Conflux: A High-Performance Keyword Private Retrieval System for Dynamic Datasets",
+     "url": "https://www.semanticscholar.org/paper/55efbce0b9e3252d69ba3b2827b772476db71a5c",
+     "abstract": "Homomorphic Encryption (HE)-based Private Information Retrieval (PIR) allows clients to retrieve plaintext records from untrusted servers without revealing query content. While promising in theory, existing solutions fall short in practice due to two fundamental limitations: (1) poor support for dynamic datasets, which limits applicability in real-world, evolving workloads; and (2) excessive I/O overhead from full-database scans. These bottlenecks prevent current designs from bridging the gap between cryptographic privacy and system efficiency. In this paper, we introduce Conflux, an efficient keyword PIR system for dynamic data environments through a protocolarchitecture co-design…",
+     "authors": [
+      "Ze-Hao Chen",
+      "Zhao-Yan Shen",
+      "Qian Wei",
+      "Hang Lu",
+      "Lei Ju"
+     ],
+     "cites": 5
+    },
+    {
+     "id": "5054e57e91aea784708bf6f291668af7e4acbf60",
+     "title": "The Memory Processing Unit: A Generalized Interface for End-to-End In-Memory Execution",
+     "url": "https://www.semanticscholar.org/paper/5054e57e91aea784708bf6f291668af7e4acbf60",
+     "abstract": "The processing-using-memory (PUM; a.k.a. inmemory computing) paradigm aims to eliminate data movement energy and performance costs by using memory cell interactions to directly perform computation. Given PUM's potential for large savings, prior works have proposed many different datapath microarchitectures to demonstrate how general-purpose PUM benefits a wide range of application kernels. Unfortunately, these efforts largely depend on microarchitecture-specific vector-like interfaces that (1) force many of an application's operations to be offloaded to a CPU, (2) require significant programmer effort to scale up applications to an entire memory chip, and (3) make it impractical to develop…",
+     "authors": [
+      "Minh S. Q. Truong",
+      "Yi-Qiu Sun",
+      "Dawei Xiong",
+      "Amol Shah",
+      "Alexander Glass"
+     ],
+     "more": 4,
+     "cites": 5
+    },
+    {
+     "id": "1c6db8694607029f8be2e76f832297f8ab747d91",
+     "title": "PinDrop: Breaking the Silence on SDCs in a Large-Scale Fleet",
+     "url": "https://www.semanticscholar.org/paper/1c6db8694607029f8be2e76f832297f8ab747d91",
+     "abstract": "Silent Data Corruptions (SDCs) pose a significant and often hidden threat to the reliability of large-scale computing infrastructure, as they can silently compromise data integrity without immediate detection. Detecting such behaviors at hyperscale is often challenging due to their intermittent nature and the vast diversity of hardware and workloads in a large-scale fleet. This work addresses these challenges by introducing PinDrop, a characterization methodology that leverages continuous, high-frequency testing infrastructure across millions of servers to gather information about SDCs at scale. By leveraging extensive test-suites tailored to mimic real-world applications and exercise a…",
+     "authors": [
+      "Peter W. Deutsch",
+      "H. Dixit",
+      "Gautham Vunnam",
+      "Carl Moran",
+      "Eleanor Ozer",
+      "Sriram Sankar"
+     ],
+     "cites": 5
+    },
+    {
+     "id": "1bb31e5405ebec570bd98174f2e0f77e21d8bcc5",
+     "title": "AccelFlow: Orchestrating an On-Package Ensemble of Fine-Grained Accelerators for Microservices",
+     "url": "https://www.semanticscholar.org/paper/1bb31e5405ebec570bd98174f2e0f77e21d8bcc5",
+     "abstract": "Microservices suffer from the execution of auxiliary operations known as datacenter tax, such as RPC and TCP processing, and data (de)serialization, (de)encryption, and (de)compression. To minimize this tax, multiple hardware accelerators have been proposed. However, it is unclear how these accelerators should be orchestrated. Past work has focused only on orchestrating accelerators in coarse-grained environments with monolithic applications. In this paper, we characterize the needs of orchestrating an ensemble of on-package accelerators in microservice environments. We observe that orchestration frameworks need to be highly dynamic and nimble. The basic operations to be accelerated are…",
+     "authors": [
+      "Jovan Stojkovic",
+      "Abraham Farrell",
+      "Zhangxiaowen Gong",
+      "Christopher J. Hughes",
+      "J. Torrellas"
+     ],
+     "cites": 5
+    },
+    {
+     "id": "2512.18300",
+     "title": "BARD: Reducing Write Latency of DDR5 Memory by Exploiting Bank-Parallelism",
+     "url": "https://arxiv.org/abs/2512.18300",
+     "abstract": "This paper studies the impact of DRAM writes on DDR5-based system. To efficiently perform DRAM writes, modern systems buffer write requests and try to complete multiple write operations whenever the DRAM mode is switched from read to write. When the DRAM system is performing writes, it is not available to service read requests, thus increasing read latency and reducing performance. We observe that, given the presence of on-die ECC in DDR5 devices, the time to perform a write operation varies significantly: from 1x (for writes to banks of different bankgroups) to 6x (for writes to banks within the same bankgroup) to 24x (for conflicting requests to the same bank). If we can orchestrate the…",
+     "authors": [
+      "Suhas Vittal",
+      "Moinuddin Qureshi"
+     ],
+     "cites": 5
+    },
+    {
+     "id": "2512.01574",
+     "title": "IVE: An Accelerator for Single-Server Private Information Retrieval Using Versatile Processing Elements",
+     "url": "https://arxiv.org/abs/2512.01574",
+     "abstract": "Private information retrieval (PIR) is an essential cryptographic protocol for privacy-preserving applications, enabling a client to retrieve a record from a server's database without revealing which record was requested. Single-server PIR based on homomorphic encryption has particularly gained immense attention for its ease of deployment and reduced trust assumptions. However, single-server PIR remains impractical due to its high computational and memory bandwidth demands. Specifically, reading the entirety of large databases from storage, such as SSDs, severely limits its performance. To address this, we propose IVE, an accelerator for single-server PIR with a systematic extension that…",
+     "authors": [
+      "Sangpyo Kim",
+      "Hyesung Ji",
+      "Jongmin Kim",
+      "Wonseok Choi",
+      "Jaiyoung Park",
+      "Jung Ho Ahn"
+     ],
+     "cites": 5
+    },
+    {
+     "id": "f0e8ae291e4a74ec90d4815c4072289bc5972975",
+     "title": "ASPA: Reassigning DDR5 Parity Bandwidth",
+     "url": "https://www.semanticscholar.org/paper/f0e8ae291e4a74ec90d4815c4072289bc5972975",
+     "abstract": "Recent memory advancements, such as DDR5, HBM3, and emerging memory-centric accelerators, primarily focus on increasing bandwidth capacity, yet often omit the significance of effective bandwidth utilization, i.e., bandwidth efficiency. Motivated by the suboptimal channel allocation in DDR5, where parity accounts for 25% bandwidth overhead, we propose ASPA, an efficiency-oriented solution that reallocates parity bandwidth to boost regular data transfer. The objective of ASPA is to enhance bandwidth efficiency without compromising reliability while maintaining low hardware overhead. In particular, we leverage existing CRC (Cyclic Redundancy Check) units in DRAM chips to opportunistically…",
+     "authors": [
+      "Fan Li",
+      "Qiu-Feng Li",
+      "Ya-Nan Guo",
+      "Wei-Dong Cao",
+      "Xin Xin"
+     ],
+     "cites": 4
+    },
+    {
+     "id": "cea7ca464d4cc0c81b7824eafaaff0bd6216cc9b",
+     "title": "DRACO: A Hardware-Efficient Robot Rigid Body Dynamics Accelerator with Precision-Aware Quantization Framework",
+     "url": "https://www.semanticscholar.org/paper/cea7ca464d4cc0c81b7824eafaaff0bd6216cc9b",
+     "abstract": "Rigid Body Dynamics (RBD) computation is a critical component of robotic control, often dominating system runtime due to its algorithmic complexity and high parallelism demands. CPUs suffer from limited parallelism and cache-unfriendly access patterns, while GPUs incur prohibitive memory-access latency and per-task response time, making them unsuitable for real-time control. Both platforms also consume excessive power for edge deployment. FPGAs offer superior latency, energy efficiency, and customizable hardware-level parallelism, emerging as promising targets for RBD acceleration. However, existing FPGA designs still face critical limitations. First, the intensive use of…",
+     "authors": [
+      "Xing-Yu Liu",
+      "Jia-Wei Liang",
+      "Yi-Pu Zhang",
+      "Lin-Feng Du",
+      "Chao-Fang Ma"
+     ],
+     "more": 3,
+     "cites": 4,
+     "topics": [
+      "robot",
+      "npu"
+     ]
+    },
+    {
+     "id": "c984beffe5cfea3bce13715ffec3d821de93285d",
+     "title": "Streamlined on-Chip Temporal Prefetching",
+     "url": "https://www.semanticscholar.org/paper/c984beffe5cfea3bce13715ffec3d821de93285d",
+     "abstract": "In this paper, we present the Streamline temporal prefetcher, which introduces a stream-based metadata representation that produces three significant benefits over Triangel, the previous state-of-the-art in temporal prefetching. First, it removes redundancy present in Triangel's metadata. Second, it prioritizes the storage of those metadata entries that have higher prefetch utility. Third, it eliminates the need for the untenable LLC traffic that is induced when Triangel dynamically adjusts the size of its metadata store. The end result is that for memory-intensive SPEC 2006, SPEC 2017, and GAP benchmarks, Streamline outperforms Triangel by 6.7 percentage points on an 8-core system with a…",
+     "authors": [
+      "Quang Duong",
+      "Calvin J. Lin"
+     ],
+     "cites": 4
+    },
+    {
+     "id": "8ce23cb4640f0dc93ccbe88b290c4b0dfb5f10b6",
+     "title": "Swift: High-Performance Sparse-Dense Matrix Multiplication on GPUs",
+     "url": "https://www.semanticscholar.org/paper/8ce23cb4640f0dc93ccbe88b290c4b0dfb5f10b6",
+     "abstract": "Sparse-Dense Matrix Multiplication (SpMM) on GPUs has gained significant attention because of its importance in modern applications and the increasing computing power of GPUs in the last decade. Previous SpMM studies have focused on the importance of storage format and load balance for the overall performance of SpMM on GPUs. However, very little attention has been paid to the efficacy of coalesced memory access in improving the efficiency of data loading, which incurs a notable overhead that amounts to an average of more than 32% of the overall performance, according to our experimental observation. Existing state-of-the-art (SOTA) solutions fail to adequately support coalesced memory…",
+     "authors": [
+      "Jinyu Hu",
+      "Hui-Zhang Luo",
+      "Hong Jiang",
+      "Marc Casas",
+      "Ken-Li Li",
+      "Chu-Bo Liu"
+     ],
+     "cites": 4
+    },
+    {
+     "id": "3ad590eb5eaad8b35da57a5b3bb9d68ca4ab866f",
+     "title": "AUM: Unleashing the Efficiency Potential of Shared Processors with Accelerator Units for LLM Serving",
+     "url": "https://www.semanticscholar.org/paper/3ad590eb5eaad8b35da57a5b3bb9d68ca4ab866f",
+     "abstract": "Generative AI, especially LLM, is driving a fundamental shift in software paradigms, prompting cloud providers to build more efficient serving infrastructures. To meet the computational demands of emerging software, modern CPU processors are integrating Accelerator Units (AU) in the pipeline to accelerate key operations, such as Intel AMX for matrix multiplication. Current practices that dedicate AU-enabled CPU exclusively to LLM serving lead to significant resource waste and inferior efficiency. To this end, sharing AU-enabled CPU with general workloads is necessary to harvest redundant resources and improve platform performance-per-watt. However, perfectly sharing AU can be challenging…",
+     "authors": [
+      "Xin-Kai Wang",
+      "Chao Li",
+      "Yiming Zhuansun",
+      "Jin-Yang Guo",
+      "Xiao-Feng Hou"
+     ],
+     "more": 7,
+     "cites": 4,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2511.15910",
+     "title": "Cyclone: Designing Efficient and Highly Parallel QCCD Architectural Codesigns for Fault Tolerant Quantum Memory",
+     "url": "https://arxiv.org/abs/2511.15910",
+     "abstract": "Modular trapped-ion quantum computing hardware, known as QCCDs require shuttling operations in order to maintain effective all-to-all connectivity. Each module or trap can perform only one operation at a time, resulting in low intra-trap parallelism, but there is no restriction on operations happening on independent traps, enabling high inter-trap parallelism. Unlike their superconducting counterparts, the design space for QCCDs is relatively flexible and can be explored beyond current grid designs. In particular, current grid-based architectures significantly limit the performance of many promising, high-rate codes such as HGP codes and BB codes, suffering from numerous trap to trap…",
+     "authors": [
+      "Sahil Khan",
+      "Abhinav Anand",
+      "Kenneth R. Brown",
+      "Jonathan M. Baker"
+     ],
+     "cites": 4
+    },
+    {
+     "id": "2504.03732",
+     "title": "SAGe: A Lightweight Algorithm-Architecture Co-Design for Mitigating the Data Preparation Bottleneck in Large-Scale Genome Sequence Analysis",
+     "url": "https://arxiv.org/abs/2504.03732",
+     "abstract": "Genome sequence analysis, which examines the DNA sequences of organisms, drives advances in many critical medical and biotechnological fields. Given its importance and the exponentially growing volumes of genomic sequence data, there are extensive efforts to accelerate genome sequence analysis. In this work, we demonstrate a major bottleneck that greatly limits and diminishes the benefits of state-of-the-art genome sequence analysis accelerators: the data preparation bottleneck, where genomic sequence data is stored in compressed form and needs to be first decompressed and formatted before an accelerator can operate on it. To mitigate this bottleneck, we propose SAGe, an…",
+     "authors": [
+      "Nika Mansouri Ghiasi",
+      "Talu Güloglu",
+      "Harun Mustafa",
+      "Can Firtina",
+      "Konstantina Koliogeorgi"
+     ],
+     "more": 6,
+     "cites": 4,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "dfeb35abe6e6c6accebb17ccf4f65c415289bca6",
+     "title": "A PN-Free Digital 3-SAT Accelerator Using Crossbar Architecture and Frequency-Controlled Counters",
+     "url": "https://www.semanticscholar.org/paper/dfeb35abe6e6c6accebb17ccf4f65c415289bca6",
+     "abstract": "Boolean satisfiability (SAT) solving is a foundational problem in computer science and serves as a core engine for a wide range of combinatorial optimization tasks. It underpins critical applications across formal verification, electronic design automation (EDA), artificial intelligence (AI) reasoning, crypt-analysis, bioinformatics, and constraint programming. While significant progress has been made in algorithmic improvements, these advances are gradually reaching saturation, motivating increasing attention toward domain-specific hardware accelerators beyond the von Neumann architecture. However, existing hardware SAT accelerators often face significant deployment barriers due to…",
+     "authors": [
+      "Zhezheng Ren",
+      "Chenao Yuan",
+      "Yu-Ke Zhang",
+      "Shi-Yu Su"
+     ],
+     "cites": 3,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "d006b79810bc0e7790e0edb3726d5814ba2738a5",
+     "title": "µShare: Non-Intrusive Kernel Co-Locating on NVIDIA GPUs",
+     "url": "https://www.semanticscholar.org/paper/d006b79810bc0e7790e0edb3726d5814ba2738a5",
+     "abstract": "The hardware scheduler on NVIDIA GPUs is highly inefficient in utilizing micro-architectural hardware resources. It places blocks from the same kernel within the same GPU Streaming Multiprocessor (SM) core, resulting in a stacking colocating problem, where identical blocks are placed within the same SM core, saturating only a subset of intra-SM hardware resources while leaving others underutilized. The primary challenge in addressing this issue is that the NVIDIA hardware is closed-source, preventing us from directly modifying the hardware scheduler. To bridge the semantic gap between the resource demands of kernels and the scheduler, we introduce µ Share, which enables intra-SM scattered…",
+     "authors": [
+      "Wen-Hao Huang",
+      "Zhaolin Duan",
+      "Laiping Zhao",
+      "Yu-Hao Zhang",
+      "Yan-Jie Wang"
+     ],
+     "more": 8,
+     "cites": 3
+    },
+    {
+     "id": "9c2ea5e7762d53190b41bca3191468cf6c432c80",
+     "title": "Exploration of LLM Workload Reliability Based on di/dt Effects and Voltage Droops",
+     "url": "https://www.semanticscholar.org/paper/9c2ea5e7762d53190b41bca3191468cf6c432c80",
+     "abstract": "Large language model (LLM) inference workloads have emerged as a critical reliability challenge for cloud GPU systems. Unlike traditional workloads, the highly structured execution of LLMs creates large power oscillations. These oscillations become a vulnerability when their frequency aligns with the resonant modes of a GPU's power delivery network (PDN), leading to excessive voltage droops and unreliable operation. In this work, we present the first comprehensive profiling of LLM-induced power oscillations, revealing that many workloads generate oscillatory patterns in the MHz range-critically aligning with typical GPU PDN resonant frequencies and leading to excessive voltage droops. To…",
+     "authors": [
+      "Zhi-Xing Jiang",
+      "Justin Garrigus",
+      "A. Seigler",
+      "Ethan Syed",
+      "Yan-Lun Huang"
+     ],
+     "more": 3,
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "96ee17718281b7b4b579a0181f14cfd3c9e6e758",
+     "title": "ReThermal: Co-Design of Thermal-Aware Static and Dynamic Scheduling for LLM Training on Liquid-Cooled Wafer-Scale Chips",
+     "url": "https://www.semanticscholar.org/paper/96ee17718281b7b4b579a0181f14cfd3c9e6e758",
+     "abstract": "With the increasing demand for high computational power in Large Language Models, wafer-scale chips have emerged as a solution, providing the necessary integration and computing capability to meet these needs. However, their ultralarge area and extreme heat dissipation introduce critical thermal management challenges under liquid-cooling environments. In addressing this issue, we identify two key opportunities and three major challenges: the behavior-thermal black box, the waferscale simulation bottleneck, and the runtime heat-schedule drift. To tackle these challenges, we propose ReThermal, a holistic scheduling framework that integrates three innovations. First, we introduce…",
+     "authors": [
+      "Cheng-Ran Li",
+      "Hui-Zheng Wang",
+      "Jia-Xin Liu",
+      "Jing-Yao Liu",
+      "Zhi-Heng Yue"
+     ],
+     "more": 5,
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "6fc78a74a17a4a7379f2e096da4e3732a95caac0",
+     "title": "Cambricon-CIM: Enabling Energy-Efficient and Error-Resilient Analog CIM Acceleration via Reformation of Coding Bases",
+     "url": "https://www.semanticscholar.org/paper/6fc78a74a17a4a7379f2e096da4e3732a95caac0",
+     "abstract": "Recently, multi-bit slicing has emerged as a promising technique to improve the energy efficiency of charge-domain Compute-In-Memory (CIM) accelerators by reducing the number of Analog-to-Digital (A/D) conversions. However, multi-bit slicing requires shift-and-add operations to reconstruct outputs, which exponentially amplify errors and cause significant accuracy degradation. Existing works mainly rely on hardware-aware retraining or noise-suppression techniques, incurring considerable design or power overhead. Thus, multi-bit CIM designs often face the dilemma of trading off energy efficiency for error resilience. In this paper, we propose Cambricon-CIM, a charge-domain multi-bit CIM…",
+     "authors": [
+      "Hongrui Guo",
+      "Tian-Rui Ma",
+      "Zi-Dong Du",
+      "Mo Zou",
+      "Yi-Fan Hao"
+     ],
+     "more": 7,
+     "cites": 3
+    },
+    {
+     "id": "49f1888fc3fe2c6f0a25a0fcdff39cb0ac02c9eb",
+     "title": "GustavSNN: Unleashing the Power of Gustavson's Algorithm on SNN Acceleration with Column-Parallel Tick-Batch Dataflow",
+     "url": "https://www.semanticscholar.org/paper/49f1888fc3fe2c6f0a25a0fcdff39cb0ac02c9eb",
+     "abstract": "Spiking neural networks (SNNs) require sequential computation over long timesteps, introducing substantial memory and energy overheads due to frequent updates of neuron membrane potentials. Previous SNN accelerators address this by employing tick-batch techniques, which process all timesteps within a layer before moving on to the next. However, existing approaches rely on neuron-centric scheduling, limiting their ability to exploit temporal sparsity. In this work, we propose a novel scheduling approach along with its hardware architecture for Gustavson product (GP)-based SNN acceleration. We introduce a column-parallel tick-batch (CPTB) dataflow that partitions the spike matrix into…",
+     "authors": [
+      "Sangwoo Hwang",
+      "Dong-Hun Lee",
+      "Jahyun Koo",
+      "Jaeha Kung"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "34df9357b07509c5513420259f9c360925a63b75",
+     "title": "LiLo: Harnessing the on-Chip Accelerators in Intel CPUs for Compressed LLM Inference Acceleration",
+     "url": "https://www.semanticscholar.org/paper/34df9357b07509c5513420259f9c360925a63b75",
+     "abstract": "The ever-growing sizes of large language models (LLMs) introduce significant infrastructure challenges due to their immense memory capacity demands. While the de facto approach has been to deploy multiple high-end GPUs, each with a limited memory capacity, the prohibitive cost of such systems has become a major barrier to the widespread deployment of frontier LLMs. As a result, CPU-based inference has become an appealing and cost-efficient alternative, since a CPU can offer an order of magnitude larger memory capacity at a fraction of the cost while providing competitive throughput for matrixvector multiplication with the latest Advanced Matrix Extensions (AMX). It not only broadens…",
+     "authors": [
+      "Hyungyo Kim",
+      "Qirong Xia",
+      "Jinghan Huang",
+      "Nachuan Wang",
+      "Younjoo Lee"
+     ],
+     "more": 4,
+     "cites": 3,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "101da690c13c217bd13bde8f596751e0aa04a40b",
+     "title": "ReScue: Reliable and Secure CXL Memory",
+     "url": "https://www.semanticscholar.org/paper/101da690c13c217bd13bde8f596751e0aa04a40b",
+     "abstract": "Compute Express Link (CXL) fundamentally shifts the memory abstraction boundary, moving memory management functions from the host CPU to external controllers. While this decoupling allows hyperscalers to integrate diverse media, such as cost-effective, recycled DDR4 modules, it transforms the memory controller into a complex system with new integration challenges. First, we uncover that integrating CXL and memory controller IPs via the industry-standard AXI interconnect creates critical bottlenecks. We demonstrate that variable access latency and out-of-order responses, essential for CXL, can quickly saturate the limited AXI tag space, limiting bandwidth and even causing system hangs in…",
+     "authors": [
+      "Chi-Hun Song",
+      "Austin Antony Cruz",
+      "M. Kim",
+      "Minbok Wi",
+      "Gao-Han Ye"
+     ],
+     "more": 4,
+     "cites": 3
+    },
+    {
+     "id": "05dbad4a825d5725f05a48c59fa1747e4e02bf6d",
+     "title": "A Deadlock-Free Bridge Module for Inter-Chiplet Cache-Coherent Communication in an Open Chiplet Ecosystem",
+     "url": "https://www.semanticscholar.org/paper/05dbad4a825d5725f05a48c59fa1747e4e02bf6d",
+     "abstract": "The envisioned open chiplet ecosystem promises significant reductions in chip design complexity and cost by enabling designers to rapidly assemble standard chiplets from diverse vendors. Constructing such an open chiplet ecosystem requires support from Network-on-Chip (NoC) routing algorithms, as integrating multiple chiplets onto an interposer can potentially lead to inter-chiplet deadlock. Prior work avoids deadlock through methods like turn restrictions, virtual channel isolation, or packet injection control, or recovers from deadlock using mechanisms such as escape channels or bubble flow control. These approaches achieve a favorable balance regarding modularity, performance, and cost.…",
+     "authors": [
+      "Zhi-Qiang Chen",
+      "Wen-Wen Fu",
+      "Yong-Wen Wang",
+      "Hong-Wei Zhou"
+     ],
+     "cites": 3
+    },
+    {
+     "id": "f606e881a13b286627e633eeacc9d2ec2d318124",
+     "title": "Intermittence-Aware Cache Compression",
+     "url": "https://www.semanticscholar.org/paper/f606e881a13b286627e633eeacc9d2ec2d318124",
+     "abstract": "Cache compressions are proven effective in improving the performance of caches in conventional processors. They compress data into a smaller size, allowing caches to accommodate more blocks. This helps reduce cache misses and expensive memory accesses, ultimately improving performance. However, conventional cache compression is less effective for energy harvesting systems (EHSs) which experience frequent power failure, as many compressed blocks end up not being used before their loss upon power outage. This wastes hard-won energy, which would otherwise be used for making more program progress. To address this issue, this paper introduces Kagura, an adaptive cache compression extension with…",
+     "authors": [
+      "Gan Fang",
+      "Jianping Zeng",
+      "Yuchen Zhou",
+      "Chang-Hee Jung"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "f555f3497898f081e489f62edfabd5b6d01d0e79",
+     "title": "Advancing Full-Stack Acceleration for SchröDinger-Style Quantum Simulation",
+     "url": "https://www.semanticscholar.org/paper/f555f3497898f081e489f62edfabd5b6d01d0e79",
+     "abstract": "Recent developments in quantum hardware, including the scaling of physical qubits and advanced quantum error correction techniques, have increased the number of reliable logical qubits. However, this progress has introduced new challenges for quantum algorithm developers. Limited access to physical quantum machines and the insufficient performance of classical quantum simulators for near-term scales ($\\sim 30$ logical qubits) hinder the simulation and validation of quantum algorithms. To address this urgent need for improving simulation performance, we propose a novel end-to-end full-stack solution for Schrödingerstyle simulation that jointly explores algorithm, software, and hardware…",
+     "authors": [
+      "Shuang Liang",
+      "Yun-Cheng Lu",
+      "Ce Guo",
+      "P. Kelly",
+      "W. Luk",
+      "Hong-Xiang Fan"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "ee94c5469fd614c269d87fbdeda9ba326aa20bc1",
+     "title": "CoCoTree: A Computation-Capable Architecture for Collective Communication in Scalable PIM",
+     "url": "https://www.semanticscholar.org/paper/ee94c5469fd614c269d87fbdeda9ba326aa20bc1",
+     "abstract": "The growing demand for high-bandwidth and largecapacity memory access in data-intensive workloads has driven the development and deployment of Processing-in-Memory (PIM) architectures. However, existing DIMM-based PIM systems suffer from the severe communication bottleneck between the processing elements (PEs) near the PIM banks due to their requirement on host CPU forwarding. This bottleneck limits the efficiency of collective operations and degrades scalability and performance for workloads that require inter-PE communication. To address the communication limitation, we propose CoCoTree, a computation-capable architecture for collective communication in scalable DIMM-based PIM. CoCoTree…",
+     "authors": [
+      "Shunchen Shi",
+      "Qijia Yang",
+      "Fan Yang",
+      "Yu Huang",
+      "You-Wei Zhuo"
+     ],
+     "more": 3,
+     "cites": 2,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "e71bcb7a4bdbad4a15dc5ac0ac0780a5e98cab49",
+     "title": "CROPHE: Cross-Operator Dataflow Optimization for Fully Homomorphic Encryption Accelerators",
+     "url": "https://www.semanticscholar.org/paper/e71bcb7a4bdbad4a15dc5ac0ac0780a5e98cab49",
+     "abstract": "Fully homomorphic encryption (FHE) enables the protection of data privacy at the cost of significantly higher computational demands. To alleviate its memory-bound bottlenecks, dataflow optimizations that maximize on-chip data reuse and minimize off-chip accesses could be leveraged. In this work, we exploit the opportunities of cross-operator dataflow optimizations in FHE accelerators, and propose a hardware-software co-design called CROPHE. On the hardware level, instead of overly-specialized functional units, CROPHE provisions a homogeneous and unified architecture that allows for flexible resource allocation and operator mapping. On the software level, the scheduling framework of CROPHE…",
+     "authors": [
+      "Xinhua Chen",
+      "Jiangbin Dong",
+      "Hongren Zheng",
+      "T. Tang",
+      "Mingyu Gao"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "e6ad92d662999444e4e86a788228110862ca9d3a",
+     "title": "TraceRTL: Agile Performance Evaluation for Microarchitecture Exploration",
+     "url": "https://www.semanticscholar.org/paper/e6ad92d662999444e4e86a788228110862ca9d3a",
+     "abstract": "While agile chip development methodologies have accelerated RTL design and simulation, performance evaluation remains constrained by three challenges: (1) inefficient feature prototyping caused by the tight coupling between functional correctness and performance evaluation, particularly for large-scale, error-prone microarchitectures; (2) limited workloads due to incomplete peripheral/software environments or unavailable source code; and (3) time-consuming warm-up phases in sampling-based simulation, required to mitigate cold-start effects. To address these challenges, we propose TRACERTL, an agile, trace-driven performance evaluation methodology that decouples the functional and…",
+     "authors": [
+      "Zi-Fei Zhang",
+      "Yi-Nan Xu",
+      "Sa Wang",
+      "Dan Tang",
+      "Yun-Gang Bao"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2601.00214",
+     "title": "DC-MBQC: A Distributed Compilation Framework for Measurement-Based Quantum Computing",
+     "url": "https://arxiv.org/abs/2601.00214",
+     "abstract": "Distributed quantum computing (DQC) is a promising technique for scaling up quantum systems. While significant progress has been made in DQC for quantum circuit models, there exists much less research on DQC for measurement-based quantum computing (MBQC), which is a universal quantum computing model that is essentially different from the circuit model and particularly well-suited to photonic quantum platforms. In this paper, we propose DC-MBQC, the first distributed quantum compilation framework tailored for MBQC. We identify and address two key challenges in enabling DQC for MBQC. First, for task allocation among quantum processing units (QPUs), we develop an adaptive graph partitioning…",
+     "authors": [
+      "Yecheng Xue",
+      "Rui Yang",
+      "Zhi-Ding Liang",
+      "Tong-Yang Li"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "b6a031653c5e3042f81edfad2a469dc0645ab1c9",
+     "title": "I-POP: Ignite Positive Prefetchers",
+     "url": "https://www.semanticscholar.org/paper/b6a031653c5e3042f81edfad2a469dc0645ab1c9",
+     "abstract": "Hardware prefetching is a well-established technique for bridging the processor-memory performance gap. To improve cache miss coverage, modern processors often integrate multiple prefetchers. However, multi-prefetcher systems without proper management often suffer from suboptimal performance due to a surge of useless prefetches. Several techniques have been proposed to select appropriate prefetchers for issuing requests, but they all face limitations. Specifically, existing (1) static schemes lack feedback regulation mechanisms and suffer from inflexible prefetcher selections; (2) reinforcement learning (RL)based schemes incur high overhead and suffer from adjustment lag; and (3)…",
+     "authors": [
+      "Yi-Quan Lin",
+      "Wenhai Lin",
+      "Yiquan Chen",
+      "Jie-Xiong Xu",
+      "Shishun Cai"
+     ],
+     "more": 3,
+     "cites": 2
+    },
+    {
+     "id": "2601.19384",
+     "title": "GenPairX: A Hardware-Algorithm Co-Designed Accelerator for Paired-End Read Mapping",
+     "url": "https://arxiv.org/abs/2601.19384",
+     "abstract": "Genome sequencing has become a central focus in computational biology due to its critical role in applications such as personalized medicine, disease outbreak tracking, and evolutionary research. A genome study typically begins with sequencing, which produces millions to billions of short DNA fragments known as reads. Extracting meaningful biological insights from these reads requires a computationally intensive step called read mapping, where each read is aligned to a reference genome. Read mapping for short reads comes in two forms: single-end and paired-end, with the latter being more prevalent due to its higher accuracy and support for advanced analysis. Read mapping remains a major…",
+     "authors": [
+      "Julien Eudine",
+      "Chu Li",
+      "Zhuo Cheng",
+      "Renzo Andri",
+      "Can Fırtına"
+     ],
+     "more": 9,
+     "cites": 2,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "98467249a655f1e1ce93857e1e391eecd3d408ec",
+     "title": "TraceQ: Trace-Based Reconstruction of Quantum Circuit Dataflow in Surface-Code Fault-Tolerant Quantum Computing",
+     "url": "https://www.semanticscholar.org/paper/98467249a655f1e1ce93857e1e391eecd3d408ec",
+     "abstract": "Practical applications of quantum computing depend on fault-tolerant devices that employ error correction. A promising quantum error-correcting code for large-scale quantum computing is the surface code. For this code, Fault-Tolerant Quantum Computing (FTQC) can be performed via lattice surgery, i.e. merging and splitting of encoded qubit patches on a 2D grid. Lattice surgery operations result in space-time patterns of activity that are defined in this work as access traces. This work demonstrates that the access traces reveal when, where, and how logical qubits interact. Leveraging this formulation, this work further introduces TraceQ, a tracebased reconstruction framework that is able to…",
+     "authors": [
+      "Theodoros Trochatos",
+      "Christopher T. Kang",
+      "Andrew Wang",
+      "Fred Chong",
+      "Jakub Szefer"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "917451b1d9c3da1867dc790775ab26d4bb9b8512",
+     "title": "Peregrine: Accelerating TFHE Bootstrapping on GPUs via Multi-Level External Product Co-Design",
+     "url": "https://www.semanticscholar.org/paper/917451b1d9c3da1867dc790775ab26d4bb9b8512",
+     "abstract": "Fully Homomorphic Encryption (FHE) is a ground-breaking cryptographic technology that enables computation directly on encrypted data, but its practical adoption continues to be hindered by high computational costs. GPUs have emerged as an increasingly attractive acceleration platform, offering massive parallelism and architectural flexibility to accommodate rapidly evolving FHE algorithms. Despite notable advances, most efforts remain confined to isolated, single-level optimizations, limiting their ability to push performance boundaries. In this paper, we present Peregrine, an efficient GPU-based TFHE acceleration built upon multi-level co-design of external product (EP) operations across…",
+     "authors": [
+      "Hao-Qi He",
+      "Zhi-Wei Wang",
+      "Lu-Tan Zhao",
+      "Dian Jiao",
+      "Dan Meng",
+      "Rui Hou"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "87f6238b50f57f7c7f7c2a7531ce090cde70ee63",
+     "title": "The Last-Level Branch Predictor Revisited",
+     "url": "https://www.semanticscholar.org/paper/87f6238b50f57f7c7f7c2a7531ce090cde70ee63",
+     "abstract": "Branch prediction is critical for high-performance CPUs, with mispredictions causing significant execution inefficiencies. Modern server workloads exacerbate the challenge due to expanding instruction and branch working sets, while predictor capacities remain limited to avoid latency increases. A recently introduced hierarchical branch predictor design, LLBP, demonstrated a way to reduce misprediction rates by augmenting an unmodified TAGE-based predictor with a decoupled high-capacity metadata store. Despite using a large amount of storage, LLBP was shown to achieve only a fraction of the accuracy gain of an equal-sized (but impractical) TAGE-based predictor. This work provides a detailed…",
+     "authors": [
+      "David Schall",
+      "Mária Ďuračková",
+      "Boris Grot"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "78e7e76af18c2b4ffdb1b0dece52e1defbc2cd5e",
+     "title": "Characterizing Cloud-Native LLM Inference at Bytedance and Exposing Optimization Challenges and Opportunities for Future AI Accelerators",
+     "url": "https://www.semanticscholar.org/paper/78e7e76af18c2b4ffdb1b0dece52e1defbc2cd5e",
+     "abstract": "As a major provider of LLM inference services, ByteDance has continuously explored diverse accelerator options to meet the rapidly growing inference demands of various heterogeneous LLM scenarios with higher cost-effectiveness, thereby enabling LLMs to serve more people worldwide. However, during this process, we have found that the complexity and opacity of cloud scenarios and corresponding cloud accelerators make it difficult for academia and many innovative chip startups to fully understand the real demands and challenges of these scenarios, which in turn severely restricts innovation and application potential in this field. To bridge this gap, we first present and analyze the data and…",
+     "authors": [
+      "Jing-Wei Cai",
+      "De-Hao Kong",
+      "Han-Tao Huang",
+      "Zi-Shang Jiang",
+      "Zi-Xuan Ma"
+     ],
+     "more": 6,
+     "cites": 2,
+     "topics": [
+      "npu",
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.27694",
+     "title": "GyRot: Leveraging Hidden Synergy Between Rotation and Fine-Grained Group Quantization for Low-Bit LLM Inference",
+     "url": "https://arxiv.org/abs/2607.27694",
+     "abstract": "Low-bit quantization is essential for efficient LLM inference, and both rotation and fine-grained group quantization have shown individual promise. However, their combination often leads to accuracy degradation or hardware overhead due to a mismatch between the global nature of rotation and the localized behavior of group scaling. We propose GyRot, a quantization framework and hardware accelerator that bridges this gap through algorithm-hardware co-design. GyRot introduces Coarse Rotation, Fine Grouping (CoRFiG) and Harmonic-Aligned Permutation (HAP) to enable cooperative integration of rotation and group quantization, enhancing quantizability while relaxing scaling factor precision. To…",
+     "authors": [
+      "Sang-Jin Kim",
+      "Yuseon Chou",
+      "Byeongcheol Kim",
+      "Jungjun Oh",
+      "Hoi-Jun Yoo"
+     ],
+     "cites": 2,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "55b2433def747ef76eec558af4206920f672f6d9",
+     "title": "LowCarb: Carbon-Aware Scheduling of Serverless Functions",
+     "url": "https://www.semanticscholar.org/paper/55b2433def747ef76eec558af4206920f672f6d9",
+     "abstract": "Serverless computing is observing rapid adoption in cloud computing platforms. Prior works have extensively focused on improving the performance of serverless computing platforms via “keeping alive” functions in memory proactively to lower the function execution latency, but the potential environmental sustainability aspects of such performance-enhancing strategies remain underexplored. This work highlights that serverless computing introduces unique carbon footprint sources and trade-offs between performance and sustainability. We present LowCarb, a novel reinforcement learning-based solution that co-optimizes serverless function performance and carbon footprint. LowCarb effectively…",
+     "authors": [
+      "Rohan Basu Roy",
+      "Devesh Tiwari"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2601.20784",
+     "title": "REASON: Accelerating Probabilistic Logical Reasoning for Scalable Neuro-Symbolic Intelligence",
+     "url": "https://arxiv.org/abs/2601.20784",
+     "abstract": "Neuro-symbolic AI systems integrate neural perception with symbolic and probabilistic reasoning to enable dataefficient, interpretable, and robust intelligence beyond purely neural models. Although this compositional paradigm has shown superior performance in domains such as mathematical reasoning, planning, and verification, its deployment remains challenging due to severe inefficiencies in symbolic and probabilistic inference. Through systematic analysis of representative neurosymbolic workloads, we identify probabilistic logical reasoning as the inefficiency bottleneck, characterized by irregular control flow, low arithmetic intensity, uncoalesced memory accesses, and poor hardware…",
+     "authors": [
+      "Zi-Shen Wan",
+      "Che-Kai Liu",
+      "Jiayi Qian",
+      "Han-Chen Yang",
+      "A. Raychowdhury",
+      "Tushar Krishna"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2972eef6a48a4146f43c015e3cac9f1170adc46b",
+     "title": "LRM-GPU: Alleviating Synchronization Overhead for Multi-Chiplet GPU Architecture",
+     "url": "https://www.semanticscholar.org/paper/2972eef6a48a4146f43c015e3cac9f1170adc46b",
+     "abstract": "With the slowdown of process scaling and the advancement of packaging technologies, multi-chiplet GPUs have emerged as a highly promising architecture to improve the scalability of GPU performance further. Moreover, requiring adherence to atomicity and memory consistency models for shared data efficient synchronization is crucial to leverage the performance advantages of the multi-chiplet GPU architecture. However, the memory systems of multi-chiplet GPUs introduce deeper cache hierarchies and increased non-uniformity, both of which significantly exacerbate the overhead of synchronization. Specifically, acquire/release synchronization operations should invalidate/flush caches, an overhead…",
+     "authors": [
+      "Baiqing Zhong",
+      "Zhi-Rong Ye",
+      "Xiao-Jie Li",
+      "Pei-Lin Wang",
+      "Hai-Qiu Huang"
+     ],
+     "more": 3,
+     "cites": 2
+    },
+    {
+     "id": "27116ce63f67fb2c4a82d949f5a6cdc106085982",
+     "title": "Toward Scalable Gate-Level Parallelism on Trapped-Ion Processors with Racetrack Electrodes",
+     "url": "https://www.semanticscholar.org/paper/27116ce63f67fb2c4a82d949f5a6cdc106085982",
+     "abstract": "A recent advancement in quantum computing shows a quantum advantage of certified randomness on the racetrack processor. This work investigates the execution efficiency of this architecture for general-purpose programs. We first explore the impact of increasing zones on runtime efficiency. Counterintuitively, our evaluations using variational programs reveal that expanding zones may degrade runtime performance under the existing scheduling policy. This degradation may be attributed to the increase in track length, which increases ion circulation overhead, offsetting the benefits of enhanced parallelism. To mitigate this, the proposed Plutarch exploits 3 strategies: (i) unitary decomposition…",
+     "authors": [
+      "Enhyeok Jang",
+      "Hyungseok Kim",
+      "Yong-Ju Lee",
+      "Jaewon Kwon",
+      "Yi-Peng Huang",
+      "W. Ro"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "0c8e19cd9ba791c356f02f94c0bee974e258f7e4",
+     "title": "Uni-STC: Unified Sparse Tensor Core",
+     "url": "https://www.semanticscholar.org/paper/0c8e19cd9ba791c356f02f94c0bee974e258f7e4",
+     "abstract": "Modern processors are increasingly adopting tensor cores as key computational units. Compared to existing designs for dense and structured sparsity, recent dual-side sparse tensor cores have evolved to support general sparsity. However, existing methods still face limitations on generality (incomplete sparse kernel support prevents broad applicability) and performance (outer-product/row-row schemes yield unsatisfactory hardware utilisation, data reuse, and energy efficiency). In this paper, we propose Uni-STC, a unified sparse tensor core that delivers high-performance dataflows for four key sparse kernels: sparse matrix-vector multiplication (SpMV), sparse matrixsparse vector…",
+     "authors": [
+      "Hao-Cheng Lian",
+      "Qi-Yue Zhang",
+      "Xin-Ran Zhao",
+      "Meichen Dong",
+      "Yijie Nie"
+     ],
+     "more": 6,
+     "cites": 2
+    },
+    {
+     "id": "2602.04100",
+     "title": "SPPAM: Signature Pattern Prediction and Access-Map Prefetcher",
+     "url": "https://arxiv.org/abs/2602.04100",
+     "abstract": "The discrepancy between processor speed and memory system performance continues to limit the performance of many workloads. To address the issue, one effective and well studied technique is cache prefetching. Many prefetching designs have been proposed, with varying approaches and effectiveness. For example, SPP is a popular prefetcher that leverages confidence throttled recursion to speculate on the future path of program's references, however it is very susceptible to the reference reordering of higher-level caches and the out-of-order core. Orthogonally, AMPM is another popular approach to prefetching which uses reordering-resistant access maps to identify patterns within a region, but…",
+     "authors": [
+      "Maccoy Merrell",
+      "Lei Wang",
+      "Stavros Kalafatis",
+      "Paul V. Gratz"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "2512.12295",
+     "title": "Near-Zero-Overhead Freshness for Recommendation Systems via Inference-Side Model Updates",
+     "url": "https://arxiv.org/abs/2512.12295",
+     "abstract": "Deep Learning Recommendation Models (DLRMs) underpin personalized services but face a critical freshness-accuracy tradeoff due to massive parameter synchronization overheads. Production DLRMs deploy decoupled training/inference clusters, where synchronizing petabyte-scale embedding tables (EMTs) causes multi-minute staleness, degrading recommendation quality and revenue. We observe that (1) inference nodes exhibit sustained CPU underutilization (peak <= 20%), and (2) EMT gradients possess intrinsic low-rank structure, enabling compact update representation. We present LiveUpdate, a system that eliminates inter-cluster synchronization by colocating Low-Rank Adaptation (LoRA) trainers within…",
+     "authors": [
+      "Wenjun Yu",
+      "Sitian Chen",
+      "Cheng Chen",
+      "Amelie Chi Zhou"
+     ],
+     "cites": 2
+    },
+    {
+     "id": "bdf50b3b11f51cb623abe1a9e6a3d016ec2fe85f",
+     "title": "N-DIPPER: A Distributed Inter-Die Peak Power Management Network for Nand Systems",
+     "url": "https://www.semanticscholar.org/paper/bdf50b3b11f51cb623abe1a9e6a3d016ec2fe85f",
+     "abstract": "As NAND flash memory continues to scale, the increasing word-line (WL) stack height and higher program voltage requirements have led to severe peak-current overlaps across dies within a package. Such overlaps cause power-management-IC (PMIC) limit violations, voltage droops, and reliability degradation. Traditional static solutions - such as controller throttling or slope control - cannot fully address these issues because dynamic process, voltage, and temperature (PVT) variations and wear out-induced drift cause both nondeterministic interdie timing mismatches and peak-current magnitude fluctuations, forcing conservative guardbands that limit system parallelism and performance. To overcome…",
+     "authors": [
+      "Jin-Woo Park",
+      "John Kim"
+     ],
+     "cites": 1
+    },
+    {
+     "id": "2602.11530",
+     "title": "PASCAL: A Phase-Aware Scheduling Algorithm for Serving Reasoning-based Large Language Models",
+     "url": "https://arxiv.org/abs/2602.11530",
+     "abstract": "The emergence of reasoning-based LLMs leveraging Chain-of-Thought (CoT) inference introduces new serving challenges, as their extended reasoning phases delay user-visible output and inflate Time-To-First-Token (TTFT). Existing LLM serving frameworks fail to distinguish between reasoning and answering phases, leading to performance degradation under GPU memory constraints. We present PASCAL, a phase-aware scheduling algorithm that prioritizes reasoning to reduce TTFT while using controlled preemption and token pacing during answering to preserve Quality-of-Experience (QoE). Our hierarchical scheduler combines instance-level placement with intrainstance execution and enables dynamic migration…",
+     "authors": [
+      "Eun-Yeong Cho",
+      "Je-Hyeon Bang",
+      "Ranggi Hwang",
+      "Minsoo Rhu"
+     ],
+     "cites": 1,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "a103582e40db5fe6ddf40aa8b80f56583889d99a",
+     "title": "CLINE: Improving Control Flow Compilation of Quantum Programs with Control Line Encoding",
+     "url": "https://www.semanticscholar.org/paper/a103582e40db5fe6ddf40aa8b80f56583889d99a",
+     "abstract": "Important applications like quantum search and quantum simulation rely on control flow implemented by oracle circuits, which may account for up to 99% of the total gate count [1] as oracle circuits consist of expensive multi-controlled (MC) quantum operations that formulate the control flow. Existing efforts optimize them by simplifying Boolean expressions associated with MC gates. They merge MC gates, if associated Boolean expressions are adjacent, to reduce the gate cost. Being more aggressive, our work introduces control line encoding (CLE), a technique that even allows merging non-adjacent MC gates by modifying their control (line) polarity. We further develop a plug-in compiler…",
+     "authors": [
+      "An-Bang Wu",
+      "Li-Qiang Lu",
+      "Jian-Wei Yin",
+      "Jingwen Leng",
+      "Min-Yi Guo"
+     ],
+     "cites": 1
+    },
+    {
+     "id": "9561a2ceeafedcd6e4825fe1a6bbc6cdd43d5b43",
+     "title": "TENET-v2: Applying Relation-Centric Notation to Model and Optimize Data Swizzle in the Cache of Modern NPU",
+     "url": "https://www.semanticscholar.org/paper/9561a2ceeafedcd6e4825fe1a6bbc6cdd43d5b43",
+     "abstract": "Swizzle is a data access pattern optimization technique by reorganizing the execution order of computational tasks to improve the cache locality in modern NPUs. Existing analysis and optimization techniques lack support for swizzleaware modeling on NPUs and fail to effectively capture cache behavior across diverse swizzle configurations. To this end, we propose TENET-v2, a framework for modeling and optimizing swizzle. We introduce a relation-centric notation to characterize different cache access patterns, thus exploring wider swizzle space. Then, we propose a hybrid performance model for cache analysis. The proposed performance model uses an analytical approach to quantify cache miss…",
+     "authors": [
+      "Han-Yu Zhang",
+      "Fang-Xu Guo",
+      "Li-Qiang Lu",
+      "Long Wang",
+      "Yun-Fei Du"
+     ],
+     "more": 9,
+     "cites": 1,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "941b38a07d74e09b2bb974f0f8ee80c21b75790c",
+     "title": "SMTcheck: Accurate SMT Interference Prediction to Improve Scheduling Efficiency in Datacenters",
+     "url": "https://www.semanticscholar.org/paper/941b38a07d74e09b2bb974f0f8ee80c21b75790c",
+     "abstract": "Simultaneous multithreading (SMT) is widely used in modern x86 processors to improve core utilization by sharing hardware resources between co-located threads. However, such resource sharing often leads to severe performance interference, making efficient workload co-scheduling difficult, especially given the complexity and diversity of modern x86 CPUs. Our analysis reveals that SMT-aware workload scheduling can significantly improve system throughput and reduce tail latency for datacenter workloads, but identifying optimal thread combinations is challenging due to the lack of visibility into platform-specific resource sharing behaviors. In this paper, we present SMTcheck, a lightweight,…",
+     "authors": [
+      "Sang-Hyo Kim",
+      "Jinhyeok Oh",
+      "Taehun Kim",
+      "Gyutae Kim",
+      "Youngsok Kim"
+     ],
+     "more": 2,
+     "cites": 1
+    },
+    {
+     "id": "8f109fa0d58bfe097f483c53f8d409917ffb9aa5",
+     "title": "HDPAT: Hierarchical Distributed Page Address Translation for Wafer-Scale GPUs",
+     "url": "https://www.semanticscholar.org/paper/8f109fa0d58bfe097f483c53f8d409917ffb9aa5",
+     "abstract": "A Wafer-scale GPU connects a large number of chiplets via a high-bandwidth, low-latency interposer-based network, promising to overcome the communication bottleneck of traditional multi-GPU systems. While prior work has prototyped wafer-scale GPUs to demonstrate technical feasibility, scaling to massive chiplet counts creates new bottlenecks: virtual-tophysical address translation becomes severely constrained by massive concurrent requests and long multi-hop network latencies. We propose HDPAT, a hardware-accelerated distributed address translation system that addresses this challenge through three complementary techniques: (1) Concentric caching converts near-IOMMU chiplets into…",
+     "authors": [
+      "Daoxuan Xu",
+      "Ying Li",
+      "Yu-Wei Sun",
+      "Jie Ren",
+      "Yi-Fan Sun"
+     ],
+     "cites": 1
+    },
+    {
+     "id": "8b780f33a65311a316a2883ad2c2fa6bcc4408d3",
+     "title": "Area Bloating and the Future of Specialization",
+     "url": "https://www.semanticscholar.org/paper/8b780f33a65311a316a2883ad2c2fa6bcc4408d3",
+     "abstract": "Throughout history, technology trends have greatly influenced the development of computer architecture. For the past decade, continuing transistor density scaling combined with stalling voltage scaling created great opportunities for specialization. As a step forward from multi-core processors, hardware accelerators make use of vastly available transistors by dedicating them to specific applications, in exchange for performance and energy efficiency. Unfortunately, the scaling of transistor size is now also slowing down. The complete failure of Moore's Law will raise challenges and demand new approaches with specialization. In this work, we model technology scaling, accelerator scaling, and…",
+     "authors": [
+      "Qixuan Yu",
+      "D. Wentzlaff"
+     ],
+     "cites": 1
+    },
+    {
+     "id": "7ec3d4037e96aee7fa65e77ecf097cfb34fd3609",
+     "title": "FACE: Fully Overlapped PD Scheduling and Multi-Level Architecture Co-Exploration on Wafer",
+     "url": "https://www.semanticscholar.org/paper/7ec3d4037e96aee7fa65e77ecf097cfb34fd3609",
+     "abstract": "The rapid expansion of large language models (LLMs) parameter scales imposes unprecedented demands on compute, memory, and communication resources for inference deployment. Wafer-scale chips, leveraging advanced packaging technologies, deliver high-density integration of compute and memory with high die-to-die (D2D) communication bandwidth, providing a compelling architectural approach to satisfy these resource requirements. However, its unprecedented chip area introduces significant architectural design complexities. Waferscale chips feature a multi-level architecture spanning the wafer, die, and core levels, involving numerous critical design parameters and trade-offs, which still lack…",
+     "authors": [
+      "Zheng Xu",
+      "De-Hao Kong",
+      "Jia-Xin Liu",
+      "Ding-Cheng Jiang",
+      "Xu Dai"
+     ],
+     "more": 3,
+     "cites": 1,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "6d917373d34717f94c8a9527129c68dbf6dc06db",
+     "title": "SpotCC: Facilitating Coded Computation for Prediction Serving Systems on Spot Instances",
+     "url": "https://www.semanticscholar.org/paper/6d917373d34717f94c8a9527129c68dbf6dc06db",
+     "abstract": "The growing adoption of prediction serving systems (PSSes) has made cost-saving deployment on preemptible spot instances crucial, yet frequent preemptions severely harm availability. While coded computation (CC) can keep availability cost-effectively by encoding original jobs into parity ones, its direct application to spot instances incurs prohibitive decoding overhead and tail latency under frequent preemptions. We identify two findings for optimization: (i) decoding asymmetry (only original job failures require decoding); (ii) preemption unevenness (variation in preemption rates across cloud regions). Leveraging these findings, we propose SpotCC, a new CC framework that strategically…",
+     "authors": [
+      "Lin Wang",
+      "Yu-Chong Hu",
+      "Ziling Duan",
+      "Ming-Qi Li",
+      "Chen-Xuan Yao"
+     ],
+     "more": 4,
+     "cites": 1
+    },
+    {
+     "id": "6b0acfc8842473e6d3961a5bd3c06b582b937fd5",
+     "title": "eGPU: Production-Scale Elastic Sharing Over 10,000 GPUs",
+     "url": "https://www.semanticscholar.org/paper/6b0acfc8842473e6d3961a5bd3c06b582b937fd5",
+     "abstract": "As the cost of GPUs continues to rise, GPU-sharing solutions have become increasingly important for improving efficiency and maximizing resource utilization. At the same time, large-scale operational deployments of such solutions remain relatively less explored, especially in heterogeneous production environments where workload dynamics and orchestration complexity introduce new practical considerations. In this paper, we introduce eGPU, an elastic, efficient, and scalable GPU-sharing framework tailored for production-scale concurrent machine learning (ML) training and inference. eGPU enables fine-grained, runtime-adjustable sharing of GPUs across multiple jobs, while preserving high…",
+     "authors": [
+      "Xiao-Chuan Tang",
+      "Hao Qi",
+      "Jian-Bo Dong",
+      "Ying-Hao Yu",
+      "Zhennan Xue"
+     ],
+     "more": 4,
+     "cites": 1
+    },
+    {
+     "id": "6708c2ae5c37424fd9665e91825b0a6776e194ed",
+     "title": "UniFHE: Faster Accelerator for FHE with Diverse Algebraic Structure and Balanced Memory System",
+     "url": "https://www.semanticscholar.org/paper/6708c2ae5c37424fd9665e91825b0a6776e194ed",
+     "abstract": "Fully homomorphic encryption (FHE) enables computations on encrypted data. Existing FHE schemes are primarily categorized into RLWE-based word-wise schemes and LWEbased bit-wise schemes. Efficient combination of different FHE schemes adapted to real-world applications has emerged as a research focus. This paper proposes UniFHE, the first FHE accelerator that supports diverse algebraic structures using general arithmetic units to achieve higher performance. UniFHE is compatible with both RLWE-based and LWE-based FHE schemes without modifications to their original algorithmic designs. To support both finite ring and complex field operations, UniFHE introduces a general arithmetic unit and…",
+     "authors": [
+      "Qing-Yun Niu",
+      "Lu-Tan Zhao",
+      "Ming-Lai Cai",
+      "Kai Li",
+      "Dan Meng",
+      "Rui Hou"
+     ],
+     "cites": 1
+    },
+    {
+     "id": "4895c09b2bab4495e93194cec1bc74fa0369b368",
+     "title": "NP-CAM: Efficient and Scalable DNA Classification using a NoC-Partitioned CAM Architecture",
+     "url": "https://www.semanticscholar.org/paper/4895c09b2bab4495e93194cec1bc74fa0369b368",
+     "abstract": "The rapid advancement in genomic sequencing technologies has resulted in an explosion of data, creating substantial computational bottlenecks in DNA analysis workloads. Applications such as DNA classification are particularly impacted due to their reliance on intensive, large-scale pattern matching. Existing hardware accelerator and software solutions are increasingly unable to manage the scale and energy demands of these datasets, highlighting the need for architectures that can perform faster and more efficient pattern matching. To address these challenges, we propose NP-CAM: a data-optimized, CAMbased accelerator designed for parallel and energy-efficient DNA classification. NP-CAM…",
+     "authors": [
+      "Benjamin F. Morris",
+      "Tergel Molom-Ochir",
+      "Chang-Chun Zhou",
+      "Yiran Chen",
+      "Alex K. Jones",
+      "H. Li"
+     ],
+     "cites": 1
+    },
+    {
+     "id": "435de740ac84324b7a60f97d77d6a362093cdd7f",
+     "title": "ESTroM: Element-Flow Architecture for Processing Sparse Tractable Probabilistic Models",
+     "url": "https://www.semanticscholar.org/paper/435de740ac84324b7a60f97d77d6a362093cdd7f",
+     "abstract": "Probabilistic Circuits (PCs) models are emerging popular tractable probabilistic models. Their internal connections are represented in the form of directed acyclic graphs (DAGs) with sum nodes and product nodes, ensuring their internal parameter efficiency and model expressiveness in terms of probabilistic inference. Despite these algorithmic advantages, executing PC still faces graph structure deployment issues. PyJuice on GPU with the block-sparse parallel computation methods causes a parallelism-sparsity gap, while DAG-style processing does not take advantage of the repetitive characteristics of PC internal nodes, resulting in low throughput. To address this challenge, this work proposes…",
+     "authors": [
+      "Anjunyi Fan",
+      "Xue-Jie Liu",
+      "Anji Liu",
+      "Qiu-Ping Wu",
+      "Jia-Qi Yang"
+     ],
+     "more": 4,
+     "cites": 1,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "42462272ae11a2695e12473f8e93eb93a17b6dd4",
+     "title": "D'ArQ: A QOC Framework with Causality-Aware Grouping and Basis Selection",
+     "url": "https://www.semanticscholar.org/paper/42462272ae11a2695e12473f8e93eb93a17b6dd4",
+     "abstract": "Quantum Optimal Control (QOC) frameworks are powerful tools for compiling quantum circuits into low-latency hardware control pulses, but recent studies suffer from two critical limitations: lengthy compilation times and potential logical inconsistencies from flawed gate grouping strategies. In this work, we introduce d'ArQ, a novel QOC framework that solves these challenges. (i) We identify and resolve the causality problem, a flaw in greedy partitioning that can produce invalid schedules, by introducing a DAG-based grouping algorithm with assigning mergeability to each group so that it guarantees logical correctness. (ii) To mitigate compilation times, we use a pre-computed library of…",
+     "authors": [
+      "Changheon Lee",
+      "Hyungseok Kim",
+      "Seungwoo Choi",
+      "Youngmin Kim",
+      "W. Ro"
+     ],
+     "cites": 1
+    }
+   ]
+  },
+  {
+   "year": 2025,
+   "known": 152,
+   "from_arxiv": 6,
+   "papers": [
+    {
+     "id": "2506.04301",
+     "title": "The Cost of Dynamic Reasoning: Demystifying AI Agents and Test-Time Scaling from an AI Infrastructure Perspective",
+     "url": "https://arxiv.org/abs/2506.04301",
+     "abstract": "Large-language-model (LLM)-based AI agents have recently showcased impressive versatility by employing dynamic reasoning, an adaptive, multi-step process that coordinates with external tools. This shift from static, single-turn inference to agentic, multi-turn workflows broadens task generalization and behavioral flexibility, but it also introduces serious concerns about system-level cost, efficiency, and sustainability. This paper presents the first comprehensive system-level analysis of AI agents, quantifying their resource usage, latency behavior, energy consumption, and datacenter-wide power consumption demands across diverse agent designs and test-time scaling strategies. We further…",
+     "authors": [
+      "Jiin Kim",
+      "Byeongjun Shin",
+      "Jin-Won Chung",
+      "Minsoo Rhu"
+     ],
+     "cites": 79,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2411.11745",
+     "title": "BitMoD: Bit-serial Mixture-of-Datatype LLM Acceleration",
+     "url": "https://arxiv.org/abs/2411.11745",
+     "abstract": "Large language models (LLMs) have demonstrated remarkable performance across various machine learning tasks. Yet the substantial memory footprint of LLMs significantly hinders their deployment. In this paper, we improve the accessibility of LLMs through BitMoD, an algorithm-hardware co-design solution that enables efficient LLM acceleration at low weight precision. On the algorithm side, BitMoD introduces fine-grained data type adaptation that uses a different numerical data type to quantize a group of (e.g., 128) weights. Through the careful design of these new data types, BitMoD is able to quantize LLM weights to very low precision (e.g., 4 bits and 3 bits) while maintaining high…",
+     "authors": [
+      "Yuzong Chen",
+      "Ahmed F. AbouElhamayed",
+      "Xilai Dai",
+      "Yang Wang",
+      "Marta Andronic"
+     ],
+     "more": 2,
+     "cites": 60,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "35b5137a1ce1475c421ce2b04c7343a6f24b6959",
+     "title": "InstAttention: In-Storage Attention Offloading for Cost-Effective Long-Context LLM Inference",
+     "url": "https://www.semanticscholar.org/paper/35b5137a1ce1475c421ce2b04c7343a6f24b6959",
+     "abstract": "The widespread of Large Language Models (LLMs) marks a significant milestone in generative AI. Nevertheless, the increasing context length and batch size in offline LLM inference escalate the memory requirement of the key-value (KV) cache, which imposes a huge burden on the GPU VRAM, especially for resource-constrained scenarios (e.g., edge computing). Several cost-effective solutions leverage host memory or SSDs to reduce storage costs for offline inference scenarios and improve the throughput. Nevertheless, they suffer from significant performance penalties imposed by intensive KV cache accesses due to limited PCIe bandwidth. To address these issues, we propose InstAttention, a novel LLM…",
+     "authors": [
+      "Xiu-Rui Pan",
+      "Endian Li",
+      "Qiao Li",
+      "Sheng-Wen Liang",
+      "Yizhou Shan"
+     ],
+     "more": 4,
+     "cites": 58,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.18755",
+     "title": "M-ANT: Efficient Low-bit Group Quantization for LLMs via Mathematically Adaptive Numerical Type",
+     "url": "https://arxiv.org/abs/2502.18755",
+     "abstract": "Large language models (LLMs) are one of the most important killer computer applications. The recent algorithmic advancement proposes a fine-grained group-wise quantization for LLMs, which treats a small set (e.g., 64) of values in a tensor as a compression unit. It effectively preserves the model accuracy without retraining, and has become the standard approach to efficiently deploy LLMs. On the other hand, there are works that propose various adaptive data types to better adapt to different distributions and further reduce the required bit length for LLMs. In this work, our detailed analysis unveils a key finding that while different tensors exhibit similar distributions, small groups can…",
+     "authors": [
+      "Wei-Ming Hu",
+      "Hao-Yang Zhang",
+      "Cong Guo",
+      "Yu Feng",
+      "Renyang Guan"
+     ],
+     "more": 5,
+     "cites": 46,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "2501.11211",
+     "title": "Ditto: Accelerating Diffusion Model via Temporal Value Similarity",
+     "url": "https://arxiv.org/abs/2501.11211",
+     "abstract": "Diffusion models achieve superior performance in image generation tasks. However, it incurs significant computation overheads due to its iterative structure. To address these overheads, we analyze this iterative structure and observe that adjacent time steps in diffusion models exhibit high value similarity, leading to narrower differences between consecutive time steps. We adapt these characteristics to a quantized diffusion model and reveal that the majority of these differences can be represented with reduced bit-width, and even zero. Based on our observations, we propose the Ditto algorithm, a difference processing algorithm that leverages temporal similarity with quantization to…",
+     "authors": [
+      "Sungbin Kim",
+      "Hyunwuk Lee",
+      "Wonho Cho",
+      "Mincheol Park",
+      "W. Ro"
+     ],
+     "cites": 44,
+     "topics": [
+      "vision",
+      "npu"
+     ]
+    },
+    {
+     "id": "36a9e5b23d065e20000b562d58cc4576e7c2c3da",
+     "title": "WarpDrive: GPU-Based Fully Homomorphic Encryption Acceleration Leveraging Tensor and CUDA Cores",
+     "url": "https://www.semanticscholar.org/paper/36a9e5b23d065e20000b562d58cc4576e7c2c3da",
+     "abstract": "The application of Fully Homomorphic Encryption (FHE) is rapidly gaining traction as a means to maintain data confidentiality while performing computations on encrypted data. Given the accessibility and computational power, GPUs hold promise for significantly accelerating FHE operations. However, existing GPU-based acceleration solutions face several formidable challenges, notably the extensive occurrence of pipeline stalls induced by memory access and suboptimal harnessing of GPU hardware. This paper presents WarpDrive, a comprehensive framework for GPU-based FHE acceleration. Through sophisticated computation decomposition and fine-grained memory access design, WarpDrive significantly…",
+     "authors": [
+      "Guang Fan",
+      "Ming-Zhe Zhang",
+      "Fang-Yu Zheng",
+      "Sheng-Yu Fan",
+      "Tian Zhou"
+     ],
+     "more": 5,
+     "cites": 44
+    },
+    {
+     "id": "2502.12650",
+     "title": "Chronus: Understanding and Securing the Cutting-Edge Industry Solutions to DRAM Read Disturbance",
+     "url": "https://arxiv.org/abs/2502.12650",
+     "abstract": "Read disturbance in modern DRAM is an important robustness (security, safety, and reliability) problem, where repeatedly accessing (hammering) a row of DRAM cells (DRAM row) induces bitflips in other physically nearby DRAM rows. Shrinking technology node size exacerbates DRAM read disturbance over generations. To help mitigate read disturbance, the latest DDR5 specifications (as of April 2024) introduced a new RowHammer mitigation framework, called Per Row Activation Counting (PRAC). PRAC 1) enables the DRAM chip to accurately track row activations by allocating an activation counter per row and 2) provides the DRAM chip with the necessary time window to perform RowHammer-preventive…",
+     "authors": [
+      "Oğuzhan Canpolat",
+      "A. G. Yağlıkçı",
+      "Geraldo F. Oliveira",
+      "Ataberk Olgun",
+      "Nisa Bostanci"
+     ],
+     "more": 4,
+     "cites": 40
+    },
+    {
+     "id": "2503.23625",
+     "title": "Gaussian Blending Unit: An Edge GPU Plug-in for Real-Time Gaussian-Based Rendering in AR/VR",
+     "url": "https://arxiv.org/abs/2503.23625",
+     "abstract": "The rapidly advancing field of Augmented and Virtual Reality (AR/VR) demands real-time, photorealistic rendering on resource-constrained platforms. 3D Gaussian Splatting, delivering state-of-the-art (SOTA) performance in rendering efficiency and quality, has emerged as a promising solution across a broad spectrum of AR/VR applications. However, despite its effectiveness on high-end GPUs, it struggles on edge systems like the Jetson Orin NX Edge GPU, achieving only 7-17 FPS—well below the over 60 FPS standard required for truly immersive AR/VR experiences. Addressing this challenge, we perform a comprehensive analysis of Gaussian-based AR/VR applications and identify the Gaussian Blending…",
+     "authors": [
+      "Zhi-Fan Ye",
+      "Yong-Gan Fu",
+      "Jing-Qun Zhang",
+      "Le-Shu Li",
+      "Yong-An Zhang"
+     ],
+     "more": 6,
+     "cites": 39,
+     "topics": [
+      "npu",
+      "vision"
+     ]
+    },
+    {
+     "id": "2501.18861",
+     "title": "QPRAC: Towards Secure and Practical PRAC-based Rowhammer Mitigation using Priority Queues",
+     "url": "https://arxiv.org/abs/2501.18861",
+     "abstract": "JEDEC has introduced the Per Row Activation Counting (PRAC) framework for DDR5 and future DRAMs to enable precise counting of DRAM row activations. PRAC enables a holistic mitigation of Rowhammer attacks even at ultra-low Rowhammer thresholds. PRAC uses an Alert Back-Off (ABO) protocol to request the memory controller to issue Rowhammer mitigation requests. However, recent PRAC implementations are either insecure or impractical. For example, Panopticon, the inspiration for PRAC, is rendered insecure if implemented per JEDEC’s PRAC specification. On the other hand, the recent UPRAC proposal is impractical since it needs oracular knowledge of the ‘top- N ‘ activated DRAM rows that require…",
+     "authors": [
+      "Jeonghyun Woo",
+      "S. Lin",
+      "Prashant J. Nair",
+      "A. Jaleel",
+      "Gururaj Saileshwar"
+     ],
+     "cites": 37
+    },
+    {
+     "id": "2411.15982",
+     "title": "Anda: Unlocking Efficient LLM Inference with a Variable-Length Grouped Activation Data Format",
+     "url": "https://arxiv.org/abs/2411.15982",
+     "abstract": "The widely-used, weight-only quantized large language models (LLMs), which leverage low-bit integer (INT) weights and retain floating-point (FP) activations, reduce storage requirements while maintaining accuracy. However, this shifts the energy and latency bottlenecks towards the FP activations that are associated with costly memory accesses and computations. Existing LLM accelerators focus primarily on computation optimizations, overlooking the potential of jointly optimizing FP computations and data movement, particularly for the dominant FP-INT GeMM operations in LLM inference. To address these challenges, we investigate the sensitivity of activation precision across various LLM modules…",
+     "authors": [
+      "Chao Fang",
+      "Man Shi",
+      "Robin Geens",
+      "Arne Symons",
+      "Zhongfeng Wang",
+      "Marian Verhelst"
+     ],
+     "cites": 35,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "4cef2769c18f3b7b8f7abc55c2efe37a94a338c4",
+     "title": "GSArch: Breaking Memory Barriers in 3D Gaussian Splatting Training via Architectural Support",
+     "url": "https://www.semanticscholar.org/paper/4cef2769c18f3b7b8f7abc55c2efe37a94a338c4",
+     "abstract": "3D Gaussian Splatting (3DGS) introduces a novel methodology for representing scenes with anisotropic 3D Gaussian primitives, achieving exceptional quality and rendering speed in neural scene representation (NSR). However, the insufficient training speed of 3DGS limits its applicability in tasks that require online learning to perceive dynamic environments, such as autonomous driving and embodied intelligence. Although recent work, GSCore, has introduced a specialized accelerator for the rendering process of 3DGS, it overlooks the time-consuming backward propagation during 3DGS training.In this paper, we propose GSArch, a hardware architecture designed to overcome memory barriers and boost…",
+     "authors": [
+      "Houshu He",
+      "Gang Li",
+      "Fang-Xin Liu",
+      "Li Jiang",
+      "Xiao-Yao Liang",
+      "Zhuo-Ran Song"
+     ],
+     "cites": 34,
+     "topics": [
+      "vision",
+      "robot"
+     ]
+    },
+    {
+     "id": "4e8cf839d45eaf804dad9186ebcab0a81ddcea7f",
+     "title": "Lincoln: Real-Time 50~100B LLM Inference on Consumer Devices with LPDDR-Interfaced, Compute-Enabled Flash Memory",
+     "url": "https://www.semanticscholar.org/paper/4e8cf839d45eaf804dad9186ebcab0a81ddcea7f",
+     "abstract": "With the widespread use of large language models (LLMs), and with the privacy and cost concerns on cloud-based services, vendors are now pushing LLM inference to consumer devices. However, current attempts only enable real-time inference of low-quality small-sized LLMs. Large-sized LLMs have to load most of their weights from Flash storage for every execution iteration, which dominates the execution time of both the prefill and the generation phase. This performance bottleneck is attributed to both the low internal Flash memory bandwidth and the low transmission bandwidth between Flash and the Neural Processing Unit (NPU). To tackle these two challenges, we present Lincoln, a…",
+     "authors": [
+      "Wei-Yi Sun",
+      "Ming-Yu Gao",
+      "Zhao-Shi Li",
+      "Ao-Yang Zhang",
+      "Iris Ying Chou"
+     ],
+     "more": 3,
+     "cites": 31,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "2507.00254",
+     "title": "Fully Parallelized BP Decoding for Quantum LDPC Codes Can Outperform BP-OSD",
+     "url": "https://arxiv.org/abs/2507.00254",
+     "abstract": "This work presents a hardware-efficient and fully parallelizable decoder for quantum LDPC codes that leverages belief propagation (BP) with a speculative post-processing strategy inspired by classical Chase decoding algorithm. By monitoring bit-level oscillation patterns during BP, our method identifies unreliable bits and generates multiple candidate vectors to selectively flip syndromes. Each modified syndrome is then decoded independently using short-depth BP, a process we refer to as BP-SF (syndrome flip). This design eliminates the need for costly Gaussian elimination used in the current BP-OSD approaches. Our implementation achieves logical error rates comparable to or better than…",
+     "authors": [
+      "Ming Wang",
+      "Ang Li",
+      "F. Mueller"
+     ],
+     "cites": 30
+    },
+    {
+     "id": "2502.16963",
+     "title": "Make LLM Inference Affordable to Everyone: Augmenting GPU Memory with NDP-DIMM",
+     "url": "https://arxiv.org/abs/2502.16963",
+     "abstract": "The billion-scale Large Language Models (LLMs) necessitate deployment on expensive server-grade GPUs with large-storage HBMs and abundant computation capability. As LLM-assisted services become popular, achieving cost-effective LLM inference on budget-friendly hardware becomes the current trend. This has sparked extensive research into relocating LLM parameters from expensive GPUs to external host memory. However, the restricted bandwidth between the host and GPU memory limits the inference performance of existing solutions. This work introduces Hermes, a budget-friendly system that leverages the near-data processing units (NDP) within commodity DRAM DIMMs to enhance the performance of a…",
+     "authors": [
+      "Lian Liu",
+      "Shi-Xin Zhao",
+      "Bing Li",
+      "Hai-Meng Ren",
+      "Zhaohui Xu"
+     ],
+     "more": 4,
+     "cites": 29,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.02236",
+     "title": "VQ-LLM: High-performance Code Generation for Vector Quantization Augmented LLM Inference",
+     "url": "https://arxiv.org/abs/2503.02236",
+     "abstract": "Vector quantization (VQ), which treats a vector as a compression unit, gains increasing research interests for its potential to accelerate large language models (LLMs). Compared to conventional element-wise quantization methods, VQ algorithms can compress weight and KV cache tensors in LLMs with a greater ratio while maintaining the high model accuracy. However, translating a VQ algorithm’s memory reduction into the actual latency improvement is challenging. We profile and analyze the current approach of integrating VQ into computation kernels and show that its major inefficiency lies in the poor access efficiency of codebooks in VQ algorithms and uncoordinated computation dataflow.…",
+     "authors": [
+      "Zi-Han Liu",
+      "Xin-Hao Luo",
+      "Jun-Xian Guo",
+      "Wentao Ni",
+      "Yang-Jie Zhou"
+     ],
+     "more": 9,
+     "cites": 29,
+     "topics": [
+      "llm",
+      "npu"
+     ]
+    },
+    {
+     "id": "c71fb42f7772536810863391e33980b1a89aabff",
+     "title": "FACIL: Flexible DRAM Address Mapping for SoC-PIM Cooperative On-device LLM Inference",
+     "url": "https://www.semanticscholar.org/paper/c71fb42f7772536810863391e33980b1a89aabff",
+     "abstract": "The rise of on-device inference of large language models (LLMs) is rapidly escalating the demand for memory-intensive operations on edge devices. While DRAMbased processing-in-memory (PIM) is a promising solution for overcoming the memory wall, edge devices require PIM to function both as a compute unit and a memory device due to their limited memory capacity. Such PIM-enabled memory complicates the partition and placement of a tensor into DRAM banks in a PIM-operable manner. Notably, we highlight that LLM weights need to be accessible by both PIM and system-on-chip (SoC) processors, as the same weights are used for both SoC-favorable GEMM and PIM-favorable GEMV operations. This…",
+     "authors": [
+      "Seong Hoon Seo",
+      "Junghoon Kim",
+      "Donghyun Lee",
+      "S. Yoo",
+      "S. Moon"
+     ],
+     "more": 2,
+     "cites": 28,
+     "topics": [
+      "npu",
+      "llm"
+     ]
+    },
+    {
+     "id": "deaff9be845ead6064b1e0a787b1f96a158c0ea0",
+     "title": "AutoRFM: Scaling Low-Cost in-DRAM Trackers to Ultra-Low Rowhammer Thresholds",
+     "url": "https://www.semanticscholar.org/paper/deaff9be845ead6064b1e0a787b1f96a158c0ea0",
+     "abstract": "In-DRAM Rowhammer mitigation has the potential to solve the Rowhammer problem without relying on other parts of the system. In-DRAM mitigation requires space (to identify the aggressor rows) and time (to perform the victim refresh). To reduce the storage overheads of tracking, recent works have developed secure low-cost in-DRAM trackers that can probabilistically identify aggressor rows. To obtain the time required for mitigation, these trackers rely on the Refresh Management (RFM) command introduced in DDR5. As RFM stalls the bank for a latency of 200ns-400ns, frequent use of RFM can cause significant slowdowns. For example, scaling the recent MINT tracker to a threshold of 100 incurs 33%…",
+     "authors": [
+      "Moinuddin K. Qureshi"
+     ],
+     "cites": 27
+    },
+    {
+     "id": "6efe4ecf74dd96674134f5e6f6811d0c948760b4",
+     "title": "Anaheim: Architecture and Algorithms for Processing Fully Homomorphic Encryption in Memory",
+     "url": "https://www.semanticscholar.org/paper/6efe4ecf74dd96674134f5e6f6811d0c948760b4",
+     "abstract": "Fully homomorphic encryption (FHE) is a promising solution for privacy-preserving cloud computing as it enables computations on sensitive data without any risk of data leakage. Despite the significant attention FHE has received, substantial computation and memory demands make it hardly practical for real-world applications. We propose a readily available and practical hardware solution to tackle this problem by using GPUs. GPUs have adequate computational and memory resources to handle complex operations in FHE, including number-theoretic transform (NTT), on which most prior work has deeply focused. However, through detailed analyses, we discover that the performance bottleneck on GPUs is…",
+     "authors": [
+      "Jongmin Kim",
+      "Sung-Min Yun",
+      "Hyesung Ji",
+      "Wonseok Choi",
+      "Sangpyo Kim",
+      "Jung Ho Ahn"
+     ],
+     "cites": 27,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "3a64dae273dcdce86ca2c70d37b9d375d451648a",
+     "title": "PAISE: PIM-Accelerated Inference Scheduling Engine for Transformer-based LLM",
+     "url": "https://www.semanticscholar.org/paper/3a64dae273dcdce86ca2c70d37b9d375d451648a",
+     "abstract": "Transformer-based Large Language Models (LLMs) demand significant computational and memory resources due to the autoregressive token generation in decoder blocks. In particular, the attention layer in LLM models has low arithmetic intensity but high memory traffic, thus requiring frequent updates to the KV matrices with each decoder iteration. As a result, LLM inference becomes memory bound, leading to increased latency. To address this, we introduce PAISE, a framework leveraging Processing-In-Memory (PIM) technology to offload memory-intensive tasks. PAISE employs GPU-PIM heterogeneous computing resources to optimize inference operations in transformer-based LLMs. The framework comprises…",
+     "authors": [
+      "Hyojung Lee",
+      "Daehyeon Baek",
+      "Jimyoung Son",
+      "Jieun Choi",
+      "Kihyo Moon",
+      "Min-Sung Jang"
+     ],
+     "cites": 27,
+     "topics": [
+      "npu",
+      "llm"
+     ]
+    },
+    {
+     "id": "2501.05680",
+     "title": "EXION: Exploiting Inter-and Intra-Iteration Output Sparsity for Diffusion Models",
+     "url": "https://arxiv.org/abs/2501.05680",
+     "abstract": "Over the past few years, diffusion models have emerged as novel solutions in AI industries, offering the capability to generate diverse, multi-modal outputs such as images, videos, and motions from input prompts (i.e., text). Despite their impressive capabilities, diffusion models face significant challenges in computing, including excessive latency and energy consumption due to the numerous iterations in model architecture. Although prior works specialized in transformer acceleration can be applied to diffusion models, given that transformers are key components, the problem of the iterative nature of diffusion models still needs to be addressed.In this paper, we present EXION, the first…",
+     "authors": [
+      "Jaehoon Heo",
+      "Adiwena Putra",
+      "Jieon Yoon",
+      "Sungwoong Yune",
+      "Han-Gyeol Lee"
+     ],
+     "more": 2,
+     "cites": 27,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2503.18773",
+     "title": "BitDecoding: Unlocking Tensor Cores for Long-Context LLMs with Low-Bit KV Cache",
+     "url": "https://arxiv.org/abs/2503.18773",
+     "abstract": "The rise of long-context Large Language Models (LLMs) amplifies memory and bandwidth demands during autoregressive decoding, as the Key-Value (KV) cache grows with each generated token. Low-bit KV-cache quantization (e.g., 4-bit or 2-bit) can reduce memory footprint while preserving accuracy, but existing systems suffer from slow decoding due to their exclusive reliance on CUDA cores, neglecting Tensor Cores—the primary source of compute on modern GPUs. We present BitDecoding, a new long-context LLMs inference system with low-bit KV cache. BitDecoding enables efficient low-bit KV cache decoding by cooperatively leveraging CUDA Cores and Tensor Cores. It introduces methods for automatically…",
+     "authors": [
+      "Da-You Du",
+      "Shi-Jie Cao",
+      "Jian-Yi Cheng",
+      "Luo Mai",
+      "Ting Cao",
+      "Mao Yang"
+     ],
+     "cites": 24,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2501.18857",
+     "title": "DAPPER: A Performance-Attack-Resilient Tracker for RowHammer Defense",
+     "url": "https://arxiv.org/abs/2501.18857",
+     "abstract": "RowHammer vulnerabilities pose a significant threat to modern DRAM-based systems, where rapid activation of DRAM rows can induce bit-flips in neighboring rows. To mitigate this, state-of-the-art host-side RowHammer mitigations typically rely on shared counters or tracking structures. While these optimizations benefit benign applications, they are vulnerable to Performance Attacks (Perf-Attacks), where adversaries exploit shared structures to reduce DRAM bandwidth for co-running benign applications by increasing DRAM accesses for RowHammer counters or triggering repetitive refreshes required for the early reset of structures, significantly degrading performance. In this paper, we propose…",
+     "authors": [
+      "Jeonghyun Woo",
+      "Prashant J. Nair"
+     ],
+     "cites": 22
+    },
+    {
+     "id": "04d68576b4c0eca94672576c21579301cca2ccdb",
+     "title": "Veritas – Demystifying Silent Data Corruptions: μArch-Level Modeling and Fleet Data of Modern x86 CPUs",
+     "url": "https://www.semanticscholar.org/paper/04d68576b4c0eca94672576c21579301cca2ccdb",
+     "abstract": "Hyperscalers have reported unexpectedly high numbers of defective CPU chips, with a defect rate of 1 in a 1000, leading to Silent Data Corruptions (SDCs) in their computing fleets. However, there is no public data on the rate of SDC incidents (corrupted program executions) in large fleets, nor nor any detailed information on which CPU units, microarchitectures, or workloads are more likely to generate SDCs due to silicon defects. While CPU array structures have been studied for fault effects, arithmetic units like integer and floating-point units have not been thoroughly analyzed as potential root causes of SDCs. This paper addresses this critical gap by accurately modeling hardware faults…",
+     "authors": [
+      "Odysseas Chatzopoulos",
+      "Nikos Karystinos",
+      "G. Papadimitriou",
+      "D. Gizopoulos",
+      "H. Dixit",
+      "Sriram Sankar"
+     ],
+     "cites": 22
+    },
+    {
+     "id": "2503.03379",
+     "title": "Prosperity: Accelerating Spiking Neural Networks via Product Sparsity",
+     "url": "https://arxiv.org/abs/2503.03379",
+     "abstract": "Spiking Neural Networks (SNNs) are highly efficient due to their spike-based activation, which inherently produces bit-sparse computation patterns. Existing hardware implementations of SNNs leverage this sparsity pattern to avoid wasteful zero-value computations, yet this approach fails to fully capitalize on the potential efficiency of SNNs. This study introduces a novel sparsity paradigm called Product Sparsity, which leverages combinatorial similarities within matrix multiplication operations to reuse the inner product result and reduce redundant computations. Product Sparsity significantly enhances sparsity in SNNs without compromising the original computation results compared to…",
+     "authors": [
+      "Chi-Yue Wei",
+      "Cong Guo",
+      "Feng Cheng",
+      "Shi-Yu Li",
+      "H. Yang"
+     ],
+     "more": 2,
+     "cites": 21
+    },
+    {
+     "id": "2501.10682",
+     "title": "SkyByte: Architecting an Efficient Memory-Semantic CXL-based SSD with OS and Hardware Co-design",
+     "url": "https://arxiv.org/abs/2501.10682",
+     "abstract": "The CXL-based solid-state drive (CXL-SSD) provides a promising approach towards scaling the main memory capacity at low cost. However, the CXL-based SSD faces performance challenges due to the long flash access latency and unpredictable events such as garbage collection in the SSD device, stalling the host processor and wasting compute cycles. Although the CXL interface enables the byte-granular data access to the SSD, accessing flash chips is still at page granularity due to physical limitations. The mismatch of access granularity causes significant unnecessary I/O traffic to flash chips, worsening the suboptimal end-to-end data access performance. In this paper, we present SkyByte, an…",
+     "authors": [
+      "Hao-Yang Zhang",
+      "Yu Xue",
+      "Y. Zhou",
+      "Shao-Bo Li",
+      "Jian Huang"
+     ],
+     "cites": 21
+    },
+    {
+     "id": "2503.06862",
+     "title": "FIGLUT: An Energy-Efficient Accelerator Design for FP-INT GEMM Using Look-Up Tables",
+     "url": "https://arxiv.org/abs/2503.06862",
+     "abstract": "Weight-only quantization has emerged as a promising solution to the deployment challenges of large language models (LLMs). However, it necessitates FP-INT operations, which make implementation on general-purpose hardware like GPUs difficult. In this paper, we propose FIGLUT, an efficient look-up table (LUT)-based GEMM accelerator architecture. Instead of performing traditional arithmetic operations, FIGLUT retrieves precomputed values from an LUT based on weight patterns, significantly reducing the computational complexity. We also introduce a novel LUT design that addresses the limitations of conventional memory architectures. To further improve LUT-based operations, we propose a half-size…",
+     "authors": [
+      "Gunho Park",
+      "Hyeokjun Kwon",
+      "Jiwoo Kim",
+      "Jeongin Bae",
+      "Baeseong Park"
+     ],
+     "more": 2,
+     "cites": 21,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2502.13075",
+     "title": "Variable Read Disturbance: An Experimental Analysis of Temporal Variation in DRAM Read Disturbance",
+     "url": "https://arxiv.org/abs/2502.13075",
+     "abstract": "Modern DRAM chips are subject to read disturbance errors. These errors manifest as security-critical bitflips in a victim DRAM row that is physically nearby a repeatedly activated (opened) aggressor row (RowHammer) or an aggressor row that is kept open for a long time (RowPress). State-of-the-art read disturbance mitigations rely on accurate and exhaustive characterization of the read disturbance threshold ($R D T$) (e.g., the number of aggressor row activations needed to induce the first RowHammer or RowPress bitflip) of every DRAM row (of which there are millions or billions in a modern system) to prevent read disturbance bitflips securely and with low overhead. We experimentally…",
+     "authors": [
+      "Ataberk Olgun",
+      "F. Bostanci",
+      "I. E. Yüksel",
+      "Oğuzhan Canpolat",
+      "Hao-Cong Luo"
+     ],
+     "more": 4,
+     "cites": 20
+    },
+    {
+     "id": "690482f52c27612b2b9ffab878a111346320756f",
+     "title": "CORDOBA: Carbon-Efficient Optimization Framework for Computing Systems",
+     "url": "https://www.semanticscholar.org/paper/690482f52c27612b2b9ffab878a111346320756f",
+     "abstract": "The world’s push toward an environmentally sustainable society is highly dependent on the semiconductor industry. Despite existing carbon modeling efforts to quantify carbon footprint of computing systems, optimizing carbon footprint in large design spaces-while also considering trade-offs in power, performance, and area-is especially challenging. To address this need, we present CORDOBA, a carbon-aware optimization framework that optimizes carbon efficiency. We quantify carbon efficiency using the total Carbon Delay Product metric (tCDP): the product of total carbon and application execution time. We justify why tCDP is an effective metric for quantifying carbon efficiency. We use CORDOBA…",
+     "authors": [
+      "Mariam Elgamal",
+      "Douglas M. Carmean",
+      "Elnaz Ansari",
+      "Okay Zed",
+      "R. Peri"
+     ],
+     "more": 6,
+     "cites": 20
+    },
+    {
+     "id": "2501.10658",
+     "title": "LUT-DLA: Lookup Table as Efficient Extreme Low-Bit Deep Learning Accelerator",
+     "url": "https://arxiv.org/abs/2501.10658",
+     "abstract": "The emergence of neural network capabilities invariably leads to a significant surge in computational demands due to expanding model sizes and increased computational complexity. To reduce model size and lower inference costs, recent research has focused on simplifying models and designing hardware accelerators using low-bit quantization. However, due to numerical representation limits, scalar quantization cannot reduce bit width lower than 1-bit, diminishing its benefits. To break through these limitations, we introduce LUT-DLA, a Look-Up Table (LUT) Deep Learning Accelerator Framework that utilizes vector quantization to convert neural network models into LUTs, achieving extreme low-bit…",
+     "authors": [
+      "Guoyu Li",
+      "Shengyu Ye",
+      "Chun-Yun Chen",
+      "Yang Wang",
+      "Fan Yang"
+     ],
+     "more": 4,
+     "cites": 20,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "daf0aaf31395ba780fca2378e17a6e99073b422c",
+     "title": "UniNDP: A Unified Compilation and Simulation Tool for Near DRAM Processing Architectures",
+     "url": "https://www.semanticscholar.org/paper/daf0aaf31395ba780fca2378e17a6e99073b422c",
+     "abstract": "Near DRAM Processing (NDP) architectures have emerged to be a promising solution for commercializing in-memory computing and addressing the “memory wall” problem, especially for the memory-intensive machine learning (ML) workloads. In NDP architectures, the Processing Units (PUs) are distributed next to different memory units to exploit the high internal bandwidth. Therefore, in order to fully utilize the bandwidth advantage of NDP architectures for ML applications, meticulous evaluations and optimizations of data placement in DRAM and workload scheduling among different PUs are required. However, existing simulation and compilation tools face two insuperable obstacles to achieving these…",
+     "authors": [
+      "Tong-Xin Xie",
+      "Zhen-Hua Zhu",
+      "Bing Li",
+      "Yukai He",
+      "Cong Li"
+     ],
+     "more": 4,
+     "cites": 19
+    },
+    {
+     "id": "bed1d453fc1cf57ed4c9eaae8b95c35aa3385349",
+     "title": "RpcNIC: Enabling Efficient Datacenter RPC Offloading on PCIe-attached SmartNICs",
+     "url": "https://www.semanticscholar.org/paper/bed1d453fc1cf57ed4c9eaae8b95c35aa3385349",
+     "abstract": "The emerging microservice/serverless-based cloud programming paradigm and the rising networking speeds leave the RPC stack as the predominant data center tax. Domain-specific hardware acceleration holds the potential to disentangle the overhead and save host CPU cycles. However, state-of-the-art RPC accelerators integrate RPC logic into the CPU or use specialized low-latency interconnects, hardly adopted in commodity servers. To this end, we design and implement RpcNIC, a software-hardware co-designed SmartNIC that enables efficient RPC layer offloading and reconfigurable RPC kernel offloading. RpcNIC connects to the server through the most widely used PCIe interconnect. To grapple with the…",
+     "authors": [
+      "Jie Zhang",
+      "Hong-Jing Huang",
+      "Xu-Zheng Chen",
+      "Xiang Li",
+      "Jieru Zhao"
+     ],
+     "more": 2,
+     "cites": 19
+    },
+    {
+     "id": "2502.17078",
+     "title": "VR-Pipe: Streamlining Hardware Graphics Pipeline for Volume Rendering",
+     "url": "https://arxiv.org/abs/2502.17078",
+     "abstract": "Graphics rendering that builds on machine learning and radiance fields is gaining significant attention due to its outstanding quality and speed in generating photorealistic images from novel viewpoints. However, prior work has primarily focused on evaluating its performance through software-based rendering on programmable shader cores, leaving its performance when exploiting fixed-function graphics units largely unexplored. In this paper, we investigate the performance implications of performing radiance field rendering on the hardware graphics pipeline. In doing so, we implement the state-of-the-art radiance field method, 3D Gaussian splatting, using graphics APIs and evaluate it across…",
+     "authors": [
+      "Junseo Lee",
+      "Jaisung Kim",
+      "Junyong Park",
+      "Jaewoong Sim"
+     ],
+     "cites": 19,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2502.11745",
+     "title": "Understanding RowHammer Under Reduced Refresh Latency: Experimental Analysis of Real DRAM Chips and Implications on Future Solutions",
+     "url": "https://arxiv.org/abs/2502.11745",
+     "abstract": "Read disturbance in modern DRAM chips is a widespread weakness that is used for breaking memory isolation, one of the fundamental building blocks of system security and privacy. RowHammer is a prime example of read disturbance in DRAM where repeatedly accessing (hammering) a row of DRAM cells (DRAM row) induces bitflips in physically nearby DRAM rows (victim rows). Unfortunately, shrinking technology node size exacerbates RowHammer and as such, significantly fewer accesses can induce bitflips in newer DRAM chip generations. To ensure robust DRAM operation, state-of-the-art mitigation mechanisms restore the charge in potential victim rows (i.e., they perform preventive refresh or charge…",
+     "authors": [
+      "Yahya Can Tugrul",
+      "A. G. Yağlıkçı",
+      "I. E. Yüksel",
+      "Ataberk Olgun",
+      "Oğuzhan Canpolat"
+     ],
+     "more": 4,
+     "cites": 19
+    },
+    {
+     "id": "2412.05211",
+     "title": "Gaze into the Pattern: Characterizing Spatial Patterns with Internal Temporal Correlations for Hardware Prefetching",
+     "url": "https://arxiv.org/abs/2412.05211",
+     "abstract": "Hardware prefetching is one of the most widely-used techniques for hiding long data access latency. To address the challenges faced by hardware prefetching, architects have proposed to detect and exploit the spatial locality at the granularity of spatial region. When a new region is activated, they try to find similar previously accessed regions for footprint prediction based on system-level environmental features such as the trigger instruction or data address. However, we find that such context-based prediction cannot capture the essential characteristics of access patterns, leading to limited flexibility, practicality and suboptimal prefetching performance. In this paper, inspired by the…",
+     "authors": [
+      "Zixiao Chen",
+      "Chentao Wu",
+      "Yunfei Gu",
+      "Ranhao Jia",
+      "Jie Li",
+      "Minyi Guo"
+     ],
+     "cites": 19
+    },
+    {
+     "id": "2511.18755",
+     "title": "SPLATONIC: Architectural Support for 3D Gaussian Splatting SLAM via Sparse Processing",
+     "url": "https://arxiv.org/abs/2511.18755",
+     "abstract": "3D Gaussian splatting (3DGS) has emerged as a promising direction for SLAM due to its high-fidelity reconstruction and rapid convergence. However, 3DGS-SLAM algorithms remain impractical for mobile platforms due to their high computational cost, especially for their tracking process. This work introduces Splatonic, a sparse and efficient realtime 3DGS-SLAM algorithm-hardware co-design for resourceconstrained devices. Inspired by classical SLAMs, we propose an adaptive sparse pixel sampling algorithm that reduces the number of rendered pixels by up to $256 \\times$ while retaining accuracy. To unlock this performance potential on mobile GPUs, we design a novel pixel-based rendering pipeline…",
+     "authors": [
+      "Xiao-Tong Huang",
+      "He Zhu",
+      "Tian-Rui Ma",
+      "Yuxiang Xiong",
+      "Fang-Xin Liu"
+     ],
+     "more": 6,
+     "cites": 18,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2501.12634",
+     "title": "SoMa: Identifying, Exploring, and Understanding the DRAM Communication Scheduling Space for DNN Accelerators",
+     "url": "https://arxiv.org/abs/2501.12634",
+     "abstract": "Modern Deep Neural Network (DNN) accelerators are equipped with increasingly larger on-chip buffers to provide more opportunities to alleviate the increasingly severe DRAM bandwidth pressure. However, most existing research on buffer utilization still primarily focuses on single-layer dataflow scheduling optimization. As buffers grow large enough to accommodate most single-layer weights in most networks, the impact of single-layer dataflow optimization on DRAM communication diminishes significantly. Therefore, developing new paradigms that fuse multiple layers to fully leverage the increasingly abundant onchip buffer resources to reduce DRAM accesses has become particularly important, yet…",
+     "authors": [
+      "Jing-Wei Cai",
+      "Xuan Wang",
+      "Mingyu Gao",
+      "Sen Peng",
+      "Zi-Jian Zhu"
+     ],
+     "more": 3,
+     "cites": 17,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2503.23644",
+     "title": "Uni-Render: A Unified Accelerator for Real-Time Rendering Across Diverse Neural Renderers",
+     "url": "https://arxiv.org/abs/2503.23644",
+     "abstract": "Recent advancements in neural rendering technologies and their supporting devices have paved the way for immersive 3D experiences, significantly transforming human interaction with intelligent devices across diverse applications. However, achieving the desired real-time rendering speeds for immersive interactions is still hindered by (1) the lack of a universal algorithmic solution for different application scenarios and (2) the dedication of existing devices or accelerators to merely specific rendering pipelines. To overcome this challenge, we have developed a unified neural rendering accelerator that caters to a wide array of typical neural rendering pipelines, enabling real-time and…",
+     "authors": [
+      "Chao-Jian Li",
+      "Si-Xu Li",
+      "Lin Jiang",
+      "Jing-Qun Zhang",
+      "Y. Lin"
+     ],
+     "cites": 16,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2512.12284",
+     "title": "V-Rex: Real-Time Streaming Video LLM Acceleration via Dynamic KV Cache Retrieval",
+     "url": "https://arxiv.org/abs/2512.12284",
+     "abstract": "Streaming video large language models (LLMs) are increasingly used for real-time multimodal tasks such as video captioning, question answering, conversational agents, and augmented reality. However, these models face fundamental memory and computational challenges because their key-value (KV) caches grow substantially with continuous streaming video input. This process requires an iterative prefill stage, which is a unique feature of streaming video LLMs. Prior works reduce excessive cache overhead by utilizing the KV cache retrieval algorithm, which offloads the full KV cache to CPU memory or storage, then selectively fetches the most relevant entries. Nevertheless, due to its iterative…",
+     "authors": [
+      "Donghyuk Kim",
+      "Sejeong Yang",
+      "Wonjin Shin",
+      "Joo-Young Kim"
+     ],
+     "cites": 16,
+     "topics": [
+      "llm",
+      "npu",
+      "vision"
+     ]
+    },
+    {
+     "id": "516e44b97459cfa20d522fc39fa91277578044be",
+     "title": "PIMnet: A Domain-Specific Network for Efficient Collective Communication in Scalable PIM",
+     "url": "https://www.semanticscholar.org/paper/516e44b97459cfa20d522fc39fa91277578044be",
+     "abstract": "Processing-in-memory (PIM), where compute is moved closer to memory or data, has been explored to accelerate emerging workloads. Different PIM-based systems have been announced, each offering a unique microarchitectural organization of their compute units, ranging from fixed functional units to programmable general-purpose compute cores near memory. However, one fundamental limitation of PIM is that each compute unit can only access its local memory; access to “remote” memory must occur through the host CPU - potentially limiting application performance scalability. In this work, we first characterize the scalability of real PIM architectures using the UPMEM PIM system. We analyze how the…",
+     "authors": [
+      "Hyojun Son",
+      "Gilbert Jonatan",
+      "Xiangyu Wu",
+      "Haeyoon Cho",
+      "Kaustubh Shivdikar"
+     ],
+     "more": 4,
+     "cites": 16,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "e872791168957134d0a8e8f22e0c08e91a3b699d",
+     "title": "To Cross, or Not to Cross Pages for Prefetching?",
+     "url": "https://www.semanticscholar.org/paper/e872791168957134d0a8e8f22e0c08e91a3b699d",
+     "abstract": "Despite processor vendors reporting that cache prefetchers operating with virtual addresses are permitted to cross page boundaries, academia is focused on optimizing cache prefetching for patterns within page boundaries. This work reveals that page-cross prefetching at the first-level data cache (L1D) is seldom beneficial across different execution phases and workloads while showing that state-of-the-art L1D prefetchers are not very accurate at prefetching across page boundaries. In response, we propose $M O K A$, a holistic framework for designing Page-Cross Filters, i.e., microarchitectural schemes that ensure effective and accurate prefetching across page boundaries. MOKA combines (i)…",
+     "authors": [
+      "Georgios Vavouliotis",
+      "M. Torrents",
+      "Boris Grot",
+      "Kleovoulos Kalaitzidis",
+      "L. Peled",
+      "Marc Casas"
+     ],
+     "cites": 15
+    },
+    {
+     "id": "72011b88b35201adf17fad47775129bcde5a95ed",
+     "title": "TidalMesh: Topology-Driven AllReduce Collective Communication for Mesh Topology",
+     "url": "https://www.semanticscholar.org/paper/72011b88b35201adf17fad47775129bcde5a95ed",
+     "abstract": "In deep learning workloads, collective communication across multiple nodes is a critical component in determining overall performance. AllReduce (as well as ReduceScatter and AllGather) is a commonly used collective communication for not only training but also inference. The performance of AllReduce depends on the algorithm utilized (or the “logical” topology) as well as the physical topology of the system that interconnects the nodes together. There has been many work on improving AllReduce performance but prior work have often been topologyaware approach where existing AllReduce algorithms were optimized for a given physical topology. In this work, we propose a topology-driven approach…",
+     "authors": [
+      "Dong-Kyu Lim",
+      "John Kim"
+     ],
+     "cites": 15
+    },
+    {
+     "id": "2503.05116",
+     "title": "Piccolo: Large-Scale Graph Processing with Fine-Grained in-Memory Scatter-Gather",
+     "url": "https://arxiv.org/abs/2503.05116",
+     "abstract": "Graph processing requires irregular, fine-grained random access patterns incompatible with contemporary off-chip memory architecture, leading to inefficient data access. This inefficiency makes graph processing an extremely memory-bound application. Because of this, existing graph processing accelerators typically employ a graph tiling-based or processing-in-memory (PIM) approach to relieve the memory bottleneck. In the tiling-based approach, a graph is split into chunks that fit within the on-chip cache to maximize data reuse. In the PIM approach, arithmetic units are placed within memory to perform operations such as reduction or atomic addition. However, both approaches have several…",
+     "authors": [
+      "Chang-Min Shin",
+      "Jaeyong Song",
+      "Hong-Sun Jang",
+      "Dogeun Kim",
+      "Jun Sung"
+     ],
+     "more": 5,
+     "cites": 15,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2511.08568",
+     "title": "Machine Learning-Guided Memory Optimization for DLRM Inference on Tiered Memory",
+     "url": "https://arxiv.org/abs/2511.08568",
+     "abstract": "Deep learning recommendation models (DLRMs) are widely used in industry, and their memory capacity requirements reach the terabyte scale. Tiered memory architectures provide a cost-effective solution but introduce challenges in embedding-vector placement due to complex embedding-access patterns. We propose RecMG, a machine learning (ML)-guided system for vector caching and prefetching on tiered memory. RecMG accurately predicts accesses to embedding vectors with long reuse distances or few reuses. The design of RecMG focuses on making ML feasible in the context of DLRM inference by addressing unique challenges in data labeling and navigating the search space for embedding-vector placement.…",
+     "authors": [
+      "Jie Ren",
+      "Bin Ma",
+      "Shuang-Yan Yang",
+      "Benjamin Francis",
+      "E. Ardestani"
+     ],
+     "more": 2,
+     "cites": 15
+    },
+    {
+     "id": "2504.15817",
+     "title": "EFFACT: A Highly Efficient Full-Stack FHE Acceleration Platform",
+     "url": "https://arxiv.org/abs/2504.15817",
+     "abstract": "Fully Homomorphic Encryption (FHE) is a set of powerful cryptographic schemes that allows computation to be performed directly on encrypted data with an unlimited depth. Despite FHE’s promising in privacy-preserving computing, yet in most FHE schemes, ciphertext generally blows up thousands of times compared to the original message, and the massive amount of data load from off-chip memory for bootstrapping and privacy-preserving machine learning applications (such as HELR, ResNet-20), both degrade the performance of FHE-based computation. Several hardware designs have been proposed to address this issue, however, most of them require enormous resources and power. An acceleration platform…",
+     "authors": [
+      "Yi Huang",
+      "Xinsheng Gong",
+      "Xiang-Yu Kong",
+      "Dibei Chen",
+      "Jian-Feng Zhu"
+     ],
+     "more": 6,
+     "cites": 15,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2412.10059",
+     "title": "Panacea: Novel DNN Accelerator using Accuracy-Preserving Asymmetric Quantization and Energy-Saving Bit-Slice Sparsity",
+     "url": "https://arxiv.org/abs/2412.10059",
+     "abstract": "Low bit-precisions and their bit-slice sparsity have recently been studied to accelerate general matrix-multiplications (GEMM) during large-scale deep neural network (DNN) inferences. While the conventional symmetric quantization facilitates low-resolution processing with bit-slice sparsity for both weight and activation, its accuracy loss caused by the activation's asymmetric distributions cannot be acceptable, especially for large-scale DNNs. In efforts to mitigate this accuracy loss, recent studies have actively utilized asymmetric quantization for activations without requiring additional operations. However, the cutting-edge asymmetric quantization produces numerous nonzero slices that…",
+     "authors": [
+      "Dongyun Kam",
+      "Myeongji Yun",
+      "Sunwoo Yoo",
+      "Seungwoo Hong",
+      "Zhengya Zhang",
+      "Youngjoo Lee"
+     ],
+     "cites": 15,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "e5909ce2f45d284eb40c5d1c52883caa7fc63ef0",
+     "title": "Reviving In-Storage Hardware Compression on ZNS SSDs through Host-SSD Collaboration",
+     "url": "https://www.semanticscholar.org/paper/e5909ce2f45d284eb40c5d1c52883caa7fc63ef0",
+     "abstract": "Zoned Namespace (ZNS) is an emerging SSD interface with great potential for performance and cost in largescale cloud SSD deployments. Enabling in-storage hardware compression on ZNS SSDs is promising for further enhancing the cost-effectiveness of ZNS-based storage infrastructures. However, based on our investigation, existing solutions based on the host-transparent methodology are sub-optimal on ZNS SSDs due to two intrinsic challenges: (1) locating compressed chunks and (2) harvesting space savings from compression.In this paper, we for the first time revisit the compression storage system architecture on the emerging ZNS SSD and propose to decouple compression execution with indexing. We…",
+     "authors": [
+      "Ying-Jia Wang",
+      "Tao Lu",
+      "Yu-Hong Liang",
+      "Xiang Chen",
+      "Ming-Chang Yang"
+     ],
+     "cites": 14
+    },
+    {
+     "id": "2503.01162",
+     "title": "CogSys: Efficient and Scalable Neurosymbolic Cognition System via Algorithm-Hardware Co-Design",
+     "url": "https://arxiv.org/abs/2503.01162",
+     "abstract": "Neurosymbolic AI is an emerging compositional paradigm that fuses neural learning with symbolic reasoning to enhance the transparency, interpretability, and trustworthiness of AI. It also exhibits higher data efficiency making it promising for edge deployments. Despite the algorithmic promises and demonstrations, unfortunately executing neurosymbolic workloads on current hardware (CPU/GPU/TPU) is challenging due to higher memory intensity, greater compute heterogeneity and access pattern irregularity, leading to severe hardware underutilization. This work proposes CogSys, a characterization and co-design framework dedicated to neurosymbolic AI system acceleration, aiming to win both…",
+     "authors": [
+      "Zi-Shen Wan",
+      "Han-Chen Yang",
+      "Ritik Raj",
+      "Che-Kai Liu",
+      "A. Samajdar"
+     ],
+     "more": 2,
+     "cites": 14,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "92d13aab45339d3612e2aa69b4ea75512013969b",
+     "title": "TB-STC: Transposable Block-wise N:M Structured Sparse Tensor Core",
+     "url": "https://www.semanticscholar.org/paper/92d13aab45339d3612e2aa69b4ea75512013969b",
+     "abstract": "The computational and memory demands of Deep Learning (DL) models, from convolutional neural networks to Large Language Models (LLMs), are experiencing a notable surge. The sparsification (e.g., weight pruning and sparse attention) represents a significant approach to reducing latency and energy consumption. However, it is non-trivial to identify a good trade-off between model accuracy and hardware efficiency. Existing work has sought to mitigate the hardware complexity overhead through structured sparsity, yet the resulting accuracy loss remains considerable (e.g., more than 6% accuracy drop with 50% structured sparsity on OPT-6.7B and Llama2-7B).To address the above challenges, this paper…",
+     "authors": [
+      "Jun Liu",
+      "Shu-Lin Zeng",
+      "Junbo Zhao",
+      "Li Ding",
+      "Zeyu Wang"
+     ],
+     "more": 6,
+     "cites": 14,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "613c44260e931fb5fcb0c1dc881d4448d942c1fe",
+     "title": "OASIS: Object-Aware Page Management for Multi-GPU Systems",
+     "url": "https://www.semanticscholar.org/paper/613c44260e931fb5fcb0c1dc881d4448d942c1fe",
+     "abstract": "The ever-growing need for high-performance computing has driven the popularity of employing multi-GPU systems. Modern multi-GPU systems employ unified virtual memory (UVM) to manage page placement and migration. However, the page management in UVM is application object agnostic. In this paper, we characterize the page access behaviors in relation to the application objects, and reveal that the beneficial page management policy varies according to (i) the different data objects within the same application, and (ii) the different execution phases of the same object. This motivates the need for dynamic and proactive page management in multi-GPU systems. To this end, we propose OASIS, which…",
+     "authors": [
+      "Yueqi Wang",
+      "Bingyao Li",
+      "M. T. Ibn Ziad",
+      "L. Eeckhout",
+      "Jun Yang"
+     ],
+     "more": 2,
+     "cites": 14
+    },
+    {
+     "id": "c66e2c722873cdb42d42329fd905cfbb0bc4c36d",
+     "title": "Let-Me-In: (Still) Employing In-pointer Bounds Metadata for Fine-grained GPU Memory Safety",
+     "url": "https://www.semanticscholar.org/paper/c66e2c722873cdb42d42329fd905cfbb0bc4c36d",
+     "abstract": "The importance of ensuring the robustness of GPU systems has grown significantly, especially as GPUs have become vital in critical decision-making systems such as autonomous driving and medical diagnostics. However, GPU programming languages, primarily based on $\\mathrm{C} / \\mathrm{C}++$, inherit memory vulnerabilities that threaten the robustness of GPU applications. The heterogeneous GPU memory hierarchy makes it more difficult to find effective universal solutions. While several studies have proposed advanced GPU memory safety mechanisms, they still grapple with significant challenges, including substantial metadata storage and access overhead, elevated hardware implementation costs,…",
+     "authors": [
+      "Jaewon Lee",
+      "Euijun Chung",
+      "Saurabh Singh",
+      "Seonjin Na",
+      "Yonghae Kim"
+     ],
+     "more": 2,
+     "cites": 13
+    },
+    {
+     "id": "2510.25258",
+     "title": "MoEntwine: Unleashing the Potential of Wafer-Scale Chips for Large-Scale Expert Parallel Inference",
+     "url": "https://arxiv.org/abs/2510.25258",
+     "abstract": "As large language models (LLMs) continue to scale up, mixture-of-experts (MoE) has become a common technology in SOTA models. MoE models rely on expert parallelism (EP) to alleviate memory bottleneck, which introduces all-to-all communication to dispatch and combine tokens across devices. However, in widely-adopted GPU clusters, high-overhead crossnode communication makes all-to-all expensive, hindering the adoption of EP. Recently, wafer-scale chips (WSCs) have emerged as a platform integrating numerous devices on a wafer-sized interposer. WSCs provide a unified high-performance network connecting all devices, presenting a promising potential for hosting MoE models. Yet, their network is…",
+     "authors": [
+      "Xin-Ru Tang",
+      "Jing-Xiang Hou",
+      "Ding-Cheng Jiang",
+      "Tai-Quan Wei",
+      "Jia-Xin Liu"
+     ],
+     "more": 7,
+     "cites": 13,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2503.19390",
+     "title": "Integrating Prefetcher Selection with Dynamic Request Allocation Improves Prefetching Efficiency",
+     "url": "https://arxiv.org/abs/2503.19390",
+     "abstract": "Hardware prefetching plays a critical role in hiding the off-chip DRAM latency. The complexity of applications results in a wide variety of memory access patterns, prompting the development of numerous cache-prefetching algorithms. Consequently, commercial processors often employ a hybrid of these algorithms to enhance the overall prefetching performance. Nonetheless, since these prefetchers share hardware resources, conflicts arising from competing prefetching requests can negate the benefits of hardware prefetching. Under such circumstances, several prefetcher selection algorithms have been proposed to mitigate conflicts between prefetchers. However, these prior solutions suffer from two…",
+     "authors": [
+      "Meng-Ming Li",
+      "Qi-Jun Zhang",
+      "Yongqing Ren",
+      "Zhi-Yao Xie"
+     ],
+     "cites": 12
+    },
+    {
+     "id": "2502.12826",
+     "title": "Ariadne: A Hotness-Aware and Size-Adaptive Compressed Swap Technique for Fast Application Relaunch and Reduced CPU Usage on Mobile Devices",
+     "url": "https://arxiv.org/abs/2502.12826",
+     "abstract": "As the memory demands of individual mobile applications continue to grow and the number of concurrently running applications increases, available memory on mobile devices is becoming increasingly scarce. When memory pressure is high, current mobile systems use a RAM-based compressed swap scheme (called ZRAM) to compress unused execution-related data (called anonymous data in Linux) in main memory. This approach avoids swapping data to secondary storage (NAND flash memory) or terminating applications, thereby achieving shorter application relaunch latency.In this paper, we observe that the state-of-the-art ZRAM scheme prolongs relaunch latency and wastes CPU time because it does not…",
+     "authors": [
+      "Yu Liang",
+      "Ao Shen",
+      "C. Xue",
+      "Riwei Pan",
+      "Hai-Yu Mao"
+     ],
+     "more": 7,
+     "cites": 12
+    },
+    {
+     "id": "2501.07047",
+     "title": "Leveraging ASIC AI Chips for Homomorphic Encryption",
+     "url": "https://arxiv.org/abs/2501.07047",
+     "abstract": "Homomorphic Encryption (HE) provides strong data privacy for cloud services but at the cost of prohibitive computational overhead. While GPUs have emerged as a practical platform for accelerating HE, there remains an order-ofmagnitude energy-efficiency gap compared to specialized (but expensive) HE ASICs. This paper explores an alternate direction: leveraging existing AI accelerators, like Google's TPUs with coarse-grained compute and memory architectures, to offer a path toward ASIC-level energy efficiency for HE. However, this architectural paradigm creates a fundamental mismatch with SoTA HE algorithms designed for GPUs. These algorithms rely heavily on: (1) high-precision (32-bit)…",
+     "authors": [
+      "Jian-Ming Tong",
+      "Tian-Hao Huang",
+      "Jing-Tian Dang",
+      "Leo de Castro",
+      "Anirudh Itagi"
+     ],
+     "more": 7,
+     "cites": 11,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "eafc929a5dea2e953a451f4603227eb606a8ff36",
+     "title": "Interleaved Logical Qubits in Atom Arrays",
+     "url": "https://www.semanticscholar.org/paper/eafc929a5dea2e953a451f4603227eb606a8ff36",
+     "abstract": "Neutral atom arrays have seen exciting progress as a platform for quantum computation. However, as we move towards the regime of fault-tolerance, the large-scale impact of fundamental features in these systems is not well-studied. In this work we point out that the use of movement in neutral atom arrays may set an unavoidable constraint on the speed of computation, erasing potential quantum advantage. As one solution, we propose a movement-free QEC architecture based on groups of interleaved surface codes. Our architecture enables fast, high-fidelity transversal CNOTs on surface codes in the same group. We also introduce interleaved lattice surgery to create high-capacity routing channels…",
+     "authors": [
+      "Joshua Viszlai",
+      "S. F. Lin",
+      "Siddharth Dangwal",
+      "Conor E. Bradley",
+      "V. Ramesh"
+     ],
+     "more": 3,
+     "cites": 11
+    },
+    {
+     "id": "622e5d9e0f589840e907164c98459d319a160d39",
+     "title": "LAD: Efficient Accelerator for Generative Inference of LLM with Locality Aware Decoding",
+     "url": "https://www.semanticscholar.org/paper/622e5d9e0f589840e907164c98459d319a160d39",
+     "abstract": "Large Language Models (LLMs) have emerged as the cornerstone of content generation applications due to their ability to capture relations between newly generated token and the full preceding context. However, this ability stems from the attention mechanism for decoding that retains the entire generation history as key value cache (KV cache). As the generated sequence lengthens, the KV cache expands, causing a substantial memory access bottleneck. In advanced LLM generation systems running on GPUs, the attention mechanism for decoding accounts for more than 50% of the total inference time when the KV cache length reaches 4096. To address this issue, this paper introduces LAD (Locality Aware…",
+     "authors": [
+      "Hao-Ran Wang",
+      "Yuming Li",
+      "Hao-Bo Xu",
+      "Ying Wang",
+      "Li-Qi Liu"
+     ],
+     "more": 2,
+     "cites": 11,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "24a982f54abc4621ef1262a66ebcf8ab761bf504",
+     "title": "Hydra: Scale-out FHE Accelerator Architecture for Secure Deep Learning on FPGA",
+     "url": "https://www.semanticscholar.org/paper/24a982f54abc4621ef1262a66ebcf8ab761bf504",
+     "abstract": "Deep learning, including Convolutional Neural Network (CNN) and Large Language Model (LLM), under Fully Homomorphic Encryption (FHE) is very computationally intensive because of the burdensome computations like ciphertext convolution and matrix multiplication, non-linear layers, and bootstrapping. Existing FHE accelerators focus on the high throughput computational units, stacking parallelized clusters to maximize ciphertext inference performance. Nevertheless, this design philosophy cannot leverage the substantial parallelism at the application level and is not scalable for further performance enhancement by simply adding additional compute nodes to cope with the ever-increasing model…",
+     "authors": [
+      "Ying-Hao Yang",
+      "Xi-Cheng Xu",
+      "Haibin Zhang",
+      "Jie Song",
+      "Xin Tang"
+     ],
+     "more": 2,
+     "cites": 11,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2512.01541",
+     "title": "RoMe: Row Granularity Access Memory System for Large Language Models",
+     "url": "https://arxiv.org/abs/2512.01541",
+     "abstract": "Modern HBM-based memory systems have evolved over generations while retaining cache line granularity accesses. Preserving this fine granularity necessitated the introduction of bank groups and pseudo channels. These structures expand timing parameters and control overhead, significantly increasing memory controller scheduling complexity. Large language models (LLMs) now dominate deep learning workloads, streaming contiguous data blocks ranging from several kilobytes to megabytes per operation. In a conventional HBM-based memory system, these transfers are fragmented into hundreds of 32B cache line transactions. This forces the memory controller to employ unnecessarily intricate scheduling,…",
+     "authors": [
+      "Hwayong Nam",
+      "Seung-Min Baek",
+      "Jumin Kim",
+      "M. Kim",
+      "Jung-Ho Ahn"
+     ],
+     "cites": 10,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "da013caad86e5e87b1191f4ec8321487eeae51bf",
+     "title": "Zebra: Efficient Redundant Array of Zoned Namespace SSDs Enabled by Zone Random Write Area (ZRWA)",
+     "url": "https://www.semanticscholar.org/paper/da013caad86e5e87b1191f4ec8321487eeae51bf",
+     "abstract": "Zoned Namespace (ZNS) SSDs have emerged as a promising solution for eliminating device-level garbage collection and achieving predictable performance through the zone abstraction, which supports append-only writes. However, integrating ZNS SSDs into RAID configurations presents challenges, particularly concerning partial parity updates (PPUs) due to the no-overwrite property of ZNS SSDs. Existing solutions introduce dedicated metadata zones to manage PPUs, but these zones become performance bottlenecks, especially under high PPU workloads.In this paper, we introduce Zebra, a novel architecture for ZNS RAID that leverages the Zone Random Write Area (ZRWA) feature of modern ZNS SSDs. Our key…",
+     "authors": [
+      "Tian-Yang Jiang",
+      "Guang-Yan Zhang",
+      "Xiao-Jian Liao",
+      "Yu-Qi Zhou"
+     ],
+     "cites": 10
+    },
+    {
+     "id": "2512.14256",
+     "title": "TEMP: A Memory Efficient Physical-Aware Tensor Partition-Mapping Framework on Wafer-Scale Chips",
+     "url": "https://arxiv.org/abs/2512.14256",
+     "abstract": "Large language models (LLMs) demand significant memory and computation resources. Wafer-scale chips (WSCs) provide high computation power and die-to-die (D2D) bandwidth but face a unique trade-off between on-chip memory and compute resources due to limited wafer area. Therefore, tensor parallelism strategies for wafer should leverage communication advantages while maintaining memory efficiency to maximize WSC performance. However, existing approaches fail to address these challenges. To address these challenges, we propose the tensor stream partition paradigm (TSPP), which reveals an opportunity to leverage WSCs' abundant communication bandwidth to alleviate stringent on-chip memory…",
+     "authors": [
+      "Hui-Zheng Wang",
+      "Tai-Quan Wei",
+      "Zichuan Wang",
+      "Ding-Cheng Jiang",
+      "Qi-Ze Yang"
+     ],
+     "more": 6,
+     "cites": 10,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "ace5d809bd1a8f6abfeb653e7d89f62e6df4e4a6",
+     "title": "Cooperative Warp Execution in Tensor Core for RISC-V GPGPU",
+     "url": "https://www.semanticscholar.org/paper/ace5d809bd1a8f6abfeb653e7d89f62e6df4e4a6",
+     "abstract": "The rise of Deep Neural Networks (DNNs) has amplified the demand for efficient computation, with General Matrix Multiply (GEMM) operations at their core. While ASICs are efficient but inflexible, GPUs, especially NVIDIA GPUs, equipped with tensor cores, provide a flexible yet high-performance solution for GEMM-based workloads. Previous research and optimizations have largely centered on NVIDIA’s architecture and programming model, which, while effective, can obscure the rationale behind certain design decisions and limit flexibility for further improvements in tensor core designs. In this paper, we present the design and integration of a tensor core into the open-source RISC-V Vortex GPGPU…",
+     "authors": [
+      "Abubakr Nada",
+      "G. M. Sarda",
+      "Erwan Lenormand"
+     ],
+     "cites": 10,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "2512.12279",
+     "title": "WATOS: Efficient LLM Training Strategies and Architecture Co-Exploration for Wafer-Scale Chip",
+     "url": "https://arxiv.org/abs/2512.12279",
+     "abstract": "Training large language models (LLMs) imposes extreme demands on computation, memory capacity, and interconnect bandwidth, driven by their ever-increasing parameter scales and intensive data movement. Wafer-scale integration offers a promising solution by densely integrating multiple single-die chips with high-speed die-to-die (D2D) interconnects. However, the limited wafer area necessitates trade-offs among compute, memory, and communication resources. Fully harnessing the potential of wafer-scale integration while mitigating its architectural constraints is essential for maximizing LLM training performance. This imposes significant challenges for the co-optimization of architecture and…",
+     "authors": [
+      "Hui-Zheng Wang",
+      "Zichuan Wang",
+      "Hong-Bin Wang",
+      "Jing-Xiang Hou",
+      "Tai-Quan Wei"
+     ],
+     "more": 3,
+     "cites": 10,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "137ae99c5620af91059b8258865c14332aba8859",
+     "title": "DPUaudit: DPU-assisted Pull-based Architecture for Near-Zero Cost System Auditing",
+     "url": "https://www.semanticscholar.org/paper/137ae99c5620af91059b8258865c14332aba8859",
+     "abstract": "System auditing frameworks are crucial for modern data center security, as they record system events to detect intrusions. However, existing software-based auditing frameworks are limited by their high runtime overhead. To address the limitations of software-based frameworks, researchers had proposed a hardware-based auditing framework that offloads log processing to isolated hardware. However, despite using powerful specialized hardware, this approach still suffers from high runtime overhead, which contradicts their efficiency goal. We have identified that the high overhead is due to the pushbased architecture, which involves operating a log sender on the monitored host. Consequently, the…",
+     "authors": [
+      "Peng Jiang",
+      "Han-Lin Jiang",
+      "Rui-Zhe Huang",
+      "Han-Wen Lei",
+      "Zhi-Neng Zhong"
+     ],
+     "more": 7,
+     "cites": 10
+    },
+    {
+     "id": "f065f0a698d6d1dba48d0384f7fdc0c0976b6ebd",
+     "title": "Efficient Optimization with Encoded Ising Models",
+     "url": "https://www.semanticscholar.org/paper/f065f0a698d6d1dba48d0384f7fdc0c0976b6ebd",
+     "abstract": "Many promising computing substrates, including quantum computers, oscillator-based computers, and p computers solve constrained combinatorial optimization problems by minimizing energy functions called Ising models. Because Ising solvers explore an unconstrained search space, Ising models for many popular optimization problems must include penalty terms to raise the energy of infeasible solutions that would appear optimal otherwise. We observe that for some problems, Ising solvers spend the majority of computation time exploring this invalid state and often never find a feasible solution. We introduce the encoded Ising model (E-I model), an extension to the Ising model that uses a digital…",
+     "authors": [
+      "D. Iyer",
+      "S. Achour"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "a640be1cf1326afc24ab12f8c5ebbaa3519f8175",
+     "title": "SPARK: Sparsity Aware, Low Area, Energy-Efficient, Near-memory Architecture for Accelerating Linear Programming Problems",
+     "url": "https://www.semanticscholar.org/paper/a640be1cf1326afc24ab12f8c5ebbaa3519f8175",
+     "abstract": "Integer Linear Programming (ILP) is an important mathematical approach for solving time-sensitive real-life optimization problems, including network routing, map routing, traffic scheduling, etc. However, the algorithms for solving ILPs are typically sparse and branch-intensive, and not CPU/GPU friendly. In the paper “What could a million cores do to solve Integer programs”, Koch et al. [40] presented data illustrating that Integer Linear Programming (ILP) applications take tens of hours of execution time even on the largest parallel computers. Long execution time is a problem because many real-life applications need a decision in seconds or minutes. The widely used ILP solvers, like Gurobi…",
+     "authors": [
+      "Siddhartha Raman Sundara Raman",
+      "L. John",
+      "Jaydeep P. Kulkarni"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "9901e379d3055314ead44ac1123ee60adc763c8d",
+     "title": "Buffalo: Enabling Large-Scale GNN Training via Memory-Efficient Bucketization",
+     "url": "https://www.semanticscholar.org/paper/9901e379d3055314ead44ac1123ee60adc763c8d",
+     "abstract": "Graph Neural Networks (GNNs) have demonstrated outstanding results in many graph-based deep-learning tasks. However, training GNNs on a large graph can be difficult due to memory capacity limitations. To address this problem, we can divide the graph into multiple partitions. However, this strategy faces a memory explosion problem. This problem stems from a long tail in the degree distribution of graph nodes. This strategy also suffers from time-consuming graph partitioning, difficulty in estimating the memory consumption of each partition, and time-consuming data preparation (e.g., block generation). To address the above problems, we introduce Buffalo, a GNN training system. Buffalo enables…",
+     "authors": [
+      "Shuang-Yan Yang",
+      "Min-Jia Zhang",
+      "Dong Li"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "67b7495294f8f27186ee1080315504c50eb9463d",
+     "title": "LegoZK: A Dynamically Reconfigurable Accelerator for Zero-Knowledge Proof",
+     "url": "https://www.semanticscholar.org/paper/67b7495294f8f27186ee1080315504c50eb9463d",
+     "abstract": "Zero-knowledge proof (ZKP) allows a prover to convince a verifier of the truth of a statement without revealing any secret information. This property is utilized in numerous privacy-preserving applications. However, the huge overhead of proof generation impedes the widespread adoption of ZKP. As a result, many ZKP accelerators have been developed to speed up proof generation. However, existing accelerators are designed at the granularity of core operators and exhibit low hardware resource utilization and limited adaptability. In this paper, we identify the commonality of all computation stages in proof generation at the level of basic finite field arithmetic operations. Based on this…",
+     "authors": [
+      "Zheng-Bang Yang",
+      "Lu-Tan Zhao",
+      "Pei-Nan Li",
+      "Han Liu",
+      "Kai Li"
+     ],
+     "more": 3,
+     "cites": 9,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "50bc935697fa5aba0e3dcd8322c5f3705dd054df",
+     "title": "AsyncDIMM: Achieving Asynchronous Execution in DIMM-Based Near-Memory Processing",
+     "url": "https://www.semanticscholar.org/paper/50bc935697fa5aba0e3dcd8322c5f3705dd054df",
+     "abstract": "DIMM-based near-memory processing (NMP) architectures address the “memory wall” problem by incorporating near-memory accelerators (NMAs) into main memory devices for high memory bandwidth and low energy consumption. However, critical challenges prevent efficient asynchronous execution between host and NMAs in DIMM-NMP architectures. Memory controllers (MCs) distributed at the host side and the NMA side issue memory accesses independently without synchronization on memory states, which may lead to memory bus contention and DRAM errors. Therefore, most existing DIMM-NMP designs adopt synchronous execution to prevent concurrent memory accesses. However, this intervention wastes either the host…",
+     "authors": [
+      "Liyan Chen",
+      "Dongxu Lyu",
+      "Jian-Fei Jiang",
+      "Qin Wang",
+      "Zhi-Gang Mao",
+      "Nai-Feng Jing"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "40ac0ef04d21c404eb75df5ea62434eedd5519bd",
+     "title": "Architecting Space Microdatacenters: A System-level Approach",
+     "url": "https://www.semanticscholar.org/paper/40ac0ef04d21c404eb75df5ea62434eedd5519bd",
+     "abstract": "Server-based computing in space has been recently proposed due to potential benefits in terms of capability, latency, security, sustainability, and cost. Despite this, there has been no work asking the question: how should we architect systems for server-based computing in space when considering overall cost. This paper presents a Total Cost of Ownership (TCO)-based approach to architecture of server-based computing systems for space (Space Microdatacenters - SμDC) for processing data produced by low Earth orbit (LEO)-based Earth observation (EO) satellites. We show that power of compute is the primary factor in determining SμDC TCO, though the dependence is sublinear. Second, the impact of…",
+     "authors": [
+      "Nathaniel Bleier",
+      "Rick Eason",
+      "M. Lembeck",
+      "Rakesh Kumar"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "2504.08930",
+     "title": "VectorLiteRAG: Latency-Aware and Fine-Grained Resource Partitioning for Efficient RAG",
+     "url": "https://arxiv.org/abs/2504.08930",
+     "abstract": "Retrieval-Augmented Generation leverages vector similarity search to enhance large language models with up-to-date, external knowledge, enabling accurate and reliable responses. While CPU-only vector search incurs high latency on large, high-dimensional indices, co-locating the retriever and the LLM on the GPU leads to resource sharing that can create resource contention. Specifically, vector search is memory and I/O intensive, placing it in direct conflict with LLM inference, which demands memory for KV cache and compute for higher throughput. We present VectorLiterAG, a latency-aware RAG serving system that explicitly orchestrates data placement and execution across retrieval and…",
+     "authors": [
+      "Junkyum Kim",
+      "Divya Mahajan"
+     ],
+     "cites": 9,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2511.23011",
+     "title": "Cohet: A CXL-Driven Coherent Heterogeneous Computing Framework with Hardware-Calibrated Full-System Simulation",
+     "url": "https://arxiv.org/abs/2511.23011",
+     "abstract": "Conventional heterogeneous computing systems built on PCIe interconnects suffer from inefficient fine-grained host-device interactions and complex programming models. In recent years, many proprietary and open cache-coherent interconnect standards have emerged, among which compute express link (CXL) prevails in the open-standard domain after acquiring several competing solutions. Although CXL-based coherent heterogeneous computing holds the potential to fundamentally transform the collaborative computing mode of CPUs and XPUs, research in this direction remains hampered by the scarcity of available CXL-supported platforms, immature software/hardware ecosystems, and unclear application…",
+     "authors": [
+      "Yan-Jing Wang",
+      "Li-Zhou Wu",
+      "Sun-Feng Gao",
+      "Yi-Bo Tang",
+      "Junhui Luo"
+     ],
+     "more": 5,
+     "cites": 9
+    },
+    {
+     "id": "2412.03443",
+     "title": "BOSS: Blocking algorithm for optimizing shuttling scheduling in Ion Trap",
+     "url": "https://arxiv.org/abs/2412.03443",
+     "abstract": "Ion traps stand at the forefront of quantum hardware technology, presenting unparalleled benefits for quantum computing, such as high-fidelity gates, extensive connectivity, and prolonged coherence times. In this context, we explore the critical role of shuttling operations within these systems, especially their influence on the fidelity loss and elongated execution times. To address these challenges, we have developed BOSS, an efficient blocking algorithm tailored to enhance shuttling efficiency. This optimization not only bolsters the shuttling process but also elevates the overall efficacy of ion trap devices. We experimented on multiple applications using two qubit gates up to 4000+ and…",
+     "authors": [
+      "Xian Wu",
+      "Chenghong Zhu",
+      "Jingbo Wang",
+      "Xin Wang"
+     ],
+     "cites": 9
+    },
+    {
+     "id": "2410.00215",
+     "title": "Characterizing and Efficiently Accelerating Multimodal Generation Model Inference",
+     "url": "https://arxiv.org/abs/2410.00215",
+     "abstract": "Generative artificial intelligence (AI) technology is revolutionizing the computing industry. Not only its applications have broadened to various sectors but also poses new system design and optimization opportunities. The technology is capable of understanding and responding in multiple modalities. However, the advanced capability currently comes with significant system resource demands. To sustainably scale generative AI capabilities to billions of users in the world, inference must be fast and efficient. This paper pinpoints key system design and optimization opportunities by characterizing a family of emerging multi-modal generation models on real systems. Auto-regressive token…",
+     "authors": [
+      "Yejin Lee",
+      "Anna Sun",
+      "Basil Hosmer",
+      "Bilge Acun",
+      "Can Balioglu"
+     ],
+     "more": 25,
+     "cites": 9,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "d8d72cf0736dee7c01c950f83f48d168b6797898",
+     "title": "Efficient Memory Side-Channel Protection for Embedding Generation in Machine Learning",
+     "url": "https://www.semanticscholar.org/paper/d8d72cf0736dee7c01c950f83f48d168b6797898",
+     "abstract": "Modern machine learning (ML) models need to process both continuous and categorical/discrete feature values, e.g., deep learning recommendation models (DLRMs) rely on users’ categorical features to make recommendations, and large language models (LLMs) take discrete words/tokens as input. ML models process such discrete features by converting them to numerical vectors called embeddings. Unfortunately, embedding table lookups are vulnerable to side-channel attacks, as table indices leak input feature values. Due to the size of the embedding tables, using conventional oblivious computing techniques such as ORAM to protect memory access patterns to the tables incur significant overhead. In…",
+     "authors": [
+      "Muhammad Umar",
+      "Akhilesh Parag Marathe",
+      "Monami Dutta Gupta",
+      "Shubham Ghosh",
+      "G. Suh",
+      "Wenjie Xiong"
+     ],
+     "cites": 8,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2512.14322",
+     "title": "PADE: A Predictor-Free Sparse Attention Accelerator via Unified Execution and Stage Fusion",
+     "url": "https://arxiv.org/abs/2512.14322",
+     "abstract": "Attention-based models have revolutionized AI, but the quadratic cost of self-attention incurs severe computational and memory overhead. Sparse attention methods alleviate this by skipping low-relevance token pairs. However, current approaches lack practicality due to the heavy expense of added sparsity predictor, which severely drops their hardware efficiency. This paper advances the state-of-the-art (SOTA) by proposing a bit-serial enable stage-fusion (BSF) mechanism, which eliminates the need for a separate predictor. However, it faces key challenges: 1) Inaccurate bit-sliced sparsity speculation leads to incorrect pruning; 2) Hardware under-utilization due to finegrained and imbalanced…",
+     "authors": [
+      "Hui-Zheng Wang",
+      "Hong-Bin Wang",
+      "Zichuan Wang",
+      "Zhi-Heng Yue",
+      "Yang Wang"
+     ],
+     "more": 3,
+     "cites": 8
+    },
+    {
+     "id": "2512.09807",
+     "title": "Pinball: A Cryogenic Predecoder for Quantum Error Correction Decoding Under Circuit-Level Noise",
+     "url": "https://arxiv.org/abs/2512.09807",
+     "abstract": "Scaling fault tolerant quantum computers, especially cryogenic systems based on the surface code, to millions of qubits is very challenging due to poorly-scaling data processing and power consumption overheads. One key challenge is the design of decoders for real-time quantum error correction (QEC), which demands high data rates for error processing; this is particularly apparent in systems with cryogenic qubits and room temperature (RT) decoders. In response, cryogenic predecoding using lightweight logic has been proposed to handle common, sparse errors within the cryogenic domain. However, prior work only accounts for a subset of the error sources present in real-world quantum systems…",
+     "authors": [
+      "Alexander Knapen",
+      "Guan-Chen Tao",
+      "Jacob Mack",
+      "Tomas Bruno",
+      "Mehdi Saligane"
+     ],
+     "more": 3,
+     "cites": 8
+    },
+    {
+     "id": "2508.16738",
+     "title": "zkPHIRE: A Programmable Accelerator for ZKPs over HIgh-degRee, Expressive Gates",
+     "url": "https://arxiv.org/abs/2508.16738",
+     "abstract": "Zero-Knowledge Proofs (ZKPs) have emerged as a powerful tool for secure and privacy-preserving computation. ZKPs enable one party to convince another of a statement's validity without revealing anything else. This capability has profound implications in many domains, including: machine learning, blockchain, image authentication, and electronic voting. Despite their potential, ZKPs have seen limited deployment because of their exceptionally high computational overhead, which manifests primarily during proof generation. To mitigate these overheads, a (growing) body of researchers have proposed hardware accelerators and GPU implementations of kernels and complete protocols. Prior art spans a…",
+     "authors": [
+      "Alhad Daftardar",
+      "J. Mo",
+      "Joey Ah-kiow",
+      "Benedikt Bünz",
+      "Siddharth Garg",
+      "Brandon Reagen"
+     ],
+     "cites": 8,
+     "topics": [
+      "npu"
+     ]
+    },
+    {
+     "id": "68b4a345cb20b25b9cda2b238d034503ffd66154",
+     "title": "NearFetch: Saving Inter-Module Bandwidth in Many-Chip-Module GPUs",
+     "url": "https://www.semanticscholar.org/paper/68b4a345cb20b25b9cda2b238d034503ffd66154",
+     "abstract": "As Graphics Processing Units (GPUs) face increasing computing demands that surpass single-module capabilities due to transistor scaling and lithography constraints, the necessity for expanding the module count within GPUs grows. This escalation faces a significant challenge: the total inter-module bandwidth in many-chip-module GPUs is limited by manufacturing constraints in organic substrates or silicon interposers. Unlike Central Processing Units (CPUs), which are latency-sensitive, GPUs leverage their high thread-level parallelism to effectively hide memory access latency through simultaneous multithreading. This attribute makes GPUs inherently sensitive to bandwidth constraints, making…",
+     "authors": [
+      "Xia Zhao",
+      "Guang-Da Zhang",
+      "Lu Wang",
+      "Shi-Qing Zhang",
+      "Huadong Dai"
+     ],
+     "cites": 8
+    },
+    {
+     "id": "2507.00507",
+     "title": "Towards Resource-Efficient Serverless LLM Inference with SLINFER",
+     "url": "https://arxiv.org/abs/2507.00507",
+     "abstract": "The rise of LLMs has driven demand for private serverless deployments, characterized by moderate-sized models and infrequent requests. While existing serverless solutions follow exclusive GPU allocation, we take a step back to explore modern platforms and find that: Emerging CPU architectures with built-in accelerators are capable of serving LLMs but remain underutilized, and both CPUs and GPUs can accommodate multiple LLMs simultaneously. We propose SLINFER, a resource-efficient serverless inference scheme tailored for small- to mid-sized LLMs that enables elastic and on-demand sharing across heterogeneous hardware. SLINFER tackles three fundamental challenges: (1) precise, fine-grained…",
+     "authors": [
+      "Chu-Hao Xu",
+      "Zi-Jun Li",
+      "Quan Chen",
+      "Han Zhao",
+      "Xue-Yan Tang",
+      "Min-Yi Guo"
+     ],
+     "cites": 8,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "1a4822d10780c8e34032a9dee5631c0a6af97d58",
+     "title": "EDA: Energy-Efficient Inter-Layer Model Compilation for Edge DNN Inference Acceleration",
+     "url": "https://www.semanticscholar.org/paper/1a4822d10780c8e34032a9dee5631c0a6af97d58",
+     "abstract": "Modern handheld devices often employ neural processing units (NPUs) to accelerate deep neural network (DNN) inference applications. Unlike the AI accelerator of a data center, the NPU of an edge device has strict price and energy budgets. In an NPU, DRAM memory consumes much energy due to frequent data movement across on-chip and off-chip memory. The inter-layer operator scheduling has been shown to reduce off-chip memory transactions by reusing DNN operator outputs on the on-chip memory space. However, it often deeply traverses operators and substantially increases off-chip memory data traffic when the on-chip memory of an NPU decreases in size. Consequently, this work creates a DNN model…",
+     "authors": [
+      "Bo-Ren Pao",
+      "I-Chia Chen",
+      "E. Chang",
+      "Tsung-Tai Yeh"
+     ],
+     "cites": 8,
+     "topics": [
+      "npu"
+     ]
+    }
+   ]
+  }
+ ]
+}
