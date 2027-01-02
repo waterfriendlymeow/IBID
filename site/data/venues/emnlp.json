@@ -1,10 +1,10 @@
 {
  "id": "emnlp",
- "updated": "2026-12-24T02:37:57+00:00",
+ "updated": "2027-01-02T08:22:19+00:00",
  "years": [
   {
    "year": 2026,
-   "known": 2960,
+   "known": 2955,
    "from_arxiv": 0,
    "papers": [
     {
@@ -20,7 +20,7 @@
       "Qi Gu"
      ],
      "more": 5,
-     "cites": 121,
+     "cites": 123,
      "topics": [
       "llm"
      ]
@@ -38,7 +38,7 @@
       "Suman Nath",
       "Chetan Bansal"
      ],
-     "cites": 101,
+     "cites": 106,
      "topics": [
       "llm"
      ]
@@ -74,7 +74,25 @@
       "Ping Nie"
      ],
      "more": 5,
-     "cites": 63,
+     "cites": 65,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2603.28716",
+     "title": "Dynamic Dual-Granularity Skill Bank for Agentic RL",
+     "url": "https://arxiv.org/abs/2603.28716",
+     "abstract": "Agentic RL can benefit substantially from reusable experience, yet existing skill-based methods mainly extract trajectory-level guidance and often lack principled mechanisms for maintaining an evolving skill memory. We propose D2Skill, a dynamic dual-granularity skill bank for agentic RL that organizes reusable experience into task skills for high-level guidance and step skills for fine-grained decision support and error correction. D2Skill jointly trains the policy and skill bank through paired baseline and skill-injected rollouts under the same policy, using their performance gap to derive hindsight utility signals for both skill updating and policy optimization. Built entirely from…",
+     "authors": [
+      "Songjun Tu",
+      "Cheng-Dong Xu",
+      "Qi-Chao Zhang",
+      "Yao-Cheng Zhang",
+      "Xiang-Yuan Lan"
+     ],
+     "more": 3,
+     "cites": 53,
      "topics": [
       "llm"
      ]
@@ -98,22 +116,19 @@
      ]
     },
     {
-     "id": "2603.28716",
-     "title": "Dynamic Dual-Granularity Skill Bank for Agentic RL",
-     "url": "https://arxiv.org/abs/2603.28716",
-     "abstract": "Agentic RL can benefit substantially from reusable experience, yet existing skill-based methods mainly extract trajectory-level guidance and often lack principled mechanisms for maintaining an evolving skill memory. We propose D2Skill, a dynamic dual-granularity skill bank for agentic RL that organizes reusable experience into task skills for high-level guidance and step skills for fine-grained decision support and error correction. D2Skill jointly trains the policy and skill bank through paired baseline and skill-injected rollouts under the same policy, using their performance gap to derive hindsight utility signals for both skill updating and policy optimization. Built entirely from…",
+     "id": "2605.06387",
+     "title": "Asymmetric On-Policy Distillation: Bridging Exploitation and Imitation at the Token Level",
+     "url": "https://arxiv.org/abs/2605.06387",
+     "abstract": "On-policy distillation (OPD) trains a student on its own trajectories with token-level teacher feedback and often outperforms off-policy distillation and standard reinforcement learning. However, we find that its standard advantage weighted policy gradient suffers from three structural weaknesses, including high variance updates, vanishing gradients in zero-advantage regions, and exploration bottlenecks when corrective signals are insufficient. We therefore propose Asymmetric On-Policy Distillation (AOPD), which replaces ineffective negative reinforcement with localized divergence minimization in non-positive advantage regions while preserving positive reinforcement learning. Experiments on…",
      "authors": [
-      "Songjun Tu",
-      "Cheng-Dong Xu",
-      "Qi-Chao Zhang",
-      "Yao-Cheng Zhang",
-      "Xiang-Yuan Lan"
+      "Nan-Shan Jia",
+      "Hao-Jin Yang",
+      "Xing-Chen Ma",
+      "Jie-Song Lian",
+      "Shuai Zhang"
      ],
-     "more": 3,
-     "cites": 50,
-     "topics": [
-      "llm"
-     ]
+     "more": 4,
+     "cites": 50
     },
     {
      "id": "2602.21320",
@@ -134,21 +149,6 @@
      ]
     },
     {
-     "id": "2605.06387",
-     "title": "Asymmetric On-Policy Distillation: Bridging Exploitation and Imitation at the Token Level",
-     "url": "https://arxiv.org/abs/2605.06387",
-     "abstract": "On-policy distillation (OPD) trains a student on its own trajectories with token-level teacher feedback and often outperforms off-policy distillation and standard reinforcement learning. However, we find that its standard advantage weighted policy gradient suffers from three structural weaknesses, including high variance updates, vanishing gradients in zero-advantage regions, and exploration bottlenecks when corrective signals are insufficient. We therefore propose Asymmetric On-Policy Distillation (AOPD), which replaces ineffective negative reinforcement with localized divergence minimization in non-positive advantage regions while preserving positive reinforcement learning. Experiments on…",
-     "authors": [
-      "Nan-Shan Jia",
-      "Hao-Jin Yang",
-      "Xing-Chen Ma",
-      "Jie-Song Lian",
-      "Shuai Zhang"
-     ],
-     "more": 4,
-     "cites": 49
-    },
-    {
      "id": "2603.28301",
      "title": "LIBERO-Para: A Diagnostic Benchmark and Metrics for Paraphrase Robustness in VLA Models",
      "url": "https://arxiv.org/abs/2603.28301",
@@ -160,7 +160,7 @@
       "Hyunwoo J. Kim",
       "Dahuin Jung"
      ],
-     "cites": 42,
+     "cites": 44,
      "topics": [
       "robot",
       "vision"
@@ -179,6 +179,42 @@
       "Xian-Feng Tang"
      ],
      "more": 3,
+     "cites": 43,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2602.09892",
+     "title": "Immersion in the GitHub Universe: Scaling Coding Agents to Mastery",
+     "url": "https://arxiv.org/abs/2602.09892",
+     "abstract": "Achieving mastery in real world software engineering tasks is fundamentally bottlenecked by the scarcity of large scale, high quality training data. Scaling such data has been limited by the complexity of environment setup, unit test generation, and problem statement curation. In this paper, we propose ScaleSWE, an automated, sandboxed multi agent workflow designed to construct high quality SWE data at scale. The system coordinates three specialized agents for environment setup, test creation, and problem description synthesis to process 6 million pull requests across 5200 repositories, producing Scale SWE Data: 100k verified SWE instances, the largest such dataset to date. It substantially…",
+     "authors": [
+      "Jia-Le Zhao",
+      "Guo-Xin Chen",
+      "Fan-Zhen Meng",
+      "Ming-Hao Li",
+      "Jie Chen"
+     ],
+     "more": 9,
+     "cites": 42,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.08523",
+     "title": "ClawBench: Can AI Agents Complete Everyday Online Tasks?",
+     "url": "https://arxiv.org/abs/2604.08523",
+     "abstract": "AI agents may be able to assist with emails and documents, but can they reliably complete everyday online workflows on real websites? Everyday online tasks offer a realistic yet unsolved testbed for evaluating the next generation of AI agents. To this end, we introduce ClawBench, an evaluation framework comprising 153 everyday online tasks that people need to accomplish regularly in their lives and work, spanning 144 platforms across 15 categories, from completing purchases and booking appointments to submitting job applications. These tasks require capabilities beyond existing benchmarks, such as obtaining relevant information from user-provided documents, navigating multi-step workflows…",
+     "authors": [
+      "Yuxuan Zhang",
+      "Yubo Wang",
+      "Yi-Peng Zhu",
+      "Peng-Hui Du",
+      "Jun-Wen Miao"
+     ],
+     "more": 23,
      "cites": 41,
      "topics": [
       "llm"
@@ -197,7 +233,7 @@
       "Shu-Xin Lin"
      ],
      "more": 4,
-     "cites": 40,
+     "cites": 41,
      "topics": [
       "llm"
      ]
@@ -218,51 +254,19 @@
      "cites": 39
     },
     {
-     "id": "2604.08523",
-     "title": "ClawBench: Can AI Agents Complete Everyday Online Tasks?",
-     "url": "https://arxiv.org/abs/2604.08523",
-     "abstract": "AI agents may be able to assist with emails and documents, but can they reliably complete everyday online workflows on real websites? Everyday online tasks offer a realistic yet unsolved testbed for evaluating the next generation of AI agents. To this end, we introduce ClawBench, an evaluation framework comprising 153 everyday online tasks that people need to accomplish regularly in their lives and work, spanning 144 platforms across 15 categories, from completing purchases and booking appointments to submitting job applications. These tasks require capabilities beyond existing benchmarks, such as obtaining relevant information from user-provided documents, navigating multi-step workflows…",
+     "id": "2605.25002",
+     "title": "MemMark: State-Evolution Attribution Watermarking for Agent Long-Term Memory Systems",
+     "url": "https://arxiv.org/abs/2605.25002",
+     "abstract": "Memory-backed agents need provenance that can survive leaked or migrated snapshots, where logs, visible outputs, and trusted metadata may be absent. We propose MemMark, a state-evolution attribution watermark that embeds an owner-controlled signal into latent memory-write decisions. At each internal LLM call, MemMark samples among admissible candidates using keyed, distribution-preserving selection, and records cryptographic commitments with signed session anchors and reveal evidence. This makes attribution depend on reproducible backend behavior rather than mutable provenance fields. Across A-Mem and Graphiti on LoCoMo, with three LLM backbones, MemMark preserves memory utility: Overall F1…",
      "authors": [
-      "Yuxuan Zhang",
-      "Yubo Wang",
-      "Yi-Peng Zhu",
-      "Peng-Hui Du",
-      "Jun-Wen Miao"
+      "Hao-Bo Zhang",
+      "Xu-Tao Mao",
+      "Guangyu Dong",
+      "Zi-Wei Li",
+      "Xuanbo Su"
      ],
-     "more": 23,
-     "cites": 38,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2602.09892",
-     "title": "Immersion in the GitHub Universe: Scaling Coding Agents to Mastery",
-     "url": "https://arxiv.org/abs/2602.09892",
-     "abstract": "Achieving mastery in real world software engineering tasks is fundamentally bottlenecked by the scarcity of large scale, high quality training data. Scaling such data has been limited by the complexity of environment setup, unit test generation, and problem statement curation. In this paper, we propose ScaleSWE, an automated, sandboxed multi agent workflow designed to construct high quality SWE data at scale. The system coordinates three specialized agents for environment setup, test creation, and problem description synthesis to process 6 million pull requests across 5200 repositories, producing Scale SWE Data: 100k verified SWE instances, the largest such dataset to date. It substantially…",
-     "authors": [
-      "Jia-Le Zhao",
-      "Guo-Xin Chen",
-      "Fan-Zhen Meng",
-      "Ming-Hao Li",
-      "Jie Chen"
-     ],
-     "more": 9,
-     "cites": 38,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2603.26233",
-     "title": "Ask or Assume? Uncertainty-Aware Clarification-Seeking in Coding Agents",
-     "url": "https://arxiv.org/abs/2603.26233",
-     "abstract": "As Large Language Model (LLM) agents are increasingly deployed in open-ended domains like software engineering, they frequently encounter underspecified instructions that lack crucial context. While human developers naturally resolve underspecification by asking clarifying questions, current agents are largely optimized for autonomous execution. In this work, we systematically evaluate the clarification-seeking abilities of LLM agents on an underspecified variant of SWE-bench Verified. We propose an uncertainty-aware multi-agent scaffold that decouples underspecification detection from code execution. Across both proprietary and open-weight frontier LLMs, our scaffold achieves a 69.40% task…",
-     "authors": [
-      "Nicholas Edwards",
-      "Sebastian Schuster"
-     ],
-     "cites": 32,
+     "more": 3,
+     "cites": 36,
      "topics": [
       "llm"
      ]
@@ -280,42 +284,125 @@
       "Kai Chen"
      ],
      "more": 6,
-     "cites": 31,
+     "cites": 34,
      "topics": [
       "llm"
      ]
     },
     {
-     "id": "2605.25002",
-     "title": "MemMark: State-Evolution Attribution Watermarking for Agent Long-Term Memory Systems",
-     "url": "https://arxiv.org/abs/2605.25002",
-     "abstract": "Memory-backed agents need provenance that can survive leaked or migrated snapshots, where logs, visible outputs, and trusted metadata may be absent. We propose MemMark, a state-evolution attribution watermark that embeds an owner-controlled signal into latent memory-write decisions. At each internal LLM call, MemMark samples among admissible candidates using keyed, distribution-preserving selection, and records cryptographic commitments with signed session anchors and reveal evidence. This makes attribution depend on reproducible backend behavior rather than mutable provenance fields. Across A-Mem and Graphiti on LoCoMo, with three LLM backbones, MemMark preserves memory utility: Overall F1…",
+     "id": "2603.26233",
+     "title": "Ask or Assume? Uncertainty-Aware Clarification-Seeking in Coding Agents",
+     "url": "https://arxiv.org/abs/2603.26233",
+     "abstract": "As Large Language Model (LLM) agents are increasingly deployed in open-ended domains like software engineering, they frequently encounter underspecified instructions that lack crucial context. While human developers naturally resolve underspecification by asking clarifying questions, current agents are largely optimized for autonomous execution. In this work, we systematically evaluate the clarification-seeking abilities of LLM agents on an underspecified variant of SWE-bench Verified. We propose an uncertainty-aware multi-agent scaffold that decouples underspecification detection from code execution. Across both proprietary and open-weight frontier LLMs, our scaffold achieves a 69.40% task…",
      "authors": [
-      "Hao-Bo Zhang",
-      "Xu-Tao Mao",
-      "Guangyu Dong",
-      "Zi-Wei Li",
-      "Xuanbo Su"
+      "Nicholas Edwards",
+      "Sebastian Schuster"
      ],
-     "more": 3,
-     "cites": 31,
+     "cites": 34,
      "topics": [
       "llm"
      ]
     },
     {
-     "id": "2606.03056",
-     "title": "SkillDAG: Self-Evolving Typed Skill Graphs for LLM Skill Selection at Scale",
-     "url": "https://arxiv.org/abs/2606.03056",
-     "abstract": "Large skill libraries are now standard equipment for LLM agents, and which subset reaches the prompt decides what the agent can do. Enumeration and top-$K$ embedding retrieval both treat skills as independent documents, assuming relevance is a property of one skill at a time. It is not: skills depend on, conflict with, specialize, and duplicate one another, so the closest match to a task can name it while omitting a prerequisite it needs. Graph retrieval encodes these relations but spends them in a fixed pipeline, handing the agent an opaque bundle. We present SkillDAG, which exposes a typed skill graph to the LLM as an agent-callable interface rather than consuming it for the agent: search…",
+     "id": "2605.26485",
+     "title": "OmniInteract: Benchmarking Real-World Streaming Interaction for Real-Time Omnimodal Assistants",
+     "url": "https://arxiv.org/abs/2605.26485",
+     "abstract": "We introduce OmniInteract, a streaming benchmark for real-time omnimodal large language models evaluated through native online inference over audio-visual streams. Unlike offline video understanding or text-prompted streaming QA, OmniInteract preserves the original audio-visual stream and requires models to process it online, without access to future content. User queries and ambient sounds are embedded in the audio track, requiring models to detect multimodal triggers, decide when to respond, and answer while the stream unfolds. OmniInteract contains 250 videos with 1,430 temporally grounded response slots: 1,062 1Q1A slots across real-time, proactive, and nested scenarios, and 368 1QnA…",
      "authors": [
-      "Tong Bai",
-      "Zheng-Lin Wan",
-      "P. Zhou",
-      "Xingrui Yu",
-      "Yang You",
-      "I. Tsang"
+      "Xu-Dong Lu",
+      "Xue-Ying Li",
+      "Annan Wang",
+      "Yang Bo",
+      "Jin-Peng Chen"
      ],
+     "more": 6,
+     "cites": 32,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2606.05718",
+     "title": "ViCuR: Visual Cues as Recoverable Privilege for Multimodal On-Policy Distillation",
+     "url": "https://arxiv.org/abs/2606.05718",
+     "abstract": "On-policy distillation (OPD) improves reasoning by training a student on trajectories sampled from its own policy under supervision from a teacher. In multimodal reasoning, a common extension is to use a privileged teacher that observes training-time-only signals such as reference answers or rationales. However, such answer-side privilege creates a train-test mismatch: the teacher's supervision may depend on signals unavailable to the student, encouraging shortcut imitation rather than visually grounded reasoning. We propose ViCuR, a visually grounded privileged-teacher distillation framework that replaces answer-side privilege with visual cues (query-related evidence in the input). Because…",
+     "authors": [
+      "Kang-Hui Tian",
+      "Si-Yuan Liu",
+      "Ziang Yan",
+      "Sheng Xia",
+      "Shuai Dong",
+      "Yi Wang"
+     ],
+     "cites": 30,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2607.05202",
+     "title": "EvoAgentBench: Benchmarking Agent Self-Evolution via Ability Transfer",
+     "url": "https://arxiv.org/abs/2607.05202",
+     "abstract": "Agent self-evolution in long-horizon LLM systems is largely procedural: useful experience is not merely stored information, but reusable procedures for searching, debugging, and verification. Yet current evaluations do not isolate this form of transfer. Agent benchmarks test single-episode task solving; memory benchmarks target information retention rather than procedural reuse. We introduce EvoAgentBench, a benchmark for agent self-evolution via Ability-guided transfer across four agentic domains: web research, algorithmic reasoning, software engineering, and knowledge work. EvoAgentBench extracts trace-grounded Abilities from agent executions, canonicalizes them into operational units,…",
+     "authors": [
+      "Xingze Gao",
+      "Chuan-Rui Hu",
+      "Hong-Da Chen",
+      "Peng-Fei Yao",
+      "Zhao Wang"
+     ],
+     "more": 7,
+     "cites": 30,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2606.16038",
+     "title": "Open-SWE-Traces: Advancing Dual-Mode Multilingual Distillation for Software Engineering Agents",
+     "url": "https://arxiv.org/abs/2606.16038",
+     "abstract": "The path toward autonomous software engineering is currently bottlenecked by a severe deficit of diverse, large-scale trajectory data. We address this by introducing \\ourdataset, an expansive dataset of 207,489 agentic trajectories spanning nine programming languages (Python, Go, TS, JS, Rust, Java, PHP, C, C++). Sourced from 20,000 real-world PRs via OpenHands and SWE-agent harnesses, the dataset utilizes a hybrid-reasoning synthesis: Minimax-M2.5 generates trajectories with explicit\"thinking\"processes, while Qwen3.5-122B provides high-quality\"non-thinking\"traces. Filtered for permissive licenses (MIT, Apache, BSD) from SWE-rebench-V2, this data facilitates the training of models capable…",
+     "authors": [
+      "W. Ahmad",
+      "Nikolai Ludwig",
+      "Somshubra Majumdar",
+      "Boris Ginsburg"
+     ],
+     "cites": 30,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2605.13841",
+     "title": "EVA-Bench: A New End-to-end Framework for Evaluating Voice Agents",
+     "url": "https://arxiv.org/abs/2605.13841",
+     "abstract": "Voice agents are increasingly deployed across enterprise applications. However, no existing benchmark jointly addresses realistic conversation simulation and comprehensive voice-specific evaluation. We present EVA-Bench, an end-to-end evaluation framework that addresses both. On the simulation side, EVA-Bench orchestrates dynamic bot-to-bot audio conversations with automatic simulation validation that detects user simulator error and appropriately regenerates conversations before scoring. On the measurement side, EVA-Bench introduces two composite metrics: EVA-A (Accuracy) and EVA-X (Experience). EVA-Bench includes 213 scenarios across three enterprise domains, a controlled perturbation…",
+     "authors": [
+      "Tara Bogavelli",
+      "Gabrielle Gauthier Melançon",
+      "Katrina Stankiewicz",
+      "O. Bamgbose",
+      "Fanny Riols"
+     ],
+     "more": 8,
+     "cites": 30
+    },
+    {
+     "id": "2602.03419",
+     "title": "SWE-World: Building Software Engineering Agents in Docker-Free Environments",
+     "url": "https://arxiv.org/abs/2602.03419",
+     "abstract": "Recent advances in large language models (LLMs) have enabled software engineering agents to tackle complex code modification tasks. Most existing approaches rely on execution feedback from containerized environments, which require dependency-complete setup and physical execution of programs and tests. While effective, this paradigm is resource-intensive and difficult to maintain, substantially complicating agent training and limiting scalability. We propose SWE-World, a Docker-free framework that replaces physical execution environments with a learned surrogate for training and evaluating software engineering agents. SWE-World leverages LLM-based models trained on real agent-environment…",
+     "authors": [
+      "Shuang Sun",
+      "Hua-Tong Song",
+      "Li-Sheng Huang",
+      "Jin-Hao Jiang",
+      "Ran Le"
+     ],
+     "more": 9,
      "cites": 30,
      "topics": [
       "llm"
@@ -334,25 +421,7 @@
       "Wen-Xuan Xu"
      ],
      "more": 5,
-     "cites": 29,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2607.05202",
-     "title": "EvoAgentBench: Benchmarking Agent Self-Evolution via Ability Transfer",
-     "url": "https://arxiv.org/abs/2607.05202",
-     "abstract": "Agent self-evolution in long-horizon LLM systems is largely procedural: useful experience is not merely stored information, but reusable procedures for searching, debugging, and verification. Yet current evaluations do not isolate this form of transfer. Agent benchmarks test single-episode task solving; memory benchmarks target information retention rather than procedural reuse. We introduce EvoAgentBench, a benchmark for agent self-evolution via Ability-guided transfer across four agentic domains: web research, algorithmic reasoning, software engineering, and knowledge work. EvoAgentBench extracts trace-grounded Abilities from agent executions, canonicalizes them into operational units,…",
-     "authors": [
-      "Xingze Gao",
-      "Chuan-Rui Hu",
-      "Hong-Da Chen",
-      "Peng-Fei Yao",
-      "Zhao Wang"
-     ],
-     "more": 7,
-     "cites": 28,
+     "cites": 30,
      "topics": [
       "llm"
      ]
@@ -369,95 +438,26 @@
       "J. C. Kerce",
       "F. Fekri"
      ],
-     "cites": 28,
+     "cites": 29,
      "topics": [
       "llm"
      ]
     },
     {
-     "id": "2606.16038",
-     "title": "Open-SWE-Traces: Advancing Dual-Mode Multilingual Distillation for Software Engineering Agents",
-     "url": "https://arxiv.org/abs/2606.16038",
-     "abstract": "The path toward autonomous software engineering is currently bottlenecked by a severe deficit of diverse, large-scale trajectory data. We address this by introducing \\ourdataset, an expansive dataset of 207,489 agentic trajectories spanning nine programming languages (Python, Go, TS, JS, Rust, Java, PHP, C, C++). Sourced from 20,000 real-world PRs via OpenHands and SWE-agent harnesses, the dataset utilizes a hybrid-reasoning synthesis: Minimax-M2.5 generates trajectories with explicit\"thinking\"processes, while Qwen3.5-122B provides high-quality\"non-thinking\"traces. Filtered for permissive licenses (MIT, Apache, BSD) from SWE-rebench-V2, this data facilitates the training of models capable…",
+     "id": "2606.03056",
+     "title": "SkillDAG: Self-Evolving Typed Skill Graphs for LLM Skill Selection at Scale",
+     "url": "https://arxiv.org/abs/2606.03056",
+     "abstract": "Large skill libraries are now standard equipment for LLM agents, and which subset reaches the prompt decides what the agent can do. Enumeration and top-$K$ embedding retrieval both treat skills as independent documents, assuming relevance is a property of one skill at a time. It is not: skills depend on, conflict with, specialize, and duplicate one another, so the closest match to a task can name it while omitting a prerequisite it needs. Graph retrieval encodes these relations but spends them in a fixed pipeline, handing the agent an opaque bundle. We present SkillDAG, which exposes a typed skill graph to the LLM as an agent-callable interface rather than consuming it for the agent: search…",
      "authors": [
-      "W. Ahmad",
-      "Nikolai Ludwig",
-      "Somshubra Majumdar",
-      "Boris Ginsburg"
+      "Tong Bai",
+      "Zheng-Lin Wan",
+      "P. Zhou",
+      "Xingrui Yu",
+      "Yang You",
+      "I. Tsang"
      ],
-     "cites": 28,
+     "cites": 29,
      "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2606.05718",
-     "title": "ViCuR: Visual Cues as Recoverable Privilege for Multimodal On-Policy Distillation",
-     "url": "https://arxiv.org/abs/2606.05718",
-     "abstract": "On-policy distillation (OPD) improves reasoning by training a student on trajectories sampled from its own policy under supervision from a teacher. In multimodal reasoning, a common extension is to use a privileged teacher that observes training-time-only signals such as reference answers or rationales. However, such answer-side privilege creates a train-test mismatch: the teacher's supervision may depend on signals unavailable to the student, encouraging shortcut imitation rather than visually grounded reasoning. We propose ViCuR, a visually grounded privileged-teacher distillation framework that replaces answer-side privilege with visual cues (query-related evidence in the input). Because…",
-     "authors": [
-      "Kang-Hui Tian",
-      "Si-Yuan Liu",
-      "Ziang Yan",
-      "Sheng Xia",
-      "Shuai Dong",
-      "Yi Wang"
-     ],
-     "cites": 27,
-     "topics": [
-      "vision",
-      "llm"
-     ]
-    },
-    {
-     "id": "2605.13841",
-     "title": "EVA-Bench: A New End-to-end Framework for Evaluating Voice Agents",
-     "url": "https://arxiv.org/abs/2605.13841",
-     "abstract": "Voice agents are increasingly deployed across enterprise applications. However, no existing benchmark jointly addresses realistic conversation simulation and comprehensive voice-specific evaluation. We present EVA-Bench, an end-to-end evaluation framework that addresses both. On the simulation side, EVA-Bench orchestrates dynamic bot-to-bot audio conversations with automatic simulation validation that detects user simulator error and appropriately regenerates conversations before scoring. On the measurement side, EVA-Bench introduces two composite metrics: EVA-A (Accuracy) and EVA-X (Experience). EVA-Bench includes 213 scenarios across three enterprise domains, a controlled perturbation…",
-     "authors": [
-      "Tara Bogavelli",
-      "Gabrielle Gauthier Melançon",
-      "Katrina Stankiewicz",
-      "O. Bamgbose",
-      "Fanny Riols"
-     ],
-     "more": 8,
-     "cites": 27
-    },
-    {
-     "id": "2602.03419",
-     "title": "SWE-World: Building Software Engineering Agents in Docker-Free Environments",
-     "url": "https://arxiv.org/abs/2602.03419",
-     "abstract": "Recent advances in large language models (LLMs) have enabled software engineering agents to tackle complex code modification tasks. Most existing approaches rely on execution feedback from containerized environments, which require dependency-complete setup and physical execution of programs and tests. While effective, this paradigm is resource-intensive and difficult to maintain, substantially complicating agent training and limiting scalability. We propose SWE-World, a Docker-free framework that replaces physical execution environments with a learned surrogate for training and evaluating software engineering agents. SWE-World leverages LLM-based models trained on real agent-environment…",
-     "authors": [
-      "Shuang Sun",
-      "Hua-Tong Song",
-      "Li-Sheng Huang",
-      "Jin-Hao Jiang",
-      "Ran Le"
-     ],
-     "more": 9,
-     "cites": 27,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2605.26485",
-     "title": "OmniInteract: Benchmarking Real-World Streaming Interaction for Real-Time Omnimodal Assistants",
-     "url": "https://arxiv.org/abs/2605.26485",
-     "abstract": "We introduce OmniInteract, a streaming benchmark for real-time omnimodal large language models evaluated through native online inference over audio-visual streams. Unlike offline video understanding or text-prompted streaming QA, OmniInteract preserves the original audio-visual stream and requires models to process it online, without access to future content. User queries and ambient sounds are embedded in the audio track, requiring models to detect multimodal triggers, decide when to respond, and answer while the stream unfolds. OmniInteract contains 250 videos with 1,430 temporally grounded response slots: 1,062 1Q1A slots across real-time, proactive, and nested scenarios, and 368 1QnA…",
-     "authors": [
-      "Xu-Dong Lu",
-      "Xue-Ying Li",
-      "Annan Wang",
-      "Yang Bo",
-      "Jin-Peng Chen"
-     ],
-     "more": 6,
-     "cites": 26,
-     "topics": [
-      "vision",
       "llm"
      ]
     },
@@ -474,7 +474,59 @@
       "Fei-Yu Xiong"
      ],
      "more": 2,
-     "cites": 26,
+     "cites": 27,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2602.02156",
+     "title": "LoopViT: Scaling Visual ARC with Looped Transformers",
+     "url": "https://arxiv.org/abs/2602.02156",
+     "abstract": "Recent advances in visual reasoning have leveraged vision transformers to tackle the ARC-AGI benchmark. However, we argue that the feed-forward architecture, where computational depth is strictly bound to parameter size, falls short of capturing the iterative, algorithmic nature of human induction. In this work, we propose a recursive architecture called Loop-ViT, which decouples reasoning depth from model capacity through weight-tied recurrence. Loop-ViT iterates a weight-tied Hybrid Block, combining local convolutions and global attention, to form a latent chain of thought. Crucially, we introduce a parameter-free Dynamic Exit mechanism based on predictive entropy: the model halts…",
+     "authors": [
+      "Wenjie Shu",
+      "Xue-Rui Qiu",
+      "Rui Zhu",
+      "Harold Haodong Chen",
+      "Ye-Xin Liu",
+      "Harry Yang"
+     ],
+     "cites": 27
+    },
+    {
+     "id": "2601.14133",
+     "title": "TwinBrainVLA: Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers",
+     "url": "https://arxiv.org/abs/2601.14133",
+     "abstract": "The fundamental premise of Vision-Language-Action (VLA) models is to harness the extensive general capabilities of pre-trained Vision-Language Models (VLMs) for generalized embodied intelligence. However, standard robotic fine-tuning inevitably disrupts the pre-trained feature space, leading to\"catastrophic forgetting\"that compromises the general visual understanding we aim to leverage. To effectively utilize the uncorrupted general capabilities of VLMs for robotic tasks, we propose TwinBrainVLA, which coordinates two isomorphic VLM pathways: a frozen generalist (also called\"Left Brain\") and a trainable specialist (also called\"Right Brain\"). Our architecture utilizes a Asymmetric…",
+     "authors": [
+      "Bin Yu",
+      "Shijie Lian",
+      "Xiao-Peng Lin",
+      "Yu-Liang Wei",
+      "Zhao-Long Shen"
+     ],
+     "more": 6,
+     "cites": 27,
+     "topics": [
+      "robot",
+      "vision"
+     ]
+    },
+    {
+     "id": "2603.25973",
+     "title": "MemoryCD: Benchmarking Long-Context User Memory of LLM Agents for Lifelong Cross-Domain Personalization",
+     "url": "https://arxiv.org/abs/2603.25973",
+     "abstract": "Recent advancements in Large Language Models (LLMs) have expanded context windows to million-token scales, yet benchmarks for evaluating memory remain limited to short-session synthetic dialogues. We introduce \\textsc{MemoryCD}, the first large-scale, user-centric, cross-domain memory benchmark derived from lifelong real-world behaviors in the Amazon Review dataset. Unlike existing memory datasets that rely on scripted personas to generate synthetic user data, \\textsc{MemoryCD} tracks authentic user interactions across years and multiple domains. We construct a multi-faceted long-context memory evaluation pipeline of 14 state-of-the-art LLM base models with 6 memory method baselines on 4…",
+     "authors": [
+      "Wei-Zhi Zhang",
+      "Xiao-Kai Wei",
+      "Wei-Chieh Huang",
+      "Zheng Hui",
+      "Chen Wang"
+     ],
+     "more": 2,
+     "cites": 27,
      "topics": [
       "llm"
      ]
@@ -498,40 +550,21 @@
      ]
     },
     {
-     "id": "2603.25973",
-     "title": "MemoryCD: Benchmarking Long-Context User Memory of LLM Agents for Lifelong Cross-Domain Personalization",
-     "url": "https://arxiv.org/abs/2603.25973",
-     "abstract": "Recent advancements in Large Language Models (LLMs) have expanded context windows to million-token scales, yet benchmarks for evaluating memory remain limited to short-session synthetic dialogues. We introduce \\textsc{MemoryCD}, the first large-scale, user-centric, cross-domain memory benchmark derived from lifelong real-world behaviors in the Amazon Review dataset. Unlike existing memory datasets that rely on scripted personas to generate synthetic user data, \\textsc{MemoryCD} tracks authentic user interactions across years and multiple domains. We construct a multi-faceted long-context memory evaluation pipeline of 14 state-of-the-art LLM base models with 6 memory method baselines on 4…",
+     "id": "2605.29668",
+     "title": "GRASP: Gated Regression-Aware Skill Proposer for Self-Improving LLM Agents",
+     "url": "https://arxiv.org/abs/2605.29668",
+     "abstract": "LLM agents acting in structured environments fail in operational rather than conversational ways, and reliability depends on procedural knowledge of the environment. Prior self-improvement methods accumulate natural-language guidance without checking that each new item preserves previously correct behavior, so a note that fixes one trajectory can silently regress another. We introduce GRASP (Gated Regression-Aware Skill Proposer), which treats agent improvement as a sequence of edits to a bounded skill library, admitting each candidate only if it produces a net improvement on a balanced held-out probe under a hard regression budget. We evaluate GRASP across five base models on two…",
      "authors": [
-      "Wei-Zhi Zhang",
-      "Xiao-Kai Wei",
-      "Wei-Chieh Huang",
-      "Zheng Hui",
-      "Chen Wang"
+      "J. Moll",
+      "Jean-Philippe Corbeil",
+      "Jia-Zhen Pan",
+      "M. Hadamitzky",
+      "D. Rueckert"
      ],
      "more": 2,
      "cites": 26,
      "topics": [
       "llm"
-     ]
-    },
-    {
-     "id": "2601.14133",
-     "title": "TwinBrainVLA: Unleashing the Potential of Generalist VLMs for Embodied Tasks via Asymmetric Mixture-of-Transformers",
-     "url": "https://arxiv.org/abs/2601.14133",
-     "abstract": "The fundamental premise of Vision-Language-Action (VLA) models is to harness the extensive general capabilities of pre-trained Vision-Language Models (VLMs) for generalized embodied intelligence. However, standard robotic fine-tuning inevitably disrupts the pre-trained feature space, leading to\"catastrophic forgetting\"that compromises the general visual understanding we aim to leverage. To effectively utilize the uncorrupted general capabilities of VLMs for robotic tasks, we propose TwinBrainVLA, which coordinates two isomorphic VLM pathways: a frozen generalist (also called\"Left Brain\") and a trainable specialist (also called\"Right Brain\"). Our architecture utilizes a Asymmetric…",
-     "authors": [
-      "Bin Yu",
-      "Shijie Lian",
-      "Xiao-Peng Lin",
-      "Yu-Liang Wei",
-      "Zhao-Long Shen"
-     ],
-     "more": 6,
-     "cites": 25,
-     "topics": [
-      "robot",
-      "vision"
      ]
     },
     {
@@ -547,58 +580,7 @@
       "Fan-Zheng Meng"
      ],
      "more": 5,
-     "cites": 25,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2602.02156",
-     "title": "LoopViT: Scaling Visual ARC with Looped Transformers",
-     "url": "https://arxiv.org/abs/2602.02156",
-     "abstract": "Recent advances in visual reasoning have leveraged vision transformers to tackle the ARC-AGI benchmark. However, we argue that the feed-forward architecture, where computational depth is strictly bound to parameter size, falls short of capturing the iterative, algorithmic nature of human induction. In this work, we propose a recursive architecture called Loop-ViT, which decouples reasoning depth from model capacity through weight-tied recurrence. Loop-ViT iterates a weight-tied Hybrid Block, combining local convolutions and global attention, to form a latent chain of thought. Crucially, we introduce a parameter-free Dynamic Exit mechanism based on predictive entropy: the model halts…",
-     "authors": [
-      "Wenjie Shu",
-      "Xue-Rui Qiu",
-      "Rui Zhu",
-      "Harold Haodong Chen",
-      "Ye-Xin Liu",
-      "Harry Yang"
-     ],
-     "cites": 24
-    },
-    {
-     "id": "2605.29668",
-     "title": "GRASP: Gated Regression-Aware Skill Proposer for Self-Improving LLM Agents",
-     "url": "https://arxiv.org/abs/2605.29668",
-     "abstract": "LLM agents acting in structured environments fail in operational rather than conversational ways, and reliability depends on procedural knowledge of the environment. Prior self-improvement methods accumulate natural-language guidance without checking that each new item preserves previously correct behavior, so a note that fixes one trajectory can silently regress another. We introduce GRASP (Gated Regression-Aware Skill Proposer), which treats agent improvement as a sequence of edits to a bounded skill library, admitting each candidate only if it produces a net improvement on a balanced held-out probe under a hard regression budget. We evaluate GRASP across five base models on two…",
-     "authors": [
-      "J. Moll",
-      "Jean-Philippe Corbeil",
-      "Jia-Zhen Pan",
-      "M. Hadamitzky",
-      "D. Rueckert"
-     ],
-     "more": 2,
-     "cites": 24,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2606.20023",
-     "title": "When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents",
-     "url": "https://arxiv.org/abs/2606.20023",
-     "abstract": "As LLM agents increasingly select tools autonomously, their choices among tools with different privileges become safety-relevant. However, prior tool-selection studies focus on safety-agnostic metadata preferences, leaving privilege-sensitive choices underexplored. To address this gap, we study over-privileged tool selection, in which an agent selects or escalates to a higher-privilege tool despite a sufficient lower-privilege alternative. We introduce ToolPrivBench to evaluate whether agents choose higher-privilege tools despite sufficient lower-privilege alternatives, measuring both initial selection and escalation after transient tool failures. Across eight domains and five recurring…",
-     "authors": [
-      "Kaiyu Yang",
-      "Yu-Yan Bu",
-      "Jing Yi",
-      "Yuchi Wang",
-      "Bi-Yu Zhou"
-     ],
-     "more": 3,
-     "cites": 24,
+     "cites": 26,
      "topics": [
       "llm"
      ]
@@ -616,7 +598,40 @@
       "Jing Huang"
      ],
      "more": 4,
-     "cites": 24
+     "cites": 26
+    },
+    {
+     "id": "2606.09426",
+     "title": "WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces",
+     "url": "https://arxiv.org/abs/2606.09426",
+     "abstract": "Computer-use agents (CUAs) increasingly operate in runtimes that combine visual desktop control, command-line execution, code editing, browsers, and external tools. Existing benchmarks, however, often evaluate these interfaces as separable capabilities, leaving long-horizon cross-interface orchestration under-tested. Thus, we introduce WeaveBench, a long-horizon hybrid-interface benchmark with 114 tasks across 8 real-world work domains, grounded in real user requests and publicly verifiable artifacts. Each task requires agents to combine GUI observations/actions with CLI/code operations within a single trajectory. We evaluate these tasks on a real Ubuntu desktop inside deployed CLI-agent…",
+     "authors": [
+      "Wan-Li Li",
+      "Bo-Wen Zhou",
+      "Yu Yu",
+      "Zhouyun Xu",
+      "Yifan Yang"
+     ],
+     "more": 2,
+     "cites": 25
+    },
+    {
+     "id": "2606.20023",
+     "title": "When Lower Privileges Suffice: Investigating Over-Privileged Tool Selection in LLM Agents",
+     "url": "https://arxiv.org/abs/2606.20023",
+     "abstract": "As LLM agents increasingly select tools autonomously, their choices among tools with different privileges become safety-relevant. However, prior tool-selection studies focus on safety-agnostic metadata preferences, leaving privilege-sensitive choices underexplored. To address this gap, we study over-privileged tool selection, in which an agent selects or escalates to a higher-privilege tool despite a sufficient lower-privilege alternative. We introduce ToolPrivBench to evaluate whether agents choose higher-privilege tools despite sufficient lower-privilege alternatives, measuring both initial selection and escalation after transient tool failures. Across eight domains and five recurring…",
+     "authors": [
+      "Kaiyu Yang",
+      "Yu-Yan Bu",
+      "Jing Yi",
+      "Yuchi Wang",
+      "Bi-Yu Zhou"
+     ],
+     "more": 3,
+     "cites": 25,
+     "topics": [
+      "llm"
+     ]
     },
     {
      "id": "2604.13318",
@@ -631,7 +646,7 @@
       "Wen-Lin Yao"
      ],
      "more": 10,
-     "cites": 23,
+     "cites": 24,
      "topics": [
       "llm"
      ]
@@ -647,7 +662,7 @@
       "Wei Wei",
       "Wei Hu"
      ],
-     "cites": 23,
+     "cites": 24,
      "topics": [
       "llm"
      ]
@@ -663,6 +678,93 @@
       "See-Kiong Ng",
       "Yang Deng"
      ],
+     "cites": 23,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2601.15703",
+     "title": "Agentic Uncertainty Quantification",
+     "url": "https://arxiv.org/abs/2601.15703",
+     "abstract": "Although AI agents have demonstrated impressive capabilities in long-horizon reasoning, their reliability is severely hampered by the ``Spiral of Hallucination,''where early epistemic errors propagate irreversibly. Existing methods face a dilemma: uncertainty quantification (UQ) methods typically act as passive sensors, only diagnosing risks without addressing them, while self-reflection mechanisms suffer from continuous or aimless corrections. To bridge this gap, we propose a unified Dual-Process Agentic UQ (AUQ) framework that transforms verbalized uncertainty into active, bi-directional control signals. Our architecture comprises two complementary mechanisms: System 1 (Uncertainty-Aware…",
+     "authors": [
+      "Jia-Xin Zhang",
+      "Prafulla Kumar Choubey",
+      "Kung-Hsiang Huang",
+      "Cai-Ming Xiong",
+      "Chien-Sheng Wu"
+     ],
+     "cites": 23,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.12352",
+     "title": "MultiDocFusion : Hierarchical and Multimodal Chunking Pipeline for Enhanced RAG on Long Industrial Documents",
+     "url": "https://arxiv.org/abs/2604.12352",
+     "abstract": "RAG-based QA has emerged as a powerful method for processing long industrial documents. However, conventional text chunking approaches often neglect complex and long industrial document structures, causing information loss and reduced answer quality. To address this, we introduce MultiDocFusion, a multimodal chunking pipeline that integrates: (i) detection of document regions using vision-based document parsing, (ii) text extraction from these regions via OCR, (iii) reconstruction of document structure into a hierarchical tree using large language model (LLM)-based document section hierarchical parsing (DSHP-LLM), and (iv) construction of hierarchical chunks through DFS-based grouping.…",
+     "authors": [
+      "J. Shin",
+      "Chanjun Park",
+      "Jeong-Bae Park",
+      "Jae-Hyung Seo",
+      "Heu-Jeoung Lim"
+     ],
+     "cites": 22,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2601.02151",
+     "title": "Entropy-Adaptive Fine-Tuning: Resolving Confident Conflicts to Mitigate Forgetting",
+     "url": "https://arxiv.org/abs/2601.02151",
+     "abstract": "Supervised Fine-Tuning (SFT) is the standard paradigm for domain adaptation, yet it frequently incurs the cost of catastrophic forgetting. In sharp contrast, on-policy Reinforcement Learning (RL) effectively preserves general capabilities. We investigate this discrepancy and identify a fundamental distributional gap: while RL aligns with the model's internal belief, SFT forces the model to fit external supervision. This mismatch often manifests as\"Confident Conflicts\"tokens characterized by low probability but low entropy. In these instances, the model is highly confident in its own prediction but is forced to learn a divergent ground truth, triggering destructive gradient updates. To…",
+     "authors": [
+      "Mu-Xi Diao",
+      "Le-Le Yang",
+      "Wu-Xuan Gong",
+      "Yu-Tong Zhang",
+      "Zhong-Hao Yan"
+     ],
+     "more": 4,
+     "cites": 22,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2609.04434",
+     "title": "What Attention Recalls and Recurrence Controls in Hybrid Language Models",
+     "url": "https://arxiv.org/abs/2609.04434",
+     "abstract": "Hybrid language models combine attention with a fixed-size recurrent state, but the role of each channel remains unclear. We introduce two cache-level interventions. Split-prefill keeps only the KV cache or only the recurrent state from a prefilled context, then generates an answer. State-swap pairs the KV cache from one context with the recurrent state from another in a single forward pass. On Qwen3.5 and Falcon-H1, the two channels split sharply by function. Exact retrieval survives only through attention (64-98% of full accuracy) and collapses to zero through recurrence. Output language and persona reverse the pattern: both survive recurrence (70-80% and 3-5x) while KV-only drops to ~1%…",
+     "authors": [
+      "Kirill Afendulev",
+      "Alexey Dontsov",
+      "Elena Tutubalina",
+      "A. Korznikov"
+     ],
+     "cites": 22,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2606.22388",
+     "title": "PlanBench-XL: Evaluating Long-Horizon Planning of LLM Tool-Use Agents in Large-Scale Tool Ecosystems",
+     "url": "https://arxiv.org/abs/2606.22388",
+     "abstract": "LLM agents increasingly operate in large tool ecosystems, where real-world tasks require discovering relevant tools, inferring implicit sub-goals, and adapting to dynamic environments over long horizons. However, existing benchmarks rarely evaluate planning under retrieval-limited tool visibility. To address this gap, we introduce PlanBench-XL, an interactive benchmark of 327 retail tasks over 1,665 tools that tests whether agents can iteratively retrieve usable tools, invoke them to uncover intermediate evidence for subsequent calls toward the final goal. PlanBench-XL further features an optional blocking mechanism that simulates real-world unpredictability through missing, failing, or…",
+     "authors": [
+      "Jia-Yu Liu",
+      "Qi-Han Lin",
+      "Cheng Qian",
+      "Rui Wang",
+      "Emre Can Acikgoz"
+     ],
+     "more": 7,
      "cites": 22,
      "topics": [
       "llm"
@@ -686,72 +788,38 @@
      ]
     },
     {
-     "id": "2601.15703",
-     "title": "Agentic Uncertainty Quantification",
-     "url": "https://arxiv.org/abs/2601.15703",
-     "abstract": "Although AI agents have demonstrated impressive capabilities in long-horizon reasoning, their reliability is severely hampered by the ``Spiral of Hallucination,''where early epistemic errors propagate irreversibly. Existing methods face a dilemma: uncertainty quantification (UQ) methods typically act as passive sensors, only diagnosing risks without addressing them, while self-reflection mechanisms suffer from continuous or aimless corrections. To bridge this gap, we propose a unified Dual-Process Agentic UQ (AUQ) framework that transforms verbalized uncertainty into active, bi-directional control signals. Our architecture comprises two complementary mechanisms: System 1 (Uncertainty-Aware…",
+     "id": "2608.06270",
+     "title": "The Illusion of Visual Tool-Use: A Causal Audit of Thinking with Images",
+     "url": "https://arxiv.org/abs/2608.06270",
+     "abstract": "The\"thinking-with-images\"paradigm equips multimodal LLMs with active visual operations such as crop-and-zoom. However, models using these operations often achieve only marginal or negative gains over direct inference at substantially higher token cost. They may also repeatedly crop irrelevant regions and fail on questions that direct inference answers correctly. We ask whether the returned visual evidence causally affects the answer. To answer this question, we formulate visual tool-use as a causal graph that separates observation-mediated paths from action-induced shortcuts. We then audit it through interventions at the three levels: policy (comparing tool-use with direct inference),…",
      "authors": [
-      "Jia-Xin Zhang",
-      "Prafulla Kumar Choubey",
-      "Kung-Hsiang Huang",
-      "Cai-Ming Xiong",
-      "Chien-Sheng Wu"
-     ],
-     "cites": 22,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2604.12352",
-     "title": "MultiDocFusion : Hierarchical and Multimodal Chunking Pipeline for Enhanced RAG on Long Industrial Documents",
-     "url": "https://arxiv.org/abs/2604.12352",
-     "abstract": "RAG-based QA has emerged as a powerful method for processing long industrial documents. However, conventional text chunking approaches often neglect complex and long industrial document structures, causing information loss and reduced answer quality. To address this, we introduce MultiDocFusion, a multimodal chunking pipeline that integrates: (i) detection of document regions using vision-based document parsing, (ii) text extraction from these regions via OCR, (iii) reconstruction of document structure into a hierarchical tree using large language model (LLM)-based document section hierarchical parsing (DSHP-LLM), and (iv) construction of hierarchical chunks through DFS-based grouping.…",
-     "authors": [
-      "J. Shin",
-      "Chanjun Park",
-      "Jeong-Bae Park",
-      "Jae-Hyung Seo",
-      "Heu-Jeoung Lim"
+      "Zhiheng Wang",
+      "Bo Peng",
+      "Lai Wei",
+      "Chaochao Lu"
      ],
      "cites": 21,
      "topics": [
-      "llm",
       "vision"
      ]
     },
     {
-     "id": "2601.02151",
-     "title": "Entropy-Adaptive Fine-Tuning: Resolving Confident Conflicts to Mitigate Forgetting",
-     "url": "https://arxiv.org/abs/2601.02151",
-     "abstract": "Supervised Fine-Tuning (SFT) is the standard paradigm for domain adaptation, yet it frequently incurs the cost of catastrophic forgetting. In sharp contrast, on-policy Reinforcement Learning (RL) effectively preserves general capabilities. We investigate this discrepancy and identify a fundamental distributional gap: while RL aligns with the model's internal belief, SFT forces the model to fit external supervision. This mismatch often manifests as\"Confident Conflicts\"tokens characterized by low probability but low entropy. In these instances, the model is highly confident in its own prediction but is forced to learn a divergent ground truth, triggering destructive gradient updates. To…",
+     "id": "2608.06346",
+     "title": "TRAJDEBUG: Tracing Error Lifecycle to Identify Critical Failures in Long-Horizon Agent Trajectories",
+     "url": "https://arxiv.org/abs/2608.06346",
+     "abstract": "LLM-based agentic systems have shown remarkable capabilities in complex domains, while suffering from cascading errors and difficulty in debugging. Critical error detection aims to locate the earliest error step in a failed trajectory that is responsible for the final failure. However, progress faces two main challenges. First, long trajectories make it difficult to identify individual errors, since the evidence for judging a step may be scattered across distant instructions, observations, and prior context. Second, failed trajectories often contain multiple local errors with different downstream effects, only some of which remain responsible for the final failure. In this work, we propose…",
      "authors": [
-      "Mu-Xi Diao",
-      "Le-Le Yang",
-      "Wu-Xuan Gong",
-      "Yu-Tong Zhang",
-      "Zhong-Hao Yan"
+      "Yunjia Qi",
+      "Ze-Hua Yin",
+      "Xin Shi",
+      "Hao Peng",
+      "Songyuanyi Lu"
      ],
-     "more": 4,
+     "more": 8,
      "cites": 21,
      "topics": [
       "llm"
      ]
-    },
-    {
-     "id": "2606.09426",
-     "title": "WeaveBench: A Long-Horizon, Real-World Benchmark for Computer-Use Agents with Hybrid Interfaces",
-     "url": "https://arxiv.org/abs/2606.09426",
-     "abstract": "Computer-use agents (CUAs) increasingly operate in runtimes that combine visual desktop control, command-line execution, code editing, browsers, and external tools. Existing benchmarks, however, often evaluate these interfaces as separable capabilities, leaving long-horizon cross-interface orchestration under-tested. Thus, we introduce WeaveBench, a long-horizon hybrid-interface benchmark with 114 tasks across 8 real-world work domains, grounded in real user requests and publicly verifiable artifacts. Each task requires agents to combine GUI observations/actions with CLI/code operations within a single trajectory. We evaluate these tasks on a real Ubuntu desktop inside deployed CLI-agent…",
-     "authors": [
-      "Wan-Li Li",
-      "Bo-Wen Zhou",
-      "Yu Yu",
-      "Zhouyun Xu",
-      "Yifan Yang"
-     ],
-     "more": 2,
-     "cites": 21
     },
     {
      "id": "2601.12449",
@@ -772,24 +840,6 @@
      ]
     },
     {
-     "id": "2606.22388",
-     "title": "PlanBench-XL: Evaluating Long-Horizon Planning of LLM Tool-Use Agents in Large-Scale Tool Ecosystems",
-     "url": "https://arxiv.org/abs/2606.22388",
-     "abstract": "LLM agents increasingly operate in large tool ecosystems, where real-world tasks require discovering relevant tools, inferring implicit sub-goals, and adapting to dynamic environments over long horizons. However, existing benchmarks rarely evaluate planning under retrieval-limited tool visibility. To address this gap, we introduce PlanBench-XL, an interactive benchmark of 327 retail tasks over 1,665 tools that tests whether agents can iteratively retrieve usable tools, invoke them to uncover intermediate evidence for subsequent calls toward the final goal. PlanBench-XL further features an optional blocking mechanism that simulates real-world unpredictability through missing, failing, or…",
-     "authors": [
-      "Jia-Yu Liu",
-      "Qi-Han Lin",
-      "Cheng Qian",
-      "Rui Wang",
-      "Emre Can Acikgoz"
-     ],
-     "more": 7,
-     "cites": 20,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
      "id": "2607.02592",
      "title": "H-OPD: Confidence Aware Heterogeneous Multi-Teacher Multimodal On-policy Distillation",
      "url": "https://arxiv.org/abs/2607.02592",
@@ -802,7 +852,7 @@
       "Zi-Yi Wang"
      ],
      "more": 3,
-     "cites": 19,
+     "cites": 20,
      "topics": [
       "vision"
      ]
@@ -818,6 +868,55 @@
       "Yi-Xin Liu",
       "Wang Yu",
       "Shi-Rui Pan"
+     ],
+     "cites": 20,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2605.17873",
+     "title": "HINT-SD: Targeted Hindsight Self-Distillation for Long-Horizon Agents",
+     "url": "https://arxiv.org/abs/2605.17873",
+     "abstract": "Training long-horizon LLM agents with reinforcement learning is challenging because sparse outcome rewards reveal whether a task succeeds, but not which intermediate actions caused the outcome or how they should be corrected. Recent methods alleviate this issue by generating rewards or textual hints from turn-level action-output signals, or by using feedback-conditioned self-distillation. However, generating feedback at every turn is inefficient when many intermediate turns are already successful or neutral, and applying feedback at a fixed or misaligned turn often fails to supervise the actions that contributed to the failure. To bridge this gap, we propose HINT-SD, a targeted…",
+     "authors": [
+      "Woongyeong Yeo",
+      "Yumin Choi",
+      "Taekyung Ki",
+      "S. Hwang"
+     ],
+     "cites": 20,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2606.01317",
+     "title": "SABER: Benchmarking Operational Safety of LLM Coding Agents in Stateful Project Workspaces",
+     "url": "https://arxiv.org/abs/2606.01317",
+     "abstract": "Large language models are increasingly deployed as coding agents, shifting safety from individual responses to action sequences. Existing benchmarks, however, primarily assess whether models refuse unsafe prompts, leaving impacts on stateful workspaces largely unexamined. We present SABER, a benchmark for environment-aware operational safety that places models in realistic agent-style projects and evaluates safety from the final environment state after a sequence of actions. Beyond binary safety-violation reports, SABER categorizes violations by cause, enabling analysis of model-specific safety profiles. Our evaluations show that even the best-performing model has more than a 54% harmful…",
+     "authors": [
+      "Qi Hu",
+      "Yi-Feng Tang",
+      "Qinghua Wang",
+      "Lanyang Zhao",
+      "Peng-Ji Zhang"
+     ],
+     "more": 5,
+     "cites": 20,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2605.27140",
+     "title": "StepOPSD: Step-Aware Online Preference Self-Distillation for Agent Reinforcement Learning",
+     "url": "https://arxiv.org/abs/2605.27140",
+     "abstract": "Reinforcement learning for multi-turn agents suffers from a credit-assignment mismatch: rewards are sparse and trajectory-level, while success often hinges on a few local decisions. Existing online policy distillation (OPD) provides denser token-level supervision, but typically treats heterogeneous agent trajectories as monolithic strings rather than causal interaction units. We present StepOPSD, a post-rollout preference self-distillation framework that takes the agent step as the unit of credit redistribution. StepOPSD decomposes trajectories into action-centered step segments, rescoring them under hindsight-enriched teacher contexts and converting token-level log-probability gaps into…",
+     "authors": [
+      "Yan-Fei Zhang",
+      "Xue-Min Lin",
+      "Cheng-Lin Wu"
      ],
      "cites": 19,
      "topics": [
@@ -843,16 +942,72 @@
      ]
     },
     {
-     "id": "2605.17873",
-     "title": "HINT-SD: Targeted Hindsight Self-Distillation for Long-Horizon Agents",
-     "url": "https://arxiv.org/abs/2605.17873",
-     "abstract": "Training long-horizon LLM agents with reinforcement learning is challenging because sparse outcome rewards reveal whether a task succeeds, but not which intermediate actions caused the outcome or how they should be corrected. Recent methods alleviate this issue by generating rewards or textual hints from turn-level action-output signals, or by using feedback-conditioned self-distillation. However, generating feedback at every turn is inefficient when many intermediate turns are already successful or neutral, and applying feedback at a fixed or misaligned turn often fails to supervise the actions that contributed to the failure. To bridge this gap, we propose HINT-SD, a targeted…",
+     "id": "2606.28436",
+     "title": "Dockerless: Environment-Free Program Verifier for Coding Agents",
+     "url": "https://arxiv.org/abs/2606.28436",
+     "abstract": "Program verifiers play a central role in training coding agents, including selecting trajectories for supervised fine-tuning (SFT) and providing rewards for reinforcement learning (RL). Standard execution-based verification requires running unit tests inside per-repository environments such as Docker images, incurring substantial environment setup costs. We propose Dockerless, an environment-free agentic patch verifier that evaluates generated code patches without executing them. Rather than simply matching candidate patches to references, Dockerless judges patch correctness using evidence gathered through agentic repository exploration. On a verifier evaluation benchmark, Dockerless…",
      "authors": [
-      "Woongyeong Yeo",
-      "Yumin Choi",
-      "Taekyung Ki",
-      "S. Hwang"
+      "Wen-Hao Zeng",
+      "Yu-Ling Shi",
+      "Xiao-Dong Gu",
+      "Chao Hu",
+      "Chao-Fan Wang"
      ],
+     "more": 8,
+     "cites": 18,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2605.13230",
+     "title": "Teacher-Guided Policy Optimization for On-Policy Reasoning Distillation under Large Policy Divergence",
+     "url": "https://arxiv.org/abs/2605.13230",
+     "abstract": "On-policy distillation (OPD) has become a promising paradigm for reasoning-oriented post-training of large language models (LLMs), especially when combined with reinforcement learning from verifiable rewards (RLVR). Existing OPD methods rely on reverse KL (RKL)-based teacher supervision over trajectories sampled from the student policy. However, we identify a critical limitation: under large teacher--student policy divergence, RL-driven exploration often produces trajectories outside the teacher distribution, resulting in uninformative negative feedback. To address this, we propose Teacher-Guided Policy Optimization (TGPO), an on-policy reasoning distillation method that remains effective…",
+     "authors": [
+      "Xin-Yu Liu",
+      "Kechen Jiao",
+      "Chun-Yang Xiao",
+      "Run-Song Zhao",
+      "Junhao Ruan"
+     ],
+     "more": 8,
+     "cites": 18,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2604.13954",
+     "title": "HINTBench: Horizon-agent Intrinsic Non-attack Trajectory Benchmark",
+     "url": "https://arxiv.org/abs/2604.13954",
+     "abstract": "Existing agent-safety evaluation has focused mainly on externally induced risks. Yet agents may still enter unsafe trajectories under benign conditions. We study this complementary but underexplored setting through the lens of \\emph{intrinsic} risk, where intrinsic failures remain latent, propagate across long-horizon execution, and eventually lead to high-consequence outcomes. To evaluate this setting, we introduce \\emph{non-attack intrinsic risk auditing}, a guard-oriented safety evaluation task, and present \\textbf{HINTBench}, a benchmark of 596 agent trajectories, comprising 400 synthetic risky trajectories, 136 synthetic safe trajectories, 30 reconstructed real-world risky…",
+     "authors": [
+      "Jiacheng Wang",
+      "Jin-Chang Hou",
+      "Fabian Wang",
+      "Ping Jian",
+      "Chen-Fu Bao",
+      "Zhong-Hou Lv"
+     ],
+     "cites": 18,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2608.21867",
+     "title": "MemGuard: Persisting Verifier Signals for LLM-Agent Memory Governance",
+     "url": "https://arxiv.org/abs/2608.21867",
+     "abstract": "LLM agents are moving from single-prompt use to long task streams in which reusable memory becomes a core capability for terminal, software-engineering, and web tasks. Such memory is useful only when stored experience remains reliable across hundreds of interactions, but two failure modes break that assumption in practice. The first is unreliable admission: failed trajectories,accidental successes, and misleading observations enter memory because they appear relevant, then mislead later decisions. The second is memory drift: long-running banks accumulate duplicate, stale, and conflicting records that retrieval alone cannot repair. MemGuard's key distinction is to treat verifier output not…",
+     "authors": [
+      "Hao-Yu Wang",
+      "Guang-Yuan Dong",
+      "Liang He",
+      "Zi-Jing Zhang",
+      "Jia-Chen Luo"
+     ],
+     "more": 3,
      "cites": 18,
      "topics": [
       "llm"
@@ -891,15 +1046,16 @@
      "cites": 18
     },
     {
-     "id": "2608.06270",
-     "title": "The Illusion of Visual Tool-Use: A Causal Audit of Thinking with Images",
-     "url": "https://arxiv.org/abs/2608.06270",
-     "abstract": "The\"thinking-with-images\"paradigm equips multimodal LLMs with active visual operations such as crop-and-zoom. However, models using these operations often achieve only marginal or negative gains over direct inference at substantially higher token cost. They may also repeatedly crop irrelevant regions and fail on questions that direct inference answers correctly. We ask whether the returned visual evidence causally affects the answer. To answer this question, we formulate visual tool-use as a causal graph that separates observation-mediated paths from action-induced shortcuts. We then audit it through interventions at the three levels: policy (comparing tool-use with direct inference),…",
+     "id": "2603.01068",
+     "title": "LLaDA-o: An Effective and Length-Adaptive Omni Diffusion Model",
+     "url": "https://arxiv.org/abs/2603.01068",
+     "abstract": "We present \\textbf{LLaDA-o}, an effective and length-adaptive omni diffusion model for multimodal understanding and generation. LLaDA-o is built on a Mixture of Diffusion (MoD) framework that decouples discrete masked diffusion for text understanding and continuous diffusion for visual generation, while coupling them through a shared, simple, and efficient attention backbone that reduces redundant computation for fixed conditions. Building on MoD, we further introduce a data-centric length adaptation strategy that enables flexible-length decoding in multimodal settings without architectural changes. Extensive experiments show that LLaDA-o achieves state-of-the-art performance among…",
      "authors": [
-      "Zhiheng Wang",
-      "Bo Peng",
-      "Lai Wei",
-      "Chaochao Lu"
+      "Ze-Bin You",
+      "Xiao-Lu Zhang",
+      "Jun Zhou",
+      "Chong-Xuan Li",
+      "Ji-Rong Wen"
      ],
      "cites": 18,
      "topics": [
@@ -907,51 +1063,46 @@
      ]
     },
     {
-     "id": "2605.27140",
-     "title": "StepOPSD: Step-Aware Online Preference Self-Distillation for Agent Reinforcement Learning",
-     "url": "https://arxiv.org/abs/2605.27140",
-     "abstract": "Reinforcement learning for multi-turn agents suffers from a credit-assignment mismatch: rewards are sparse and trajectory-level, while success often hinges on a few local decisions. Existing online policy distillation (OPD) provides denser token-level supervision, but typically treats heterogeneous agent trajectories as monolithic strings rather than causal interaction units. We present StepOPSD, a post-rollout preference self-distillation framework that takes the agent step as the unit of credit redistribution. StepOPSD decomposes trajectories into action-centered step segments, rescoring them under hindsight-enriched teacher contexts and converting token-level log-probability gaps into…",
+     "id": "2603.16138",
+     "title": "Answer Bubbles: Information Exposure in AI-Mediated Search",
+     "url": "https://arxiv.org/abs/2603.16138",
+     "abstract": "Generative search systems are increasingly replacing link-based retrieval with AI-generated summaries, yet little is known about how these systems differ in sources, language, and fidelity to cited material. We examine responses to 11,000 real search queries across five systems---vanilla GPT, Search GPT, Perplexity Search with Grok, Google AI Overviews, and traditional Google Search---at three levels: source diversity, linguistic characterization of the generated summary, and source-summary fidelity. We find that generative search systems exhibit significant \\textit{source-selection} biases in their citations, favoring certain sources over others. Incorporating search also selectively…",
      "authors": [
-      "Yan-Fei Zhang",
-      "Xue-Min Lin",
-      "Cheng-Lin Wu"
+      "Michelle Huang",
+      "Agam Goyal",
+      "Koustuv Saha",
+      "Eshwar Chandrasekharan"
      ],
-     "cites": 18,
-     "topics": [
-      "llm"
-     ]
+     "cites": 18
     },
     {
-     "id": "2606.28436",
-     "title": "Dockerless: Environment-Free Program Verifier for Coding Agents",
-     "url": "https://arxiv.org/abs/2606.28436",
-     "abstract": "Program verifiers play a central role in training coding agents, including selecting trajectories for supervised fine-tuning (SFT) and providing rewards for reinforcement learning (RL). Standard execution-based verification requires running unit tests inside per-repository environments such as Docker images, incurring substantial environment setup costs. We propose Dockerless, an environment-free agentic patch verifier that evaluates generated code patches without executing them. Rather than simply matching candidate patches to references, Dockerless judges patch correctness using evidence gathered through agentic repository exploration. On a verifier evaluation benchmark, Dockerless…",
+     "id": "2605.26797",
+     "title": "Latent Recurrent Transformer: Architecture Exploration, Training Strategies, and Scaling Behavior",
+     "url": "https://arxiv.org/abs/2605.26797",
+     "abstract": "We study Latent Recurrent Transformer (LRT), a lightweight augmentation of autoregressive transformers that reuses a high-level source-layer hidden state from the previous token as recurrent memory for the next token. Because this state is already computed during ordinary decoding, LRT introduces a cross-token, cross-layer latent pathway while preserving the standard attention mechanism, KV-cache interface, and one model forward per generated token. To pretrain this recurrence without sequentially unrolling the full sequence, we introduce interleaved parallel training: one full-sequence initialization forward constructs a shared buffer, followed by sequential refinement of disjoint position…",
      "authors": [
-      "Wen-Hao Zeng",
-      "Yu-Ling Shi",
-      "Xiao-Dong Gu",
-      "Chao Hu",
-      "Chao-Fan Wang"
+      "Ze-Yi Huang",
+      "Xue-Hai He",
+      "Liliang Ren",
+      "Yiping Wang",
+      "Bao-Lin Peng"
      ],
-     "more": 8,
-     "cites": 17,
-     "topics": [
-      "llm"
-     ]
+     "more": 6,
+     "cites": 18
     },
     {
-     "id": "2605.13230",
-     "title": "Teacher-Guided Policy Optimization for On-Policy Reasoning Distillation under Large Policy Divergence",
-     "url": "https://arxiv.org/abs/2605.13230",
-     "abstract": "On-policy distillation (OPD) has become a promising paradigm for reasoning-oriented post-training of large language models (LLMs), especially when combined with reinforcement learning from verifiable rewards (RLVR). Existing OPD methods rely on reverse KL (RKL)-based teacher supervision over trajectories sampled from the student policy. However, we identify a critical limitation: under large teacher--student policy divergence, RL-driven exploration often produces trajectories outside the teacher distribution, resulting in uninformative negative feedback. To address this, we propose Teacher-Guided Policy Optimization (TGPO), an on-policy reasoning distillation method that remains effective…",
+     "id": "2601.19290",
+     "title": "MetaGen: Self-Evolving Roles and Topologies for Multi-Agent LLM Reasoning",
+     "url": "https://arxiv.org/abs/2601.19290",
+     "abstract": "Large language models are increasingly deployed as multi-agent systems, where specialized roles communicate and collaborate through structured interactions to solve complex tasks that often exceed the capacity of a single agent. However, most existing systems still rely on a fixed role library and an execution-frozen interaction topology, a rigid design choice that frequently leads to task mismatch, prevents timely adaptation when new evidence emerges during reasoning, and further inflates inference cost. We introduce MetaGen, a training-free framework that adapts both the role space and the collaboration topology at inference time, without updating base model weights. MetaGen generates and…",
      "authors": [
-      "Xin-Yu Liu",
-      "Kechen Jiao",
-      "Chun-Yang Xiao",
-      "Run-Song Zhao",
-      "Junhao Ruan"
+      "Yimeng Wang",
+      "Jia-Xing Zhao",
+      "Hong Xie",
+      "He Ma",
+      "Yu-Zhen Lei"
      ],
-     "more": 8,
+     "more": 4,
      "cites": 17,
      "topics": [
       "llm"
@@ -976,38 +1127,19 @@
      ]
     },
     {
-     "id": "2609.04434",
-     "title": "What Attention Recalls and Recurrence Controls in Hybrid Language Models",
-     "url": "https://arxiv.org/abs/2609.04434",
-     "abstract": "Hybrid language models combine attention with a fixed-size recurrent state, but the role of each channel remains unclear. We introduce two cache-level interventions. Split-prefill keeps only the KV cache or only the recurrent state from a prefilled context, then generates an answer. State-swap pairs the KV cache from one context with the recurrent state from another in a single forward pass. On Qwen3.5 and Falcon-H1, the two channels split sharply by function. Exact retrieval survives only through attention (64-98% of full accuracy) and collapses to zero through recurrence. Output language and persona reverse the pattern: both survive recurrence (70-80% and 3-5x) while KV-only drops to ~1%…",
+     "id": "2601.18467",
+     "title": "OffSeeker: Online Reinforcement Learning Is Not All You Need for Deep Research Agents",
+     "url": "https://arxiv.org/abs/2601.18467",
+     "abstract": "Deep research agents have shown remarkable potential in handling long-horizon tasks. However, state-of-the-art performance typically relies on online reinforcement learning (RL), which is financially expensive due to extensive API calls. While offline training offers a more efficient alternative, its progress is hindered by the scarcity of high-quality research trajectories. In this paper, we demonstrate that expensive online reinforcement learning is not all you need to build powerful research agents. To bridge this gap, we introduce a fully open-source suite designed for effective offline training. Our core contributions include DeepForge, a ready-to-use task synthesis framework that…",
      "authors": [
-      "Kirill Afendulev",
-      "Alexey Dontsov",
-      "Elena Tutubalina",
-      "A. Korznikov"
+      "Yu-Hang Zhou",
+      "Kai Zheng",
+      "Qi-Guang Chen",
+      "Meng-Kang Hu",
+      "Qingfeng Sun"
      ],
-     "cites": 17,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2608.06346",
-     "title": "TRAJDEBUG: Tracing Error Lifecycle to Identify Critical Failures in Long-Horizon Agent Trajectories",
-     "url": "https://arxiv.org/abs/2608.06346",
-     "abstract": "LLM-based agentic systems have shown remarkable capabilities in complex domains, while suffering from cascading errors and difficulty in debugging. Critical error detection aims to locate the earliest error step in a failed trajectory that is responsible for the final failure. However, progress faces two main challenges. First, long trajectories make it difficult to identify individual errors, since the evidence for judging a step may be scattered across distant instructions, observations, and prior context. Second, failed trajectories often contain multiple local errors with different downstream effects, only some of which remain responsible for the final failure. In this work, we propose…",
-     "authors": [
-      "Yunjia Qi",
-      "Ze-Hua Yin",
-      "Xin Shi",
-      "Hao Peng",
-      "Songyuanyi Lu"
-     ],
-     "more": 8,
-     "cites": 17,
-     "topics": [
-      "llm"
-     ]
+     "more": 2,
+     "cites": 17
     },
     {
      "id": "2601.08654",
@@ -1026,6 +1158,21 @@
      "topics": [
       "llm"
      ]
+    },
+    {
+     "id": "2601.07348",
+     "title": "Controlled Self-Evolution for Algorithmic Code Optimization",
+     "url": "https://arxiv.org/abs/2601.07348",
+     "abstract": "Self-evolution methods enhance code generation through iterative\"generate-verify-refine\"cycles, yet existing approaches suffer from low exploration efficiency, failing to discover solutions with superior complexity within limited budgets. This inefficiency stems from initialization bias trapping evolution in poor solution regions, uncontrolled stochastic operations lacking feedback guidance, and insufficient experience utilization across tasks. To address these bottlenecks, we propose Controlled Self-Evolution (CSE), which consists of three key components. Diversified Planning Initialization generates structurally distinct algorithmic strategies for broad solution space coverage. Genetic…",
+     "authors": [
+      "Tu Hu",
+      "Rong-Hao Chen",
+      "Shuo Zhang",
+      "Rui Xu",
+      "Jiang-Hao Yin"
+     ],
+     "more": 8,
+     "cites": 17
     },
     {
      "id": "2606.23181",
@@ -1061,37 +1208,37 @@
      ]
     },
     {
-     "id": "2606.01317",
-     "title": "SABER: Benchmarking Operational Safety of LLM Coding Agents in Stateful Project Workspaces",
-     "url": "https://arxiv.org/abs/2606.01317",
-     "abstract": "Large language models are increasingly deployed as coding agents, shifting safety from individual responses to action sequences. Existing benchmarks, however, primarily assess whether models refuse unsafe prompts, leaving impacts on stateful workspaces largely unexamined. We present SABER, a benchmark for environment-aware operational safety that places models in realistic agent-style projects and evaluates safety from the final environment state after a sequence of actions. Beyond binary safety-violation reports, SABER categorizes violations by cause, enabling analysis of model-specific safety profiles. Our evaluations show that even the best-performing model has more than a 54% harmful…",
+     "id": "2607.02606",
+     "title": "ChainSWE: Benchmarking Coding Agents on Multi-Bug Software Maintenance",
+     "url": "https://arxiv.org/abs/2607.02606",
+     "abstract": "Language model (LM) agents are increasingly deployed to maintain codebases over extended periods, fixing streams of related defects while carrying context from one fix to the next. Yet existing software engineering (SWE) benchmarks evaluate models one bug at a time: the repository is reset, the codebase is re-read, and a single self-contained issue is graded in isolation. This setting collapses a continuous maintenance workflow into a series of independent sessions, ignoring the cumulative dependencies that make real-world bug fixing challenging. To bridge this gap, we introduce ChainSWE, the first benchmark for evaluating agents on sequential, dependent bug fixes within a shared codebase.…",
      "authors": [
-      "Qi Hu",
-      "Yi-Feng Tang",
-      "Qinghua Wang",
-      "Lanyang Zhao",
-      "Peng-Ji Zhang"
+      "Qi-Rui Jin",
+      "Ling-Ching Tung",
+      "Kenan Karina Li",
+      "Qi Shi",
+      "Yu-Shi She"
      ],
-     "more": 5,
-     "cites": 17,
+     "more": 10,
+     "cites": 16,
      "topics": [
       "llm"
      ]
     },
     {
-     "id": "2605.26797",
-     "title": "Latent Recurrent Transformer: Architecture Exploration, Training Strategies, and Scaling Behavior",
-     "url": "https://arxiv.org/abs/2605.26797",
-     "abstract": "We study Latent Recurrent Transformer (LRT), a lightweight augmentation of autoregressive transformers that reuses a high-level source-layer hidden state from the previous token as recurrent memory for the next token. Because this state is already computed during ordinary decoding, LRT introduces a cross-token, cross-layer latent pathway while preserving the standard attention mechanism, KV-cache interface, and one model forward per generated token. To pretrain this recurrence without sequentially unrolling the full sequence, we introduce interleaved parallel training: one full-sequence initialization forward constructs a shared buffer, followed by sequential refinement of disjoint position…",
+     "id": "2603.18507",
+     "title": "Expert Personas Improve LLM Alignment but Damage Accuracy: Bootstrapping Intent-Based Persona Routing with PRISM",
+     "url": "https://arxiv.org/abs/2603.18507",
+     "abstract": "Persona prompting can steer LLM generation towards a domain-specific tone and pattern. This behavior enables use cases in multi-agent systems where diverse interactions are crucial and human-centered tasks require high-level human alignment. Prior works provide mixed opinions on their utility: some report performance gains when using expert personas for certain domains and their contribution to data diversity in synthetic data creation, while others find near-zero or negative impact on general utility. To fully leverage the benefits of the LLM persona and avoid its harmfulness, a more comprehensive investigation of the mechanism is crucial. In this work, we study how model optimization,…",
      "authors": [
-      "Ze-Yi Huang",
-      "Xue-Hai He",
-      "Liliang Ren",
-      "Yiping Wang",
-      "Bao-Lin Peng"
+      "Zizhao Hu",
+      "Mohammad Rostami",
+      "Jesse Thomason"
      ],
-     "more": 6,
-     "cites": 17
+     "cites": 16,
+     "topics": [
+      "llm"
+     ]
     },
     {
      "id": "2601.06789",
@@ -1112,65 +1259,22 @@
      ]
     },
     {
-     "id": "2601.19290",
-     "title": "MetaGen: Self-Evolving Roles and Topologies for Multi-Agent LLM Reasoning",
-     "url": "https://arxiv.org/abs/2601.19290",
-     "abstract": "Large language models are increasingly deployed as multi-agent systems, where specialized roles communicate and collaborate through structured interactions to solve complex tasks that often exceed the capacity of a single agent. However, most existing systems still rely on a fixed role library and an execution-frozen interaction topology, a rigid design choice that frequently leads to task mismatch, prevents timely adaptation when new evidence emerges during reasoning, and further inflates inference cost. We introduce MetaGen, a training-free framework that adapts both the role space and the collaboration topology at inference time, without updating base model weights. MetaGen generates and…",
+     "id": "2606.07436",
+     "title": "Skill-3D: Evolving Scene-Aware Skills for Agentic 3D Spatial Reasoning",
+     "url": "https://arxiv.org/abs/2606.07436",
+     "abstract": "This paper explores agentic 3D spatial understanding, i.e., MLLM agents performing 3D reasoning through tool use. Existing methods often misuse tools and exhibit biased tool preferences under 3D scenarios, leaving the agentic paradigm with only marginal gains over non-agentic strategies. We reveal that 3D spatial reasoning tasks are heterogeneous across scenes, while these agents apply a uniform tool-use strategy to all scenes rather than selecting tools according to the specific scene and task. To address this, we propose Skill-3D, a framework that learns self-evolving scene-aware skills. Specifically, Skill-3D identifies the task scene and records the agent's tool-use trajectory into a…",
      "authors": [
-      "Yimeng Wang",
-      "Jia-Xing Zhao",
-      "Hong Xie",
-      "He Ma",
-      "Yu-Zhen Lei"
+      "Hao-Yu Li",
+      "Zheng-Dong Hu",
+      "Jun Wang",
+      "He-He Fan",
+      "Yi Yang"
      ],
-     "more": 4,
      "cites": 16,
      "topics": [
-      "llm"
+      "llm",
+      "vision"
      ]
-    },
-    {
-     "id": "2603.16138",
-     "title": "Answer Bubbles: Information Exposure in AI-Mediated Search",
-     "url": "https://arxiv.org/abs/2603.16138",
-     "abstract": "Generative search systems are increasingly replacing link-based retrieval with AI-generated summaries, yet little is known about how these systems differ in sources, language, and fidelity to cited material. We examine responses to 11,000 real search queries across five systems---vanilla GPT, Search GPT, Perplexity Search with Grok, Google AI Overviews, and traditional Google Search---at three levels: source diversity, linguistic characterization of the generated summary, and source-summary fidelity. We find that generative search systems exhibit significant \\textit{source-selection} biases in their citations, favoring certain sources over others. Incorporating search also selectively…",
-     "authors": [
-      "Michelle Huang",
-      "Agam Goyal",
-      "Koustuv Saha",
-      "Eshwar Chandrasekharan"
-     ],
-     "cites": 16
-    },
-    {
-     "id": "2601.18467",
-     "title": "OffSeeker: Online Reinforcement Learning Is Not All You Need for Deep Research Agents",
-     "url": "https://arxiv.org/abs/2601.18467",
-     "abstract": "Deep research agents have shown remarkable potential in handling long-horizon tasks. However, state-of-the-art performance typically relies on online reinforcement learning (RL), which is financially expensive due to extensive API calls. While offline training offers a more efficient alternative, its progress is hindered by the scarcity of high-quality research trajectories. In this paper, we demonstrate that expensive online reinforcement learning is not all you need to build powerful research agents. To bridge this gap, we introduce a fully open-source suite designed for effective offline training. Our core contributions include DeepForge, a ready-to-use task synthesis framework that…",
-     "authors": [
-      "Yu-Hang Zhou",
-      "Kai Zheng",
-      "Qi-Guang Chen",
-      "Meng-Kang Hu",
-      "Qingfeng Sun"
-     ],
-     "more": 2,
-     "cites": 16
-    },
-    {
-     "id": "2601.07348",
-     "title": "Controlled Self-Evolution for Algorithmic Code Optimization",
-     "url": "https://arxiv.org/abs/2601.07348",
-     "abstract": "Self-evolution methods enhance code generation through iterative\"generate-verify-refine\"cycles, yet existing approaches suffer from low exploration efficiency, failing to discover solutions with superior complexity within limited budgets. This inefficiency stems from initialization bias trapping evolution in poor solution regions, uncontrolled stochastic operations lacking feedback guidance, and insufficient experience utilization across tasks. To address these bottlenecks, we propose Controlled Self-Evolution (CSE), which consists of three key components. Diversified Planning Initialization generates structurally distinct algorithmic strategies for broad solution space coverage. Genetic…",
-     "authors": [
-      "Tu Hu",
-      "Rong-Hao Chen",
-      "Shuo Zhang",
-      "Rui Xu",
-      "Jiang-Hao Yin"
-     ],
-     "more": 8,
-     "cites": 16
     },
     {
      "id": "2605.14712",
@@ -1192,6 +1296,23 @@
      ]
     },
     {
+     "id": "2601.20055",
+     "title": "VERGE: Formal Refinement and Guidance Engine for Verifiable LLM Reasoning",
+     "url": "https://arxiv.org/abs/2601.20055",
+     "abstract": "Despite the syntactic fluency of Large Language Models (LLMs), ensuring their logical correctness in high-stakes domains remains a fundamental challenge. We present a neurosymbolic framework that combines LLMs with SMT solvers to produce verification-guided answers through iterative refinement. Our approach decomposes LLM outputs into atomic claims, autoformalizes them into first-order logic, and verifies their logical consistency using automated theorem proving. We introduce three key innovations: (1) multi-model consensus via formal semantic equivalence checking to ensure logic-level alignment between candidates, eliminating the syntactic bias of surface-form metrics, (2) semantic routing…",
+     "authors": [
+      "Vikash Singh",
+      "Darion Cassel",
+      "Nathaniel Weir",
+      "Nick Feng",
+      "Sam Bayless"
+     ],
+     "cites": 16,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
      "id": "2603.19423",
      "title": "The Autonomy Tax: Defense Training Breaks LLM Agents",
      "url": "https://arxiv.org/abs/2603.19423",
@@ -1201,6 +1322,35 @@
       "Yue Zhao"
      ],
      "cites": 16,
+     "topics": [
+      "llm"
+     ]
+    },
+    {
+     "id": "2606.12689",
+     "title": "Observable Patterns Are Not Explanations: A Causal-Geometric Analysis of Latent Reasoning Models",
+     "url": "https://arxiv.org/abs/2606.12689",
+     "abstract": "Latent reasoning models (LRMs) replace explicit chain-of-thought with continuous thoughts. Recent work treats observable latent-state patterns, such as BFS-like frontiers and decodable arithmetic computation, as evidence for internal reasoning mechanisms. Evaluating two LRMs (Coconut and CODI) against controls lacking the proposed recurrence or curriculum, we find these patterns also appear in the controls and do not consistently affect behavior. Causal interventions reveal that latent-thought utilization is not binary but graded, scaling with a thought's causal effect on model behavior. Geometric analyses reveal this effect concentrates in low-dimensional subspaces whose step-wise geometry…",
+     "authors": [
+      "Darpan Aswal",
+      "Thomas Palmeira Ferraz",
+      "Yong-Xin Zhou",
+      "Maxime Peyrard"
+     ],
+     "cites": 15
+    },
+    {
+     "id": "2604.15701",
+     "title": "Improving Reasoning Capabilities in Small Models through Mixture-of-layers Distillation with Stepwise Attention on Key Information",
+     "url": "https://arxiv.org/abs/2604.15701",
+     "abstract": "The significant computational demands of large language models have increased interest in distilling reasoning abilities into smaller models via Chain-of-Thought (CoT) distillation. Current CoT distillation methods mainly focus on transferring teacher-generated rationales for complex reasoning to student models. However, they do not adequately explore teachers'dynamic attention toward critical information during reasoning. We find that language models exhibit progressive attention shifts towards key information during reasoning, which implies essential clues for drawing conclusions. Building on this observation and analysis, we introduce a novel CoT distillation framework that transfers the…",
+     "authors": [
+      "Yao Chen",
+      "Jiawei Sheng",
+      "Wen-Yuan Zhang",
+      "Tingwen Liu"
+     ],
+     "cites": 15,
      "topics": [
       "llm"
      ]
@@ -1219,1538 +1369,6 @@
      ],
      "more": 4,
      "cites": 15,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2604.13954",
-     "title": "HINTBench: Horizon-agent Intrinsic Non-attack Trajectory Benchmark",
-     "url": "https://arxiv.org/abs/2604.13954",
-     "abstract": "Existing agent-safety evaluation has focused mainly on externally induced risks. Yet agents may still enter unsafe trajectories under benign conditions. We study this complementary but underexplored setting through the lens of \\emph{intrinsic} risk, where intrinsic failures remain latent, propagate across long-horizon execution, and eventually lead to high-consequence outcomes. To evaluate this setting, we introduce \\emph{non-attack intrinsic risk auditing}, a guard-oriented safety evaluation task, and present \\textbf{HINTBench}, a benchmark of 596 agent trajectories, comprising 400 synthetic risky trajectories, 136 synthetic safe trajectories, 30 reconstructed real-world risky…",
-     "authors": [
-      "Jiacheng Wang",
-      "Jin-Chang Hou",
-      "Fabian Wang",
-      "Ping Jian",
-      "Chen-Fu Bao",
-      "Zhong-Hou Lv"
-     ],
-     "cites": 15,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2608.21867",
-     "title": "MemGuard: Persisting Verifier Signals for LLM-Agent Memory Governance",
-     "url": "https://arxiv.org/abs/2608.21867",
-     "abstract": "LLM agents are moving from single-prompt use to long task streams in which reusable memory becomes a core capability for terminal, software-engineering, and web tasks. Such memory is useful only when stored experience remains reliable across hundreds of interactions, but two failure modes break that assumption in practice. The first is unreliable admission: failed trajectories,accidental successes, and misleading observations enter memory because they appear relevant, then mislead later decisions. The second is memory drift: long-running banks accumulate duplicate, stale, and conflicting records that retrieval alone cannot repair. MemGuard's key distinction is to treat verifier output not…",
-     "authors": [
-      "Hao-Yu Wang",
-      "Guang-Yuan Dong",
-      "Liang He",
-      "Zi-Jing Zhang",
-      "Jia-Chen Luo"
-     ],
-     "more": 3,
-     "cites": 15,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2603.18507",
-     "title": "Expert Personas Improve LLM Alignment but Damage Accuracy: Bootstrapping Intent-Based Persona Routing with PRISM",
-     "url": "https://arxiv.org/abs/2603.18507",
-     "abstract": "Persona prompting can steer LLM generation towards a domain-specific tone and pattern. This behavior enables use cases in multi-agent systems where diverse interactions are crucial and human-centered tasks require high-level human alignment. Prior works provide mixed opinions on their utility: some report performance gains when using expert personas for certain domains and their contribution to data diversity in synthetic data creation, while others find near-zero or negative impact on general utility. To fully leverage the benefits of the LLM persona and avoid its harmfulness, a more comprehensive investigation of the mechanism is crucial. In this work, we study how model optimization,…",
-     "authors": [
-      "Zizhao Hu",
-      "Mohammad Rostami",
-      "Jesse Thomason"
-     ],
-     "cites": 15,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2603.01068",
-     "title": "LLaDA-o: An Effective and Length-Adaptive Omni Diffusion Model",
-     "url": "https://arxiv.org/abs/2603.01068",
-     "abstract": "We present \\textbf{LLaDA-o}, an effective and length-adaptive omni diffusion model for multimodal understanding and generation. LLaDA-o is built on a Mixture of Diffusion (MoD) framework that decouples discrete masked diffusion for text understanding and continuous diffusion for visual generation, while coupling them through a shared, simple, and efficient attention backbone that reduces redundant computation for fixed conditions. Building on MoD, we further introduce a data-centric length adaptation strategy that enables flexible-length decoding in multimodal settings without architectural changes. Extensive experiments show that LLaDA-o achieves state-of-the-art performance among…",
-     "authors": [
-      "Ze-Bin You",
-      "Xiao-Lu Zhang",
-      "Jun Zhou",
-      "Chong-Xuan Li",
-      "Ji-Rong Wen"
-     ],
-     "cites": 15,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2605.12483",
-     "title": "Beyond GRPO and On-Policy Distillation: An Empirical Sparse-to-Dense Reward Principle for Language-Model Post-Training",
-     "url": "https://arxiv.org/abs/2605.12483",
-     "abstract": "In settings where labeled verifiable training data is the binding constraint, each checked example should be allocated to the model and reward density where it is most informative. We identify a reward-density principle: sparse sequence-level reward is most useful on models that can explore and discover better behavior, while dense token-level teacher supervision is better suited for compressing that behavior into a smaller deployment model; accordingly, scarce labeled data should be used upstream on the strongest available teacher, then transferred downstream as dense supervision. We evaluate this rule through a four-stage workflow:teacher RL, forward-KL warmup, on-policy distillation,…",
-     "authors": [
-      "Yuanda Xu",
-      "He-Jian Sang",
-      "Zheng-Ze Zhou",
-      "Ran He",
-      "Zhi-Peng Wang",
-      "Alborz Geramifard"
-     ],
-     "cites": 15,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2603.04191",
-     "title": "Towards Natural Personalization: Evaluating Long-Horizon Preference Following in Personalized User-LLM Interactions",
-     "url": "https://arxiv.org/abs/2603.04191",
-     "abstract": "Large Language Models (LLMs) are increasingly serving as personal assistants, where users may share individual preferences over extended interactions. However, assessing how well LLMs can follow these preferences in natural, long-term situations remains underexplored. This work proposes RealPref, a benchmark for evaluating natural preference-following in personalized user-LLM interactions. RealPref features 100 synthetic user profiles, 1300 personalized preferences, 4 types of preference expression (from explicit to implicit), and long-horizon interaction histories. It explored three types of test tasks (multiple-choice, true-or-false, and open-ended), with granular rubrics for…",
-     "authors": [
-      "Qian-Yu Guo",
-      "Yi-Bo Li",
-      "Yue Liu",
-      "Bryan Hooi"
-     ],
-     "cites": 14,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2604.15701",
-     "title": "Improving Reasoning Capabilities in Small Models through Mixture-of-layers Distillation with Stepwise Attention on Key Information",
-     "url": "https://arxiv.org/abs/2604.15701",
-     "abstract": "The significant computational demands of large language models have increased interest in distilling reasoning abilities into smaller models via Chain-of-Thought (CoT) distillation. Current CoT distillation methods mainly focus on transferring teacher-generated rationales for complex reasoning to student models. However, they do not adequately explore teachers'dynamic attention toward critical information during reasoning. We find that language models exhibit progressive attention shifts towards key information during reasoning, which implies essential clues for drawing conclusions. Building on this observation and analysis, we introduce a novel CoT distillation framework that transfers the…",
-     "authors": [
-      "Yao Chen",
-      "Jiawei Sheng",
-      "Wen-Yuan Zhang",
-      "Tingwen Liu"
-     ],
-     "cites": 14,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2607.02606",
-     "title": "ChainSWE: Benchmarking Coding Agents on Multi-Bug Software Maintenance",
-     "url": "https://arxiv.org/abs/2607.02606",
-     "abstract": "Language model (LM) agents are increasingly deployed to maintain codebases over extended periods, fixing streams of related defects while carrying context from one fix to the next. Yet existing software engineering (SWE) benchmarks evaluate models one bug at a time: the repository is reset, the codebase is re-read, and a single self-contained issue is graded in isolation. This setting collapses a continuous maintenance workflow into a series of independent sessions, ignoring the cumulative dependencies that make real-world bug fixing challenging. To bridge this gap, we introduce ChainSWE, the first benchmark for evaluating agents on sequential, dependent bug fixes within a shared codebase.…",
-     "authors": [
-      "Qi-Rui Jin",
-      "Ling-Ching Tung",
-      "Kenan Karina Li",
-      "Qi Shi",
-      "Yu-Shi She"
-     ],
-     "more": 10,
-     "cites": 14,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2601.20339",
-     "title": "Improving Diffusion Language Model Decoding through Joint Search in Generation Order and Token Space",
-     "url": "https://arxiv.org/abs/2601.20339",
-     "abstract": "Diffusion Language Models (DLMs) offer order-agnostic generation that can explore many possible decoding trajectories. However, current decoding methods commit to a single trajectory, limiting exploration in trajectory space. We introduce Order-Token Search to explore this space through jointly searching over generation order and token values. Its core is a likelihood estimator that scores denoising actions, enabling stable pruning and efficient exploration of diverse trajectories. Across mathematical reasoning and coding benchmarks, Order-Token Search consistently outperforms baselines on GSM8K, MATH500, Countdown, and HumanEval (3.1%, 3.8%, 7.9%, and 6.8% absolute over backbone), matching…",
-     "authors": [
-      "Yang-Yi Shen",
-      "Tianjian Feng",
-      "Jiaqi Han",
-      "Wen Wang",
-      "Tianlang Chen"
-     ],
-     "more": 3,
-     "cites": 14,
-     "topics": [
-      "llm"
-     ]
-    }
-   ]
-  },
-  {
-   "year": 2025,
-   "known": 3437,
-   "from_arxiv": 0,
-   "papers": [
-    {
-     "id": "2501.19393",
-     "title": "s1: Simple test-time scaling",
-     "url": "https://arxiv.org/abs/2501.19393",
-     "abstract": "Test-time scaling is a promising new approach to language modeling that uses extra test-time compute to improve performance. Recently, OpenAI's o1 model showed this capability but did not publicly share its methodology, leading to many replication efforts. We seek the simplest approach to achieve test-time scaling and strong reasoning performance. First, we curate a small dataset s1K of 1,000 questions paired with reasoning traces relying on three criteria we validate through ablations: difficulty, diversity, and quality. Second, we develop budget forcing to control test-time compute by forcefully terminating the model's thinking process or lengthening it by appending\"Wait\"multiple times to…",
-     "authors": [
-      "Niklas Muennighoff",
-      "Zitong Yang",
-      "Wei-Jia Shi",
-      "Xiang Lisa Li",
-      "Fei-Fei Li"
-     ],
-     "more": 5,
-     "cites": 1801,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2501.04227",
-     "title": "Agent Laboratory: Using LLM Agents as Research Assistants",
-     "url": "https://arxiv.org/abs/2501.04227",
-     "abstract": "Historically, scientific discovery has been a lengthy and costly process, demanding substantial time and resources from initial conception to final results. To accelerate scientific discovery, reduce research costs, and improve research quality, we introduce Agent Laboratory, an autonomous LLM-based framework capable of completing the entire research process. This framework accepts a human-provided research idea and progresses through three stages--literature review, experimentation, and report writing to produce comprehensive research outputs, including a code repository and a research report, while enabling users to provide feedback and guidance at each stage. We deploy Agent Laboratory…",
-     "authors": [
-      "Samuel Schmidgall",
-      "Yu-Sheng Su",
-      "Ze Wang",
-      "Xi-Meng Sun",
-      "Jia-Lian Wu"
-     ],
-     "more": 5,
-     "cites": 683,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2501.05366",
-     "title": "Search-o1: Agentic Search-Enhanced Large Reasoning Models",
-     "url": "https://arxiv.org/abs/2501.05366",
-     "abstract": "Large reasoning models (LRMs) like OpenAI-o1 have demonstrated impressive long stepwise reasoning capabilities through large-scale reinforcement learning. However, their extended reasoning processes often suffer from knowledge insufficiency, leading to frequent uncertainties and potential errors. To address this limitation, we introduce \\textbf{Search-o1}, a framework that enhances LRMs with an agentic retrieval-augmented generation (RAG) mechanism and a Reason-in-Documents module for refining retrieved documents. Search-o1 integrates an agentic search workflow into the reasoning process, enabling dynamic retrieval of external knowledge when LRMs encounter uncertain knowledge points.…",
-     "authors": [
-      "Xiaoxi Li",
-      "Guan-Ting Dong",
-      "Jiajie Jin",
-      "Yu-Yao Zhang",
-      "Yu-Jia Zhou"
-     ],
-     "more": 3,
-     "cites": 525,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.21074",
-     "title": "CODI: Compressing Chain-of-Thought into Continuous Space via Self-Distillation",
-     "url": "https://arxiv.org/abs/2502.21074",
-     "abstract": "Chain-of-Thought (CoT) reasoning enhances Large Language Models (LLMs) by encouraging step-by-step reasoning in natural language. However, leveraging a latent continuous space for reasoning may offer benefits in terms of both efficiency and robustness. Prior implicit CoT methods attempt to bypass language completely by reasoning in continuous space but have consistently underperformed compared to the standard explicit CoT approach. We introduce CODI (Continuous Chain-of-Thought via Self-Distillation), a novel training framework that effectively compresses natural language CoT into continuous space. CODI jointly trains a teacher task (Explicit CoT) and a student task (Implicit CoT),…",
-     "authors": [
-      "Zhenyi Shen",
-      "Hanqi Yan",
-      "Linhai Zhang",
-      "Zhanghao Hu",
-      "Ya-Li Du",
-      "Yu-Lan He"
-     ],
-     "cites": 348,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2504.03160",
-     "title": "DeepResearcher: Scaling Deep Research via Reinforcement Learning in Real-world Environments",
-     "url": "https://arxiv.org/abs/2504.03160",
-     "abstract": "Large Language Models (LLMs) equipped with web search capabilities have demonstrated impressive potential for deep research tasks. However, current approaches predominantly rely on either manually engineered prompts (prompt engineering-based) with brittle performance or reinforcement learning within controlled Retrieval-Augmented Generation (RAG) environments (RAG-based) that fail to capture the complexities of real-world interaction. In this paper, we introduce DeepResearcher, the first comprehensive framework for end-to-end training of LLM-based deep research agents through scaling reinforcement learning (RL) in real-world environments with authentic web search interactions. Unlike…",
-     "authors": [
-      "Yu-Xiang Zheng",
-      "Da-Yuan Fu",
-      "Xiang-Kun Hu",
-      "Xiao-Jie Cai",
-      "Lyumanshan Ye"
-     ],
-     "more": 2,
-     "cites": 338,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.12067",
-     "title": "TokenSkip: Controllable Chain-of-Thought Compression in LLMs",
-     "url": "https://arxiv.org/abs/2502.12067",
-     "abstract": "Chain-of-Thought (CoT) has been proven effective in enhancing the reasoning capabilities of large language models (LLMs). Recent advancements, such as OpenAI's o1 and DeepSeek-R1, suggest that scaling up the length of CoT sequences during inference could further boost LLM reasoning performance. However, due to the autoregressive nature of LLM decoding, longer CoT outputs lead to a linear increase in inference latency, adversely affecting user experience, particularly when the CoT exceeds 10,000 tokens. To address this limitation, we analyze the semantic importance of tokens within CoT outputs and reveal that their contributions to reasoning vary. Building on this insight, we propose…",
-     "authors": [
-      "He-Ming Xia",
-      "Chak Tou Leong",
-      "Wen-Jie Wang",
-      "Yong-Qi Li",
-      "Wen-Jie Li"
-     ],
-     "cites": 336,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2510.05381",
-     "title": "Context Length Alone Hurts LLM Performance Despite Perfect Retrieval",
-     "url": "https://arxiv.org/abs/2510.05381",
-     "abstract": "Large language models (LLMs) often fail to scale their performance on long-context tasks performance in line with the context lengths they support. This gap is commonly attributed to retrieval failures -- the models'inability to identify relevant information in the long inputs. Accordingly, recent efforts often focus on evaluating and improving LLMs'retrieval performance: if retrieval is perfect, a model should, in principle, perform just as well on a long input as it does on a short one -- or should it? This paper presents findings that the answer to this question may be negative. Our systematic experiments across 5 open- and closed-source LLMs on math, question answering, and coding tasks…",
-     "authors": [
-      "Yu-Feng Du",
-      "Mi Tian",
-      "S. Ronanki",
-      "Subendhu Rongali",
-      "S. Bodapati"
-     ],
-     "more": 5,
-     "cites": 250,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.11494",
-     "title": "Stop Looking for Important Tokens in Multimodal Language Models: Duplication Matters More",
-     "url": "https://arxiv.org/abs/2502.11494",
-     "abstract": "Vision tokens in multimodal large language models often dominate huge computational overhead due to their excessive length compared to linguistic modality. Abundant recent methods aim to solve this problem with token pruning, which first defines an importance criterion for tokens and then prunes the unimportant vision tokens during inference. However, in this paper, we show that the importance is not an ideal indicator to decide whether a token should be pruned. Surprisingly, it usually results in inferior performance than random token pruning and leading to incompatibility to efficient attention computation operators.Instead, we propose DART (Duplication-Aware Reduction of Tokens), which…",
-     "authors": [
-      "Zichen Wen",
-      "Yi-Feng Gao",
-      "Shao-Bo Wang",
-      "Junyuan Zhang",
-      "Qin-Tong Zhang"
-     ],
-     "more": 3,
-     "cites": 238,
-     "topics": [
-      "vision",
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.13417",
-     "title": "AdaptThink: Reasoning Models Can Learn When to Think",
-     "url": "https://arxiv.org/abs/2505.13417",
-     "abstract": "Recently, large reasoning models have achieved impressive performance on various tasks by employing human-like deep thinking. However, the lengthy thinking process substantially increases inference overhead, making efficiency a critical bottleneck. In this work, we first demonstrate that NoThinking, which prompts the reasoning model to skip thinking and directly generate the final solution, is a better choice for relatively simple tasks in terms of both performance and efficiency. Motivated by this, we propose AdaptThink, a novel RL algorithm to teach reasoning models to choose the optimal thinking mode adaptively based on problem difficulty. Specifically, AdaptThink features two core…",
-     "authors": [
-      "Jia-Jie Zhang",
-      "Nianyi Lin",
-      "Lei Hou",
-      "Ling Feng",
-      "Juan-Zi Li"
-     ],
-     "cites": 222,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2506.06326",
-     "title": "Memory OS of AI Agent",
-     "url": "https://arxiv.org/abs/2506.06326",
-     "abstract": "Large Language Models (LLMs) face a crucial challenge from fixed context windows and inadequate memory management, leading to a severe shortage of long-term memory capabilities and limited personalization in the interactive experience with AI agents. To overcome this challenge, we innovatively propose a Memory Operating System, i.e., MemoryOS, to achieve comprehensive and efficient memory management for AI agents. Inspired by the memory management principles in operating systems, MemoryOS designs a hierarchical storage architecture and consists of four key modules: Memory Storage, Updating, Retrieval, and Generation. Specifically, the architecture comprises three levels of storage units:…",
-     "authors": [
-      "Jia-Zheng Kang",
-      "Mingming Ji",
-      "Zhe Zhao",
-      "Ting Bai"
-     ],
-     "cites": 220,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.16421",
-     "title": "WebAgent-R1: Training Web Agents via End-to-End Multi-Turn Reinforcement Learning",
-     "url": "https://arxiv.org/abs/2505.16421",
-     "abstract": "While reinforcement learning (RL) has demonstrated remarkable success in enhancing large language models (LLMs), it has primarily focused on single-turn tasks such as solving math problems. Training effective web agents for multi-turn interactions remains challenging due to the complexity of long-horizon decision-making across dynamic web interfaces. In this work, we present WebAgent-R1, a simple yet effective end-to-end multi-turn RL framework for training web agents. It learns directly from online interactions with web environments by asynchronously generating diverse trajectories, entirely guided by binary rewards depending on task success. Experiments on the WebArena-Lite benchmark…",
-     "authors": [
-      "Zhepei Wei",
-      "Wen-Lin Yao",
-      "Yao Liu",
-      "Weizhi Zhang",
-      "Qin Lu"
-     ],
-     "more": 7,
-     "cites": 211,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2503.11733",
-     "title": "LLM Agents for Education: Advances and Applications",
-     "url": "https://arxiv.org/abs/2503.11733",
-     "abstract": "Large Language Model (LLM) agents are transforming education by automating complex pedagogical tasks and enhancing both teaching and learning processes. In this survey, we present a systematic review of recent advances in applying LLM agents to address key challenges in educational settings, such as feedback comment generation, curriculum design, etc. We analyze the technologies enabling these agents, including representative datasets, benchmarks, and algorithmic frameworks. Additionally, we highlight key challenges in deploying LLM agents in educational settings, including ethical issues, hallucination and overreliance, and integration with existing educational ecosystems. Beyond the core…",
-     "authors": [
-      "Zhen-Dong Chu",
-      "Shen Wang",
-      "Jian Xie",
-      "Tinghui Zhu",
-      "Yibo Yan"
-     ],
-     "more": 6,
-     "cites": 201,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.23840",
-     "title": "Measuring Sycophancy of Language Models in Multi-turn Dialogues",
-     "url": "https://arxiv.org/abs/2505.23840",
-     "abstract": "Large Language Models (LLMs) are expected to provide helpful and harmless responses, yet they often exhibit sycophancy--conforming to user beliefs regardless of factual accuracy or ethical soundness. Prior research on sycophancy has primarily focused on single-turn factual correctness, overlooking the dynamics of real-world interactions. In this work, we introduce SYCON Bench, a novel benchmark for evaluating sycophantic behavior in multi-turn, free-form conversational settings. Our benchmark measures how quickly a model conforms to the user (Turn of Flip) and how frequently it shifts its stance under sustained user pressure (Number of Flip). Applying SYCON Bench to 17 LLMs across three…",
-     "authors": [
-      "Jiseung Hong",
-      "Grace Byun",
-      "Seungone Kim",
-      "Kai Shu",
-      "Jin-Ho D. Choi"
-     ],
-     "cites": 198,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.14420",
-     "title": "ChatVLA: Unified Multimodal Understanding and Robot Control with Vision-Language-Action Model",
-     "url": "https://arxiv.org/abs/2502.14420",
-     "abstract": "Humans possess a unified cognitive ability to perceive, comprehend, and interact with the physical world. Why can't large language models replicate this holistic understanding? Through a systematic analysis of existing training paradigms in vision-language-action models (VLA), we identify two key challenges: spurious forgetting, where robot training overwrites crucial visual-text alignments, and task interference, where competing control and understanding tasks degrade performance when trained jointly. To overcome these limitations, we propose ChatVLA, a novel framework featuring Phased Alignment Training, which incrementally integrates multimodal data after initial control mastery, and a…",
-     "authors": [
-      "Zhong-Yi Zhou",
-      "Yi-Chen Zhu",
-      "Min-Jie Zhu",
-      "Jun-Jie Wen",
-      "Ning Liu"
-     ],
-     "more": 6,
-     "cites": 166,
-     "topics": [
-      "robot",
-      "vision",
-      "llm"
-     ]
-    },
-    {
-     "id": "2503.05179",
-     "title": "Sketch-of-Thought: Efficient LLM Reasoning with Adaptive Cognitive-Inspired Sketching",
-     "url": "https://arxiv.org/abs/2503.05179",
-     "abstract": "Recent advances in large language models (LLMs) have enabled strong reasoning capabilities through Chain-of-Thought (CoT) prompting, which elicits step-by-step problem solving, but often at the cost of excessive verbosity in intermediate outputs, leading to increased computational overhead. We propose Sketch-of-Thought (SoT), a prompting framework that integrates cognitively inspired reasoning paradigms with linguistic constraints to reduce token usage while preserving reasoning accuracy. SoT is designed as a flexible, modular approach and is instantiated with three paradigms--Conceptual Chaining, Chunked Symbolism, and Expert Lexicons--each tailored to distinct reasoning tasks and selected…",
-     "authors": [
-      "Simon A. Aytes",
-      "Jinheon Baek",
-      "Sung Ju Hwang"
-     ],
-     "cites": 160,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2503.02318",
-     "title": "Audio-Reasoner: Improving Reasoning Capability in Large Audio Language Models",
-     "url": "https://arxiv.org/abs/2503.02318",
-     "abstract": "Recent advancements in multimodal reasoning have largely overlooked the audio modality. We introduce Audio-Reasoner, a large-scale audio language model for deep reasoning in audio tasks. We meticulously curated a large-scale and diverse multi-task audio dataset with simple annotations. Then, we leverage closed-source models to conduct secondary labeling, QA generation, along with structured COT process. These datasets together form a high-quality reasoning dataset with 1.2 million reasoning-rich samples, which we name CoTA. Following inference scaling principles, we train Audio-Reasoner on CoTA, enabling it to achieve great logical capabilities in audio reasoning. Experiments show…",
-     "authors": [
-      "Zhifei Xie",
-      "Mingbao Lin",
-      "Zihang Liu",
-      "Peng-Cheng Wu",
-      "Shuicheng Yan",
-      "Chun-Yan Miao"
-     ],
-     "cites": 154,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2503.04472",
-     "title": "DAST: Difficulty-Adaptive Slow-Thinking for Large Reasoning Models",
-     "url": "https://arxiv.org/abs/2503.04472",
-     "abstract": "Recent advancements in slow thinking reasoning models have shown exceptional performance in complex reasoning tasks. However, these models often exhibit overthinking (generating redundant reasoning steps for simple problems), leading to excessive computational resource usage. While current mitigation strategies uniformly reduce reasoning tokens, they risk degrading performance on challenging tasks that require extended reasoning. This paper introduces Difficulty-Adaptive Slow Thinking (DAST), a novel framework that enables models to autonomously adjust the length of Chain-of-Thought (CoT) based on problem difficulty. We first propose a Token Length Budget (TLB) metric to quantify…",
-     "authors": [
-      "Yi Shen",
-      "Jian Zhang",
-      "Jie-Fu Huang",
-      "Shu-Ming Shi",
-      "Wen-Jing Zhang"
-     ],
-     "more": 5,
-     "cites": 153
-    },
-    {
-     "id": "2505.13259",
-     "title": "From Automation to Autonomy: A Survey on Large Language Models in Scientific Discovery",
-     "url": "https://arxiv.org/abs/2505.13259",
-     "abstract": "Large Language Models (LLMs) are catalyzing a paradigm shift in scientific discovery, evolving from task-specific automation tools into increasingly autonomous agents and fundamentally redefining research processes and human-AI collaboration. This survey systematically charts this burgeoning field, placing a central focus on the changing roles and escalating capabilities of LLMs in science. Through the lens of the scientific method, we introduce a foundational three-level taxonomy-Tool, Analyst, and Scientist-to delineate their escalating autonomy and evolving responsibilities within the research lifecycle. We further identify pivotal challenges and future research trajectories such as…",
-     "authors": [
-      "Tianshi ZHENG",
-      "Zheye Deng",
-      "Hong Ting Tsang",
-      "Weiqi Wang",
-      "Jiaxin Bai"
-     ],
-     "more": 2,
-     "cites": 152,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.15589",
-     "title": "LightThinker: Thinking Step-by-Step Compression",
-     "url": "https://arxiv.org/abs/2502.15589",
-     "abstract": "Large language models (LLMs) have shown remarkable performance in complex reasoning tasks, but their efficiency is hindered by the substantial memory and computational costs associated with generating lengthy tokens. In this paper, we propose LightThinker, a novel method that enables LLMs to dynamically compress intermediate thoughts during reasoning. Inspired by human cognitive processes, LightThinker compresses verbose thought steps into compact representations and discards the original reasoning chains, thereby significantly reducing the number of tokens stored in the context window. This is achieved by training the model on when and how to perform compression through data construction,…",
-     "authors": [
-      "Jintian Zhang",
-      "Yu-Qi Zhu",
-      "Meng-Shu Sun",
-      "Yu-Jie Luo",
-      "Shuo-Fei Qiao"
-     ],
-     "more": 4,
-     "cites": 141,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2501.03936",
-     "title": "PPTAgent: Generating and Evaluating Presentations Beyond Text-to-Slides",
-     "url": "https://arxiv.org/abs/2501.03936",
-     "abstract": "Automatically generating presentations from documents is a challenging task that requires accommodating content quality, visual appeal, and structural coherence. Existing methods primarily focus on improving and evaluating the content quality in isolation, overlooking visual appeal and structural coherence, which limits their practical applicability. To address these limitations, we propose PPTAgent, which comprehensively improves presentation generation through a two-stage, edit-based approach inspired by human workflows. PPTAgent first analyzes reference presentations to extract slide-level functional types and content schemas, then drafts an outline and iteratively generates editing…",
-     "authors": [
-      "Hao Zheng",
-      "Xinyan Guan",
-      "Hao Kong",
-      "Wen-Kai Zhang",
-      "Jia Zheng"
-     ],
-     "more": 5,
-     "cites": 141
-    },
-    {
-     "id": "2503.10497",
-     "title": "MMLU-ProX: A Multilingual Benchmark for Advanced Large Language Model Evaluation",
-     "url": "https://arxiv.org/abs/2503.10497",
-     "abstract": "Existing large language model (LLM) evaluation benchmarks primarily focus on English, while current multilingual tasks lack parallel questions that specifically assess cross-linguistic reasoning abilities. This dual limitation makes it challenging to comprehensively assess LLMs' performance in the multilingual setting. To fill this gap, we introduce MMLU-ProX, a comprehensive benchmark covering 29 languages, built on an English benchmark. Each language version consists of 11,829 identical questions, enabling direct cross-linguistic comparisons. Additionally, to meet efficient evaluation needs, we provide a lite version containing 658 questions per language. To ensure the high quality of…",
-     "authors": [
-      "Weihao Xuan",
-      "Rui Yang",
-      "Heli Qi",
-      "Qing-Cheng Zeng",
-      "Yunze Xiao"
-     ],
-     "more": 27,
-     "cites": 139,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.14382",
-     "title": "S*: Test Time Scaling for Code Generation",
-     "url": "https://arxiv.org/abs/2502.14382",
-     "abstract": "Increasing test-time compute for LLMs shows promise across domains but remains underexplored in code generation, despite extensive study in math. In this paper, we propose S*, the first hybrid test-time scaling framework that substantially improves the coverage and selection accuracy of generated code. S* extends the existing parallel scaling paradigm with sequential scaling to push performance boundaries. It further leverages a novel selection mechanism that adaptively generates distinguishing inputs for pairwise comparison, combined with execution-grounded information to robustly identify correct solutions. We evaluate across 12 Large Language Models and Large Reasoning Model and show:…",
-     "authors": [
-      "Da-Cheng Li",
-      "Shi-Yi Cao",
-      "Cheng Cao",
-      "Xiu-Yu Li",
-      "Shang-Yin Tan"
-     ],
-     "more": 4,
-     "cites": 138,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.16923",
-     "title": "A Systematic Survey of Automatic Prompt Optimization Techniques",
-     "url": "https://arxiv.org/abs/2502.16923",
-     "abstract": "Since the advent of large language models (LLMs), prompt engineering has been a crucial step for eliciting desired responses for various Natural Language Processing (NLP) tasks. However, prompt engineering remains an impediment for end users due to rapid advances in models, tasks, and associated best practices. To mitigate this, Automatic Prompt Optimization (APO) techniques have recently emerged that use various automated techniques to help improve the performance of LLMs on various tasks. In this paper, we present a comprehensive survey summarizing the current progress and remaining challenges in this field. We provide a formal definition of APO, a 5-part unifying framework, and then…",
-     "authors": [
-      "Kiran Ramnath",
-      "Kang Zhou",
-      "Sheng Guan",
-      "Soumya Smruti Mishra",
-      "X. Qi"
-     ],
-     "more": 16,
-     "cites": 130,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2503.21760",
-     "title": "MemInsight: Autonomous Memory Augmentation for LLM Agents",
-     "url": "https://arxiv.org/abs/2503.21760",
-     "abstract": "Large language model (LLM) agents have evolved to intelligently process information, make decisions, and interact with users or tools. A key capability is the integration of long-term memory capabilities, enabling these agents to draw upon historical interactions and knowledge. However, the growing memory size and need for semantic structuring pose significant challenges. In this work, we propose an autonomous memory augmentation approach, MemInsight, to enhance semantic data representation and retrieval mechanisms. By leveraging autonomous augmentation to historical interactions, LLM agents are shown to deliver more accurate and contextualized responses. We empirically validate the…",
-     "authors": [
-      "R. Salama",
-      "Jason Cai",
-      "Michelle Yuan",
-      "A. Currey",
-      "Monica Sunkara"
-     ],
-     "more": 2,
-     "cites": 121,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2508.15310",
-     "title": "IPIGuard: A Novel Tool Dependency Graph-Based Defense Against Indirect Prompt Injection in LLM Agents",
-     "url": "https://arxiv.org/abs/2508.15310",
-     "abstract": "Large language model (LLM) agents are widely deployed in real-world applications, where they leverage tools to retrieve and manipulate external data for complex tasks. However, when interacting with untrusted data sources (e.g., fetching information from public websites), tool responses may contain injected instructions that covertly influence agent behaviors and lead to malicious outcomes, a threat referred to as Indirect Prompt Injection (IPI). Existing defenses typically rely on advanced prompting strategies or auxiliary detection models. While these methods have demonstrated some effectiveness, they fundamentally rely on assumptions about the model's inherent security, which lacks…",
-     "authors": [
-      "Heng-Yu An",
-      "Jing-Huai Zhang",
-      "Tianyu Du",
-      "Chun-Yi Zhou",
-      "Qing-Ming Li"
-     ],
-     "more": 2,
-     "cites": 119,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.18017",
-     "title": "ViDoRAG: Visual Document Retrieval-Augmented Generation via Dynamic Iterative Reasoning Agents",
-     "url": "https://arxiv.org/abs/2502.18017",
-     "abstract": "Understanding information from visually rich documents remains a significant challenge for traditional Retrieval-Augmented Generation (RAG) methods. Existing benchmarks predominantly focus on image-based question answering (QA), overlooking the fundamental challenges of efficient retrieval, comprehension, and reasoning within dense visual documents. To bridge this gap, we introduce ViDoSeek, a novel dataset designed to evaluate RAG performance on visually rich documents requiring complex reasoning. Based on it, we identify key limitations in current RAG approaches: (i) purely visual retrieval methods struggle to effectively integrate both textual and visual features, and (ii) previous…",
-     "authors": [
-      "Qiu-Chen Wang",
-      "Rui-Xue Ding",
-      "Ze-Hui Chen",
-      "Weiqi Wu",
-      "Shi-Hang Wang"
-     ],
-     "more": 2,
-     "cites": 116,
-     "topics": [
-      "llm",
-      "vision"
-     ]
-    },
-    {
-     "id": "2511.01846",
-     "title": "Towards Robust Mathematical Reasoning",
-     "url": "https://arxiv.org/abs/2511.01846",
-     "abstract": "Finding the right north-star metrics is highly critical for advancing the mathematical reasoning capabilities of foundation models, especially given that existing evaluations are either too easy or only focus on getting correct short answers. To address these issues, we present IMO-Bench, a suite of advanced reasoning benchmarks, vetted by a panel of top specialists and that specifically targets the level of the International Mathematical Olympiad (IMO), the most prestigious venue for young mathematicians. IMO-AnswerBench first tests models on 400 diverse Olympiad problems with verifiable short answers. IMO-Proof Bench is the next-level evaluation for proof-writing capabilities, which…",
-     "authors": [
-      "T. Luong",
-      "Dawsen Hwang",
-      "Hoang Nguyen",
-      "Golnaz Ghiasi",
-      "Y. Chervonyi"
-     ],
-     "more": 15,
-     "cites": 115,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2506.08343",
-     "title": "Wait, We Don't Need to \"Wait\"! Removing Thinking Tokens Improves Reasoning Efficiency",
-     "url": "https://arxiv.org/abs/2506.08343",
-     "abstract": "Recent advances in large reasoning models have enabled complex, step-by-step reasoning but often introduce significant overthinking, resulting in verbose and redundant outputs that hinder efficiency. In this study, we examine whether explicit self-reflection, signaled by tokens such as\"Wait\"and\"Hmm\", is necessary for advanced reasoning. We propose NoWait, a simple yet effective approach that disables explicit self-reflection by suppressing these tokens during inference. Extensive experiments on ten benchmarks across textual, visual, and video reasoning tasks show that NoWait reduces chain-of-thought trajectory length by up to 27%-51% in five R1-style model series, without compromising model…",
-     "authors": [
-      "Chen-Long Wang",
-      "Yuan-Ning Feng",
-      "Dong-Ping Chen",
-      "Zhaoyang Chu",
-      "Ranjay Krishna",
-      "Tian-Yi Zhou"
-     ],
-     "cites": 106,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2503.05613",
-     "title": "A Survey on Sparse Autoencoders: Interpreting the Internal Mechanisms of Large Language Models",
-     "url": "https://arxiv.org/abs/2503.05613",
-     "abstract": "Large Language Models (LLMs) have transformed natural language processing, yet their internal mechanisms remain largely opaque. Recently, mechanistic interpretability has attracted significant attention from the research community as a means to understand the inner workings of LLMs. Among various mechanistic interpretability approaches, Sparse Autoencoders (SAEs) have emerged as a promising method due to their ability to disentangle the complex, superimposed features within LLMs into more interpretable components. This paper presents a comprehensive survey of SAEs for interpreting and understanding the internal workings of LLMs. Our major contributions include: (1) exploring the technical…",
-     "authors": [
-      "D. Shu",
-      "Xuan-Sheng Wu",
-      "Hai-Yan Zhao",
-      "Daking Rai",
-      "Zi-Yu Yao"
-     ],
-     "more": 2,
-     "cites": 105,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2506.02355",
-     "title": "Rewarding the Unlikely: Lifting GRPO Beyond Distribution Sharpening",
-     "url": "https://arxiv.org/abs/2506.02355",
-     "abstract": "Reinforcement learning is emerging as a primary driver for improving language model reasoning capabilities. A fundamental question is whether current reinforcement learning algorithms -- such as Group Relative Policy Optimization (GRPO), the de facto standard algorithm used to improve language model reasoning -- merely sharpen the base model's distribution around problems it can already solve. We investigate this question in the context of formal theorem proving, which has access to a perfect verifier. We identify a degenerate rank bias in GRPO in which highly probable trajectories are reinforced and rare ones are neglected. This results in distribution sharpening: the model can solve some…",
-     "authors": [
-      "Andren He",
-      "Daniel Fried",
-      "S. Welleck"
-     ],
-     "cites": 105,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.10050",
-     "title": "A Survey on LLM-powered Agents for Recommender Systems",
-     "url": "https://arxiv.org/abs/2502.10050",
-     "abstract": "Recommender systems are essential components of many online platforms, yet traditional approaches still struggle with understanding complex user preferences and providing explainable recommendations. The emergence of Large Language Model (LLM)-powered agents offers a promising approach by enabling natural language interactions and interpretable reasoning, potentially transforming research in recommender systems. This survey provides a systematic review of the emerging applications of LLM-powered agents in recommender systems. We identify and analyze three key paradigms in current research: (1) Recommender-oriented approaches, which leverage intelligent agents to enhance the fundamental…",
-     "authors": [
-      "Qi-Yao Peng",
-      "Hong-Tao Liu",
-      "Hua Huang",
-      "Jian Yang",
-      "Qing Yang",
-      "Ming-Lai Shao"
-     ],
-     "cites": 104,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.15107",
-     "title": "StepSearch: Igniting LLMs Search Ability via Step-Wise Proximal Policy Optimization",
-     "url": "https://arxiv.org/abs/2505.15107",
-     "abstract": "Efficient multi-hop reasoning requires Large Language Models (LLMs) based agents to acquire high-value external knowledge iteratively. Previous work has explored reinforcement learning (RL) to train LLMs to perform search-based document retrieval, achieving notable improvements in QA performance, but underperform on complex, multi-hop QA resulting from the sparse rewards from global signal only. To address this gap in existing research, we introduce StepSearch, a framework for search LLMs that trained with step-wise proximal policy optimization method. It consists of richer and more detailed intermediate search rewards and token-level process supervision based on information gain and…",
-     "authors": [
-      "Zi-Liang Wang",
-      "Xu-Hui Zheng",
-      "Kang An",
-      "Cijun Ouyang",
-      "Jia-Lu Cai"
-     ],
-     "more": 2,
-     "cites": 103,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2504.09696",
-     "title": "GRPO-LEAD: A Difficulty-Aware Reinforcement Learning Approach for Concise Mathematical Reasoning in Language Models",
-     "url": "https://arxiv.org/abs/2504.09696",
-     "abstract": "Group Relative Policy Optimization (GRPO), which is widely adopted by R1-like reasoning models, has advanced mathematical reasoning. Nevertheless, GRPO faces challenges in reward sparsity, verbosity, and inadequate focus on problem difficulty. We propose GRPO-LEAD, enhancing GRPO with: (1) length-regularized rewards to encourage conciseness while maintaining accuracy; (2) explicit penalties for incorrect solutions to improve model precision; and (3) difficulty-aware advantage reweighting for robust generalization on challenging problems. Comprehensive evaluations demonstrate that GRPO-LEAD significantly improves reasoning accuracy, conciseness, and efficiency. Our approach achieves…",
-     "authors": [
-      "Jixiao Zhang",
-      "Chun-Sheng Zuo"
-     ],
-     "cites": 102,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.14829",
-     "title": "Measuring Chain of Thought Faithfulness by Unlearning Reasoning Steps",
-     "url": "https://arxiv.org/abs/2502.14829",
-     "abstract": "When prompted to think step-by-step, language models (LMs) produce a chain of thought (CoT), a sequence of reasoning steps that the model supposedly used to produce its prediction. Despite much work on CoT prompting, it is unclear if reasoning verbalized in a CoT is faithful to the models'parametric beliefs. We introduce a framework for measuring parametric faithfulness of generated reasoning, and propose Faithfulness by Unlearning Reasoning steps (FUR), an instance of this framework. FUR erases information contained in reasoning steps from model parameters, and measures faithfulness as the resulting effect on the model's prediction. Our experiments with four LMs and five multi-hop…",
-     "authors": [
-      "Martin Tutek",
-      "Fateme Hashemi Chaleshtori",
-      "Ana Marasović",
-      "Yonatan Belinkov"
-     ],
-     "cites": 102,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.20063",
-     "title": "SAEs Are Good for Steering - If You Select the Right Features",
-     "url": "https://arxiv.org/abs/2505.20063",
-     "abstract": "Sparse Autoencoders (SAEs) have been proposed as an unsupervised approach to learn a decomposition of a model's latent space. This enables useful applications such as steering - influencing the output of a model towards a desired concept - without requiring labeled data. Current methods identify SAE features to steer by analyzing the input tokens that activate them. However, recent work has highlighted that activations alone do not fully describe the effect of a feature on the model's output. In this work, we draw a distinction between two types of features: input features, which mainly capture patterns in the model's input, and output features, which have a human-understandable effect on…",
-     "authors": [
-      "Dana Arad",
-      "Aaron Mueller",
-      "Yonatan Belinkov"
-     ],
-     "cites": 101
-    },
-    {
-     "id": "2502.10708",
-     "title": "Injecting Domain-Specific Knowledge into Large Language Models: A Comprehensive Survey",
-     "url": "https://arxiv.org/abs/2502.10708",
-     "abstract": "Large Language Models (LLMs) have demonstrated remarkable success in various tasks such as natural language understanding, text summarization, and machine translation. However, their general-purpose nature often limits their effectiveness in domain-specific applications that require specialized knowledge, such as healthcare, chemistry, or legal analysis. To address this, researchers have explored diverse methods to enhance LLMs by integrating domain-specific knowledge. In this survey, we provide a comprehensive overview of these methods, which we categorize into four key approaches: dynamic knowledge injection, static knowledge embedding, modular adapters, and prompt optimization. Each…",
-     "authors": [
-      "Zirui Song",
-      "Bin Yan",
-      "Yuhan Liu",
-      "Miao Fang",
-      "Ming-Zhe Li"
-     ],
-     "more": 2,
-     "cites": 100,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.18940",
-     "title": "MathTutorBench: A Benchmark for Measuring Open-ended Pedagogical Capabilities of LLM Tutors",
-     "url": "https://arxiv.org/abs/2502.18940",
-     "abstract": "Evaluating the pedagogical capabilities of AI-based tutoring models is critical for making guided progress in the field. Yet, we lack a reliable, easy-to-use, and simple-to-run evaluation that reflects the pedagogical abilities of models. To fill this gap, we present MathTutorBench, an open-source benchmark for holistic tutoring model evaluation. MathTutorBench contains a collection of datasets and metrics that broadly cover tutor abilities as defined by learning sciences research in dialog-based teaching. To score the pedagogical quality of open-ended teacher responses, we train a reward model and show it can discriminate expert from novice teacher responses with high accuracy. We evaluate…",
-     "authors": [
-      "Jakub Macina",
-      "Nico Daheim",
-      "Ido Hakimi",
-      "Manu Kapur",
-      "Iryna Gurevych",
-      "Mrinmaya Sachan"
-     ],
-     "cites": 98,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2503.10657",
-     "title": "RouterEval: A Comprehensive Benchmark for Routing LLMs to Explore Model-level Scaling Up in LLMs",
-     "url": "https://arxiv.org/abs/2503.10657",
-     "abstract": "Routing large language models (LLMs) is a new paradigm that uses a router to recommend the best LLM from a pool of candidates for a given input. In this paper, our comprehensive analysis with more than 8,500 LLMs reveals a novel model-level scaling up phenomenon in Routing LLMs, i.e., a capable router can significantly enhance the performance of this paradigm as the number of candidates increases. This improvement can even surpass the performance of the best single model in the pool and many existing strong LLMs, confirming it a highly promising paradigm. However, the lack of comprehensive and open-source benchmarks for Routing LLMs has hindered the development of routers. In this paper, we…",
-     "authors": [
-      "Zhong-Zhan Huang",
-      "Guo-Ming Ling",
-      "Vincent S. Liang",
-      "Yupei Lin",
-      "Yandong Chen"
-     ],
-     "more": 3,
-     "cites": 93,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2504.17704",
-     "title": "Safety in Large Reasoning Models: A Survey",
-     "url": "https://arxiv.org/abs/2504.17704",
-     "abstract": "Large Reasoning Models (LRMs) have exhibited extraordinary prowess in tasks like mathematics and coding, leveraging their advanced reasoning capabilities. Nevertheless, as these capabilities progress, significant concerns regarding their vulnerabilities and safety have arisen, which can pose challenges to their deployment and application in real-world settings. This paper presents a comprehensive survey of LRMs, meticulously exploring and summarizing the newly emerged safety risks, attacks, and defense strategies. By organizing these elements into a detailed taxonomy, this work aims to offer a clear and structured understanding of the current safety landscape of LRMs, facilitating future…",
-     "authors": [
-      "Cheng Wang",
-      "Yue Liu",
-      "Bao-Long Bi",
-      "Du-Zhen Zhang",
-      "Zhong-Zhi Li"
-     ],
-     "more": 7,
-     "cites": 92
-    },
-    {
-     "id": "2507.16076",
-     "title": "The Prompt Makes the Person(a): A Systematic Evaluation of Sociodemographic Persona Prompting for Large Language Models",
-     "url": "https://arxiv.org/abs/2507.16076",
-     "abstract": "Persona prompting is increasingly used in large language models (LLMs) to simulate views of various sociodemographic groups. However, how a persona prompt is formulated can significantly affect outcomes, raising concerns about the fidelity of such simulations. Using five open-source LLMs, we systematically examine how different persona prompt strategies, specifically role adoption formats and demographic priming strategies, influence LLM simulations across 15 intersectional demographic groups in both open- and closed-ended tasks. Our findings show that LLMs struggle to simulate marginalized groups but that the choice of demographic priming and role adoption strategy significantly impacts…",
-     "authors": [
-      "Marlene Lutz",
-      "Indira Sen",
-      "Georg Ahnert",
-      "Elisa Rogers",
-      "M. Strohmaier"
-     ],
-     "cites": 91,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.12289",
-     "title": "Evaluating Step-by-step Reasoning Traces: A Survey",
-     "url": "https://arxiv.org/abs/2502.12289",
-     "abstract": "Step-by-step reasoning is widely used to enhance the reasoning ability of large language models (LLMs) in complex problems. Evaluating the quality of reasoning traces is crucial for understanding and improving LLM reasoning. However, existing evaluation practices are highly inconsistent, resulting in fragmented progress across evaluator design and benchmark development. To address this gap, this survey provides a comprehensive overview of step-by-step reasoning evaluation, proposing a taxonomy of evaluation criteria with four top-level categories (factuality, validity, coherence, and utility). Based on the taxonomy, we review different datasets, evaluator implementations, and recent…",
-     "authors": [
-      "Jinu Lee",
-      "J. Hockenmaier"
-     ],
-     "cites": 89,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.20099",
-     "title": "Large Language Models Meet Knowledge Graphs for Question Answering: Synthesis and Opportunities",
-     "url": "https://arxiv.org/abs/2505.20099",
-     "abstract": "Large language models (LLMs) have demonstrated remarkable performance on question-answering (QA) tasks because of their superior capabilities in natural language understanding and generation. However, LLM-based QA struggles with complex QA tasks due to poor reasoning capacity, outdated knowledge, and hallucinations. Several recent works synthesize LLMs and knowledge graphs (KGs) for QA to address the above challenges. In this survey, we propose a new structured taxonomy that categorizes the methodology of synthesizing LLMs and KGs for QA according to the categories of QA and the KG's role when integrating with LLMs. We systematically survey state-of-the-art methods in synthesizing LLMs and…",
-     "authors": [
-      "Chuangtao Ma",
-      "Yong-Rui Chen",
-      "Tian-Xing Wu",
-      "Arijit Khan",
-      "Hao-Fen Wang"
-     ],
-     "cites": 89,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.16782",
-     "title": "Reasoning Beyond Language: A Comprehensive Survey on Latent Chain-of-Thought Reasoning",
-     "url": "https://arxiv.org/abs/2505.16782",
-     "abstract": "Large Language Models (LLMs) have shown impressive performance on complex tasks through Chain-of-Thought (CoT) reasoning. However, conventional CoT relies on explicitly verbalized intermediate steps, which constrains its broader applicability, particularly in abstract reasoning tasks beyond language. To address this, there has been growing research interest in \\textit{latent CoT reasoning}, where the reasoning process is embedded within latent spaces. By decoupling reasoning from explicit language generation, latent CoT offers the promise of richer cognitive representations and facilitates more flexible, faster inference. This paper aims to present a comprehensive overview of this emerging…",
-     "authors": [
-      "Xing-Hao Chen",
-      "An-Hao Zhao",
-      "He-Ming Xia",
-      "Xuan Lu",
-      "Han-Lin Wang"
-     ],
-     "more": 5,
-     "cites": 89,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.12119",
-     "title": "PRISM: Self-Pruning Intrinsic Selection Method for Training-Free Multimodal Data Selection",
-     "url": "https://arxiv.org/abs/2502.12119",
-     "abstract": "Visual instruction tuning adapts pre-trained Multimodal Large Language Models (MLLMs) to follow human instructions for real-world applications. However, the rapid growth of these datasets introduces significant redundancy, leading to increased computational costs. Existing methods for selecting instruction data aim to prune this redundancy, but predominantly rely on computationally demanding techniques such as proxy-based inference or training-based metrics. Consequently, the substantial computational costs incurred by these selection processes often exacerbate the very efficiency bottlenecks they are intended to resolve, posing a significant challenge to the scalable and effective tuning…",
-     "authors": [
-      "Jin-He Bi",
-      "Aniri",
-      "Zeng-Jie Jin",
-      "Yi-Fan Wang",
-      "Dan-Qi Yan"
-     ],
-     "more": 9,
-     "cites": 88,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2506.02536",
-     "title": "Answer Convergence as a Signal for Early Stopping in Reasoning",
-     "url": "https://arxiv.org/abs/2506.02536",
-     "abstract": "Chain-of-thought (CoT) prompting enhances reasoning in large language models (LLMs) but often leads to verbose and redundant outputs, thus increasing inference cost. We hypothesize that many reasoning steps are unnecessary for producing correct answers. To investigate this, we start with a systematic study to examine what is the minimum reasoning required for a model to reach a stable decision. We find that on math reasoning tasks like math, models typically converge to their final answers after 60\\% of the reasoning steps, suggesting substantial redundancy in the remaining content. Based on these insights, we propose three inference-time strategies to improve efficiency: (1) early stopping…",
-     "authors": [
-      "Xin Liu",
-      "Lu Wang"
-     ],
-     "cites": 87,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2511.03506",
-     "title": "HaluMem: Evaluating Hallucinations in Memory Systems of Agents",
-     "url": "https://arxiv.org/abs/2511.03506",
-     "abstract": "Memory systems are key components that enable AI systems such as LLMs and AI agents to achieve long-term learning and sustained interaction. However, during memory storage and retrieval, these systems frequently exhibit memory hallucinations, including fabrication, errors, conflicts, and omissions. Existing evaluations of memory hallucinations are primarily end-to-end question answering, which makes it difficult to localize the operational stage within the memory system where hallucinations arise. To address this, we introduce the Hallucination in Memory Benchmark (HaluMem), the first operation level hallucination evaluation benchmark tailored to memory systems. HaluMem defines three…",
-     "authors": [
-      "Ding Chen",
-      "Si-Min Niu",
-      "Ke-Han Li",
-      "Peng Liu",
-      "Xiang Zheng"
-     ],
-     "more": 4,
-     "cites": 87,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.11717",
-     "title": "WebInject: Prompt Injection Attack to Web Agents",
-     "url": "https://arxiv.org/abs/2505.11717",
-     "abstract": "Multi-modal large language model (MLLM)-based web agents interact with webpage environments by generating actions based on screenshots of the webpages. In this work, we propose WebInject, a prompt injection attack that manipulates the webpage environment to induce a web agent to perform an attacker-specified action. Our attack adds a perturbation to the raw pixel values of the rendered webpage. After these perturbed pixels are mapped into a screenshot, the perturbation induces the web agent to perform the attacker-specified action. We formulate the task of finding the perturbation as an optimization problem. A key challenge in solving this problem is that the mapping between raw pixel…",
-     "authors": [
-      "Xi-Long Wang",
-      "John Bloch",
-      "Ze-Dian Shao",
-      "Yue-Peng Hu",
-      "Shu-Yan Zhou",
-      "N. Gong"
-     ],
-     "cites": 86,
-     "topics": [
-      "vision",
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.14302",
-     "title": "MedHallu: A Comprehensive Benchmark for Detecting Medical Hallucinations in Large Language Models",
-     "url": "https://arxiv.org/abs/2502.14302",
-     "abstract": "Advancements in Large Language Models (LLMs) and their increasing use in medical question-answering necessitate rigorous evaluation of their reliability. A critical challenge lies in hallucination, where models generate plausible yet factually incorrect outputs. In the medical domain, this poses serious risks to patient safety and clinical decision-making. To address this, we introduce MedHallu, the first benchmark specifically designed for medical hallucination detection. MedHallu comprises 10,000 high-quality question-answer pairs derived from PubMedQA, with hallucinated answers systematically generated through a controlled pipeline. Our experiments show that state-of-the-art LLMs,…",
-     "authors": [
-      "Shrey Pandit",
-      "Jiawei Xu",
-      "Junyuan Hong",
-      "Zhang-Yang Wang",
-      "Tian-Long Chen"
-     ],
-     "more": 2,
-     "cites": 85,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2501.15463",
-     "title": "Mind the Value-Action Gap: Do LLMs Act in Alignment with Their Values?",
-     "url": "https://arxiv.org/abs/2501.15463",
-     "abstract": "Existing research primarily evaluates the values of LLMs by examining their stated inclinations towards specific values. However, the\"Value-Action Gap,\"a phenomenon rooted in environmental and social psychology, reveals discrepancies between individuals'stated values and their actions in real-world contexts. To what extent do LLMs exhibit a similar gap between their stated values and their actions informed by those values? This study introduces ValueActionLens, an evaluation framework to assess the alignment between LLMs'stated values and their value-informed actions. The framework encompasses the generation of a dataset comprising 14.8k value-informed actions across twelve cultures and…",
-     "authors": [
-      "Hua Shen",
-      "Nicholas Clark",
-      "Tanushree Mitra"
-     ],
-     "cites": 83,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2510.05444",
-     "title": "SimulatorArena: Are User Simulators Reliable Proxies for Multi-Turn Evaluation of AI Assistants?",
-     "url": "https://arxiv.org/abs/2510.05444",
-     "abstract": "Large language models (LLMs) are increasingly used in interactive applications, and human evaluation remains the gold standard for assessing their performance in multi-turn conversations. Since human studies are costly, time-consuming, and hard to reproduce, recent work explores using LLMs to simulate users for automatic assistant evaluation. However, there is no benchmark or systematic study to evaluate whether these simulated users are reliable stand-ins for real users. To address this, we introduce SimulatorArena, a benchmark of 909 annotated human-LLM conversations on two interactive tasks -- math tutoring and document creation. SimulatorArena evaluates simulators based on how closely…",
-     "authors": [
-      "Yao Dou",
-      "Michel Galley",
-      "Baolin Peng",
-      "Chris Kedzie",
-      "Weixin Cai"
-     ],
-     "more": 4,
-     "cites": 82,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2510.27106",
-     "title": "Rating Roulette: Self-Inconsistency in LLM-As-A-Judge Frameworks",
-     "url": "https://arxiv.org/abs/2510.27106",
-     "abstract": "As Natural Language Generation (NLG) continues to be widely adopted, properly assessing it has become quite difficult. Lately, using large language models (LLMs) for evaluating these generations has gained traction, as they tend to align more closely with human preferences than conventional n-gram or embedding-based metrics. In our experiments, we show that LLM judges have low intra-rater reliability in their assigned scores across different runs. This variance makes their ratings inconsistent, almost arbitrary in the worst case, making it difficult to measure how good their judgments actually are. We quantify this inconsistency across different NLG tasks and benchmarks and see if judicious…",
-     "authors": [
-      "Rajarshi Haldar",
-      "J. Hockenmaier"
-     ],
-     "cites": 81,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.20511",
-     "title": "Multimodal Emotion Recognition in Conversations: A Survey of Methods, Trends, Challenges and Prospects",
-     "url": "https://arxiv.org/abs/2505.20511",
-     "abstract": "While text-based emotion recognition methods have achieved notable success, real-world dialogue systems often demand a more nuanced emotional understanding than any single modality can offer. Multimodal Emotion Recognition in Conversations (MERC) has thus emerged as a crucial direction for enhancing the naturalness and emotional understanding of human-computer interaction. Its goal is to accurately recognize emotions by integrating information from various modalities such as text, speech, and visual signals. This survey offers a systematic overview of MERC, including its motivations, core tasks, representative methods, and evaluation strategies. We further examine recent trends, highlight…",
-     "authors": [
-      "Cheng-Yan Wu",
-      "Yiqiang Cai",
-      "Yang Liu",
-      "Peng Zhu",
-      "Yun Xue"
-     ],
-     "more": 3,
-     "cites": 79,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2502.19820",
-     "title": "Foot-In-The-Door: A Multi-turn Jailbreak for LLMs",
-     "url": "https://arxiv.org/abs/2502.19820",
-     "abstract": "Ensuring AI safety is crucial as large language models become increasingly integrated into real-world applications. A key challenge is jailbreak, where adversarial prompts bypass built-in safeguards to elicit harmful disallowed outputs. Inspired by psychological foot-in-the-door principles, we introduce FITD,a novel multi-turn jailbreak method that leverages the phenomenon where minor initial commitments lower resistance to more significant or more unethical transgressions. Our approach progressively escalates the malicious intent of user queries through intermediate bridge prompts and aligns the model's response by itself to induce toxic responses. Extensive experimental results on two…",
-     "authors": [
-      "Zi-Xuan Weng",
-      "Xiao-Long Jin",
-      "Jin-Yuan Jia",
-      "Xiangyu Zhang"
-     ],
-     "cites": 79,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2503.10150",
-     "title": "Retrieval-Augmented Generation with Hierarchical Knowledge",
-     "url": "https://arxiv.org/abs/2503.10150",
-     "abstract": "Graph-based Retrieval-Augmented Generation (RAG) methods have significantly enhanced the performance of large language models (LLMs) in domain-specific tasks. However, existing RAG methods do not adequately utilize the naturally inherent hierarchical knowledge in human cognition, which limits the capabilities of RAG systems. In this paper, we introduce a new RAG approach, called HiRAG, which utilizes hierarchical knowledge to enhance the semantic understanding and structure capturing capabilities of RAG systems in the indexing and retrieval processes. Our extensive experiments demonstrate that HiRAG achieves significant performance improvements over the state-of-the-art baseline methods.",
-     "authors": [
-      "Haoyu Huang",
-      "Yong-Feng Huang",
-      "Jun-Jie Yang",
-      "Zhenyu Pan",
-      "Yongqiang Chen"
-     ],
-     "more": 3,
-     "cites": 78,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.11054",
-     "title": "Reasoning-Augmented Conversation for Multi-Turn Jailbreak Attacks on Large Language Models",
-     "url": "https://arxiv.org/abs/2502.11054",
-     "abstract": "Multi-turn jailbreak attacks simulate real-world human interactions by engaging large language models (LLMs) in iterative dialogues, exposing critical safety vulnerabilities. However, existing methods often struggle to balance semantic coherence with attack effectiveness, resulting in either benign semantic drift or ineffective detection evasion. To address this challenge, we propose Reasoning-Augmented Conversation, a novel multi-turn jailbreak framework that reformulates harmful queries into benign reasoning tasks and leverages LLMs' strong reasoning capabilities to compromise safety alignment. Specifically, we introduce an attack state machine framework to systematically model problem…",
-     "authors": [
-      "Zong-Hao Ying",
-      "De-Yue Zhang",
-      "Zong-Lei Jing",
-      "Yi-Song Xiao",
-      "Quan-Chen Zou"
-     ],
-     "more": 5,
-     "cites": 78,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2504.21024",
-     "title": "WebEvolver: Enhancing Web Agent Self-Improvement with Coevolving World Model",
-     "url": "https://arxiv.org/abs/2504.21024",
-     "abstract": "Agent self-improvement, where the backbone Large Language Model (LLM) of the agent are trained on trajectories sampled autonomously based on their own policies, has emerged as a promising approach for enhancing performance. Recent advancements, particularly in web environments, face a critical limitation: their performance will reach a stagnation point during autonomous learning cycles, hindering further improvement. We argue that this stems from limited exploration of the web environment and insufficient exploitation of pre-trained web knowledge in LLMs. To improve the performance of self-improvement, we propose a novel framework that introduces a co-evolving World Model LLM. This world…",
-     "authors": [
-      "Tianqing Fang",
-      "Hong-Ming Zhang",
-      "Zhi-Song Zhang",
-      "Kai-Xin Ma",
-      "Wen-Hao Yu"
-     ],
-     "more": 2,
-     "cites": 77,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2509.05830",
-     "title": "Finetuning LLMs for Human Behavior Prediction in Social Science Experiments",
-     "url": "https://arxiv.org/abs/2509.05830",
-     "abstract": "Large language models (LLMs) offer a powerful opportunity to simulate the results of social science experiments. In this work, we demonstrate that finetuning LLMs directly on individual-level responses from past experiments meaningfully improves the accuracy of such simulations across diverse social science domains. We construct SocSci210 via an automatic pipeline, a dataset comprising 2.9 million responses from 400,491 participants in 210 open-source social science experiments. Through finetuning, we achieve multiple levels of generalization. In completely unseen studies, our strongest model, Socrates-Qwen-14B, produces predictions that are 26% more aligned with distributions of human…",
-     "authors": [
-      "A. Kolluri",
-      "Sheng-Guang Wu",
-      "Joon Sung Park",
-      "Michael S. Bernstein"
-     ],
-     "cites": 75,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2501.08828",
-     "title": "MMDocIR: Benchmarking Multi-Modal Retrieval for Long Documents",
-     "url": "https://arxiv.org/abs/2501.08828",
-     "abstract": "Multimodal document retrieval aims to identify and retrieve various forms of multimodal content, such as figures, tables, charts, and layout information from extensive documents. Despite its increasing popularity, there is a notable lack of a comprehensive and robust benchmark to effectively evaluate the performance of systems in such tasks. To address this gap, this work introduces a new benchmark, named MMDocIR, that encompasses two distinct tasks: page-level and layout-level retrieval. The former evaluates the performance of identifying the most relevant pages within a long document, while the later assesses the ability of detecting specific layouts, providing a more fine-grained measure…",
-     "authors": [
-      "Kui-Cai Dong",
-      "Yu-Jing Chang",
-      "Derrick-Goh-Xin Deik",
-      "Dexun Li",
-      "Rui-Ming Tang",
-      "Yong Liu"
-     ],
-     "cites": 75,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2505.23352",
-     "title": "Understanding the Information Propagation Effects of Communication Topologies in LLM-based Multi-Agent Systems",
-     "url": "https://arxiv.org/abs/2505.23352",
-     "abstract": "The communication topology in large language model-based multi-agent systems fundamentally governs inter-agent collaboration patterns, critically shaping both the efficiency and effectiveness of collective decision-making. While recent studies for communication topology automated design tend to construct sparse structures for efficiency, they often overlook why and when sparse and dense topologies help or hinder collaboration. In this paper, we present a causal framework to analyze how agent outputs, whether correct or erroneous, propagate under topologies with varying sparsity. Our empirical studies reveal that moderately sparse topologies, which effectively suppress error propagation…",
-     "authors": [
-      "Xu Shen",
-      "Yi-Xin Liu",
-      "Yi-Wei Dai",
-      "Yi-Li Wang",
-      "Rui Miao"
-     ],
-     "more": 3,
-     "cites": 74,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.14454",
-     "title": "Video Compression Commander: Plug-and-Play Inference Acceleration for Video Large Language Models",
-     "url": "https://arxiv.org/abs/2505.14454",
-     "abstract": "Video large language models (VideoLLM) excel at video understanding, but face efficiency challenges due to the quadratic complexity of abundant visual tokens. Our systematic analysis of token compression methods for VideoLLMs reveals two critical issues: (i) overlooking distinctive visual signals across frames, leading to information loss; (ii) suffering from implementation constraints, causing incompatibility with modern architectures or efficient operators. To address these challenges, we distill three design principles for VideoLLM token compression and propose a plug-and-play inference acceleration framework\"Video Compression Commander\"(VidCom2). By quantifying each frame's uniqueness,…",
-     "authors": [
-      "Xu-Yang Liu",
-      "Yi-Yu Wang",
-      "Junpeng Ma",
-      "Lin-Feng Zhang"
-     ],
-     "cites": 72,
-     "topics": [
-      "llm",
-      "vision"
-     ]
-    },
-    {
-     "id": "2503.04625",
-     "title": "START: Self-taught Reasoner with Tools",
-     "url": "https://arxiv.org/abs/2503.04625",
-     "abstract": "Large reasoning models (LRMs) like OpenAI-o1 and DeepSeek-R1 have demonstrated remarkable capabilities in complex reasoning tasks through the utilization of long Chain-of-thought (CoT). However, these models often suffer from hallucinations and inefficiencies due to their reliance solely on internal reasoning processes. In this paper, we introduce START (Self-Taught Reasoner with Tools), a novel tool-integrated long CoT reasoning LLM that significantly enhances reasoning capabilities by leveraging external tools. Through code execution, START is capable of performing complex computations, self-checking, exploring diverse methods, and self-debugging, thereby addressing the limitations of…",
-     "authors": [
-      "Cheng-Peng Li",
-      "Mingfeng Xue",
-      "Zhen-Ru Zhang",
-      "Jia-Xin Yang",
-      "Bei-Chen Zhang"
-     ],
-     "more": 5,
-     "cites": 72,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2504.10160",
-     "title": "MT-R1-Zero: Advancing LLM-based Machine Translation via R1-Zero-like Reinforcement Learning",
-     "url": "https://arxiv.org/abs/2504.10160",
-     "abstract": "Large-scale reinforcement learning (RL) methods have proven highly effective in enhancing the reasoning abilities of large language models (LLMs), particularly for tasks with verifiable solutions such as mathematics and coding. However, applying this idea to machine translation (MT), where outputs are flexibly formatted and difficult to automatically evaluate with explicit rules, remains underexplored. In this work, we introduce MT-R1-Zero, the first open-source adaptation of the R1-Zero RL framework for MT without supervised fine-tuning or cold-start. We propose a rule-metric mixed reward mechanism to guide LLMs towards improved translation quality via emergent reasoning. On the WMT 24…",
-     "authors": [
-      "Zhao-Peng Feng",
-      "Shao-Sheng Cao",
-      "Jiahan Ren",
-      "Jiayuan Su",
-      "Rui-Zhe Chen"
-     ],
-     "more": 5,
-     "cites": 72,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.16834",
-     "title": "SimpleDeepSearcher: Deep Information Seeking via Web-Powered Reasoning Trajectory Synthesis",
-     "url": "https://arxiv.org/abs/2505.16834",
-     "abstract": "Retrieval-augmented generation (RAG) systems have advanced large language models (LLMs) in complex deep search scenarios requiring multi-step reasoning and iterative information retrieval. However, existing approaches face critical limitations that lack high-quality training trajectories or suffer from the distributional mismatches in simulated environments and prohibitive computational costs for real-world deployment. This paper introduces SimpleDeepSearcher, a lightweight yet effective framework that bridges this gap through strategic data engineering rather than complex training paradigms. Our approach synthesizes high-quality training data by simulating realistic user interactions in…",
-     "authors": [
-      "Shuang Sun",
-      "Hua-Tong Song",
-      "Yu-Hao Wang",
-      "Ruiyang Ren",
-      "Jin-Hao Jiang"
-     ],
-     "more": 8,
-     "cites": 72,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.14146",
-     "title": "s3: You Don't Need That Much Data to Train a Search Agent via RL",
-     "url": "https://arxiv.org/abs/2505.14146",
-     "abstract": "Retrieval-augmented generation (RAG) systems empower large language models (LLMs) to access external knowledge during inference. Recent advances have enabled LLMs to act as search agents via reinforcement learning (RL), improving information acquisition through multi-turn interactions with retrieval engines. However, existing approaches either optimize retrieval using search-only metrics (e.g., NDCG) that ignore downstream utility or fine-tune the entire LLM to jointly reason and retrieve-entangling retrieval with generation and limiting the real search utility and compatibility with frozen or proprietary models. In this work, we propose s3, a lightweight, model-agnostic framework that…",
-     "authors": [
-      "Peng-Cheng Jiang",
-      "Xue-Qiang Xu",
-      "Jia-Cheng Lin",
-      "Jin-Feng Xiao",
-      "Zifeng Wang"
-     ],
-     "more": 2,
-     "cites": 71,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2506.02592",
-     "title": "Beyond the Surface: Measuring Self-Preference in LLM Judgments",
-     "url": "https://arxiv.org/abs/2506.02592",
-     "abstract": "Recent studies show that large language models (LLMs) exhibit self-preference bias when serving as judges, meaning they tend to favor their own responses over those generated by other models. Existing methods typically measure this bias by calculating the difference between the scores a judge model assigns to its own responses and those it assigns to responses from other models. However, this approach conflates self-preference bias with response quality, as higher-quality responses from the judge model may also lead to positive score differences, even in the absence of bias. To address this issue, we introduce gold judgments as proxies for the actual quality of responses and propose the DBG…",
-     "authors": [
-      "Zhi-Yuan Chen",
-      "Hao Wang",
-      "Xin-Yu Zhang",
-      "En-Rui Hu",
-      "Yankai Lin"
-     ],
-     "cites": 71,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.18761",
-     "title": "How Is LLM Reasoning Distracted by Irrelevant Context? An Analysis Using a Controlled Benchmark",
-     "url": "https://arxiv.org/abs/2505.18761",
-     "abstract": "We introduce Grade School Math with Distracting Context (GSM-DC), a synthetic benchmark to evaluate Large Language Models'(LLMs) reasoning robustness against systematically controlled irrelevant context (IC). GSM-DC constructs symbolic reasoning graphs with precise distractor injections, enabling rigorous, reproducible evaluation. Our experiments demonstrate that LLMs are significantly sensitive to IC, affecting both reasoning path selection and arithmetic accuracy. Additionally, training models with strong distractors improves performance in both in-distribution and out-of-distribution scenarios. We further propose a stepwise tree search guided by a process reward model, which notably…",
-     "authors": [
-      "Minglai Yang",
-      "Ethan Huang",
-      "Liang Zhang",
-      "M. Surdeanu",
-      "William Yang Wang",
-      "Liangming Pan"
-     ],
-     "cites": 71,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "f502fd8f67f3f849d5ab19cc2cb694e0de2c7d4f",
-     "title": "AGENTVIGIL: Automatic Black-Box Red-teaming for Indirect Prompt Injection against LLM Agents",
-     "url": "https://www.semanticscholar.org/paper/f502fd8f67f3f849d5ab19cc2cb694e0de2c7d4f",
-     "abstract": ",",
-     "authors": [
-      "Zhun Wang",
-      "Vincent Siu",
-      "Zhe Ye",
-      "Tian-Neng Shi",
-      "Yu-Zhou Nie"
-     ],
-     "more": 4,
-     "cites": 70,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2509.17488",
-     "title": "Privacy in Action: Towards Realistic Privacy Mitigation and Evaluation for LLM-Powered Agents",
-     "url": "https://arxiv.org/abs/2509.17488",
-     "abstract": "The increasing autonomy of LLM agents in handling sensitive communications, accelerated by Model Context Protocol (MCP) and Agent-to-Agent (A2A) frameworks, creates urgent privacy challenges. While recent work reveals significant gaps between LLMs'privacy Q&A performance and their agent behavior, existing benchmarks remain limited to static, simplified scenarios. We present PrivacyChecker, a model-agnostic, contextual integrity based mitigation approach that effectively reduces privacy leakage from 36.08% to 7.30% on DeepSeek-R1 and from 33.06% to 8.32% on GPT-4o, all while preserving task helpfulness. We also introduce PrivacyLens-Live, transforming static benchmarks into dynamic MCP and…",
-     "authors": [
-      "Shou-Ju Wang",
-      "Fenglin Yu",
-      "Xi-Rui Liu",
-      "X. Qin",
-      "Jue Zhang"
-     ],
-     "more": 3,
-     "cites": 70,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.15957",
-     "title": "Towards Holistic Evaluation of Large Audio-Language Models: A Comprehensive Survey",
-     "url": "https://arxiv.org/abs/2505.15957",
-     "abstract": "With advancements in large audio-language models (LALMs), which enhance large language models (LLMs) with auditory capabilities, these models are expected to demonstrate universal proficiency across various auditory tasks. While numerous benchmarks have emerged to assess LALMs'performance, they remain fragmented and lack a structured taxonomy. To bridge this gap, we conduct a comprehensive survey and propose a systematic taxonomy for LALM evaluations, categorizing them into four dimensions based on their objectives: (1) General Auditory Awareness and Processing, (2) Knowledge and Reasoning, (3) Dialogue-oriented Ability, and (4) Fairness, Safety, and Trustworthiness. We provide detailed…",
-     "authors": [
-      "Chih-Kai Yang",
-      "Neo Ho",
-      "Hung-Yi Lee"
-     ],
-     "cites": 70,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.24119",
-     "title": "The State of Multilingual LLM Safety Research: From Measuring the Language Gap to Mitigating It",
-     "url": "https://arxiv.org/abs/2505.24119",
-     "abstract": "This paper presents a comprehensive analysis of the linguistic diversity of LLM safety research, highlighting the English-centric nature of the field. Through a systematic review of nearly 300 publications from 2020--2024 across major NLP conferences and workshops at *ACL, we identify a significant and growing language gap in LLM safety research, with even high-resource non-English languages receiving minimal attention. We further observe that non-English languages are rarely studied as a standalone language and that English safety research exhibits poor language documentation practice. To motivate future research into multilingual safety, we make several recommendations based on our…",
-     "authors": [
-      "Zheng-Xin Yong",
-      "B. Ermi̇ş",
-      "Marzieh Fadaee",
-      "Stephen H. Bach",
-      "Julia Kreutzer"
-     ],
-     "cites": 70,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2505.12201",
-     "title": "How Reliable is Multilingual LLM-as-a-Judge?",
-     "url": "https://arxiv.org/abs/2505.12201",
-     "abstract": "LLM-as-a-Judge has emerged as a popular evaluation strategy, where advanced large language models assess generation results in alignment with human instructions. While these models serve as a promising alternative to human annotators, their reliability in multilingual evaluation remains uncertain. To bridge this gap, we conduct a comprehensive analysis of multilingual LLM-as-a-Judge. Specifically, we evaluate five models from different model families across five diverse tasks involving 25 languages. Our findings reveal that LLMs struggle to achieve consistent judgment results across languages, with an average Fleiss' Kappa of approximately 0.3, and some models performing even worse. To…",
-     "authors": [
-      "Xiyan Fu",
-      "Wei Liu"
-     ],
-     "cites": 69,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2503.04812",
-     "title": "LLaVE: Large Language and Vision Embedding Models with Hardness-Weighted Contrastive Learning",
-     "url": "https://arxiv.org/abs/2503.04812",
-     "abstract": "Universal multimodal embedding models play a critical role in tasks such as interleaved image-text retrieval, multimodal RAG, and multimodal clustering. However, our empirical results indicate that existing LMM-based embedding models trained with the standard InfoNCE loss exhibit a high degree of overlap in similarity distribution between positive and negative pairs, making it challenging to distinguish hard negative pairs effectively. To deal with this issue, we propose a simple yet effective framework that dynamically improves the embedding model's representation learning for negative pairs based on their discriminative difficulty. Within this framework, we train a series of models, named…",
-     "authors": [
-      "Zhi-Bin Lan",
-      "Li-Qiang Niu",
-      "Fan-Dong Meng",
-      "Jie Zhou",
-      "Jinsong Su"
-     ],
-     "cites": 69,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2509.01790",
-     "title": "Flaw or Artifact? Rethinking Prompt Sensitivity in Evaluating LLMs",
-     "url": "https://arxiv.org/abs/2509.01790",
-     "abstract": "Prompt sensitivity, referring to the phenomenon where paraphrasing (i.e., repeating something written or spoken using different words) leads to significant changes in large language model (LLM) performance, has been widely accepted as a core limitation of LLMs. In this work, we revisit this issue and ask: Is the widely reported high prompt sensitivity truly an inherent weakness of LLMs, or is it largely an artifact of evaluation processes? To answer this question, we systematically evaluate 7 LLMs (e.g., GPT and Gemini family) across 6 benchmarks, including both multiple-choice and open-ended tasks on 12 diverse prompt templates. We find that much of the prompt sensitivity stems from…",
-     "authors": [
-      "An-Dong Hua",
-      "Ke-Nan Tang",
-      "Chenhe Gu",
-      "Jin-Dong Gu",
-      "Eric Wong",
-      "Yao Qin"
-     ],
-     "cites": 69,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "92687d99afd4f5b84f0361fb78eae8584d41c3c0",
-     "title": "Benchmarking Large Language Models Under Data Contamination: A Survey from Static to Dynamic Evaluation",
-     "url": "https://www.semanticscholar.org/paper/92687d99afd4f5b84f0361fb78eae8584d41c3c0",
-     "abstract": ",",
-     "authors": [
-      "Si-Min Chen",
-      "Yiming Chen",
-      "Ze-Xin Li",
-      "Yi-Fan Jiang",
-      "Zhong-Wei Wan"
-     ],
-     "more": 6,
-     "cites": 68,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.19411",
-     "title": "Code to Think, Think to Code: A Survey on Code-Enhanced Reasoning and Reasoning-Driven Code Intelligence in LLMs",
-     "url": "https://arxiv.org/abs/2502.19411",
-     "abstract": "In large language models (LLMs), code and reasoning reinforce each other: code offers an abstract, modular, and logic-driven structure that supports reasoning, while reasoning translates high-level goals into smaller, executable steps that drive more advanced code intelligence. In this study, we examine how code serves as a structured medium for enhancing reasoning: it provides verifiable execution paths, enforces logical decomposition, and enables runtime validation. We also explore how improvements in reasoning have transformed code intelligence from basic completion to advanced capabilities, enabling models to address complex software engineering tasks through planning and debugging.…",
-     "authors": [
-      "Dayu Yang",
-      "Tianyang Liu",
-      "Dao-An Zhang",
-      "Antoine Simoulin",
-      "Xiaoyi Liu"
-     ],
-     "more": 6,
-     "cites": 68,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2502.20073",
-     "title": "Collab-Overcooked: Benchmarking and Evaluating Large Language Models as Collaborative Agents",
-     "url": "https://arxiv.org/abs/2502.20073",
-     "abstract": "Large Language Models (LLMs) based agent systems have made great strides in real-world applications beyond traditional NLP tasks. This paper proposes a new LLM-based Multi-Agent System (LLM-MAS) benchmark, Collab-Overcooked, built on the popular Overcooked-AI game with more applicable and challenging tasks in interactive environments. Collab-Overcooked extends existing benchmarks in two novel ways. First, it provides a multi-agent framework supporting diverse tasks and objectives and encourages collaboration through natural language communication. Second, it introduces a spectrum of process-oriented evaluation metrics to assess the fine-grained collaboration capabilities of different LLM…",
-     "authors": [
-      "Haochen Sun",
-      "Shu-Wen Zhang",
-      "Lu-Jie Niu",
-      "Lei Ren",
-      "Hao Xu"
-     ],
-     "more": 4,
-     "cites": 67,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
-     "id": "2503.14477",
-     "title": "Calibrating Verbal Uncertainty as a Linear Feature to Reduce Hallucinations",
-     "url": "https://arxiv.org/abs/2503.14477",
-     "abstract": "LLMs often adopt an assertive language style also when making false claims. Such ``overconfident hallucinations'' mislead users and erode trust. Achieving the ability to express in language the actual degree of uncertainty around a claim is therefore of great importance. We find that ``verbal uncertainty'' is governed by a single linear feature in the representation space of LLMs, and show that this has only moderate correlation with the actual ``semantic uncertainty'' of the model. We apply this insight and show that (1) the mismatch between semantic and verbal uncertainty is a better predictor of hallucinations than semantic uncertainty alone and (2) we can intervene on verbal uncertainty…",
-     "authors": [
-      "Ziwei Ji",
-      "Lei Yu",
-      "Yeskendir Koishekenov",
-      "Yejin Bang",
-      "Anthony Hartshorn"
-     ],
-     "more": 4,
-     "cites": 67
-    },
-    {
-     "id": "2505.04881",
-     "title": "ConCISE: Confidence-guided Compression in Step-by-step Efficient Reasoning",
-     "url": "https://arxiv.org/abs/2505.04881",
-     "abstract": "Large Reasoning Models (LRMs) perform strongly in complex reasoning tasks via Chain-of-Thought (CoT) prompting, but often suffer from verbose outputs, increasing computational overhead. Existing fine-tuning-based compression methods either operate post-hoc pruning, risking disruption to reasoning coherence, or rely on sampling-based selection, which fails to remove redundant content thoroughly. To address these limitations, this work begins by framing two key patterns of redundant reflection in LRMs--Confidence Deficit, wherein the model reflects on correct intermediate steps, and Termination Delay, where reflection continues after a verified, confident answer--through a confidence-guided…",
-     "authors": [
-      "Zi-Qing Qiao",
-      "Yong-Heng Deng",
-      "Jia-Li Zeng",
-      "Dong Wang",
-      "Lai Wei"
-     ],
-     "more": 5,
-     "cites": 66
-    },
-    {
-     "id": "2505.14590",
-     "title": "MCIP: Protecting MCP Safety via Model Contextual Integrity Protocol",
-     "url": "https://arxiv.org/abs/2505.14590",
-     "abstract": "As Model Context Protocol (MCP) introduces an easy-to-use ecosystem for users and developers, it also brings underexplored safety risks. Its decentralized architecture, which separates clients and servers, poses unique challenges for systematic safety analysis. This paper proposes a novel framework to enhance MCP safety. Guided by the MAESTRO framework, we first analyze the missing safety mechanisms in MCP, and based on this analysis, we propose the Model Contextual Integrity Protocol (MCIP), a refined version of MCP that addresses these gaps. Next, we develop a fine-grained taxonomy that captures a diverse range of unsafe behaviors observed in MCP scenarios. Building on this taxonomy, we…",
-     "authors": [
-      "Hui-Hao Jing",
-      "Hao-Ran Li",
-      "Wen-Bin Hu",
-      "Qi Hu",
-      "Heli Xu"
-     ],
-     "more": 3,
-     "cites": 66
-    },
-    {
-     "id": "2505.18949",
-     "title": "The Price of Format: Diversity Collapse in LLMs",
-     "url": "https://arxiv.org/abs/2505.18949",
-     "abstract": "Instruction-tuned large language models (LLMs) employ structured templates, such as role markers and special tokens, to enforce format consistency during inference. However, we identify a critical limitation of such formatting: it induces a phenomenon we term diversity collapse, where the model generates semantically similar outputs for open-ended inputs, undermining creativity and variability. We systematically evaluate this effect across tasks like story completion and free-form generation, finding that (1) diversity collapse persists even under high-temperature sampling, and (2) structural tokens in templates significantly constrain the model's output space. To contextualize these…",
-     "authors": [
-      "Longfei Yun",
-      "Chen-Yang An",
-      "Zi-Long Wang",
-      "Letian Peng",
-      "Jing-Bo Shang"
-     ],
-     "cites": 64,
      "topics": [
       "llm"
      ]

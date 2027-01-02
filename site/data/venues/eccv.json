@@ -1,6 +1,6 @@
 {
  "id": "eccv",
- "updated": "2026-12-24T02:37:57+00:00",
+ "updated": "2027-01-02T08:22:19+00:00",
  "years": [
   {
    "year": 2026,
@@ -20,7 +20,7 @@
       "Koustuv Sinha"
      ],
      "more": 4,
-     "cites": 303,
+     "cites": 325,
      "topics": [
       "vision",
       "robot"
@@ -39,7 +39,7 @@
       "Ze-Zhi Liu"
      ],
      "more": 4,
-     "cites": 232,
+     "cites": 243,
      "topics": [
       "robot",
       "vision"
@@ -58,7 +58,7 @@
       "Xiu-Yu Li"
      ],
      "more": 4,
-     "cites": 117,
+     "cites": 135,
      "topics": [
       "vision",
       "llm"
@@ -77,7 +77,7 @@
       "Yang-Zhou Liu"
      ],
      "more": 8,
-     "cites": 77,
+     "cites": 84,
      "topics": [
       "vision"
      ]
@@ -95,11 +95,29 @@
       "Jingyuan Wang"
      ],
      "more": 13,
-     "cites": 75,
+     "cites": 77,
      "topics": [
       "robot",
       "llm",
       "vision"
+     ]
+    },
+    {
+     "id": "2603.29163",
+     "title": "SparseDriveV2: Scoring is All You Need for End-to-End Autonomous Driving",
+     "url": "https://arxiv.org/abs/2603.29163",
+     "abstract": "End-to-end multi-modal planning has been widely adopted to model the uncertainty of driving behavior, typically by scoring candidate trajectories and selecting the optimal one. Existing approaches generally fall into two categories: scoring a large static trajectory vocabulary, or scoring a small set of dynamically generated proposals. While static vocabularies often suffer from coarse discretization of the action space, dynamic proposals provide finer-grained precision and have shown stronger empirical performance on existing benchmarks. However, it remains unclear whether dynamic generation is fundamentally necessary, or whether static vocabularies can already achieve comparable…",
+     "authors": [
+      "Wen-Chao Sun",
+      "Xue-Wu Lin",
+      "Ke-Yu Chen",
+      "Zi-Hui Pei",
+      "Xiang Li"
+     ],
+     "more": 2,
+     "cites": 73,
+     "topics": [
+      "robot"
      ]
     },
     {
@@ -115,7 +133,7 @@
       "Song Han"
      ],
      "more": 2,
-     "cites": 68,
+     "cites": 73,
      "topics": [
       "vision"
      ]
@@ -133,25 +151,7 @@
       "Ming-Hsuan Yang"
      ],
      "more": 3,
-     "cites": 65
-    },
-    {
-     "id": "2603.29163",
-     "title": "SparseDriveV2: Scoring is All You Need for End-to-End Autonomous Driving",
-     "url": "https://arxiv.org/abs/2603.29163",
-     "abstract": "End-to-end multi-modal planning has been widely adopted to model the uncertainty of driving behavior, typically by scoring candidate trajectories and selecting the optimal one. Existing approaches generally fall into two categories: scoring a large static trajectory vocabulary, or scoring a small set of dynamically generated proposals. While static vocabularies often suffer from coarse discretization of the action space, dynamic proposals provide finer-grained precision and have shown stronger empirical performance on existing benchmarks. However, it remains unclear whether dynamic generation is fundamentally necessary, or whether static vocabularies can already achieve comparable…",
-     "authors": [
-      "Wen-Chao Sun",
-      "Xue-Wu Lin",
-      "Ke-Yu Chen",
-      "Zi-Hui Pei",
-      "Xiang Li"
-     ],
-     "more": 2,
-     "cites": 65,
-     "topics": [
-      "robot"
-     ]
+     "cites": 72
     },
     {
      "id": "2604.07429",
@@ -165,7 +165,7 @@
       "Hwee Tou Ng",
       "M. Shou"
      ],
-     "cites": 63,
+     "cites": 67,
      "topics": [
       "vision",
       "llm"
@@ -184,7 +184,7 @@
       "Ze-Lin Fu"
      ],
      "more": 6,
-     "cites": 62,
+     "cites": 64,
      "topics": [
       "robot"
      ]
@@ -202,7 +202,7 @@
       "Ding-Kang Liang",
       "Xiang Bai"
      ],
-     "cites": 57,
+     "cites": 58,
      "topics": [
       "robot",
       "vision"
@@ -221,7 +221,7 @@
       "Hong-Bin Xie"
      ],
      "more": 5,
-     "cites": 53,
+     "cites": 57,
      "topics": [
       "vision",
       "robot"
@@ -240,28 +240,9 @@
       "Zhen-Bo Luo"
      ],
      "more": 3,
-     "cites": 53,
+     "cites": 56,
      "topics": [
       "llm",
-      "vision"
-     ]
-    },
-    {
-     "id": "2602.12281",
-     "title": "Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment",
-     "url": "https://arxiv.org/abs/2602.12281",
-     "abstract": "The long-standing vision of general-purpose robots hinges on their ability to understand and act upon natural language instructions. Vision-Language-Action (VLA) models have made remarkable progress toward this goal, yet their generated actions can still misalign with the given instructions. In this paper, we investigate test-time verification as a means to shrink the\"intention-action gap.\"We first characterize the test-time scaling laws for embodied instruction following and demonstrate that jointly scaling the number of rephrased instructions and generated actions greatly increases test-time sample diversity, often recovering correct actions more efficiently than scaling each dimension…",
-     "authors": [
-      "Jacky Kwok",
-      "Xi-Lun Zhang",
-      "Meng-Di Xu",
-      "Yue-Jiang Liu",
-      "Azalia Mirhoseini"
-     ],
-     "more": 2,
-     "cites": 50,
-     "topics": [
-      "robot",
       "vision"
      ]
     },
@@ -278,7 +259,26 @@
       "Cheng-Feng Zhao"
      ],
      "more": 3,
-     "cites": 49
+     "cites": 54
+    },
+    {
+     "id": "2602.12281",
+     "title": "Scaling Verification Can Be More Effective than Scaling Policy Learning for Vision-Language-Action Alignment",
+     "url": "https://arxiv.org/abs/2602.12281",
+     "abstract": "The long-standing vision of general-purpose robots hinges on their ability to understand and act upon natural language instructions. Vision-Language-Action (VLA) models have made remarkable progress toward this goal, yet their generated actions can still misalign with the given instructions. In this paper, we investigate test-time verification as a means to shrink the\"intention-action gap.\"We first characterize the test-time scaling laws for embodied instruction following and demonstrate that jointly scaling the number of rephrased instructions and generated actions greatly increases test-time sample diversity, often recovering correct actions more efficiently than scaling each dimension…",
+     "authors": [
+      "Jacky Kwok",
+      "Xi-Lun Zhang",
+      "Meng-Di Xu",
+      "Yue-Jiang Liu",
+      "Azalia Mirhoseini"
+     ],
+     "more": 2,
+     "cites": 53,
+     "topics": [
+      "robot",
+      "vision"
+     ]
     },
     {
      "id": "2603.12513",
@@ -286,12 +286,44 @@
      "url": "https://arxiv.org/abs/2603.12513",
      "abstract": "Autoregressive diffusion enables real-time frame streaming, yet existing sliding-window caches discard past context, causing fidelity degradation, identity drift, and motion stagnation over long horizons. Current approaches preserve a fixed set of early tokens as attention sinks, but this static anchor cannot reflect the evolving content of a growing video. We introduce MemRoPE, a training-free framework with two co-designed components. Memory Tokens continuously compress all past keys into dual long-term and short-term streams via exponential moving averages, maintaining both global identity and recent dynamics within a fixed-size cache. Online RoPE Indexing caches unrotated keys and…",
      "authors": [
-      "Youngrae Kim",
+      "Young-Rae Kim",
       "Qi-Xing Hu",
       "C. Kuo",
       "P. Beerel"
      ],
-     "cites": 47,
+     "cites": 50,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2601.15275",
+     "title": "RayRoPE: Projective Ray Positional Encoding for Multi-view Attention",
+     "url": "https://arxiv.org/abs/2601.15275",
+     "abstract": "We study positional encodings for multi-view transformers that process tokens from a set of posed input images, and seek a mechanism that encodes patches uniquely, allows SE(3)-invariant attention with multi-frequency similarity, and can adapt to the geometry of the underlying 3D scene. We find that prior (absolute or relative) encoding schemes for multi-view attention do not meet these desiderata, and present RayRoPE to address this gap. RayRoPE represents patch positions based on associated rays and computes query-frame projective coordinates to ensure SE(3) invariance. To adapt to scene geometry, RayRoPE predicts (without direct supervision) a per-token depth to obtain its position along…",
+     "authors": [
+      "Yu Wu",
+      "Min-Sik Jeon",
+      "Jen-Hao Rick Chang",
+      "O. Tuzel",
+      "Shubham Tulsiani"
+     ],
+     "cites": 48
+    },
+    {
+     "id": "2603.08982",
+     "title": "SVG-EAR: Parameter-Free Linear Compensation for Sparse Video Generation via Error-aware Routing",
+     "url": "https://arxiv.org/abs/2603.08982",
+     "abstract": "Diffusion Transformers (DiTs) have become a leading backbone for video generation, yet their quadratic attention cost remains a major bottleneck. Sparse attention reduces this cost by computing only a subset of attention blocks. However, prior methods often either drop the remaining blocks, which incurs information loss, or rely on learned predictors to approximate them, introducing training overhead and potential output distribution shifting. In this paper, we show that the missing contributions can be recovered without training: after semantic clustering, keys and values within each block exhibit strong similarity and can be well summarized by a small set of cluster centroids. Based on…",
+     "authors": [
+      "Xuan-Yi Zhou",
+      "Qiu-Yang Mang",
+      "Shuo Yang",
+      "Hao-Cheng Xi",
+      "Jin-Tao Zhang"
+     ],
+     "more": 5,
+     "cites": 46,
      "topics": [
       "vision"
      ]
@@ -315,18 +347,23 @@
      ]
     },
     {
-     "id": "2601.15275",
-     "title": "RayRoPE: Projective Ray Positional Encoding for Multi-view Attention",
-     "url": "https://arxiv.org/abs/2601.15275",
-     "abstract": "We study positional encodings for multi-view transformers that process tokens from a set of posed input images, and seek a mechanism that encodes patches uniquely, allows SE(3)-invariant attention with multi-frequency similarity, and can adapt to the geometry of the underlying 3D scene. We find that prior (absolute or relative) encoding schemes for multi-view attention do not meet these desiderata, and present RayRoPE to address this gap. RayRoPE represents patch positions based on associated rays and computes query-frame projective coordinates to ensure SE(3) invariance. To adapt to scene geometry, RayRoPE predicts (without direct supervision) a per-token depth to obtain its position along…",
+     "id": "2606.23686",
+     "title": "LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models",
+     "url": "https://arxiv.org/abs/2606.23686",
+     "abstract": "Despite the impressive manipulation capabilities of Vision-Language-Action (VLA) models, their operational safety under strict constraints remains largely unverified. To address this, we introduce a parametric safety benchmark to procedurally generate safety-critical scenarios with comprehensive stochasticity. To overcome the scalability bottlenecks of human teleoperation, we develop a novel keypose-driven data generation pipeline. Leveraging this infrastructure, we curate a large-scale dataset of 19,664 strictly collision-free demonstrations with extensive domain randomization. We then conduct a systematic cross-paradigm evaluation of eight VLA and two embodied foundation models. Our…",
      "authors": [
-      "Yu Wu",
-      "Min-Sik Jeon",
-      "Jen-Hao Rick Chang",
-      "O. Tuzel",
-      "Shubham Tulsiani"
+      "Rong-Xu Cui",
+      "Zongzheng Zhang",
+      "Jin-Li Pang",
+      "Haohan Chi",
+      "Jin-Bang Guo"
      ],
-     "cites": 43
+     "more": 9,
+     "cites": 45,
+     "topics": [
+      "robot",
+      "vision"
+     ]
     },
     {
      "id": "2603.25746",
@@ -341,7 +378,23 @@
       "Quan-De Liu"
      ],
      "more": 3,
-     "cites": 42,
+     "cites": 44,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2606.26740",
+     "title": "LiveEdit: Towards Real-Time Diffusion-Based Streaming Video Editing",
+     "url": "https://arxiv.org/abs/2606.26740",
+     "abstract": "Streaming video editing has made rapid progress, yet practical deployment is still limited by two core issues: maintaining stable backgrounds and non-edited regions over time, and achieving the low latency required for real-time interactive scenarios. Meanwhile, recent streaming video generation methods are mostly developed for synthesis and cannot be directly applied to editing due to the strict preservation requirement and region-specific control. In this work, we present a novel streaming video editing framework that performs causal, frame-by-frame editing with strong content preservation and real-time responsiveness. Our key design is a three-stage distillation pipeline that…",
+     "authors": [
+      "Xinyu Wang",
+      "Chong-Bo Zhao",
+      "Fang-Neng Zhan",
+      "Yue Ma"
+     ],
+     "cites": 43,
      "topics": [
       "vision"
      ]
@@ -359,7 +412,7 @@
       "S. Waslander"
      ],
      "more": 7,
-     "cites": 41,
+     "cites": 42,
      "topics": [
       "vision"
      ]
@@ -377,60 +430,7 @@
       "Xu Liu"
      ],
      "more": 2,
-     "cites": 41
-    },
-    {
-     "id": "2606.23686",
-     "title": "LIBERO-Safety: A Comprehensive Benchmark for Physical and Semantic Safety in Vision-Language-Action Models",
-     "url": "https://arxiv.org/abs/2606.23686",
-     "abstract": "Despite the impressive manipulation capabilities of Vision-Language-Action (VLA) models, their operational safety under strict constraints remains largely unverified. To address this, we introduce a parametric safety benchmark to procedurally generate safety-critical scenarios with comprehensive stochasticity. To overcome the scalability bottlenecks of human teleoperation, we develop a novel keypose-driven data generation pipeline. Leveraging this infrastructure, we curate a large-scale dataset of 19,664 strictly collision-free demonstrations with extensive domain randomization. We then conduct a systematic cross-paradigm evaluation of eight VLA and two embodied foundation models. Our…",
-     "authors": [
-      "Rong-Xu Cui",
-      "Zongzheng Zhang",
-      "Jin-Li Pang",
-      "Haohan Chi",
-      "Jin-Bang Guo"
-     ],
-     "more": 9,
-     "cites": 41,
-     "topics": [
-      "robot",
-      "vision"
-     ]
-    },
-    {
-     "id": "2603.08982",
-     "title": "SVG-EAR: Parameter-Free Linear Compensation for Sparse Video Generation via Error-aware Routing",
-     "url": "https://arxiv.org/abs/2603.08982",
-     "abstract": "Diffusion Transformers (DiTs) have become a leading backbone for video generation, yet their quadratic attention cost remains a major bottleneck. Sparse attention reduces this cost by computing only a subset of attention blocks. However, prior methods often either drop the remaining blocks, which incurs information loss, or rely on learned predictors to approximate them, introducing training overhead and potential output distribution shifting. In this paper, we show that the missing contributions can be recovered without training: after semantic clustering, keys and values within each block exhibit strong similarity and can be well summarized by a small set of cluster centroids. Based on…",
-     "authors": [
-      "Xuan-Yi Zhou",
-      "Qiu-Yang Mang",
-      "Shuo Yang",
-      "Hao-Cheng Xi",
-      "Jintao Zhang"
-     ],
-     "more": 5,
-     "cites": 39,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2606.26740",
-     "title": "LiveEdit: Towards Real-Time Diffusion-Based Streaming Video Editing",
-     "url": "https://arxiv.org/abs/2606.26740",
-     "abstract": "Streaming video editing has made rapid progress, yet practical deployment is still limited by two core issues: maintaining stable backgrounds and non-edited regions over time, and achieving the low latency required for real-time interactive scenarios. Meanwhile, recent streaming video generation methods are mostly developed for synthesis and cannot be directly applied to editing due to the strict preservation requirement and region-specific control. In this work, we present a novel streaming video editing framework that performs causal, frame-by-frame editing with strong content preservation and real-time responsiveness. Our key design is a three-stage distillation pipeline that…",
-     "authors": [
-      "Xinyu Wang",
-      "Chong-Bo Zhao",
-      "Fang-Neng Zhan",
-      "Yue Ma"
-     ],
-     "cites": 39,
-     "topics": [
-      "vision"
-     ]
+     "cites": 42
     },
     {
      "id": "2604.04931",
@@ -445,6 +445,97 @@
       "A. Heyden"
      ],
      "more": 4,
+     "cites": 41,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2602.13823",
+     "title": "Embed-RL: Reinforcement Learning for Reasoning-Driven Multimodal Embeddings",
+     "url": "https://arxiv.org/abs/2602.13823",
+     "abstract": "Leveraging Multimodal Large Language Models (MLLMs) has become pivotal for advancing Universal Multimodal Embeddings (UME) in addressing diverse cross-modal tasks. Recent studies demonstrate that incorporating generative Chain-of-Thought (CoT) reasoning can substantially enhance task-specific representations compared to discriminative methods. However, the generated reasoning CoTs of existing generative embedding methods are limited to the textual analysis of queries and are irrelevant to the retrieval of the targets. To address these limitations, we propose a reasoning-driven UME framework that integrates Embedder-Guided Reinforcement Learning (EG-RL) to optimize the Reasoner to produce…",
+     "authors": [
+      "Hao Jiang",
+      "Yuji Wang",
+      "Yong-Jie Zhu",
+      "Xin Lu",
+      "Wen-Yu Qin"
+     ],
+     "more": 3,
+     "cites": 38,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2605.05207",
+     "title": "Syn4D: A Multiview Synthetic 4D Dataset",
+     "url": "https://arxiv.org/abs/2605.05207",
+     "abstract": "Dense 3D reconstruction and tracking of dynamic scenes from monocular video remains an important open challenge in computer vision. Progress in this area has been constrained by the scarcity of high-quality datasets with dense, complete, and accurate geometric annotations. To address this limitation, we introduce Syn4D, a multiview synthetic dataset of dynamic scenes that includes ground-truth camera motion, depth maps, dense tracking, and parametric human pose annotations. A key feature of Syn4D is the ability to unproject any pixel into 3D to any time and to any camera. We conduct extensive evaluations across multiple downstream tasks to demonstrate the utility and effectiveness of the…",
+     "authors": [
+      "Zeren Jiang",
+      "Yushi Lan",
+      "Yi-Hang Luo",
+      "Yu-Fan Deng",
+      "Zi-Hang Lai"
+     ],
+     "more": 6,
+     "cites": 38,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2606.27537",
+     "title": "MemoBench: Benchmarking World Modeling in Dynamically Changing Environments",
+     "url": "https://arxiv.org/abs/2606.27537",
+     "abstract": "Video generation models aspire to simulate dynamic environments, and several benchmarks now evaluate memory consistency across frames. However, most assess consistency only while the target remains in view, and the few that force objects out of view evaluate static scenes where nothing changes during occlusion. To bridge this gap, we introduce MemoBench, a diagnostic benchmark built around the disappear-and-reappear paradigm in dynamically changing environments: a target object undergoes a physical process, disappears from view, and must be correctly recovered in its updated state upon reappearance. We curate 360 ground-truth clips spanning synthetic and real-world scenes, and design an…",
+     "authors": [
+      "Haoyu Chen",
+      "Kai-Chen Zhou",
+      "Hang Hua",
+      "Kaile Zhang",
+      "Jin Qian"
+     ],
+     "more": 9,
+     "cites": 38,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2602.14941",
+     "title": "AnchorWeave: World-Consistent Video Generation with Retrieved Local Spatial Memories",
+     "url": "https://arxiv.org/abs/2602.14941",
+     "abstract": "Maintaining spatial world consistency over long horizons remains a central challenge for camera-controllable video generation. Existing memory-based approaches often condition generation on globally reconstructed 3D scenes by rendering anchor videos from the reconstructed geometry in the history. However, reconstructing a global 3D scene from multiple views inevitably introduces cross-view misalignment, as pose and depth estimation errors cause the same surfaces to be reconstructed at slightly different 3D locations across views. When fused, these inconsistencies accumulate into noisy geometry that contaminates the conditioning signals and degrades generation quality. We introduce…",
+     "authors": [
+      "Zun Wang",
+      "Han Lin",
+      "Jaehong Yoon",
+      "Jaemin Cho",
+      "Yue Zhang",
+      "Mohit Bansal"
+     ],
+     "cites": 37,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2604.09168",
+     "title": "ELT: Elastic Looped Transformers for Visual Generation",
+     "url": "https://arxiv.org/abs/2604.09168",
+     "abstract": "We introduce Elastic Looped Transformers (ELT), a highly parameter-efficient class of visual generative models based on a recurrent transformer architecture. While conventional generative models rely on deep stacks of unique transformer layers, our approach employs iterative, weight-shared transformer blocks to drastically reduce parameter counts while maintaining high synthesis quality. To effectively train these models for image and video generation, we propose the idea of Intra-Loop Self Distillation (ILSD), where student configurations (intermediate loops) are distilled from the teacher configuration (maximum training loops) to ensure consistency across the model's depth in a single…",
+     "authors": [
+      "Sahil Goyal",
+      "Swayam Agrawal",
+      "G. Anil",
+      "Prateek Jain",
+      "Sujoy Paul",
+      "Aditya Kusupati"
+     ],
      "cites": 37,
      "topics": [
       "vision"
@@ -469,38 +560,36 @@
      ]
     },
     {
-     "id": "2602.13823",
-     "title": "Embed-RL: Reinforcement Learning for Reasoning-Driven Multimodal Embeddings",
-     "url": "https://arxiv.org/abs/2602.13823",
-     "abstract": "Leveraging Multimodal Large Language Models (MLLMs) has become pivotal for advancing Universal Multimodal Embeddings (UME) in addressing diverse cross-modal tasks. Recent studies demonstrate that incorporating generative Chain-of-Thought (CoT) reasoning can substantially enhance task-specific representations compared to discriminative methods. However, the generated reasoning CoTs of existing generative embedding methods are limited to the textual analysis of queries and are irrelevant to the retrieval of the targets. To address these limitations, we propose a reasoning-driven UME framework that integrates Embedder-Guided Reinforcement Learning (EG-RL) to optimize the Reasoner to produce…",
+     "id": "2601.04453",
+     "title": "UniDrive-WM: Unified Understanding, Planning and Generation World Model For Autonomous Driving",
+     "url": "https://arxiv.org/abs/2601.04453",
+     "abstract": "World models have become central to autonomous driving, where accurate scene understanding and future prediction are crucial for safe control. Recent work has explored using vision-language models (VLMs) for planning, yet existing approaches typically treat perception, prediction, and planning as separate modules. We propose UniDrive-WM, a unified VLM-based world model that jointly performs driving-scene understanding, trajectory planning, and trajectory-conditioned future image generation within a single architecture. UniDrive-WM's trajectory planner predicts a future trajectory, which conditions a VLM-based image generator to produce plausible future frames. These predictions provide…",
      "authors": [
-      "Hao Jiang",
-      "Yuji Wang",
-      "Yong-Jie Zhu",
-      "Xin Lu",
-      "Wen-Yu Qin"
+      "Zhexiao Xiong",
+      "Xin Ye",
+      "Burhaneddin Yaman",
+      "Shen Cheng",
+      "Yiren Lu"
      ],
      "more": 3,
      "cites": 36,
      "topics": [
       "vision",
+      "robot",
       "llm"
      ]
     },
     {
-     "id": "2604.09168",
-     "title": "ELT: Elastic Looped Transformers for Visual Generation",
-     "url": "https://arxiv.org/abs/2604.09168",
-     "abstract": "We introduce Elastic Looped Transformers (ELT), a highly parameter-efficient class of visual generative models based on a recurrent transformer architecture. While conventional generative models rely on deep stacks of unique transformer layers, our approach employs iterative, weight-shared transformer blocks to drastically reduce parameter counts while maintaining high synthesis quality. To effectively train these models for image and video generation, we propose the idea of Intra-Loop Self Distillation (ILSD), where student configurations (intermediate loops) are distilled from the teacher configuration (maximum training loops) to ensure consistency across the model's depth in a single…",
+     "id": "2603.13215",
+     "title": "Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models",
+     "url": "https://arxiv.org/abs/2603.13215",
+     "abstract": "Evolutions in the world, such as water pouring or ice melting, happen regardless of being observed. Video world models generate\"worlds\"via 2D frame observations. Can these generated\"worlds\"evolve regardless of observation? To probe this question, we design a benchmark to evaluate whether video world models can decouple state evolution from observation. Our benchmark, STEVO-Bench, applies observation control to evolving processes via instructions of occluder insertion, turning off the light, or specifying camera\"lookaway\"trajectories. By evaluating video models with and without camera control for a diverse set of naturally-occurring evolutions, we expose their limitations in decoupling state…",
      "authors": [
-      "Sahil Goyal",
-      "Swayam Agrawal",
-      "G. Anil",
-      "Prateek Jain",
-      "Sujoy Paul",
-      "Aditya Kusupati"
+      "Ziqi Ma",
+      "Mengzhan Liufu",
+      "G. Gkioxari"
      ],
-     "cites": 36,
+     "cites": 35,
      "topics": [
       "vision"
      ]
@@ -518,47 +607,9 @@
       "Yu-Jun Shen"
      ],
      "more": 5,
-     "cites": 35,
+     "cites": 34,
      "topics": [
       "vision"
-     ]
-    },
-    {
-     "id": "2602.14941",
-     "title": "AnchorWeave: World-Consistent Video Generation with Retrieved Local Spatial Memories",
-     "url": "https://arxiv.org/abs/2602.14941",
-     "abstract": "Maintaining spatial world consistency over long horizons remains a central challenge for camera-controllable video generation. Existing memory-based approaches often condition generation on globally reconstructed 3D scenes by rendering anchor videos from the reconstructed geometry in the history. However, reconstructing a global 3D scene from multiple views inevitably introduces cross-view misalignment, as pose and depth estimation errors cause the same surfaces to be reconstructed at slightly different 3D locations across views. When fused, these inconsistencies accumulate into noisy geometry that contaminates the conditioning signals and degrades generation quality. We introduce…",
-     "authors": [
-      "Zun Wang",
-      "Han Lin",
-      "Jaehong Yoon",
-      "Jaemin Cho",
-      "Yue Zhang",
-      "Mohit Bansal"
-     ],
-     "cites": 35,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2601.04453",
-     "title": "UniDrive-WM: Unified Understanding, Planning and Generation World Model For Autonomous Driving",
-     "url": "https://arxiv.org/abs/2601.04453",
-     "abstract": "World models have become central to autonomous driving, where accurate scene understanding and future prediction are crucial for safe control. Recent work has explored using vision-language models (VLMs) for planning, yet existing approaches typically treat perception, prediction, and planning as separate modules. We propose UniDrive-WM, a unified VLM-based world model that jointly performs driving-scene understanding, trajectory planning, and trajectory-conditioned future image generation within a single architecture. UniDrive-WM's trajectory planner predicts a future trajectory, which conditions a VLM-based image generator to produce plausible future frames. These predictions provide…",
-     "authors": [
-      "Zhexiao Xiong",
-      "Xin Ye",
-      "Burhaneddin Yaman",
-      "Shen Cheng",
-      "Yiren Lu"
-     ],
-     "more": 3,
-     "cites": 35,
-     "topics": [
-      "vision",
-      "robot",
-      "llm"
      ]
     },
     {
@@ -580,42 +631,6 @@
      ]
     },
     {
-     "id": "2606.27537",
-     "title": "MemoBench: Benchmarking World Modeling in Dynamically Changing Environments",
-     "url": "https://arxiv.org/abs/2606.27537",
-     "abstract": "Video generation models aspire to simulate dynamic environments, and several benchmarks now evaluate memory consistency across frames. However, most assess consistency only while the target remains in view, and the few that force objects out of view evaluate static scenes where nothing changes during occlusion. To bridge this gap, we introduce MemoBench, a diagnostic benchmark built around the disappear-and-reappear paradigm in dynamically changing environments: a target object undergoes a physical process, disappears from view, and must be correctly recovered in its updated state upon reappearance. We curate 360 ground-truth clips spanning synthetic and real-world scenes, and design an…",
-     "authors": [
-      "Haoyu Chen",
-      "Kai-Chen Zhou",
-      "Hang Hua",
-      "Kaile Zhang",
-      "Jin Qian"
-     ],
-     "more": 9,
-     "cites": 34,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2605.05207",
-     "title": "Syn4D: A Multiview Synthetic 4D Dataset",
-     "url": "https://arxiv.org/abs/2605.05207",
-     "abstract": "Dense 3D reconstruction and tracking of dynamic scenes from monocular video remains an important open challenge in computer vision. Progress in this area has been constrained by the scarcity of high-quality datasets with dense, complete, and accurate geometric annotations. To address this limitation, we introduce Syn4D, a multiview synthetic dataset of dynamic scenes that includes ground-truth camera motion, depth maps, dense tracking, and parametric human pose annotations. A key feature of Syn4D is the ability to unproject any pixel into 3D to any time and to any camera. We conduct extensive evaluations across multiple downstream tasks to demonstrate the utility and effectiveness of the…",
-     "authors": [
-      "Zeren Jiang",
-      "Yushi Lan",
-      "Yi-Hang Luo",
-      "Yu-Fan Deng",
-      "Zi-Hang Lai"
-     ],
-     "more": 6,
-     "cites": 33,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
      "id": "2604.02714",
      "title": "ExploreVLA: Dense World Modeling and Exploration for End-to-End Autonomous Driving",
      "url": "https://arxiv.org/abs/2604.02714",
@@ -627,27 +642,9 @@
       "Si-Kai Chen",
       "Liu Ren"
      ],
-     "cites": 33,
+     "cites": 34,
      "topics": [
       "robot",
-      "vision"
-     ]
-    },
-    {
-     "id": "2603.19054",
-     "title": "Em-Garde: A Propose-Match Framework for Proactive Streaming Video Understanding",
-     "url": "https://arxiv.org/abs/2603.19054",
-     "abstract": "Recent advances in Streaming Video Understanding has enabled a new interaction paradigm where models respond proactively to user queries. Current proactive VideoLLMs rely on per-frame triggering decision making, which suffers from an efficiency-accuracy dilemma. We propose Em-Garde, a novel framework that decouples semantic understanding from streaming perception. At query time, the Instruction-Guided Proposal Parser transforms user queries into structured, perceptually grounded visual proposals; during streaming, a Lightweight Proposal Matching Module performs efficient embedding-based matching to trigger responses. Experiments on StreamingBench and OVO-Bench demonstrate consistent…",
-     "authors": [
-      "Yi-Kai Zheng",
-      "Xin Ding",
-      "Yi-Fan Yang",
-      "Shi-Qi Jiang",
-      "Hao Wu"
-     ],
-     "more": 4,
-     "cites": 31,
-     "topics": [
       "vision"
      ]
     },
@@ -664,9 +661,83 @@
       "Kai-Yi Huang"
      ],
      "more": 5,
-     "cites": 30,
+     "cites": 33,
      "topics": [
       "vision"
+     ]
+    },
+    {
+     "id": "2603.19054",
+     "title": "Em-Garde: A Propose-Match Framework for Proactive Streaming Video Understanding",
+     "url": "https://arxiv.org/abs/2603.19054",
+     "abstract": "Recent advances in Streaming Video Understanding has enabled a new interaction paradigm where models respond proactively to user queries. Current proactive VideoLLMs rely on per-frame triggering decision making, which suffers from an efficiency-accuracy dilemma. We propose Em-Garde, a novel framework that decouples semantic understanding from streaming perception. At query time, the Instruction-Guided Proposal Parser transforms user queries into structured, perceptually grounded visual proposals; during streaming, a Lightweight Proposal Matching Module performs efficient embedding-based matching to trigger responses. Experiments on StreamingBench and OVO-Bench demonstrate consistent…",
+     "authors": [
+      "Yi-Kai Zheng",
+      "Xin Ding",
+      "Yi-Fan Yang",
+      "Shi-Qi Jiang",
+      "Hao Wu"
+     ],
+     "more": 4,
+     "cites": 32,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2604.15284",
+     "title": "GlobalSplat: Efficient Feed-Forward 3D Gaussian Splatting via Global Scene Tokens",
+     "url": "https://arxiv.org/abs/2604.15284",
+     "abstract": "The efficient spatial allocation of primitives serves as the foundation of 3D Gaussian Splatting, as it directly dictates the synergy between representation compactness, reconstruction speed, and rendering fidelity. Previous solutions, whether based on iterative optimization or feed-forward inference, suffer from significant trade-offs between these goals, mainly due to the reliance on local, heuristic-driven allocation strategies that lack global scene awareness. Specifically, current feed-forward methods are largely pixel-aligned or voxel-aligned. By unprojecting pixels into dense, view-aligned primitives, they bake redundancy into the 3D asset. As more input views are added, the…",
+     "authors": [
+      "Roni Itkin",
+      "Noam Issachar",
+      "Yehonatan Keypur",
+      "Xing-Yu Chen",
+      "An-Pei Chen",
+      "Sagie Benaim"
+     ],
+     "cites": 32,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2601.18543",
+     "title": "GenAgent: Scaling Text-to-Image Generation via Agentic Multimodal Reasoning",
+     "url": "https://arxiv.org/abs/2601.18543",
+     "abstract": "We introduce GenAgent, unifying visual understanding and generation through an agentic multimodal model. Unlike unified models that face expensive training costs and understanding-generation trade-offs, GenAgent decouples these capabilities through an agentic framework: understanding is handled by the multimodal model itself, while generation is achieved by treating image generation models as invokable tools. Crucially, unlike existing modular systems constrained by static pipelines, this design enables autonomous multi-turn interactions where the agent generates multimodal chains-of-thought encompassing reasoning, tool invocation, judgment, and reflection to iteratively refine outputs. We…",
+     "authors": [
+      "Kai-Xun Jiang",
+      "Yu-Zheng Wang",
+      "Jun-Jie Zhou",
+      "Pan-Deng Li",
+      "Zhi-Hang Liu"
+     ],
+     "more": 4,
+     "cites": 31,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2606.26387",
+     "title": "Staying VIGILant: Mitigating Visual Laziness via Counterfactual Visual Alignment in MLLMs",
+     "url": "https://arxiv.org/abs/2606.26387",
+     "abstract": "Multimodal large language models (MLLMs) extend large language models (LLMs) with visual perception, enabling joint reasoning over images and text. Despite inheriting strong reasoning capabilities from LLMs, they remain prone to hallucinations that contradict their visual inputs. Mechanistic studies indicate that this weakness stems from visual laziness: MLLMs encode the correct visual evidence internally, but overly rely on strong language priors during response. Existing alignment methods, such as direct preference optimization, primarily optimize outcome-level rewards based on text. This introduces an optimization bias toward linguistic shortcuts, leading to responses that often…",
+     "authors": [
+      "Xi Xiao",
+      "Chen Liu",
+      "Chih-Ting Liao",
+      "Yun-Bei Zhang",
+      "Q. Lan"
+     ],
+     "more": 7,
+     "cites": 31,
+     "topics": [
+      "vision",
+      "llm"
      ]
     },
     {
@@ -688,22 +759,92 @@
      ]
     },
     {
-     "id": "2601.18543",
-     "title": "GenAgent: Scaling Text-to-Image Generation via Agentic Multimodal Reasoning",
-     "url": "https://arxiv.org/abs/2601.18543",
-     "abstract": "We introduce GenAgent, unifying visual understanding and generation through an agentic multimodal model. Unlike unified models that face expensive training costs and understanding-generation trade-offs, GenAgent decouples these capabilities through an agentic framework: understanding is handled by the multimodal model itself, while generation is achieved by treating image generation models as invokable tools. Crucially, unlike existing modular systems constrained by static pipelines, this design enables autonomous multi-turn interactions where the agent generates multimodal chains-of-thought encompassing reasoning, tool invocation, judgment, and reflection to iteratively refine outputs. We…",
+     "id": "2603.09241",
+     "title": "RAE-NWM: Navigation World Model in Dense Visual Representation Space",
+     "url": "https://arxiv.org/abs/2603.09241",
+     "abstract": "Visual navigation requires agents to reach goals in complex environments through perception and planning. World models address this task by simulating action-conditioned state transitions to predict future observations. Current navigation world models typically learn state evolution under actions within the compressed latent space of a Variational Autoencoder, where spatial compression often discards fine-grained structural information and hinders precise control. To better understand the propagation characteristics of different representations, we conduct a linear dynamics probe and observe that dense DINOv2 features exhibit stronger linear predictability for action-conditioned…",
      "authors": [
-      "Kai-Xun Jiang",
-      "Yu-Zheng Wang",
-      "Jun-Jie Zhou",
-      "Pan-Deng Li",
-      "Zhi-Hang Liu"
+      "Ming-Kun Zhang",
+      "Wang-Tian Shen",
+      "Fan Zhang",
+      "Hai-Jian Qin",
+      "Zi-Hao Pei",
+      "Zi-Yang Meng"
      ],
-     "more": 4,
+     "cites": 30
+    },
+    {
+     "id": "2603.11647",
+     "title": "OmniForcing: Unleashing Real-time Joint Audio-Visual Generation",
+     "url": "https://arxiv.org/abs/2603.11647",
+     "abstract": "Recent joint audio-visual diffusion models achieve remarkable generation quality but suffer from high latency due to their bidirectional attention dependencies, hindering real-time applications. We propose OmniForcing, the first framework to distill an offline, dual-stream bidirectional diffusion model into a high-fidelity streaming autoregressive generator. However, naively applying causal distillation to such dual-stream architectures triggers severe training instability, due to the extreme temporal asymmetry between modalities and the resulting token sparsity. We address the inherent information density gap by introducing an Asymmetric Block-Causal Alignment with a zero-truncation Global…",
+     "authors": [
+      "Yaofeng Su",
+      "Yu-Ming Li",
+      "Ze-Yue Xue",
+      "Jie Huang",
+      "Si-Ming Fu"
+     ],
+     "more": 5,
+     "cites": 30,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2603.12938",
+     "title": "Thinking in Streaming Video",
+     "url": "https://arxiv.org/abs/2603.12938",
+     "abstract": "Real-time understanding of continuous video streams is essential for interactive assistants and multimodal agents operating in dynamic environments. However, most existing video reasoning approaches follow a batch paradigm that defers reasoning until the full video context is observed, resulting in high latency and growing computational cost that are incompatible with streaming scenarios. In this paper, we introduce ThinkStream, a framework for streaming video reasoning based on a Watch--Think--Speak paradigm that enables models to incrementally update their understanding as new video observations arrive. At each step, the model performs a short reasoning update and decides whether…",
+     "authors": [
+      "Zi-Kang Liu",
+      "Long-Teng Guo",
+      "Han-Dong Li",
+      "Ru Zhen",
+      "Xingjian He"
+     ],
+     "more": 5,
      "cites": 30,
      "topics": [
       "vision",
       "llm"
+     ]
+    },
+    {
+     "id": "2602.17665",
+     "title": "OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents",
+     "url": "https://arxiv.org/abs/2602.17665",
+     "abstract": "Recent progress in multimodal reasoning has enabled agents that interpret imagery, connect it with language, and execute structured analytical tasks. Extending these capabilities to remote sensing remains challenging, as models must reason over spatial scale, geographic structures, and multispectral indices while maintaining coherent multi-step logic. To address this gap, we introduce \\textit{OpenEarthAgent}, a unified framework for tool-augmented geospatial reasoning trained on satellite imagery, natural-language queries, and structured reasoning traces. Beyond serving as a benchmark, OpenEarthAgent establishes a cohesive agentic architecture built around a unified executable tool registry…",
+     "authors": [
+      "Akashah Shabbir",
+      "Muhammad Umer Sheikh",
+      "Muhammad Akhtar Munir",
+      "Hiyam Debary",
+      "Mustansar Fiaz"
+     ],
+     "more": 6,
+     "cites": 30,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2607.10840",
+     "title": "OmniX: Any-view and Any-time 4D Reconstruction via Feed-forward Trajectory Fields",
+     "url": "https://arxiv.org/abs/2607.10840",
+     "abstract": "Previous feed-forward 4D reconstruction methods either predict per-frame static point clouds, ignoring foreground motion, or estimate point cloud trajectories while being limited to small camera motions. This restricts their ability to aggregate observations over time and reconstruct complete dynamic scenes under large viewpoint changes. To address this limitation, we propose OmniX, a feed-forward 4D reconstruction framework that predicts dense 3D point trajectories for every pixel from videos with large camera motion. OmniX decouples dynamic motion modeling from static geometry prediction and represents motion using a compact set of dynamic tokens. By leveraging the sparse and low-rank…",
+     "authors": [
+      "Yan-Qin Jiang",
+      "Teng-Fei Wang",
+      "Zhengwei Wang",
+      "Chen-Jie Cao",
+      "Jun-Tao Wu"
+     ],
+     "more": 4,
+     "cites": 29,
+     "topics": [
+      "vision"
      ]
     },
     {
@@ -719,114 +860,7 @@
       "Bo-Xi Wu"
      ],
      "more": 4,
-     "cites": 28,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2602.15329",
-     "title": "EventMemAgent: Hierarchical Event-Centric Memory for Online Video Understanding with Adaptive Tool Use",
-     "url": "https://arxiv.org/abs/2602.15329",
-     "abstract": "Online video understanding requires models to perform continuous perception and long-range reasoning within potentially infinite visual streams. Its fundamental challenge lies in the conflict between the unbounded nature of streaming media input and the limited context window of Multimodal Large Language Models (MLLMs). Current methods primarily rely on passive processing, which often face a trade-off between maintaining long-range context and capturing the fine-grained details necessary for complex tasks. To address this, we introduce EventMemAgent, an active online video agent framework based on a hierarchical memory module. Our framework employs a dual-layer strategy for online videos:…",
-     "authors": [
-      "Siwei Wen",
-      "Zhangcheng Wang",
-      "Xingjian Zhang",
-      "Lei Huang",
-      "Wen-Jun Wu"
-     ],
-     "cites": 28,
-     "topics": [
-      "vision",
-      "llm"
-     ]
-    },
-    {
-     "id": "2603.11647",
-     "title": "OmniForcing: Unleashing Real-time Joint Audio-Visual Generation",
-     "url": "https://arxiv.org/abs/2603.11647",
-     "abstract": "Recent joint audio-visual diffusion models achieve remarkable generation quality but suffer from high latency due to their bidirectional attention dependencies, hindering real-time applications. We propose OmniForcing, the first framework to distill an offline, dual-stream bidirectional diffusion model into a high-fidelity streaming autoregressive generator. However, naively applying causal distillation to such dual-stream architectures triggers severe training instability, due to the extreme temporal asymmetry between modalities and the resulting token sparsity. We address the inherent information density gap by introducing an Asymmetric Block-Causal Alignment with a zero-truncation Global…",
-     "authors": [
-      "Yaofeng Su",
-      "Yu-Ming Li",
-      "Ze-Yue Xue",
-      "Jie Huang",
-      "Si-Ming Fu"
-     ],
-     "more": 5,
-     "cites": 28,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2604.01001",
-     "title": "EgoSim: Egocentric World Simulator for Embodied Interaction Generation",
-     "url": "https://arxiv.org/abs/2604.01001",
-     "abstract": "We introduce EgoSim, a closed-loop egocentric world simulator that generates spatially consistent interaction videos and persistently updates the underlying 3D scene state for continuous simulation. Existing egocentric simulators either lack explicit 3D grounding, causing structural drift under viewpoint changes, or treat the scene as static, failing to update world states across multi-stage interactions. EgoSim addresses both limitations by modeling 3D scenes as updatable world states. We generate embodiment interactions via a Geometry-action-aware Observation Simulation model, with spatial consistency from an Interaction-aware State Updating module. To overcome the critical data…",
-     "authors": [
-      "Jin-Kun Hao",
-      "Ming-Da Jia",
-      "Rui-Yan Wang",
-      "Hong-Rui Zhu",
-      "Jia-Fei Cao"
-     ],
-     "more": 5,
-     "cites": 28,
-     "topics": [
-      "robot",
-      "vision"
-     ]
-    },
-    {
-     "id": "2606.26387",
-     "title": "Staying VIGILant: Mitigating Visual Laziness via Counterfactual Visual Alignment in MLLMs",
-     "url": "https://arxiv.org/abs/2606.26387",
-     "abstract": "Multimodal large language models (MLLMs) extend large language models (LLMs) with visual perception, enabling joint reasoning over images and text. Despite inheriting strong reasoning capabilities from LLMs, they remain prone to hallucinations that contradict their visual inputs. Mechanistic studies indicate that this weakness stems from visual laziness: MLLMs encode the correct visual evidence internally, but overly rely on strong language priors during response. Existing alignment methods, such as direct preference optimization, primarily optimize outcome-level rewards based on text. This introduces an optimization bias toward linguistic shortcuts, leading to responses that often…",
-     "authors": [
-      "Xi Xiao",
-      "Chen Liu",
-      "Chih-Ting Liao",
-      "Yun-Bei Zhang",
-      "Q. Lan"
-     ],
-     "more": 7,
-     "cites": 28,
-     "topics": [
-      "vision",
-      "llm"
-     ]
-    },
-    {
-     "id": "2604.15284",
-     "title": "GlobalSplat: Efficient Feed-Forward 3D Gaussian Splatting via Global Scene Tokens",
-     "url": "https://arxiv.org/abs/2604.15284",
-     "abstract": "The efficient spatial allocation of primitives serves as the foundation of 3D Gaussian Splatting, as it directly dictates the synergy between representation compactness, reconstruction speed, and rendering fidelity. Previous solutions, whether based on iterative optimization or feed-forward inference, suffer from significant trade-offs between these goals, mainly due to the reliance on local, heuristic-driven allocation strategies that lack global scene awareness. Specifically, current feed-forward methods are largely pixel-aligned or voxel-aligned. By unprojecting pixels into dense, view-aligned primitives, they bake redundancy into the 3D asset. As more input views are added, the…",
-     "authors": [
-      "Roni Itkin",
-      "Noam Issachar",
-      "Yehonatan Keypur",
-      "Xing-Yu Chen",
-      "An-Pei Chen",
-      "Sagie Benaim"
-     ],
-     "cites": 28,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2603.13215",
-     "title": "Out of Sight, Out of Mind? Evaluating State Evolution in Video World Models",
-     "url": "https://arxiv.org/abs/2603.13215",
-     "abstract": "Evolutions in the world, such as water pouring or ice melting, happen regardless of being observed. Video world models generate\"worlds\"via 2D frame observations. Can these generated\"worlds\"evolve regardless of observation? To probe this question, we design a benchmark to evaluate whether video world models can decouple state evolution from observation. Our benchmark, STEVO-Bench, applies observation control to evolving processes via instructions of occluder insertion, turning off the light, or specifying camera\"lookaway\"trajectories. By evaluating video models with and without camera control for a diverse set of naturally-occurring evolutions, we expose their limitations in decoupling state…",
-     "authors": [
-      "Ziqi Ma",
-      "Mengzhan Liufu",
-      "G. Gkioxari"
-     ],
-     "cites": 27,
+     "cites": 29,
      "topics": [
       "vision"
      ]
@@ -842,7 +876,7 @@
       "Shi-Jie Zhou",
       "Jing-Jing Chen"
      ],
-     "cites": 27,
+     "cites": 29,
      "topics": [
       "robot",
       "vision"
@@ -860,73 +894,46 @@
       "Jian-Xin Lin",
       "Yi-Jun Wang"
      ],
-     "cites": 27,
+     "cites": 29,
      "topics": [
       "vision"
      ]
     },
     {
-     "id": "2603.14366",
-     "title": "Representation Alignment for Just Image Transformers is not Easier than You Think",
-     "url": "https://arxiv.org/abs/2603.14366",
-     "abstract": "Representation Alignment (REPA) has emerged as a simple way to accelerate Diffusion Transformers training in latent space. At the same time, pixel-space diffusion transformers such as Just image Transformers (JiT) have attracted growing attention because they remove a dependency on a pretrained tokenizer, and then avoid the reconstruction bottleneck of latent diffusion. This paper shows that the REPA can fail for JiT. REPA yields worse FID for JiT as training proceeds and collapses diversity on image subsets that are tightly clustered in the representation space of pretrained semantic encoder on ImageNet. We trace the failure to an information asymmetry: denoising occurs in the high…",
+     "id": "2604.01001",
+     "title": "EgoSim: Egocentric World Simulator for Embodied Interaction Generation",
+     "url": "https://arxiv.org/abs/2604.01001",
+     "abstract": "We introduce EgoSim, a closed-loop egocentric world simulator that generates spatially consistent interaction videos and persistently updates the underlying 3D scene state for continuous simulation. Existing egocentric simulators either lack explicit 3D grounding, causing structural drift under viewpoint changes, or treat the scene as static, failing to update world states across multi-stage interactions. EgoSim addresses both limitations by modeling 3D scenes as updatable world states. We generate embodiment interactions via a Geometry-action-aware Observation Simulation model, with spatial consistency from an Interaction-aware State Updating module. To overcome the critical data…",
      "authors": [
-      "Jaeyo Shin",
-      "Jiwook Kim",
-      "Hyun-Jung Shim"
-     ],
-     "cites": 27
-    },
-    {
-     "id": "2603.09241",
-     "title": "RAE-NWM: Navigation World Model in Dense Visual Representation Space",
-     "url": "https://arxiv.org/abs/2603.09241",
-     "abstract": "Visual navigation requires agents to reach goals in complex environments through perception and planning. World models address this task by simulating action-conditioned state transitions to predict future observations. Current navigation world models typically learn state evolution under actions within the compressed latent space of a Variational Autoencoder, where spatial compression often discards fine-grained structural information and hinders precise control. To better understand the propagation characteristics of different representations, we conduct a linear dynamics probe and observe that dense DINOv2 features exhibit stronger linear predictability for action-conditioned…",
-     "authors": [
-      "Ming-Kun Zhang",
-      "Wang-Tian Shen",
-      "Fan Zhang",
-      "Hai-Jian Qin",
-      "Zi-Hao Pei",
-      "Zi-Yang Meng"
-     ],
-     "cites": 27
-    },
-    {
-     "id": "2603.12938",
-     "title": "Thinking in Streaming Video",
-     "url": "https://arxiv.org/abs/2603.12938",
-     "abstract": "Real-time understanding of continuous video streams is essential for interactive assistants and multimodal agents operating in dynamic environments. However, most existing video reasoning approaches follow a batch paradigm that defers reasoning until the full video context is observed, resulting in high latency and growing computational cost that are incompatible with streaming scenarios. In this paper, we introduce ThinkStream, a framework for streaming video reasoning based on a Watch--Think--Speak paradigm that enables models to incrementally update their understanding as new video observations arrive. At each step, the model performs a short reasoning update and decides whether…",
-     "authors": [
-      "Zi-Kang Liu",
-      "Long-Teng Guo",
-      "Han-Dong Li",
-      "Ru Zhen",
-      "Xingjian He"
+      "Jin-Kun Hao",
+      "Ming-Da Jia",
+      "Rui-Yan Wang",
+      "Hong-Rui Zhu",
+      "Jia-Fei Cao"
      ],
      "more": 5,
-     "cites": 27,
+     "cites": 29,
+     "topics": [
+      "robot",
+      "vision"
+     ]
+    },
+    {
+     "id": "2602.15329",
+     "title": "EventMemAgent: Hierarchical Event-Centric Memory for Online Video Understanding with Adaptive Tool Use",
+     "url": "https://arxiv.org/abs/2602.15329",
+     "abstract": "Online video understanding requires models to perform continuous perception and long-range reasoning within potentially infinite visual streams. Its fundamental challenge lies in the conflict between the unbounded nature of streaming media input and the limited context window of Multimodal Large Language Models (MLLMs). Current methods primarily rely on passive processing, which often face a trade-off between maintaining long-range context and capturing the fine-grained details necessary for complex tasks. To address this, we introduce EventMemAgent, an active online video agent framework based on a hierarchical memory module. Our framework employs a dual-layer strategy for online videos:…",
+     "authors": [
+      "Siwei Wen",
+      "Zhang-Cheng Wang",
+      "Xingjian Zhang",
+      "Lei Huang",
+      "Wen-Jun Wu"
+     ],
+     "cites": 28,
      "topics": [
       "vision",
       "llm"
-     ]
-    },
-    {
-     "id": "2607.10840",
-     "title": "OmniX: Any-view and Any-time 4D Reconstruction via Feed-forward Trajectory Fields",
-     "url": "https://arxiv.org/abs/2607.10840",
-     "abstract": "Previous feed-forward 4D reconstruction methods either predict per-frame static point clouds, ignoring foreground motion, or estimate point cloud trajectories while being limited to small camera motions. This restricts their ability to aggregate observations over time and reconstruct complete dynamic scenes under large viewpoint changes. To address this limitation, we propose OmniX, a feed-forward 4D reconstruction framework that predicts dense 3D point trajectories for every pixel from videos with large camera motion. OmniX decouples dynamic motion modeling from static geometry prediction and represents motion using a compact set of dynamic tokens. By leveraging the sparse and low-rank…",
-     "authors": [
-      "Yan-Qin Jiang",
-      "Teng-Fei Wang",
-      "Zhengwei Wang",
-      "Chen-Jie Cao",
-      "Jun-Tao Wu"
-     ],
-     "more": 4,
-     "cites": 26,
-     "topics": [
-      "vision"
      ]
     },
     {
@@ -942,11 +949,23 @@
       "Bin Wang"
      ],
      "more": 4,
-     "cites": 26,
+     "cites": 28,
      "topics": [
       "llm",
       "vision"
      ]
+    },
+    {
+     "id": "2603.14366",
+     "title": "Representation Alignment for Just Image Transformers is not Easier than You Think",
+     "url": "https://arxiv.org/abs/2603.14366",
+     "abstract": "Representation Alignment (REPA) has emerged as a simple way to accelerate Diffusion Transformers training in latent space. At the same time, pixel-space diffusion transformers such as Just image Transformers (JiT) have attracted growing attention because they remove a dependency on a pretrained tokenizer, and then avoid the reconstruction bottleneck of latent diffusion. This paper shows that the REPA can fail for JiT. REPA yields worse FID for JiT as training proceeds and collapses diversity on image subsets that are tightly clustered in the representation space of pretrained semantic encoder on ImageNet. We trace the failure to an information asymmetry: denoising occurs in the high…",
+     "authors": [
+      "Jaeyo Shin",
+      "Jiwook Kim",
+      "Hyun-Jung Shim"
+     ],
+     "cites": 28
     },
     {
      "id": "2601.16982",
@@ -961,7 +980,25 @@
       "Muhammad Zubair Irshad"
      ],
      "more": 5,
-     "cites": 26,
+     "cites": 28,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2604.27106",
+     "title": "Reconstruction by Generation: 3D Multi-Object Scene Reconstruction from Sparse Observations",
+     "url": "https://arxiv.org/abs/2604.27106",
+     "abstract": "Accurately reconstructing complex full multi-object scenes from sparse observations remains a core challenge in computer vision and a key step toward scalable and reliable simulation for robotics. In this work, we introduce RecGen, a generative framework for probabilistic joint estimation of object and part shapes, as well as their pose under occlusion and partial visibility from one or multiple RGB-D images. By leveraging compositional synthetic scene generation and strong 3D shape priors, RecGen generalizes across diverse object types and real-world environments. RecGen achieves state-of-the-art performance on complex, heavily occluded datasets, robustly handling severe occlusions,…",
+     "authors": [
+      "Andrii Zadaianchuk",
+      "Leonardo Barcellona",
+      "Lennard Schuenemann",
+      "Christian Gumbsch",
+      "Zehao Wang"
+     ],
+     "more": 5,
+     "cites": 28,
      "topics": [
       "vision"
      ]
@@ -979,46 +1016,9 @@
       "Fu-Gang Zhang"
      ],
      "more": 5,
-     "cites": 26,
+     "cites": 27,
      "topics": [
       "robot",
-      "vision"
-     ]
-    },
-    {
-     "id": "2604.27106",
-     "title": "Reconstruction by Generation: 3D Multi-Object Scene Reconstruction from Sparse Observations",
-     "url": "https://arxiv.org/abs/2604.27106",
-     "abstract": "Accurately reconstructing complex full multi-object scenes from sparse observations remains a core challenge in computer vision and a key step toward scalable and reliable simulation for robotics. In this work, we introduce RecGen, a generative framework for probabilistic joint estimation of object and part shapes, as well as their pose under occlusion and partial visibility from one or multiple RGB-D images. By leveraging compositional synthetic scene generation and strong 3D shape priors, RecGen generalizes across diverse object types and real-world environments. RecGen achieves state-of-the-art performance on complex, heavily occluded datasets, robustly handling severe occlusions,…",
-     "authors": [
-      "Andrii Zadaianchuk",
-      "Leonardo Barcellona",
-      "Lennard Schuenemann",
-      "Christian Gumbsch",
-      "Zehao Wang"
-     ],
-     "more": 5,
-     "cites": 26,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2602.17665",
-     "title": "OpenEarthAgent: A Unified Framework for Tool-Augmented Geospatial Agents",
-     "url": "https://arxiv.org/abs/2602.17665",
-     "abstract": "Recent progress in multimodal reasoning has enabled agents that interpret imagery, connect it with language, and execute structured analytical tasks. Extending these capabilities to remote sensing remains challenging, as models must reason over spatial scale, geographic structures, and multispectral indices while maintaining coherent multi-step logic. To address this gap, we introduce \\textit{OpenEarthAgent}, a unified framework for tool-augmented geospatial reasoning trained on satellite imagery, natural-language queries, and structured reasoning traces. Beyond serving as a benchmark, OpenEarthAgent establishes a cohesive agentic architecture built around a unified executable tool registry…",
-     "authors": [
-      "Akashah Shabbir",
-      "Muhammad Umer Sheikh",
-      "Muhammad Akhtar Munir",
-      "Hiyam Debary",
-      "Mustansar Fiaz"
-     ],
-     "more": 6,
-     "cites": 26,
-     "topics": [
-      "llm",
       "vision"
      ]
     },
@@ -1035,7 +1035,25 @@
       "Min-Kyung Kwon"
      ],
      "more": 3,
-     "cites": 25,
+     "cites": 26,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2603.08703",
+     "title": "HiAR: Efficient Autoregressive Long Video Generation via Hierarchical Denoising",
+     "url": "https://arxiv.org/abs/2603.08703",
+     "abstract": "Autoregressive (AR) diffusion offers a promising framework for generating videos of theoretically infinite length. However, a major challenge is maintaining temporal continuity while preventing the progressive quality degradation caused by error accumulation. To ensure continuity, existing methods typically condition on highly denoised contexts; yet, this practice propagates prediction errors with high certainty, thereby exacerbating degradation. In this paper, we argue that a highly clean context is unnecessary. Drawing inspiration from bidirectional diffusion models, which denoise frames at a shared noise level while maintaining coherence, we propose that conditioning on context at the…",
+     "authors": [
+      "Kai Zou",
+      "Dian Zheng",
+      "Hong-Bo Liu",
+      "Tian-Kai Hang",
+      "Bin Liu",
+      "Neng-Hai Yu"
+     ],
+     "cites": 26,
      "topics": [
       "vision"
      ]
@@ -1053,25 +1071,25 @@
       "Wei-Lin Yuan"
      ],
      "more": 8,
-     "cites": 25,
+     "cites": 26,
      "topics": [
       "vision",
       "robot"
      ]
     },
     {
-     "id": "2604.20730",
-     "title": "Render-in-the-Loop: Vector Graphics Generation via Visual Self-Feedback",
-     "url": "https://arxiv.org/abs/2604.20730",
-     "abstract": "Multimodal Large Language Models (MLLMs) have shown promising capabilities in generating Scalable Vector Graphics (SVG) via direct code synthesis. However, existing paradigms typically adopt an open-loop\"blind drawing\"approach, where models generate symbolic code sequences without perceiving intermediate visual outcomes. This methodology severely underutilizes the powerful visual priors embedded in MLLMs vision encoders, treating SVG generation as a disjointed textual sequence modeling task rather than an integrated visuo-spatial one. Consequently, models struggle to reason about partial canvas states and implicit occlusion relationships, which are visually explicit but textually ambiguous.…",
+     "id": "2604.05212",
+     "title": "Boxer: Robust Lifting of Open-World 2D Bounding Boxes to 3D",
+     "url": "https://arxiv.org/abs/2604.05212",
+     "abstract": "Detecting and localizing objects in space is a fundamental computer vision problem. While much progress has been made to solve 2D object detection, 3D object localization is much less explored and far from solved, especially for open-world categories. To address this research challenge, we propose Boxer, an algorithm to estimate static 3D bounding boxes (3DBBs) from 2D open-vocabulary object detections, posed images and optional depth either represented as a sparse point cloud or dense depth. At its core is BoxerNet, a transformer-based network which lifts 2D bounding box (2DBB) proposals into 3D, followed by multi-view fusion and geometric filtering to produce globally consistent…",
      "authors": [
-      "Guo-Tao Liang",
-      "Zhangcheng Wang",
-      "Juncheng Hu",
-      "Hai-Tao Zhou",
-      "Zi-Teng Xue"
+      "Daniel DeTone",
+      "Tian-Wei Shen",
+      "Fan Zhang",
+      "Ling-Ni Ma",
+      "Julian Straub"
      ],
-     "more": 3,
+     "more": 2,
      "cites": 25,
      "topics": [
       "vision"
@@ -1090,9 +1108,63 @@
       "Wen-Huang Cheng",
       "Yung-Yao Chen"
      ],
-     "cites": 24,
+     "cites": 25,
      "topics": [
       "vision"
+     ]
+    },
+    {
+     "id": "2604.20730",
+     "title": "Render-in-the-Loop: Vector Graphics Generation via Visual Self-Feedback",
+     "url": "https://arxiv.org/abs/2604.20730",
+     "abstract": "Multimodal Large Language Models (MLLMs) have shown promising capabilities in generating Scalable Vector Graphics (SVG) via direct code synthesis. However, existing paradigms typically adopt an open-loop\"blind drawing\"approach, where models generate symbolic code sequences without perceiving intermediate visual outcomes. This methodology severely underutilizes the powerful visual priors embedded in MLLMs vision encoders, treating SVG generation as a disjointed textual sequence modeling task rather than an integrated visuo-spatial one. Consequently, models struggle to reason about partial canvas states and implicit occlusion relationships, which are visually explicit but textually ambiguous.…",
+     "authors": [
+      "Guo-Tao Liang",
+      "Zhang-Cheng Wang",
+      "Jun-Cheng Hu",
+      "Hai-Tao Zhou",
+      "Zi-Teng Xue"
+     ],
+     "more": 3,
+     "cites": 25,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2603.12255",
+     "title": "Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training",
+     "url": "https://arxiv.org/abs/2603.12255",
+     "abstract": "Humans perceive and understand real-world spaces through a stream of visual observations. Therefore, the ability to streamingly maintain and update spatial evidence from potentially unbounded video streams is essential for spatial intelligence. The core challenge is not simply longer context windows but how spatial information is selected, organized, and retained over time. In this paper, we propose Spatial-TTT towards streaming visual-based spatial intelligence with test-time training (TTT), which adapts a subset of parameters (fast weights) to capture and organize spatial evidence over long-horizon scene videos. Specifically, we design a hybrid architecture and adopt large-chunk updates…",
+     "authors": [
+      "Fang-Fu Liu",
+      "Dian-Kun Wu",
+      "Jia-Wei Chi",
+      "Yi-Mo Cai",
+      "Yi-Hsin Hung"
+     ],
+     "more": 5,
+     "cites": 25,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2607.11523",
+     "title": "Vinci2: Providing Proactive Assistance in Continuous Egocentric Videos",
+     "url": "https://arxiv.org/abs/2607.11523",
+     "abstract": "When should an intelligent assistant speak up without being asked? Continuous egocentric video offers rich, evolving context that enables a new form of assistance: one that is proactive rather than merely reactive. Yet existing approaches either wait passively for user queries or treat every detected event as requiring a response, without considering the user's history, current activity, or whether assistance would actually be welcome. We reframe proactive assistance as a context-dependent decision problem: the agent must not only perceive what is happening, but reason over accumulated temporal context to determine when and whether to intervene. To this end, we present Vinci2, a proactive…",
+     "authors": [
+      "Si-Tong Gong",
+      "Tian-Yu Yan",
+      "Cai-Xin Kang",
+      "Bo Zheng",
+      "Xiang Ruan"
+     ],
+     "more": 4,
+     "cites": 24,
+     "topics": [
+      "llm"
      ]
     },
     {
@@ -1115,24 +1187,6 @@
      ]
     },
     {
-     "id": "2607.11523",
-     "title": "Vinci2: Providing Proactive Assistance in Continuous Egocentric Videos",
-     "url": "https://arxiv.org/abs/2607.11523",
-     "abstract": "When should an intelligent assistant speak up without being asked? Continuous egocentric video offers rich, evolving context that enables a new form of assistance: one that is proactive rather than merely reactive. Yet existing approaches either wait passively for user queries or treat every detected event as requiring a response, without considering the user's history, current activity, or whether assistance would actually be welcome. We reframe proactive assistance as a context-dependent decision problem: the agent must not only perceive what is happening, but reason over accumulated temporal context to determine when and whether to intervene. To this end, we present Vinci2, a proactive…",
-     "authors": [
-      "Si-Tong Gong",
-      "Tian-Yu Yan",
-      "Cai-Xin Kang",
-      "Bo Zheng",
-      "Xiang Ruan"
-     ],
-     "more": 4,
-     "cites": 23,
-     "topics": [
-      "llm"
-     ]
-    },
-    {
      "id": "2601.15284",
      "title": "Walk through Paintings: Egocentric World Models from Internet Priors",
      "url": "https://arxiv.org/abs/2601.15284",
@@ -1145,43 +1199,81 @@
       "Pavel Tokmakov",
       "M. Hebert"
      ],
-     "cites": 23,
+     "cites": 24,
      "topics": [
       "robot",
       "vision"
      ]
     },
     {
-     "id": "2603.08703",
-     "title": "HiAR: Efficient Autoregressive Long Video Generation via Hierarchical Denoising",
-     "url": "https://arxiv.org/abs/2603.08703",
-     "abstract": "Autoregressive (AR) diffusion offers a promising framework for generating videos of theoretically infinite length. However, a major challenge is maintaining temporal continuity while preventing the progressive quality degradation caused by error accumulation. To ensure continuity, existing methods typically condition on highly denoised contexts; yet, this practice propagates prediction errors with high certainty, thereby exacerbating degradation. In this paper, we argue that a highly clean context is unnecessary. Drawing inspiration from bidirectional diffusion models, which denoise frames at a shared noise level while maintaining coherence, we propose that conditioning on context at the…",
+     "id": "2604.02296",
+     "title": "VOID: Video Object and Interaction Deletion",
+     "url": "https://arxiv.org/abs/2604.02296",
+     "abstract": "Existing video object removal methods excel at inpainting content\"behind\"the object and correcting appearance-level artifacts such as shadows and reflections. However, when the removed object has more significant interactions, such as collisions with other objects, current models fail to correct them and produce implausible results. We present VOID, a video object removal framework designed to perform physically-plausible inpainting in these complex scenarios. To train the model, we generate a new paired dataset of counterfactual object removals using Kubric and HUMOTO, where removing an object requires altering downstream physical interactions. During inference, a vision-language model…",
      "authors": [
-      "Kai Zou",
-      "Dian Zheng",
-      "Hong-Bo Liu",
-      "Tian-Kai Hang",
-      "Bin Liu",
-      "Neng-Hai Yu"
+      "Saman Motamed",
+      "William Harvey",
+      "Benjamin Klein",
+      "L. van Gool",
+      "Zhuo-Ning Yuan",
+      "Ta-Ying Cheng"
      ],
+     "cites": 23,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2603.04205",
+     "title": "Real5-OmniDocBench: A Full-Scale Physical Reconstruction Benchmark for Robust Document Parsing in the Wild",
+     "url": "https://arxiv.org/abs/2603.04205",
+     "abstract": "While Vision-Language Models (VLMs) achieve near-perfect scores on digital document benchmarks like OmniDocBench, their performance in the unpredictable physical world remains largely unknown due to the lack of controlled yet realistic evaluations. We introduce Real5-OmniDocBench, the first benchmark that performs a full-scale, one-to-one physical reconstruction of the entire OmniDocBench v1.5 (1,355 images) across five critical real-world scenarios: Scanning, Warping, Screen-Photography, Illumination, and Skew. Unlike prior benchmark that either lack digital correspondence or employ partial sampling, our complete ground-truth mapping enables, for the first time, rigorous factor-wise…",
+     "authors": [
+      "Chang-Da Zhou",
+      "Ziyue Gao",
+      "Xue-Qing Wang",
+      "Ting-Quan Gao",
+      "Chengrun Cui"
+     ],
+     "more": 2,
      "cites": 23,
      "topics": [
       "vision"
      ]
     },
     {
-     "id": "2603.12255",
-     "title": "Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training",
-     "url": "https://arxiv.org/abs/2603.12255",
-     "abstract": "Humans perceive and understand real-world spaces through a stream of visual observations. Therefore, the ability to streamingly maintain and update spatial evidence from potentially unbounded video streams is essential for spatial intelligence. The core challenge is not simply longer context windows but how spatial information is selected, organized, and retained over time. In this paper, we propose Spatial-TTT towards streaming visual-based spatial intelligence with test-time training (TTT), which adapts a subset of parameters (fast weights) to capture and organize spatial evidence over long-horizon scene videos. Specifically, we design a hybrid architecture and adopt large-chunk updates…",
+     "id": "2605.22819",
+     "title": "Cambrian-P: Pose-Grounded Video Understanding",
+     "url": "https://arxiv.org/abs/2605.22819",
+     "abstract": "Camera pose matters. The position and orientation of each viewpoint define a shared spatial coordinate frame that relates observations across video frames. Yet this signal is largely absent from multimodal LLMs (MLLMs) for video understanding, which process frames as isolated 2D snapshots, instead of the persistent scene humans perceive. We revisit pose as a lightweight supervisory signal and introduce Cambrian-P, a video MLLM augmented with per-frame learnable camera tokens and a pose regression head. With a carefully designed sampling scheme, the model achieves substantial gains of 4.5-6.5% on spatial reasoning benchmarks such as VSI-Bench, generalizes across eight additional spatial and…",
      "authors": [
-      "Fang-Fu Liu",
-      "Dian-Kun Wu",
-      "Jia-Wei Chi",
-      "Yi-Mo Cai",
-      "Yi-Hsin Hung"
+      "Ji-Han Yang",
+      "Zifan Zhao",
+      "Xichen Pan",
+      "Shu-Sheng Yang",
+      "Junyi Zhang"
      ],
-     "more": 5,
+     "more": 4,
+     "cites": 23,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2603.12655",
+     "title": "VGGT-World: Transforming VGGT into an Autoregressive Geometry World Model",
+     "url": "https://arxiv.org/abs/2603.12655",
+     "abstract": "World models that forecast scene evolution by generating future video frames devote the bulk of their capacity to photometric details, yet the resulting predictions often remain geometrically inconsistent. We present VGGT-World, a geometry world model that side-steps video generation entirely and instead forecasts the temporal evolution of frozen geometry-foundation-model (GFM) features. Concretely, we repurpose the latent tokens of a frozen VGGT as the world state and train a lightweight temporal flow transformer to autoregressively predict their future trajectory. Two technical challenges arise in this high-dimensional (d=1024) feature space: (i) standard velocity-prediction flow matching…",
+     "authors": [
+      "Xiang-Yu Sun",
+      "Shi-Jie Wang",
+      "Feng-Yi Zhang",
+      "Lin Liu",
+      "Cai-Yan Jia"
+     ],
+     "more": 3,
      "cites": 23,
      "topics": [
       "vision"
@@ -1206,76 +1298,71 @@
      ]
     },
     {
-     "id": "2603.04205",
-     "title": "Real5-OmniDocBench: A Full-Scale Physical Reconstruction Benchmark for Robust Document Parsing in the Wild",
-     "url": "https://arxiv.org/abs/2603.04205",
-     "abstract": "While Vision-Language Models (VLMs) achieve near-perfect scores on digital document benchmarks like OmniDocBench, their performance in the unpredictable physical world remains largely unknown due to the lack of controlled yet realistic evaluations. We introduce Real5-OmniDocBench, the first benchmark that performs a full-scale, one-to-one physical reconstruction of the entire OmniDocBench v1.5 (1,355 images) across five critical real-world scenarios: Scanning, Warping, Screen-Photography, Illumination, and Skew. Unlike prior benchmark that either lack digital correspondence or employ partial sampling, our complete ground-truth mapping enables, for the first time, rigorous factor-wise…",
+     "id": "2601.22054",
+     "title": "MetricAnything: Scaling Metric Depth Pretraining with Noisy Heterogeneous Sources",
+     "url": "https://arxiv.org/abs/2601.22054",
+     "abstract": "Scaling has powered recent advances in vision foundation models, yet extending this paradigm to metric depth estimation remains challenging due to heterogeneous sensor noise, camera-dependent biases, and metric ambiguity in noisy cross-source 3D data. We introduce Metric Anything, a simple and scalable pretraining framework that learns metric depth from noisy, diverse 3D sources without manually engineered prompts, camera-specific modeling, or task-specific architectures. Central to our approach is the Sparse Metric Prompt, created by randomly masking depth maps, which serves as a universal interface that decouples spatial reasoning from sensor and camera biases. Using about 20M image-depth…",
      "authors": [
-      "Chang-Da Zhou",
-      "Ziyue Gao",
-      "Xue-Qing Wang",
-      "Ting-Quan Gao",
-      "Chengrun Cui"
-     ],
-     "more": 2,
-     "cites": 22,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2603.12655",
-     "title": "VGGT-World: Transforming VGGT into an Autoregressive Geometry World Model",
-     "url": "https://arxiv.org/abs/2603.12655",
-     "abstract": "World models that forecast scene evolution by generating future video frames devote the bulk of their capacity to photometric details, yet the resulting predictions often remain geometrically inconsistent. We present VGGT-World, a geometry world model that side-steps video generation entirely and instead forecasts the temporal evolution of frozen geometry-foundation-model (GFM) features. Concretely, we repurpose the latent tokens of a frozen VGGT as the world state and train a lightweight temporal flow transformer to autoregressively predict their future trajectory. Two technical challenges arise in this high-dimensional (d=1024) feature space: (i) standard velocity-prediction flow matching…",
-     "authors": [
-      "Xiang-Yu Sun",
-      "Shi-Jie Wang",
-      "Feng-Yi Zhang",
-      "Lin Liu",
-      "Cai-Yan Jia"
+      "Bao-Rui Ma",
+      "Jiahui Yang",
+      "Dong-Lin Di",
+      "Xuancheng Zhang",
+      "Jian-Xun Cui"
      ],
      "more": 3,
      "cites": 22,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2604.02296",
-     "title": "VOID: Video Object and Interaction Deletion",
-     "url": "https://arxiv.org/abs/2604.02296",
-     "abstract": "Existing video object removal methods excel at inpainting content\"behind\"the object and correcting appearance-level artifacts such as shadows and reflections. However, when the removed object has more significant interactions, such as collisions with other objects, current models fail to correct them and produce implausible results. We present VOID, a video object removal framework designed to perform physically-plausible inpainting in these complex scenarios. To train the model, we generate a new paired dataset of counterfactual object removals using Kubric and HUMOTO, where removing an object requires altering downstream physical interactions. During inference, a vision-language model…",
-     "authors": [
-      "Saman Motamed",
-      "William Harvey",
-      "Benjamin Klein",
-      "L. van Gool",
-      "Zhuo-Ning Yuan",
-      "Ta-Ying Cheng"
-     ],
-     "cites": 21,
      "topics": [
       "vision",
       "llm"
      ]
     },
     {
-     "id": "2604.05212",
-     "title": "Boxer: Robust Lifting of Open-World 2D Bounding Boxes to 3D",
-     "url": "https://arxiv.org/abs/2604.05212",
-     "abstract": "Detecting and localizing objects in space is a fundamental computer vision problem. While much progress has been made to solve 2D object detection, 3D object localization is much less explored and far from solved, especially for open-world categories. To address this research challenge, we propose Boxer, an algorithm to estimate static 3D bounding boxes (3DBBs) from 2D open-vocabulary object detections, posed images and optional depth either represented as a sparse point cloud or dense depth. At its core is BoxerNet, a transformer-based network which lifts 2D bounding box (2DBB) proposals into 3D, followed by multi-view fusion and geometric filtering to produce globally consistent…",
+     "id": "2604.22482",
+     "title": "Holo360D: A Large-Scale Real-World Dataset with Continuous Trajectories for Advancing Panoramic 3D Reconstruction and Beyond",
+     "url": "https://arxiv.org/abs/2604.22482",
+     "abstract": "While feed-forward 3D reconstruction models have advanced rapidly, they still exhibit degraded performance on panoramas due to spherical distortions. Moreover, existing panoramic 3D datasets are predominantly collected with 360 cameras fixed at discrete locations, resulting in discontinuous trajectories. These limitations critically hinder the development of panoramic feed-forward 3D reconstruction, especially for the multi-view setting. In this paper, we present Holo360D, a comprehensive dataset containing 109,495 panoramas paired with registered point clouds, meshes, and aligned camera poses. To our knowledge, Holo360D is the first large-scale dataset that provides continuous panoramic…",
      "authors": [
-      "Daniel DeTone",
-      "Tian-Wei Shen",
-      "Fan Zhang",
-      "Ling-Ni Ma",
-      "Julian Straub"
+      "Jing Ou",
+      "Zi-Dong Cao",
+      "Yin-Rui Ren",
+      "Zhuo-Xiao Li",
+      "Jin-Jin Zhu"
      ],
-     "more": 2,
+     "more": 4,
+     "cites": 21
+    },
+    {
+     "id": "2607.27194",
+     "title": "VidMap: Exploiting Temporal Structure for Video-Based Structure-from-Motion",
+     "url": "https://arxiv.org/abs/2607.27194",
+     "abstract": "Accurately recovering the camera's calibration and metric poses for any unconstrained video would unlock large-scale training data for navigation and scene understanding. The dominant approaches to this problem are severely limited: Simultaneous Localization and Mapping (SLAM) is sensitive to initialization and transient failures due to its causal, incremental nature; it is often over-optimized for real-time operation and generally requires known camera calibration; while Structure-from-Motion (SfM) typically forgoes any image ordering, enabling optimal initialization and global optimization, but lacks robustness to visual symmetries and extreme motions. To bridge this gap, we introduce a…",
+     "authors": [
+      "Zador Pataki",
+      "Paul-Edouard Sarlin",
+      "M. Pollefeys"
+     ],
      "cites": 21,
      "topics": [
       "vision"
+     ]
+    },
+    {
+     "id": "2604.12626",
+     "title": "Habitat-GS: A High-Fidelity Navigation Simulator with Dynamic Gaussian Splatting",
+     "url": "https://arxiv.org/abs/2604.12626",
+     "abstract": "Training embodied AI agents depends critically on the visual fidelity of simulation environments and the ability to model dynamic humans. Current simulators predominantly rely on mesh-based rasterization, for which photorealistic assets are costly to author at scale, and their support for dynamic human avatars is largely constrained to mesh representations, hindering agent generalization to human-populated real-world scenarios. We present Habitat-GS, a navigation-centric embodied AI simulator extended from Habitat-Sim that integrates 3D Gaussian Splatting scene rendering and drivable gaussian avatars while maintaining full compatibility with the Habitat ecosystem. Our system implements a…",
+     "authors": [
+      "Zi-Xiang Xia",
+      "Jing-Yi Xu",
+      "C. Cui",
+      "Yuan-Hong Yu",
+      "Jiazhao Zhang"
+     ],
+     "more": 7,
+     "cites": 21,
+     "topics": [
+      "vision",
+      "llm"
      ]
     },
     {
@@ -1298,38 +1385,41 @@
      ]
     },
     {
-     "id": "2605.22819",
-     "title": "Cambrian-P: Pose-Grounded Video Understanding",
-     "url": "https://arxiv.org/abs/2605.22819",
-     "abstract": "Camera pose matters. The position and orientation of each viewpoint define a shared spatial coordinate frame that relates observations across video frames. Yet this signal is largely absent from multimodal LLMs (MLLMs) for video understanding, which process frames as isolated 2D snapshots, instead of the persistent scene humans perceive. We revisit pose as a lightweight supervisory signal and introduce Cambrian-P, a video MLLM augmented with per-frame learnable camera tokens and a pose regression head. With a carefully designed sampling scheme, the model achieves substantial gains of 4.5-6.5% on spatial reasoning benchmarks such as VSI-Bench, generalizes across eight additional spatial and…",
+     "id": "2604.22409",
+     "title": "SpaMEM: Benchmarking Dynamic Spatial Reasoning via Perception-Memory Integration in Embodied Environments",
+     "url": "https://arxiv.org/abs/2604.22409",
+     "abstract": "Multimodal large language models (MLLMs) have advanced static visual--spatial reasoning, yet they often fail to preserve long-horizon spatial coherence in embodied settings where beliefs must be continuously revised from egocentric observations under environmental change. We introduce SpaMEM (Spatial Memory from Action Sequences), a large-scale diagnostic benchmark that isolates the mechanics of spatial belief evolution via action-conditioned scene transformations (spawn, place, remove) over long interaction horizons. SpaMEM is built on a physically grounded dataset with 10,601,392 high-fidelity images across four modalities (RGB, depth, instance, semantic segmentation), collected from…",
      "authors": [
-      "Ji-Han Yang",
-      "Zifan Zhao",
-      "Xichen Pan",
-      "Shu-Sheng Yang",
-      "Junyi Zhang"
+      "Chih-Ting Liao",
+      "Xi Xiao",
+      "Chun-Lei Meng",
+      "Zhangquan Chen",
+      "Yi-Tong Qiao"
      ],
      "more": 4,
      "cites": 21,
      "topics": [
       "vision",
+      "robot",
       "llm"
      ]
     },
     {
-     "id": "2606.27760",
-     "title": "PixelU: A U-Shaped Transformer for Efficient End-to-End Pixel Diffusion",
-     "url": "https://arxiv.org/abs/2606.27760",
-     "abstract": "End-to-end pixel-space diffusion models bypass the lossy compression of Latent Diffusion Models (LDMs) but struggle to jointly model low-frequency semantics and high-frequency signals in high-dimensional space. Existing works heavily rely on complex pixel decoders to alleviate this issue. In this paper, we challenge this trend by revealing that these decoders primarily compensate for the optimization difficulties inherent to velocity prediction ($v$-prediction). Under the clean data paradigm ($x$-prediction), they are redundant. Motivated by this insight, we advocate for simplicity over complexity and introduce PixelU, a minimalist, single-stage U-shaped Diffusion Transformer tailored for…",
+     "id": "2604.08500",
+     "title": "FrameCrafter: Novel View Synthesis as Video Completion",
+     "url": "https://arxiv.org/abs/2604.08500",
+     "abstract": "We tackle the problem of sparse novel view synthesis (NVS) using video diffusion models; given $K$ ($\\approx 5$) multi-view images of a scene and their camera poses, we predict the view from a target camera pose. Many prior approaches leverage generative image priors encoded via diffusion models. However, models trained on single images lack multi-view knowledge. We instead argue that video models already contain implicit multi-view knowledge and so should be easier to adapt for NVS. Our key insight is to formulate sparse NVS as a low frame-rate video completion task. However, one challenge is that sparse NVS is defined over an unordered set of inputs, often too sparse to admit a meaningful…",
      "authors": [
-      "Zipeng Guo",
-      "Li-Chen Ma",
-      "Yu He",
-      "Xiao-Long Fu",
-      "Jing-Ling Fu"
+      "Qi Wu",
+      "Khiem Vuong",
+      "Min-Sik Jeon",
+      "Srinivasa G. Narasimhan",
+      "D. Ramanan"
      ],
-     "more": 2,
-     "cites": 20
+     "cites": 21,
+     "topics": [
+      "vision"
+     ]
     },
     {
      "id": "2604.03118",
@@ -1344,93 +1434,7 @@
       "Xia-Hong Wang"
      ],
      "more": 4,
-     "cites": 20,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2603.12480",
-     "title": "One-Step Flow Policy: Self-Distillation for Fast Visuomotor Policies",
-     "url": "https://arxiv.org/abs/2603.12480",
-     "abstract": "Generative flow and diffusion models provide the continuous, multimodal action distributions needed for high-precision robotic policies. However, their reliance on iterative sampling introduces severe inference latency, degrading control frequency and harming performance in time-sensitive manipulation. To address this problem, we propose the One-Step Flow Policy (OFP), a from-scratch self-distillation framework for high-fidelity, single-step action generation without a pre-trained teacher. OFP unifies a self-consistency loss to enforce coherent transport across time intervals, and a self-guided regularization to sharpen predictions toward high-density expert modes. In addition, a warm-start…",
-     "authors": [
-      "Shao-Long Li",
-      "Li-Chao Sun",
-      "Yong-Chao Chen"
-     ],
-     "cites": 19,
-     "topics": [
-      "vision",
-      "robot"
-     ]
-    },
-    {
-     "id": "2607.27194",
-     "title": "VidMap: Exploiting Temporal Structure for Video-Based Structure-from-Motion",
-     "url": "https://arxiv.org/abs/2607.27194",
-     "abstract": "Accurately recovering the camera's calibration and metric poses for any unconstrained video would unlock large-scale training data for navigation and scene understanding. The dominant approaches to this problem are severely limited: Simultaneous Localization and Mapping (SLAM) is sensitive to initialization and transient failures due to its causal, incremental nature; it is often over-optimized for real-time operation and generally requires known camera calibration; while Structure-from-Motion (SfM) typically forgoes any image ordering, enabling optimal initialization and global optimization, but lacks robustness to visual symmetries and extreme motions. To bridge this gap, we introduce a…",
-     "authors": [
-      "Zador Pataki",
-      "Paul-Edouard Sarlin",
-      "M. Pollefeys"
-     ],
-     "cites": 19,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2604.12626",
-     "title": "Habitat-GS: A High-Fidelity Navigation Simulator with Dynamic Gaussian Splatting",
-     "url": "https://arxiv.org/abs/2604.12626",
-     "abstract": "Training embodied AI agents depends critically on the visual fidelity of simulation environments and the ability to model dynamic humans. Current simulators predominantly rely on mesh-based rasterization, for which photorealistic assets are costly to author at scale, and their support for dynamic human avatars is largely constrained to mesh representations, hindering agent generalization to human-populated real-world scenarios. We present Habitat-GS, a navigation-centric embodied AI simulator extended from Habitat-Sim that integrates 3D Gaussian Splatting scene rendering and drivable gaussian avatars while maintaining full compatibility with the Habitat ecosystem. Our system implements a…",
-     "authors": [
-      "Zi-Xiang Xia",
-      "Jing-Yi Xu",
-      "C. Cui",
-      "Yuan-Hong Yu",
-      "Jiazhao Zhang"
-     ],
-     "more": 7,
-     "cites": 19,
-     "topics": [
-      "vision",
-      "llm"
-     ]
-    },
-    {
-     "id": "2605.22882",
-     "title": "GEM-4D: Geometry-Enhanced Video World Models for Robot Manipulation",
-     "url": "https://arxiv.org/abs/2605.22882",
-     "abstract": "Video world models can generate realistic futures from a single instruction, but they often fail to track the same physical points consistently across time. As a result, the generated videos appear plausible, yet lack the physical grounding required for reliable action execution, such as robot manipulation. We present GEM-4D, a geometry-grounded video world model that resolves this limitation by injecting dense 4D correspondence supervision distilled from a pretrained geometry foundation model into the video generative backbone during training. This supervision enables the model to jointly capture appearance and geometric structure while retaining a single-stream architecture with no…",
-     "authors": [
-      "Kai-Chen Zhou",
-      "Yu-Zhen Chen",
-      "Fang-Neng Zhan",
-      "Hang Hua",
-      "Grace Chen"
-     ],
-     "more": 6,
-     "cites": 19,
-     "topics": [
-      "robot"
-     ]
-    },
-    {
-     "id": "2604.18747",
-     "title": "URoPE: Universal Relative Position Embedding across Geometric Spaces",
-     "url": "https://arxiv.org/abs/2604.18747",
-     "abstract": "Relative position embedding has become a standard mechanism for encoding positional information in Transformers. However, existing formulations are typically limited to a fixed geometric space, namely 1D sequences or regular 2D/3D grids, which restricts their applicability to many computer vision tasks that require geometric reasoning across camera views or between 2D and 3D spaces. To address this limitation, we propose URoPE, a universal extension of Rotary Position Embedding (RoPE) to cross-view or cross-dimensional geometric spaces. For each key/value image patch, URoPE samples 3D points along the corresponding camera ray at predefined depth anchors and projects them into the query…",
-     "authors": [
-      "Yi-Chen Xie",
-      "De-Pu Meng",
-      "Chensheng Peng",
-      "Yi-Han Hu",
-      "Quentin Herau"
-     ],
-     "more": 2,
-     "cites": 19,
+     "cites": 21,
      "topics": [
       "vision"
      ]
@@ -1452,7 +1456,7 @@
       "I-Hau Yeh",
       "Hongpeng Liao"
      ],
-     "cites": 5377
+     "cites": 5478
     },
     {
      "id": "2406.09756",
@@ -1464,25 +1468,7 @@
       "Yohann Cabon",
       "Jérôme Revaud"
      ],
-     "cites": 1646,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2402.15648",
-     "title": "MambaIR: A Simple Baseline for Image Restoration with State-Space Model",
-     "url": "https://arxiv.org/abs/2402.15648",
-     "abstract": "Recent years have seen significant advancements in image restoration, largely attributed to the development of modern deep neural networks, such as CNNs and Transformers. However, existing restoration backbones often face the dilemma between global receptive fields and efficient computation, hindering their application in practice. Recently, the Selective Structured State Space Model, especially the improved version Mamba, has shown great potential for long-range dependency modeling with linear complexity, which offers a way to resolve the above dilemma. However, the standard Mamba still faces certain challenges in low-level vision such as local pixel forgetting and channel redundancy. In…",
-     "authors": [
-      "Hang Guo",
-      "Jinmin Li",
-      "Tao Dai",
-      "Zhi-Hao Ouyang",
-      "Xu-Dong Ren",
-      "Shu-Tao Xia"
-     ],
-     "cites": 1099,
+     "cites": 1691,
      "topics": [
       "vision"
      ]
@@ -1500,26 +1486,26 @@
       "Jun-Yang Lin"
      ],
      "more": 2,
-     "cites": 1089,
+     "cites": 1119,
      "topics": [
       "vision",
       "llm"
      ]
     },
     {
-     "id": "2402.05054",
-     "title": "LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation",
-     "url": "https://arxiv.org/abs/2402.05054",
-     "abstract": "3D content creation has achieved significant progress in terms of both quality and speed. Although current feed-forward models can produce 3D objects in seconds, their resolution is constrained by the intensive computation required during training. In this paper, we introduce Large Multi-View Gaussian Model (LGM), a novel framework designed to generate high-resolution 3D models from text prompts or single-view images. Our key insights are two-fold: 1) 3D Representation: We propose multi-view Gaussian features as an efficient yet powerful representation, which can then be fused together for differentiable rendering. 2) 3D Backbone: We present an asymmetric U-Net as a high-throughput backbone…",
+     "id": "2402.15648",
+     "title": "MambaIR: A Simple Baseline for Image Restoration with State-Space Model",
+     "url": "https://arxiv.org/abs/2402.15648",
+     "abstract": "Recent years have seen significant advancements in image restoration, largely attributed to the development of modern deep neural networks, such as CNNs and Transformers. However, existing restoration backbones often face the dilemma between global receptive fields and efficient computation, hindering their application in practice. Recently, the Selective Structured State Space Model, especially the improved version Mamba, has shown great potential for long-range dependency modeling with linear complexity, which offers a way to resolve the above dilemma. However, the standard Mamba still faces certain challenges in low-level vision such as local pixel forgetting and channel redundancy. In…",
      "authors": [
-      "Jiaxiang Tang",
-      "Zhao-Xi Chen",
-      "Xiaokang Chen",
-      "Tengfei Wang",
-      "Gang Zeng",
-      "Ziwei Liu"
+      "Hang Guo",
+      "Jinmin Li",
+      "Tao Dai",
+      "Zhi-Hao Ouyang",
+      "Xu-Dong Ren",
+      "Shu-Tao Xia"
      ],
-     "cites": 996,
+     "cites": 1115,
      "topics": [
       "vision"
      ]
@@ -1537,24 +1523,23 @@
       "E. Vanden-Eijnden",
       "Sai-Ning Xie"
      ],
-     "cites": 994
+     "cites": 1008
     },
     {
-     "id": "2403.14624",
-     "title": "MathVerse: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?",
-     "url": "https://arxiv.org/abs/2403.14624",
-     "abstract": "The remarkable progress of Multi-modal Large Language Models (MLLMs) has garnered unparalleled attention, due to their superior performance in visual contexts. However, their capabilities in visual math problem-solving remain insufficiently evaluated and understood. We investigate current benchmarks to incorporate excessive visual content within textual questions, which potentially assist MLLMs in deducing answers without truly interpreting the input diagrams. To this end, we introduce MathVerse, an all-around visual math benchmark designed for an equitable and in-depth evaluation of MLLMs. We meticulously collect 2,612 high-quality, multi-subject math problems with diagrams from publicly…",
+     "id": "2402.05054",
+     "title": "LGM: Large Multi-View Gaussian Model for High-Resolution 3D Content Creation",
+     "url": "https://arxiv.org/abs/2402.05054",
+     "abstract": "3D content creation has achieved significant progress in terms of both quality and speed. Although current feed-forward models can produce 3D objects in seconds, their resolution is constrained by the intensive computation required during training. In this paper, we introduce Large Multi-View Gaussian Model (LGM), a novel framework designed to generate high-resolution 3D models from text prompts or single-view images. Our key insights are two-fold: 1) 3D Representation: We propose multi-view Gaussian features as an efficient yet powerful representation, which can then be fused together for differentiable rendering. 2) 3D Backbone: We present an asymmetric U-Net as a high-throughput backbone…",
      "authors": [
-      "Ren-Rui Zhang",
-      "Dong-Zhi Jiang",
-      "Yichi Zhang",
-      "Hao-Kun Lin",
-      "Zi-Yu Guo"
+      "Jiaxiang Tang",
+      "Zhao-Xi Chen",
+      "Xiaokang Chen",
+      "Tengfei Wang",
+      "Gang Zeng",
+      "Ziwei Liu"
      ],
-     "more": 7,
-     "cites": 945,
+     "cites": 1003,
      "topics": [
-      "llm",
       "vision"
      ]
     },
@@ -1571,7 +1556,26 @@
       "Shi-Xin Luo"
      ],
      "more": 9,
-     "cites": 936
+     "cites": 959
+    },
+    {
+     "id": "2403.14624",
+     "title": "MathVerse: Does Your Multi-modal LLM Truly See the Diagrams in Visual Math Problems?",
+     "url": "https://arxiv.org/abs/2403.14624",
+     "abstract": "The remarkable progress of Multi-modal Large Language Models (MLLMs) has garnered unparalleled attention, due to their superior performance in visual contexts. However, their capabilities in visual math problem-solving remain insufficiently evaluated and understood. We investigate current benchmarks to incorporate excessive visual content within textual questions, which potentially assist MLLMs in deducing answers without truly interpreting the input diagrams. To this end, we introduce MathVerse, an all-around visual math benchmark designed for an equitable and in-depth evaluation of MLLMs. We meticulously collect 2,612 high-quality, multi-subject math problems with diagrams from publicly…",
+     "authors": [
+      "Ren-Rui Zhang",
+      "Dong-Zhi Jiang",
+      "Yichi Zhang",
+      "Hao-Kun Lin",
+      "Zi-Yu Guo"
+     ],
+     "more": 7,
+     "cites": 955,
+     "topics": [
+      "llm",
+      "vision"
+     ]
     },
     {
      "id": "2404.12390",
@@ -1586,7 +1590,7 @@
       "Hao-Yu Wang"
      ],
      "more": 5,
-     "cites": 855,
+     "cites": 879,
      "topics": [
       "llm",
       "vision"
@@ -1605,7 +1609,7 @@
       "M. Pollefeys"
      ],
      "more": 3,
-     "cites": 833,
+     "cites": 858,
      "topics": [
       "vision"
      ]
@@ -1623,7 +1627,7 @@
       "Ya-Li Wang"
      ],
      "more": 2,
-     "cites": 717,
+     "cites": 728,
      "topics": [
       "vision"
      ]
@@ -1641,7 +1645,7 @@
       "Xi-De Xia"
      ],
      "more": 3,
-     "cites": 713,
+     "cites": 726,
      "topics": [
       "vision",
       "llm"
@@ -1658,7 +1662,7 @@
       "Eran Treister",
       "Oren Freifeld"
      ],
-     "cites": 702
+     "cites": 715
     },
     {
      "id": "2403.10517",
@@ -1671,7 +1675,7 @@
       "O. Zohar",
       "S. Yeung-Levy"
      ],
-     "cites": 604,
+     "cites": 616,
      "topics": [
       "vision",
       "llm"
@@ -1690,7 +1694,7 @@
       "Yi-Nan He"
      ],
      "more": 15,
-     "cites": 540,
+     "cites": 549,
      "topics": [
       "vision"
      ]
@@ -1708,7 +1712,7 @@
       "David Pankratz"
      ],
      "more": 4,
-     "cites": 492,
+     "cites": 497,
      "topics": [
       "vision"
      ]
@@ -1725,7 +1729,7 @@
       "Yuhang Zang",
       "Jiaqi Wang"
      ],
-     "cites": 491,
+     "cites": 494,
      "topics": [
       "vision"
      ]
@@ -1743,7 +1747,7 @@
       "Nan-Xuan Zhao"
      ],
      "more": 2,
-     "cites": 482,
+     "cites": 491,
      "topics": [
       "vision"
      ]
@@ -1760,7 +1764,7 @@
       "Bo Dai"
      ],
      "more": 4,
-     "cites": 470,
+     "cites": 481,
      "topics": [
       "vision"
      ]
@@ -1778,7 +1782,7 @@
       "Lewei Yao"
      ],
      "more": 5,
-     "cites": 423,
+     "cites": 428,
      "topics": [
       "vision"
      ]
@@ -1792,23 +1796,7 @@
       "Guang-Chi Fang",
       "Bing Wang"
      ],
-     "cites": 408,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2403.13298",
-     "title": "Rotary Position Embedding for Vision Transformer",
-     "url": "https://arxiv.org/abs/2403.13298",
-     "abstract": "Rotary Position Embedding (RoPE) performs remarkably on language models, especially for length extrapolation of Transformers. However, the impacts of RoPE on computer vision domains have been underexplored, even though RoPE appears capable of enhancing Vision Transformer (ViT) performance in a way similar to the language domain. This study provides a comprehensive analysis of RoPE when applied to ViTs, utilizing practical implementations of RoPE for 2D vision data. The analysis reveals that RoPE demonstrates impressive extrapolation performance, i.e., maintaining precision while increasing image resolution at inference. It eventually leads to performance improvement for ImageNet-1k, COCO…",
-     "authors": [
-      "Byeongho Heo",
-      "Song Park",
-      "Dongyoon Han",
-      "Sangdoo Yun"
-     ],
-     "cites": 395,
+     "cites": 416,
      "topics": [
       "vision"
      ]
@@ -1826,7 +1814,23 @@
       "Haiyang Sun"
      ],
      "more": 4,
-     "cites": 392,
+     "cites": 412,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2403.13298",
+     "title": "Rotary Position Embedding for Vision Transformer",
+     "url": "https://arxiv.org/abs/2403.13298",
+     "abstract": "Rotary Position Embedding (RoPE) performs remarkably on language models, especially for length extrapolation of Transformers. However, the impacts of RoPE on computer vision domains have been underexplored, even though RoPE appears capable of enhancing Vision Transformer (ViT) performance in a way similar to the language domain. This study provides a comprehensive analysis of RoPE when applied to ViTs, utilizing practical implementations of RoPE for 2D vision data. The analysis reveals that RoPE demonstrates impressive extrapolation performance, i.e., maintaining precision while increasing image resolution at inference. It eventually leads to performance improvement for ImageNet-1k, COCO…",
+     "authors": [
+      "Byeongho Heo",
+      "Song Park",
+      "Dongyoon Han",
+      "Sangdoo Yun"
+     ],
+     "cites": 401,
      "topics": [
       "vision"
      ]
@@ -1844,7 +1848,7 @@
       "Ce-Yuan Yang"
      ],
      "more": 3,
-     "cites": 391,
+     "cites": 394,
      "topics": [
       "vision"
      ]
@@ -1862,7 +1866,7 @@
       "Yue-Xin Ma"
      ],
      "more": 4,
-     "cites": 391,
+     "cites": 394,
      "topics": [
       "vision"
      ]
@@ -1880,7 +1884,7 @@
       "Nai-Long Wang"
      ],
      "more": 2,
-     "cites": 387,
+     "cites": 393,
      "topics": [
       "vision"
      ]
@@ -1896,7 +1900,7 @@
       "M. Pollefeys",
       "Johannes L. Schönberger"
      ],
-     "cites": 377,
+     "cites": 385,
      "topics": [
       "vision"
      ]
@@ -1913,7 +1917,7 @@
       "Mehrtash Harandi",
       "Jian-Fei Cai"
      ],
-     "cites": 367,
+     "cites": 376,
      "topics": [
       "vision"
      ]
@@ -1931,7 +1935,7 @@
       "Yinghui Xu"
      ],
      "more": 4,
-     "cites": 366,
+     "cites": 372,
      "topics": [
       "vision"
      ]
@@ -1949,7 +1953,7 @@
       "A. James"
      ],
      "more": 3,
-     "cites": 359,
+     "cites": 361,
      "topics": [
       "vision"
      ]
@@ -1967,7 +1971,7 @@
       "Wei-Ming Shen",
       "G. Boracchi"
      ],
-     "cites": 339,
+     "cites": 347,
      "topics": [
       "vision"
      ]
@@ -1984,7 +1988,7 @@
       "Chen-Ming Zhang",
       "Long Chen"
      ],
-     "cites": 332,
+     "cites": 340,
      "topics": [
       "robot"
      ]
@@ -2001,7 +2005,7 @@
       "Jiagang Zhu",
       "Ji-Wen Lu"
      ],
-     "cites": 325,
+     "cites": 336,
      "topics": [
       "robot"
      ]
@@ -2019,7 +2023,7 @@
       "Shan Ying",
       "Qiang Xu"
      ],
-     "cites": 323,
+     "cites": 328,
      "topics": [
       "vision"
      ]
@@ -2034,7 +2038,7 @@
       "Lahav Lipson",
       "Jia Deng"
      ],
-     "cites": 320
+     "cites": 327
     },
     {
      "id": "2402.17485",
@@ -2047,7 +2051,7 @@
       "Bang Zhang",
       "Lie-Feng Bo"
      ],
-     "cites": 315,
+     "cites": 320,
      "topics": [
       "vision"
      ]
@@ -2065,7 +2069,7 @@
       "Chang-Xi Zheng"
      ],
      "more": 3,
-     "cites": 308,
+     "cites": 316,
      "topics": [
       "vision"
      ]
@@ -2080,7 +2084,7 @@
       "Ke-Cheng Zheng",
       "Wei Chen"
      ],
-     "cites": 302,
+     "cites": 313,
      "topics": [
       "vision",
       "llm"
@@ -2096,7 +2100,23 @@
       "Gregor Geigle",
       "R. Timofte"
      ],
-     "cites": 300,
+     "cites": 308,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2409.18964",
+     "title": "PhysGen: Rigid-Body Physics-Grounded Image-to-Video Generation",
+     "url": "https://arxiv.org/abs/2409.18964",
+     "abstract": "We present PhysGen, a novel image-to-video generation method that converts a single image and an input condition (e.g., force and torque applied to an object in the image) to produce a realistic, physically plausible, and temporally consistent video. Our key insight is to integrate model-based physical simulation with a data-driven video generation process, enabling plausible image-space dynamics. At the heart of our system are three core components: (i) an image understanding module that effectively captures the geometry, materials, and physical parameters of the image; (ii) an image-space dynamics simulation model that utilizes rigid-body physics and inferred parameters to simulate…",
+     "authors": [
+      "Shao-Wei Liu",
+      "Zhong-Zheng Ren",
+      "Saurabh Gupta",
+      "Shen-Long Wang"
+     ],
+     "cites": 303,
      "topics": [
       "vision"
      ]
@@ -2114,23 +2134,7 @@
       "Shuo Chen"
      ],
      "more": 4,
-     "cites": 294,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2409.18964",
-     "title": "PhysGen: Rigid-Body Physics-Grounded Image-to-Video Generation",
-     "url": "https://arxiv.org/abs/2409.18964",
-     "abstract": "We present PhysGen, a novel image-to-video generation method that converts a single image and an input condition (e.g., force and torque applied to an object in the image) to produce a realistic, physically plausible, and temporally consistent video. Our key insight is to integrate model-based physical simulation with a data-driven video generation process, enabling plausible image-space dynamics. At the heart of our system are three core components: (i) an image understanding module that effectively captures the geometry, materials, and physical parameters of the image; (ii) an image-space dynamics simulation model that utilizes rigid-body physics and inferred parameters to simulate…",
-     "authors": [
-      "Shao-Wei Liu",
-      "Zhong-Zheng Ren",
-      "Saurabh Gupta",
-      "Shen-Long Wang"
-     ],
-     "cites": 290,
+     "cites": 297,
      "topics": [
       "vision"
      ]
@@ -2147,7 +2151,7 @@
       "Xue-Liang Zhang",
       "P. Xiao"
      ],
-     "cites": 274,
+     "cites": 277,
      "topics": [
       "vision",
       "llm"
@@ -2166,7 +2170,7 @@
       "Zan-Lin Ni"
      ],
      "more": 5,
-     "cites": 269,
+     "cites": 270,
      "topics": [
       "llm",
       "vision"
@@ -2185,7 +2189,7 @@
       "Xin-Bo Gao",
       "Jing Zhang"
      ],
-     "cites": 262,
+     "cites": 265,
      "topics": [
       "vision"
      ]
@@ -2203,7 +2207,7 @@
       "Amanda Swearngin"
      ],
      "more": 3,
-     "cites": 259,
+     "cites": 260,
      "topics": [
       "llm",
       "vision"
@@ -2220,7 +2224,7 @@
       "Abhinav Gupta",
       "Shubham Tulsiani"
      ],
-     "cites": 253,
+     "cites": 260,
      "topics": [
       "robot"
      ]
@@ -2237,7 +2241,7 @@
       "Jie Zhou",
       "Ji-Wen Lu"
      ],
-     "cites": 246,
+     "cites": 254,
      "topics": [
       "vision"
      ]
@@ -2255,7 +2259,7 @@
       "Zhaoning Wang"
      ],
      "more": 2,
-     "cites": 245,
+     "cites": 246,
      "topics": [
       "vision"
      ]
@@ -2273,7 +2277,7 @@
       "Bo Dai",
       "Yan-Song Tang"
      ],
-     "cites": 245
+     "cites": 246
     },
     {
      "id": "2407.08939",
@@ -2287,25 +2291,7 @@
       "Song-Chen Han",
       "Shuai-Cheng Liu"
      ],
-     "cites": 224,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2402.03246",
-     "title": "SGS-SLAM: Semantic Gaussian Splatting For Neural Dense SLAM",
-     "url": "https://arxiv.org/abs/2402.03246",
-     "abstract": "We present SGS-SLAM, the first semantic visual SLAM system based on Gaussian Splatting. It incorporates appearance, geometry, and semantic features through multi-channel optimization, addressing the oversmoothing limitations of neural implicit SLAM systems in high-quality rendering, scene understanding, and object-level geometry. We introduce a unique semantic feature loss that effectively compensates for the shortcomings of traditional depth and color losses in object optimization. Through a semantic-guided keyframe selection strategy, we prevent erroneous reconstructions caused by cumulative errors. Extensive experiments demonstrate that SGS-SLAM delivers state-of-the-art performance in…",
-     "authors": [
-      "Ming-Rui Li",
-      "Shuhong Liu",
-      "Heng Zhou",
-      "Guo Zhu",
-      "Na Cheng"
-     ],
-     "more": 3,
-     "cites": 221,
+     "cites": 229,
      "topics": [
       "vision"
      ]
@@ -2323,7 +2309,25 @@
       "Lin Gu"
      ],
      "more": 2,
-     "cites": 220,
+     "cites": 226,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2402.03246",
+     "title": "SGS-SLAM: Semantic Gaussian Splatting For Neural Dense SLAM",
+     "url": "https://arxiv.org/abs/2402.03246",
+     "abstract": "We present SGS-SLAM, the first semantic visual SLAM system based on Gaussian Splatting. It incorporates appearance, geometry, and semantic features through multi-channel optimization, addressing the oversmoothing limitations of neural implicit SLAM systems in high-quality rendering, scene understanding, and object-level geometry. We introduce a unique semantic feature loss that effectively compensates for the shortcomings of traditional depth and color losses in object optimization. Through a semantic-guided keyframe selection strategy, we prevent erroneous reconstructions caused by cumulative errors. Extensive experiments demonstrate that SGS-SLAM delivers state-of-the-art performance in…",
+     "authors": [
+      "Ming-Rui Li",
+      "Shuhong Liu",
+      "Heng Zhou",
+      "Guo Zhu",
+      "Na Cheng"
+     ],
+     "more": 3,
+     "cites": 224,
      "topics": [
       "vision"
      ]
@@ -2341,38 +2345,7 @@
       "Ye-Fei He"
      ],
      "more": 5,
-     "cites": 217,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2403.14572",
-     "title": "Implicit Style-Content Separation using B-LoRA",
-     "url": "https://arxiv.org/abs/2403.14572",
-     "abstract": "Image stylization involves manipulating the visual appearance and texture (style) of an image while preserving its underlying objects, structures, and concepts (content). The separation of style and content is essential for manipulating the image's style independently from its content, ensuring a harmonious and visually pleasing result. Achieving this separation requires a deep understanding of both the visual and semantic characteristics of images, often necessitating the training of specialized models or employing heavy optimization. In this paper, we introduce B-LoRA, a method that leverages LoRA (Low-Rank Adaptation) to implicitly separate the style and content components of a single…",
-     "authors": [
-      "Yarden Frenkel",
-      "Yael Vinker",
-      "Ariel Shamir",
-      "D. Cohen-Or"
-     ],
-     "cites": 212
-    },
-    {
-     "id": "2407.12442",
-     "title": "ClearCLIP: Decomposing CLIP Representations for Dense Vision-Language Inference",
-     "url": "https://arxiv.org/abs/2407.12442",
-     "abstract": "Despite the success of large-scale pretrained Vision-Language Models (VLMs) especially CLIP in various open-vocabulary tasks, their application to semantic segmentation remains challenging, producing noisy segmentation maps with mis-segmented regions. In this paper, we carefully re-investigate the architecture of CLIP, and identify residual connections as the primary source of noise that degrades segmentation quality. With a comparative analysis of statistical properties in the residual connection and the attention output across different pretrained models, we discover that CLIP's image-text contrastive training paradigm emphasizes global features at the expense of local discriminability,…",
-     "authors": [
-      "Meng-Cheng Lan",
-      "Chao-Feng Chen",
-      "Yi-Ping Ke",
-      "Xin-Jiang Wang",
-      "Litong Feng",
-      "Wayne Zhang"
-     ],
-     "cites": 211,
+     "cites": 221,
      "topics": [
       "vision"
      ]
@@ -2389,7 +2362,55 @@
       "Tong He",
       "Heng-Shuang Zhao"
      ],
-     "cites": 210,
+     "cites": 218,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2403.14572",
+     "title": "Implicit Style-Content Separation using B-LoRA",
+     "url": "https://arxiv.org/abs/2403.14572",
+     "abstract": "Image stylization involves manipulating the visual appearance and texture (style) of an image while preserving its underlying objects, structures, and concepts (content). The separation of style and content is essential for manipulating the image's style independently from its content, ensuring a harmonious and visually pleasing result. Achieving this separation requires a deep understanding of both the visual and semantic characteristics of images, often necessitating the training of specialized models or employing heavy optimization. In this paper, we introduce B-LoRA, a method that leverages LoRA (Low-Rank Adaptation) to implicitly separate the style and content components of a single…",
+     "authors": [
+      "Yarden Frenkel",
+      "Yael Vinker",
+      "Ariel Shamir",
+      "D. Cohen-Or"
+     ],
+     "cites": 214
+    },
+    {
+     "id": "2407.12442",
+     "title": "ClearCLIP: Decomposing CLIP Representations for Dense Vision-Language Inference",
+     "url": "https://arxiv.org/abs/2407.12442",
+     "abstract": "Despite the success of large-scale pretrained Vision-Language Models (VLMs) especially CLIP in various open-vocabulary tasks, their application to semantic segmentation remains challenging, producing noisy segmentation maps with mis-segmented regions. In this paper, we carefully re-investigate the architecture of CLIP, and identify residual connections as the primary source of noise that degrades segmentation quality. With a comparative analysis of statistical properties in the residual connection and the attention output across different pretrained models, we discover that CLIP's image-text contrastive training paradigm emphasizes global features at the expense of local discriminability,…",
+     "authors": [
+      "Meng-Cheng Lan",
+      "Chao-Feng Chen",
+      "Yi-Ping Ke",
+      "Xin-Jiang Wang",
+      "Litong Feng",
+      "Wayne Zhang"
+     ],
+     "cites": 213,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2407.10172",
+     "title": "Restoring Images in Adverse Weather Conditions via Histogram Transformer",
+     "url": "https://arxiv.org/abs/2407.10172",
+     "abstract": "Transformer-based image restoration methods in adverse weather have achieved significant progress. Most of them use self-attention along the channel dimension or within spatially fixed-range blocks to reduce computational load. However, such a compromise results in limitations in capturing long-range spatial features. Inspired by the observation that the weather-induced degradation factors mainly cause similar occlusion and brightness, in this work, we propose an efficient Histogram Transformer (Histoformer) for restoring images affected by adverse weather. It is powered by a mechanism dubbed histogram self-attention, which sorts and segments spatial features into intensity-based bins.…",
+     "authors": [
+      "Shang-Quan Sun",
+      "Wen-Qi Ren",
+      "Xin-Wei Gao",
+      "Rui Wang",
+      "Xiaochun Cao"
+     ],
+     "cites": 211,
      "topics": [
       "vision"
      ]
@@ -2407,46 +2428,11 @@
       "Chun-Rui Han"
      ],
      "more": 3,
-     "cites": 209,
+     "cites": 210,
      "topics": [
       "vision",
       "llm",
       "robot"
-     ]
-    },
-    {
-     "id": "2404.03384",
-     "title": "LongVLM: Efficient Long Video Understanding via Large Language Models",
-     "url": "https://arxiv.org/abs/2404.03384",
-     "abstract": "Empowered by Large Language Models (LLMs), recent advancements in Video-based LLMs (VideoLLMs) have driven progress in various video understanding tasks. These models encode video representations through pooling or query aggregation over a vast number of visual tokens, making computational and memory costs affordable. Despite successfully providing an overall comprehension of video content, existing VideoLLMs still face challenges in achieving detailed understanding due to overlooking local information in long-term videos. To tackle this challenge, we introduce LongVLM, a simple yet powerful VideoLLM for long video understanding, building upon the observation that long videos often consist…",
-     "authors": [
-      "Yuetian Weng",
-      "Mingfei Han",
-      "Hao-Yu He",
-      "Xiao-Jun Chang",
-      "Bo-Han Zhuang"
-     ],
-     "cites": 206,
-     "topics": [
-      "llm",
-      "vision"
-     ]
-    },
-    {
-     "id": "2407.10172",
-     "title": "Restoring Images in Adverse Weather Conditions via Histogram Transformer",
-     "url": "https://arxiv.org/abs/2407.10172",
-     "abstract": "Transformer-based image restoration methods in adverse weather have achieved significant progress. Most of them use self-attention along the channel dimension or within spatially fixed-range blocks to reduce computational load. However, such a compromise results in limitations in capturing long-range spatial features. Inspired by the observation that the weather-induced degradation factors mainly cause similar occlusion and brightness, in this work, we propose an efficient Histogram Transformer (Histoformer) for restoring images affected by adverse weather. It is powered by a mechanism dubbed histogram self-attention, which sorts and segments spatial features into intensity-based bins.…",
-     "authors": [
-      "Shang-Quan Sun",
-      "Wen-Qi Ren",
-      "Xin-Wei Gao",
-      "Rui Wang",
-      "Xiaochun Cao"
-     ],
-     "cites": 203,
-     "topics": [
-      "vision"
      ]
     },
     {
@@ -2461,7 +2447,43 @@
       "Bo-Xing Xu",
       "Guo-Qi Li"
      ],
-     "cites": 202,
+     "cites": 208,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2404.03384",
+     "title": "LongVLM: Efficient Long Video Understanding via Large Language Models",
+     "url": "https://arxiv.org/abs/2404.03384",
+     "abstract": "Empowered by Large Language Models (LLMs), recent advancements in Video-based LLMs (VideoLLMs) have driven progress in various video understanding tasks. These models encode video representations through pooling or query aggregation over a vast number of visual tokens, making computational and memory costs affordable. Despite successfully providing an overall comprehension of video content, existing VideoLLMs still face challenges in achieving detailed understanding due to overlooking local information in long-term videos. To tackle this challenge, we introduce LongVLM, a simple yet powerful VideoLLM for long video understanding, building upon the observation that long videos often consist…",
+     "authors": [
+      "Yuetian Weng",
+      "Mingfei Han",
+      "Hao-Yu He",
+      "Xiao-Jun Chang",
+      "Bo-Han Zhuang"
+     ],
+     "cites": 207,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2408.04883",
+     "title": "ProxyCLIP: Proxy Attention Improves CLIP for Open-Vocabulary Segmentation",
+     "url": "https://arxiv.org/abs/2408.04883",
+     "abstract": "Open-vocabulary semantic segmentation requires models to effectively integrate visual representations with open-vocabulary semantic labels. While Contrastive Language-Image Pre-training (CLIP) models shine in recognizing visual concepts from text, they often struggle with segment coherence due to their limited localization ability. In contrast, Vision Foundation Models (VFMs) excel at acquiring spatially consistent local visual representations, yet they fall short in semantic understanding. This paper introduces ProxyCLIP, an innovative framework designed to harmonize the strengths of both CLIP and VFMs, facilitating enhanced open-vocabulary semantic segmentation. ProxyCLIP leverages the…",
+     "authors": [
+      "Meng-Cheng Lan",
+      "Chao-Feng Chen",
+      "Yi-Ping Ke",
+      "Xin-Jiang Wang",
+      "Litong Feng",
+      "Wayne Zhang"
+     ],
+     "cites": 203,
      "topics": [
       "vision"
      ]
@@ -2479,43 +2501,7 @@
       "Yao Hu"
      ],
      "more": 3,
-     "cites": 199,
-     "topics": [
-      "vision",
-      "llm"
-     ]
-    },
-    {
-     "id": "2408.04883",
-     "title": "ProxyCLIP: Proxy Attention Improves CLIP for Open-Vocabulary Segmentation",
-     "url": "https://arxiv.org/abs/2408.04883",
-     "abstract": "Open-vocabulary semantic segmentation requires models to effectively integrate visual representations with open-vocabulary semantic labels. While Contrastive Language-Image Pre-training (CLIP) models shine in recognizing visual concepts from text, they often struggle with segment coherence due to their limited localization ability. In contrast, Vision Foundation Models (VFMs) excel at acquiring spatially consistent local visual representations, yet they fall short in semantic understanding. This paper introduces ProxyCLIP, an innovative framework designed to harmonize the strengths of both CLIP and VFMs, facilitating enhanced open-vocabulary semantic segmentation. ProxyCLIP leverages the…",
-     "authors": [
-      "Meng-Cheng Lan",
-      "Chao-Feng Chen",
-      "Yi-Ping Ke",
-      "Xin-Jiang Wang",
-      "Litong Feng",
-      "Wayne Zhang"
-     ],
-     "cites": 199,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2403.09792",
-     "title": "Images are Achilles' Heel of Alignment: Exploiting Visual Vulnerabilities for Jailbreaking Multimodal Large Language Models",
-     "url": "https://arxiv.org/abs/2403.09792",
-     "abstract": "In this paper, we study the harmlessness alignment problem of multimodal large language models (MLLMs). We conduct a systematic empirical analysis of the harmlessness performance of representative MLLMs and reveal that the image input poses the alignment vulnerability of MLLMs. Inspired by this, we propose a novel jailbreak method named HADES, which hides and amplifies the harmfulness of the malicious intent within the text input, using meticulously crafted images. Experimental results show that HADES can effectively jailbreak existing MLLMs, which achieves an average Attack Success Rate (ASR) of 90.26% for LLaVA-1.5 and 71.60% for Gemini Pro Vision. Our code and data are available at…",
-     "authors": [
-      "Yifan Li",
-      "Hang-Yu Guo",
-      "Kun Zhou",
-      "W. Zhao",
-      "Ji-Rong Wen"
-     ],
-     "cites": 195,
+     "cites": 201,
      "topics": [
       "vision",
       "llm"
@@ -2534,10 +2520,81 @@
       "Yifeng Jiang"
      ],
      "more": 12,
-     "cites": 193,
+     "cites": 199,
      "topics": [
       "vision"
      ]
+    },
+    {
+     "id": "2403.09792",
+     "title": "Images are Achilles' Heel of Alignment: Exploiting Visual Vulnerabilities for Jailbreaking Multimodal Large Language Models",
+     "url": "https://arxiv.org/abs/2403.09792",
+     "abstract": "In this paper, we study the harmlessness alignment problem of multimodal large language models (MLLMs). We conduct a systematic empirical analysis of the harmlessness performance of representative MLLMs and reveal that the image input poses the alignment vulnerability of MLLMs. Inspired by this, we propose a novel jailbreak method named HADES, which hides and amplifies the harmfulness of the malicious intent within the text input, using meticulously crafted images. Experimental results show that HADES can effectively jailbreak existing MLLMs, which achieves an average Attack Success Rate (ASR) of 90.26% for LLaVA-1.5 and 71.60% for Gemini Pro Vision. Our code and data are available at…",
+     "authors": [
+      "Yifan Li",
+      "Hang-Yu Guo",
+      "Kun Zhou",
+      "W. Zhao",
+      "Ji-Rong Wen"
+     ],
+     "cites": 198,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2403.08321",
+     "title": "ManiGaussian: Dynamic Gaussian Splatting for Multi-task Robotic Manipulation",
+     "url": "https://arxiv.org/abs/2403.08321",
+     "abstract": "Performing language-conditioned robotic manipulation tasks in unstructured environments is highly demanded for general intelligent robots. Conventional robotic manipulation methods usually learn semantic representation of the observation for action prediction, which ignores the scene-level spatiotemporal dynamics for human goal completion. In this paper, we propose a dynamic Gaussian Splatting method named ManiGaussian for multi-task robotic manipulation, which mines scene dynamics via future scene reconstruction. Specifically, we first formulate the dynamic Gaussian Splatting framework that infers the semantics propagation in the Gaussian embedding space, where the semantic representation…",
+     "authors": [
+      "Guan-Xing Lu",
+      "Shi-Yi Zhang",
+      "Zi-Wei Wang",
+      "Chang-Liu Liu",
+      "Jiwen Lu",
+      "Yan-Song Tang"
+     ],
+     "cites": 195,
+     "topics": [
+      "robot",
+      "vision"
+     ]
+    },
+    {
+     "id": "2403.09572",
+     "title": "Eyes Closed, Safety On: Protecting Multimodal LLMs via Image-to-Text Transformation",
+     "url": "https://arxiv.org/abs/2403.09572",
+     "abstract": "Multimodal large language models (MLLMs) have shown impressive reasoning abilities. However, they are also more vulnerable to jailbreak attacks than their LLM predecessors. Although still capable of detecting the unsafe responses, we observe that safety mechanisms of the pre-aligned LLMs in MLLMs can be easily bypassed with the introduction of image features. To construct robust MLLMs, we propose ECSO (Eyes Closed, Safety On), a novel training-free protecting approach that exploits the inherent safety awareness of MLLMs, and generates safer responses via adaptively transforming unsafe images into texts to activate the intrinsic safety mechanism of pre-aligned LLMs in MLLMs. Experiments on…",
+     "authors": [
+      "Yun-Hao Gou",
+      "Kai Chen",
+      "Zhi-Li Liu",
+      "Lan-Qing Hong",
+      "Hang Xu"
+     ],
+     "more": 4,
+     "cites": 193,
+     "topics": [
+      "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2403.05231",
+     "title": "Tracking Meets LoRA: Faster Training, Larger Model, Stronger Performance",
+     "url": "https://arxiv.org/abs/2403.05231",
+     "abstract": "Motivated by the Parameter-Efficient Fine-Tuning (PEFT) in large language models, we propose LoRAT, a method that unveils the power of large ViT model for tracking within laboratory-level resources. The essence of our work lies in adapting LoRA, a technique that fine-tunes a small subset of model parameters without adding inference latency, to the domain of visual tracking. However, unique challenges and potential domain gaps make this transfer not as easy as the first intuition. Firstly, a transformer-based tracker constructs unshared position embedding for template and search image. This poses a challenge for the transfer of LoRA, usually requiring consistency in the design when applied…",
+     "authors": [
+      "Liting Lin",
+      "Heng Fan",
+      "Zhi-Peng Zhang",
+      "Yaowei Wang",
+      "Yong Xu",
+      "Hai-Bin Ling"
+     ],
+     "cites": 192
     },
     {
      "id": "2403.09513",
@@ -2558,38 +2615,21 @@
      ]
     },
     {
-     "id": "2403.08321",
-     "title": "ManiGaussian: Dynamic Gaussian Splatting for Multi-task Robotic Manipulation",
-     "url": "https://arxiv.org/abs/2403.08321",
-     "abstract": "Performing language-conditioned robotic manipulation tasks in unstructured environments is highly demanded for general intelligent robots. Conventional robotic manipulation methods usually learn semantic representation of the observation for action prediction, which ignores the scene-level spatiotemporal dynamics for human goal completion. In this paper, we propose a dynamic Gaussian Splatting method named ManiGaussian for multi-task robotic manipulation, which mines scene dynamics via future scene reconstruction. Specifically, we first formulate the dynamic Gaussian Splatting framework that infers the semantics propagation in the Gaussian embedding space, where the semantic representation…",
+     "id": "2403.05139",
+     "title": "Improving Diffusion Models for Authentic Virtual Try-on in the Wild",
+     "url": "https://arxiv.org/abs/2403.05139",
+     "abstract": "This paper considers image-based virtual try-on, which renders an image of a person wearing a curated garment, given a pair of images depicting the person and the garment, respectively. Previous works adapt existing exemplar-based inpainting diffusion models for virtual try-on to improve the naturalness of the generated visuals compared to other methods (e.g., GAN-based), but they fail to preserve the identity of the garments. To overcome this limitation, we propose a novel diffusion model that improves garment fidelity and generates authentic virtual try-on images. Our method, coined IDM-VTON, uses two different modules to encode the semantics of garment image; given the base UNet of the…",
      "authors": [
-      "Guan-Xing Lu",
-      "Shi-Yi Zhang",
-      "Zi-Wei Wang",
-      "Chang-Liu Liu",
-      "Jiwen Lu",
-      "Yan-Song Tang"
+      "Yisol Choi",
+      "Sangkyung Kwak",
+      "Kyung-Min Lee",
+      "Hyungwon Choi",
+      "Jin-Woo Shin"
      ],
      "cites": 191,
      "topics": [
-      "robot",
       "vision"
      ]
-    },
-    {
-     "id": "2403.05231",
-     "title": "Tracking Meets LoRA: Faster Training, Larger Model, Stronger Performance",
-     "url": "https://arxiv.org/abs/2403.05231",
-     "abstract": "Motivated by the Parameter-Efficient Fine-Tuning (PEFT) in large language models, we propose LoRAT, a method that unveils the power of large ViT model for tracking within laboratory-level resources. The essence of our work lies in adapting LoRA, a technique that fine-tunes a small subset of model parameters without adding inference latency, to the domain of visual tracking. However, unique challenges and potential domain gaps make this transfer not as easy as the first intuition. Firstly, a transformer-based tracker constructs unshared position embedding for template and search image. This poses a challenge for the transfer of LoRA, usually requiring consistency in the design when applied…",
-     "authors": [
-      "Liting Lin",
-      "Heng Fan",
-      "Zhi-Peng Zhang",
-      "Yaowei Wang",
-      "Yong Xu",
-      "Hai-Bin Ling"
-     ],
-     "cites": 190
     },
     {
      "id": "2401.09340",
@@ -2604,46 +2644,21 @@
       "Xue-Song Niu"
      ],
      "more": 3,
-     "cites": 189,
+     "cites": 190,
      "topics": [
       "vision"
      ]
     },
     {
-     "id": "2403.09572",
-     "title": "Eyes Closed, Safety On: Protecting Multimodal LLMs via Image-to-Text Transformation",
-     "url": "https://arxiv.org/abs/2403.09572",
-     "abstract": "Multimodal large language models (MLLMs) have shown impressive reasoning abilities. However, they are also more vulnerable to jailbreak attacks than their LLM predecessors. Although still capable of detecting the unsafe responses, we observe that safety mechanisms of the pre-aligned LLMs in MLLMs can be easily bypassed with the introduction of image features. To construct robust MLLMs, we propose ECSO (Eyes Closed, Safety On), a novel training-free protecting approach that exploits the inherent safety awareness of MLLMs, and generates safer responses via adaptively transforming unsafe images into texts to activate the intrinsic safety mechanism of pre-aligned LLMs in MLLMs. Experiments on…",
+     "id": "2403.09508",
+     "title": "SkateFormer: Skeletal-Temporal Transformer for Human Action Recognition",
+     "url": "https://arxiv.org/abs/2403.09508",
+     "abstract": "Skeleton-based action recognition, which classifies human actions based on the coordinates of joints and their connectivity within skeleton data, is widely utilized in various scenarios. While Graph Convolutional Networks (GCNs) have been proposed for skeleton data represented as graphs, they suffer from limited receptive fields constrained by joint connectivity. To address this limitation, recent advancements have introduced transformer-based methods. However, capturing correlations between all joints in all frames requires substantial memory resources. To alleviate this, we propose a novel approach called Skeletal-Temporal Transformer (SkateFormer) that partitions joints and frames based…",
      "authors": [
-      "Yun-Hao Gou",
-      "Kai Chen",
-      "Zhi-Li Liu",
-      "Lan-Qing Hong",
-      "Hang Xu"
+      "Jeonghyeok Do",
+      "Munchurl Kim"
      ],
-     "more": 4,
-     "cites": 189,
-     "topics": [
-      "llm",
-      "vision"
-     ]
-    },
-    {
-     "id": "2403.05139",
-     "title": "Improving Diffusion Models for Authentic Virtual Try-on in the Wild",
-     "url": "https://arxiv.org/abs/2403.05139",
-     "abstract": "This paper considers image-based virtual try-on, which renders an image of a person wearing a curated garment, given a pair of images depicting the person and the garment, respectively. Previous works adapt existing exemplar-based inpainting diffusion models for virtual try-on to improve the naturalness of the generated visuals compared to other methods (e.g., GAN-based), but they fail to preserve the identity of the garments. To overcome this limitation, we propose a novel diffusion model that improves garment fidelity and generates authentic virtual try-on images. Our method, coined IDM-VTON, uses two different modules to encode the semantics of garment image; given the base UNet of the…",
-     "authors": [
-      "Yisol Choi",
-      "Sangkyung Kwak",
-      "Kyung-Min Lee",
-      "Hyungwon Choi",
-      "Jin-Woo Shin"
-     ],
-     "cites": 188,
-     "topics": [
-      "vision"
-     ]
+     "cites": 190
     },
     {
      "id": "2402.17553",
@@ -2658,22 +2673,11 @@
       "Kiran Kamble"
      ],
      "more": 2,
-     "cites": 187,
+     "cites": 189,
      "topics": [
       "llm",
       "vision"
      ]
-    },
-    {
-     "id": "2403.09508",
-     "title": "SkateFormer: Skeletal-Temporal Transformer for Human Action Recognition",
-     "url": "https://arxiv.org/abs/2403.09508",
-     "abstract": "Skeleton-based action recognition, which classifies human actions based on the coordinates of joints and their connectivity within skeleton data, is widely utilized in various scenarios. While Graph Convolutional Networks (GCNs) have been proposed for skeleton data represented as graphs, they suffer from limited receptive fields constrained by joint connectivity. To address this limitation, recent advancements have introduced transformer-based methods. However, capturing correlations between all joints in all frames requires substantial memory resources. To alleviate this, we propose a novel approach called Skeletal-Temporal Transformer (SkateFormer) that partitions joints and frames based…",
-     "authors": [
-      "Jeonghyeok Do",
-      "Munchurl Kim"
-     ],
-     "cites": 187
     },
     {
      "id": "2404.06109",
@@ -2685,61 +2689,7 @@
       "L. Porzi",
       "P. Kontschieder"
      ],
-     "cites": 186,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2403.15704",
-     "title": "Gaussian in the Wild: 3D Gaussian Splatting for Unconstrained Image Collections",
-     "url": "https://arxiv.org/abs/2403.15704",
-     "abstract": "Novel view synthesis from unconstrained in-the-wild images remains a meaningful but challenging task. The photometric variation and transient occluders in those unconstrained images make it difficult to reconstruct the original scene accurately. Previous approaches tackle the problem by introducing a global appearance feature in Neural Radiance Fields (NeRF). However, in the real world, the unique appearance of each tiny point in a scene is determined by its independent intrinsic material attributes and the varying environmental impacts it receives. Inspired by this fact, we propose Gaussian in the wild (GS-W), a method that uses 3D Gaussian points to reconstruct the scene and introduces…",
-     "authors": [
-      "Dong-Bin Zhang",
-      "Chu-Ming Wang",
-      "Weitao Wang",
-      "Pei-Hao Li",
-      "Ming-Han Qin",
-      "Hao-Qian Wang"
-     ],
-     "cites": 186,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2404.19753",
-     "title": "DOCCI: Descriptions of Connected and Contrasting Images",
-     "url": "https://arxiv.org/abs/2404.19753",
-     "abstract": "Vision-language datasets are vital for both text-to-image (T2I) and image-to-text (I2T) research. However, current datasets lack descriptions with fine-grained detail that would allow for richer associations to be learned by models. To fill the gap, we introduce Descriptions of Connected and Contrasting Images (DOCCI), a dataset with long, human-annotated English descriptions for 15k images that were taken, curated and donated by a single researcher intent on capturing key challenges such as spatial relations, counting, text rendering, world knowledge, and more. We instruct human annotators to create comprehensive descriptions for each image; these average 136 words in length and are…",
-     "authors": [
-      "Yasumasa Onoe",
-      "Sunayana Rane",
-      "Zachary Berger",
-      "Yonatan Bitton",
-      "Jaemin Cho"
-     ],
-     "more": 7,
-     "cites": 186,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2403.08551",
-     "title": "GaussianImage: 1000 FPS Image Representation and Compression by 2D Gaussian Splatting",
-     "url": "https://arxiv.org/abs/2403.08551",
-     "abstract": "Implicit neural representations (INRs) recently achieved great success in image representation and compression, offering high visual quality and fast rendering speeds with 10-1000 FPS, assuming sufficient GPU resources are available. However, this requirement often hinders their use on low-end devices with limited memory. In response, we propose a groundbreaking paradigm of image representation and compression by 2D Gaussian Splatting, named GaussianImage. We first introduce 2D Gaussian to represent the image, where each Gaussian has 8 parameters including position, covariance and color. Subsequently, we unveil a novel rendering algorithm based on accumulated summation. Remarkably, our…",
-     "authors": [
-      "Xin-Jie Zhang",
-      "Xingtong Ge",
-      "Tongda Xu",
-      "Dailan He",
-      "Yan Wang"
-     ],
-     "more": 4,
-     "cites": 185,
+     "cites": 189,
      "topics": [
       "vision"
      ]
@@ -2757,7 +2707,43 @@
       "R. Liu",
       "Shengfeng He"
      ],
-     "cites": 185
+     "cites": 189
+    },
+    {
+     "id": "2403.08551",
+     "title": "GaussianImage: 1000 FPS Image Representation and Compression by 2D Gaussian Splatting",
+     "url": "https://arxiv.org/abs/2403.08551",
+     "abstract": "Implicit neural representations (INRs) recently achieved great success in image representation and compression, offering high visual quality and fast rendering speeds with 10-1000 FPS, assuming sufficient GPU resources are available. However, this requirement often hinders their use on low-end devices with limited memory. In response, we propose a groundbreaking paradigm of image representation and compression by 2D Gaussian Splatting, named GaussianImage. We first introduce 2D Gaussian to represent the image, where each Gaussian has 8 parameters including position, covariance and color. Subsequently, we unveil a novel rendering algorithm based on accumulated summation. Remarkably, our…",
+     "authors": [
+      "Xin-Jie Zhang",
+      "Xingtong Ge",
+      "Tongda Xu",
+      "Dailan He",
+      "Yan Wang"
+     ],
+     "more": 4,
+     "cites": 188,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2403.15704",
+     "title": "Gaussian in the Wild: 3D Gaussian Splatting for Unconstrained Image Collections",
+     "url": "https://arxiv.org/abs/2403.15704",
+     "abstract": "Novel view synthesis from unconstrained in-the-wild images remains a meaningful but challenging task. The photometric variation and transient occluders in those unconstrained images make it difficult to reconstruct the original scene accurately. Previous approaches tackle the problem by introducing a global appearance feature in Neural Radiance Fields (NeRF). However, in the real world, the unique appearance of each tiny point in a scene is determined by its independent intrinsic material attributes and the varying environmental impacts it receives. Inspired by this fact, we propose Gaussian in the wild (GS-W), a method that uses 3D Gaussian points to reconstruct the scene and introduces…",
+     "authors": [
+      "Dong-Bin Zhang",
+      "Chu-Ming Wang",
+      "Weitao Wang",
+      "Pei-Hao Li",
+      "Ming-Han Qin",
+      "Hao-Qian Wang"
+     ],
+     "cites": 188,
+     "topics": [
+      "vision"
+     ]
     },
     {
      "id": "2407.12366",
@@ -2771,9 +2757,27 @@
       "X. Wang",
       "Qi Wu"
      ],
-     "cites": 183,
+     "cites": 187,
      "topics": [
       "llm",
+      "vision"
+     ]
+    },
+    {
+     "id": "2404.19753",
+     "title": "DOCCI: Descriptions of Connected and Contrasting Images",
+     "url": "https://arxiv.org/abs/2404.19753",
+     "abstract": "Vision-language datasets are vital for both text-to-image (T2I) and image-to-text (I2T) research. However, current datasets lack descriptions with fine-grained detail that would allow for richer associations to be learned by models. To fill the gap, we introduce Descriptions of Connected and Contrasting Images (DOCCI), a dataset with long, human-annotated English descriptions for 15k images that were taken, curated and donated by a single researcher intent on capturing key challenges such as spatial relations, counting, text rendering, world knowledge, and more. We instruct human annotators to create comprehensive descriptions for each image; these average 136 words in length and are…",
+     "authors": [
+      "Yasumasa Onoe",
+      "Sunayana Rane",
+      "Zachary Berger",
+      "Yonatan Bitton",
+      "Jaemin Cho"
+     ],
+     "more": 7,
+     "cites": 187,
+     "topics": [
       "vision"
      ]
     },
@@ -2788,7 +2792,7 @@
       "Ling-Jie Liu",
       "Kostas Daniilidis"
      ],
-     "cites": 180
+     "cites": 183
     },
     {
      "id": "2403.13802",
@@ -2803,7 +2807,7 @@
       "Ping-Chuan Ma"
      ],
      "more": 2,
-     "cites": 179,
+     "cites": 183,
      "topics": [
       "vision"
      ]

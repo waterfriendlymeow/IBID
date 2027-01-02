@@ -1,10 +1,10 @@
 {
  "id": "iccv",
- "updated": "2026-12-24T02:37:57+00:00",
+ "updated": "2027-01-02T08:22:19+00:00",
  "years": [
   {
    "year": 2025,
-   "known": 2260,
+   "known": 2259,
    "from_arxiv": 0,
    "papers": [
     {
@@ -20,7 +20,7 @@
       "Yu-Lin Pan",
       "Yu Liu"
      ],
-     "cites": 762,
+     "cites": 783,
      "topics": [
       "vision"
      ]
@@ -38,7 +38,7 @@
       "Yu-Hang Cao"
      ],
      "more": 3,
-     "cites": 658,
+     "cites": 668,
      "topics": [
       "vision",
       "llm"
@@ -57,7 +57,7 @@
       "Yan Deng"
      ],
      "more": 7,
-     "cites": 469,
+     "cites": 475,
      "topics": [
       "llm",
       "vision"
@@ -76,7 +76,7 @@
       "Lian-Rui Mu"
      ],
      "more": 6,
-     "cites": 434,
+     "cites": 452,
      "topics": [
       "vision"
      ]
@@ -94,7 +94,7 @@
       "Xi-Kun Zhang"
      ],
      "more": 2,
-     "cites": 403,
+     "cites": 408,
      "topics": [
       "llm",
       "vision"
@@ -112,7 +112,7 @@
       "Keqiang Sun",
       "Hong-Sheng Li"
      ],
-     "cites": 360,
+     "cites": 372,
      "topics": [
       "vision"
      ]
@@ -130,7 +130,7 @@
       "Sai-Ning Xie",
       "Liang Zheng"
      ],
-     "cites": 319
+     "cites": 329
     },
     {
      "id": "32f48039871769be3290c625340c807d181f95aa",
@@ -144,7 +144,7 @@
       "A. Vedaldi",
       "Christian Rupprecht"
      ],
-     "cites": 318
+     "cites": 320
     },
     {
      "id": "2503.19755",
@@ -159,29 +159,11 @@
       "Ding-Kang Liang"
      ],
      "more": 5,
-     "cites": 289,
+     "cites": 300,
      "topics": [
       "vision",
       "llm",
       "robot"
-     ]
-    },
-    {
-     "id": "2503.14489",
-     "title": "Stable Virtual Camera: Generative View Synthesis with Diffusion Models",
-     "url": "https://arxiv.org/abs/2503.14489",
-     "abstract": "We present Stable Virtual Camera (Seva), a generalist diffusion model that creates novel views of a scene, given any number of input views and target cameras. Existing works struggle to generate either large viewpoint changes or temporally smooth samples, while relying on specific task configurations. Our approach overcomes these limitations through simple model design, optimized training recipe, and flexible sampling strategy that generalize across view synthesis tasks at test time. As a result, our samples maintain high consistency without requiring additional 3D representation-based distillation, thus streamlining view synthesis in the wild. Furthermore, we show that our method can…",
-     "authors": [
-      "Jen-Sen Zhou",
-      "Hang Gao",
-      "Vikram S. Voleti",
-      "Aaryaman Vasishta",
-      "Chun-Han Yao"
-     ],
-     "more": 4,
-     "cites": 274,
-     "topics": [
-      "vision"
      ]
     },
     {
@@ -197,9 +179,27 @@
       "Lue Fan",
       "Zhao-Xiang Zhang"
      ],
-     "cites": 269,
+     "cites": 288,
      "topics": [
       "robot"
+     ]
+    },
+    {
+     "id": "2503.14489",
+     "title": "Stable Virtual Camera: Generative View Synthesis with Diffusion Models",
+     "url": "https://arxiv.org/abs/2503.14489",
+     "abstract": "We present Stable Virtual Camera (Seva), a generalist diffusion model that creates novel views of a scene, given any number of input views and target cameras. Existing works struggle to generate either large viewpoint changes or temporally smooth samples, while relying on specific task configurations. Our approach overcomes these limitations through simple model design, optimized training recipe, and flexible sampling strategy that generalize across view synthesis tasks at test time. As a result, our samples maintain high consistency without requiring additional 3D representation-based distillation, thus streamlining view synthesis in the wild. Furthermore, we show that our method can…",
+     "authors": [
+      "Jensen Zhou",
+      "Hang Gao",
+      "Vikram S. Voleti",
+      "Aaryaman Vasishta",
+      "Chun-Han Yao"
+     ],
+     "more": 4,
+     "cites": 283,
+     "topics": [
+      "vision"
      ]
     },
     {
@@ -214,7 +214,7 @@
       "Fei-Fei Li",
       "Jia-Jun Wu"
      ],
-     "cites": 240,
+     "cites": 252,
      "topics": [
       "vision"
      ]
@@ -231,25 +231,7 @@
       "Junjie Chen",
       "Lin-Feng Zhang"
      ],
-     "cites": 229,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2504.11171",
-     "title": "TerraMind: Large-Scale Generative Multimodality for Earth Observation",
-     "url": "https://arxiv.org/abs/2504.11171",
-     "abstract": "We present TerraMind, the first any-to-any generative, multimodal deep learning model for Earth observation (EO). Unlike other approaches, TerraMind is pretrained on dualscale representations combining both token-level and pixellevel data across modalities. On a token level, TerraMind encodes high-level contextual information to learn crossmodal relationships, while on a pixel level, TerraMind leverages fine-grained representations to capture critical spatial nuances. In this paper, we demonstrate that (i) TerraMind achieves beyond state-of-the-art performance in communitystandard benchmarks, (ii) TerraMind can leverage “thinking in modalities” (TiM)-the capability of generating additional…",
-     "authors": [
-      "Johannes Jakubik",
-      "Felix Yang",
-      "Benedikt Blumenstiel",
-      "Erik Scheurer",
-      "Rocco Sedona"
-     ],
-     "more": 11,
-     "cites": 226,
+     "cites": 244,
      "topics": [
       "vision"
      ]
@@ -267,10 +249,28 @@
       "Xiao-Yang Guo"
      ],
      "more": 7,
-     "cites": 222,
+     "cites": 240,
      "topics": [
       "vision",
       "robot"
+     ]
+    },
+    {
+     "id": "2504.11171",
+     "title": "TerraMind: Large-Scale Generative Multimodality for Earth Observation",
+     "url": "https://arxiv.org/abs/2504.11171",
+     "abstract": "We present TerraMind, the first any-to-any generative, multimodal deep learning model for Earth observation (EO). Unlike other approaches, TerraMind is pretrained on dualscale representations combining both token-level and pixellevel data across modalities. On a token level, TerraMind encodes high-level contextual information to learn crossmodal relationships, while on a pixel level, TerraMind leverages fine-grained representations to capture critical spatial nuances. In this paper, we demonstrate that (i) TerraMind achieves beyond state-of-the-art performance in communitystandard benchmarks, (ii) TerraMind can leverage “thinking in modalities” (TiM)-the capability of generating additional…",
+     "authors": [
+      "Johannes Jakubik",
+      "Felix Yang",
+      "Benedikt Blumenstiel",
+      "Erik Scheurer",
+      "Rocco Sedona"
+     ],
+     "more": 11,
+     "cites": 236,
+     "topics": [
+      "vision"
      ]
     },
     {
@@ -284,7 +284,7 @@
       "A. Vedaldi",
       "Tomas Jakab"
      ],
-     "cites": 214
+     "cites": 234
     },
     {
      "id": "2503.17973",
@@ -299,7 +299,7 @@
       "Shen-Long Wang",
       "Yun-Zhu Li"
      ],
-     "cites": 210,
+     "cites": 220,
      "topics": [
       "vision"
      ]
@@ -317,7 +317,7 @@
       "Yu-Hang Zheng"
      ],
      "more": 7,
-     "cites": 201,
+     "cites": 214,
      "topics": [
       "robot",
       "vision"
@@ -336,47 +336,11 @@
       "Wen-Wei Zhang"
      ],
      "more": 3,
-     "cites": 198,
+     "cites": 205,
      "topics": [
       "vision",
       "llm",
       "robot"
-     ]
-    },
-    {
-     "id": "2504.02160",
-     "title": "Less-to-More Generalization: Unlocking More Controllability by In-Context Generation",
-     "url": "https://arxiv.org/abs/2504.02160",
-     "abstract": "Although subject-driven generation has been extensively explored in image generation due to its wide applications, it still has challenges in data scalability and subject expansibility. For the first challenge, moving from curating single-subject datasets to multiple-subject ones and scaling them is particularly difficult. For the second, most recent methods center on single-subject generation, making it hard to apply when dealing with multi-subject scenarios. In this study, we propose a highly-consistent data synthesis pipeline to tackle these challenges. This pipeline harnesses the intrinsic in-context generation capabilities of diffusion transformers and generates high-consistent…",
-     "authors": [
-      "Shao-Jin Wu",
-      "Mengqi Huang",
-      "Wen-Xu Wu",
-      "Yu-Feng Cheng",
-      "Fei Ding",
-      "Qian He"
-     ],
-     "cites": 184,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2501.08325",
-     "title": "GameFactorly: Creating New Games with Generative Interactive Videos",
-     "url": "https://arxiv.org/abs/2501.08325",
-     "abstract": "Generative videos have the potential to revolutionize game development by autonomously creating new content. In this paper, we present GameFactory, a framework for actioncontrolled scene-generalizable game video generation. We first address the fundamental challenge of action controllability by introducing GF-Minecraft, an action-annotated game video dataset without human bias, and developing an action control module that enables precise control over both keyboard and mouse inputs. We further extend to support autoregressive generation for unlimited-length interactive videos. More importantly, GameFactory tackles the critical challenge of scene-generalizable action control, which most…",
-     "authors": [
-      "Ji-Wen Yu",
-      "Yi-Ran Qin",
-      "Xin-Tao Wang",
-      "Peng-Fei Wan",
-      "Di Zhang",
-      "Xi-Hui Liu"
-     ],
-     "cites": 184,
-     "topics": [
-      "vision"
      ]
     },
     {
@@ -392,10 +356,46 @@
       "Jia-Shi Feng",
       "Xiao-Jie Jin"
      ],
-     "cites": 179,
+     "cites": 191,
      "topics": [
       "vision",
       "llm"
+     ]
+    },
+    {
+     "id": "2501.08325",
+     "title": "GameFactorly: Creating New Games with Generative Interactive Videos",
+     "url": "https://arxiv.org/abs/2501.08325",
+     "abstract": "Generative videos have the potential to revolutionize game development by autonomously creating new content. In this paper, we present GameFactory, a framework for actioncontrolled scene-generalizable game video generation. We first address the fundamental challenge of action controllability by introducing GF-Minecraft, an action-annotated game video dataset without human bias, and developing an action control module that enables precise control over both keyboard and mouse inputs. We further extend to support autoregressive generation for unlimited-length interactive videos. More importantly, GameFactory tackles the critical challenge of scene-generalizable action control, which most…",
+     "authors": [
+      "Ji-Wen Yu",
+      "Yi-Ran Qin",
+      "Xin-Tao Wang",
+      "Peng-Fei Wan",
+      "Di Zhang",
+      "Xi-Hui Liu"
+     ],
+     "cites": 190,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2504.02160",
+     "title": "Less-to-More Generalization: Unlocking More Controllability by In-Context Generation",
+     "url": "https://arxiv.org/abs/2504.02160",
+     "abstract": "Although subject-driven generation has been extensively explored in image generation due to its wide applications, it still has challenges in data scalability and subject expansibility. For the first challenge, moving from curating single-subject datasets to multiple-subject ones and scaling them is particularly difficult. For the second, most recent methods center on single-subject generation, making it hard to apply when dealing with multi-subject scenarios. In this study, we propose a highly-consistent data synthesis pipeline to tackle these challenges. This pipeline harnesses the intrinsic in-context generation capabilities of diffusion transformers and generates high-consistent…",
+     "authors": [
+      "Shao-Jin Wu",
+      "Mengqi Huang",
+      "Wen-Xu Wu",
+      "Yu-Feng Cheng",
+      "Fei Ding",
+      "Qian He"
+     ],
+     "cites": 187,
+     "topics": [
+      "vision"
      ]
     },
     {
@@ -411,7 +411,7 @@
       "Jia-Wei Liu"
      ],
      "more": 4,
-     "cites": 177,
+     "cites": 182,
      "topics": [
       "vision"
      ]
@@ -427,7 +427,7 @@
       "Jin-Bo Xing",
       "Ying Shan"
      ],
-     "cites": 173
+     "cites": 179
     },
     {
      "id": "2502.01061",
@@ -442,7 +442,7 @@
       "Chao Liang"
      ],
      "more": 2,
-     "cites": 172,
+     "cites": 174,
      "topics": [
       "vision"
      ]
@@ -459,7 +459,7 @@
       "Hao-Fan Wang",
       "Jia-Ming Liu"
      ],
-     "cites": 158,
+     "cites": 162,
      "topics": [
       "vision"
      ]
@@ -477,7 +477,7 @@
       "Meng Wei"
      ],
      "more": 5,
-     "cites": 155
+     "cites": 159
     },
     {
      "id": "2503.18945",
@@ -492,7 +492,7 @@
       "Wen-Zheng Chang"
      ],
      "more": 6,
-     "cites": 150,
+     "cites": 155,
      "topics": [
       "vision"
      ]
@@ -510,25 +510,7 @@
       "Zhi-Jie Lin"
      ],
      "more": 3,
-     "cites": 146,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2504.11451",
-     "title": "PartField: Learning 3D Feature Fields for Part Segmentation and Beyond",
-     "url": "https://arxiv.org/abs/2504.11451",
-     "abstract": "We propose PartField, a feedforward approach for learning part-based 3D features, which captures the general concept of parts and their hierarchy without relying on predefined templates or text-based names, and can be applied to open-world 3D shapes across various modalities. PartField requires only a 3D feedforward pass at inference time, significantly improving runtime and robustness compared to prior approaches. Our model is trained by distilling 2D and 3D part proposals from a mix of labeled datasets and image segmentations on large unsupervised datasets, via a contrastive learning formulation. It produces a continuous feature field which can be clustered to yield a hierarchical part…",
-     "authors": [
-      "Minghua Liu",
-      "Mikaela Angelina Uy",
-      "Dong-Lai Xiang",
-      "Hao Su",
-      "S. Fidler"
-     ],
-     "more": 2,
-     "cites": 144,
+     "cites": 150,
      "topics": [
       "vision"
      ]
@@ -546,7 +528,25 @@
       "Pengchen Yu"
      ],
      "more": 3,
-     "cites": 142
+     "cites": 149
+    },
+    {
+     "id": "2504.11451",
+     "title": "PartField: Learning 3D Feature Fields for Part Segmentation and Beyond",
+     "url": "https://arxiv.org/abs/2504.11451",
+     "abstract": "We propose PartField, a feedforward approach for learning part-based 3D features, which captures the general concept of parts and their hierarchy without relying on predefined templates or text-based names, and can be applied to open-world 3D shapes across various modalities. PartField requires only a 3D feedforward pass at inference time, significantly improving runtime and robustness compared to prior approaches. Our model is trained by distilling 2D and 3D part proposals from a mix of labeled datasets and image segmentations on large unsupervised datasets, via a contrastive learning formulation. It produces a continuous feature field which can be clustered to yield a hierarchical part…",
+     "authors": [
+      "Minghua Liu",
+      "Mikaela Angelina Uy",
+      "Dong-Lai Xiang",
+      "Hao Su",
+      "S. Fidler"
+     ],
+     "more": 2,
+     "cites": 148,
+     "topics": [
+      "vision"
+     ]
     },
     {
      "id": "2506.22139",
@@ -561,7 +561,7 @@
       "Jian Luan",
       "Milm Plus"
      ],
-     "cites": 140,
+     "cites": 143,
      "topics": [
       "vision",
       "llm"
@@ -580,7 +580,7 @@
       "Xiao-Yang Guo"
      ],
      "more": 3,
-     "cites": 135,
+     "cites": 137,
      "topics": [
       "vision"
      ]
@@ -598,7 +598,7 @@
       "Liang Pan"
      ],
      "more": 5,
-     "cites": 133
+     "cites": 134
     },
     {
      "id": "2507.02939",
@@ -613,7 +613,7 @@
       "Zhu-Lin An"
      ],
      "more": 3,
-     "cites": 133
+     "cites": 134
     },
     {
      "id": "2503.24391",
@@ -627,9 +627,28 @@
       "Andreas Geiger",
       "An-Pei Chen"
      ],
-     "cites": 130,
+     "cites": 132,
      "topics": [
       "vision"
+     ]
+    },
+    {
+     "id": "2503.19757",
+     "title": "Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy",
+     "url": "https://arxiv.org/abs/2503.19757",
+     "abstract": "While recent vision-language-action models trained on diverse robot datasets exhibit promising generalization capabilities with limited in-domain data, their reliance on compact action heads to predict discretized or continuous actions constrains adaptability to heterogeneous action spaces. We present Dita, a scalable framework that leverages Transformer architectures to directly denoise continuous action sequences through a unified multimodal diffusion process. Departing from prior methods that condition denoising on fused embeddings via shallow networks, Dita employs in-context conditioning-enabling fine-grained alignment between denoised actions and raw visual tokens from historical…",
+     "authors": [
+      "Zhi Hou",
+      "Tian-Yi Zhang",
+      "Yuwen Xiong",
+      "Hao-Nan Duan",
+      "Heng-Jun Pu"
+     ],
+     "more": 6,
+     "cites": 127,
+     "topics": [
+      "vision",
+      "robot"
      ]
     },
     {
@@ -652,22 +671,21 @@
      ]
     },
     {
-     "id": "2503.19757",
-     "title": "Dita: Scaling Diffusion Transformer for Generalist Vision-Language-Action Policy",
-     "url": "https://arxiv.org/abs/2503.19757",
-     "abstract": "While recent vision-language-action models trained on diverse robot datasets exhibit promising generalization capabilities with limited in-domain data, their reliance on compact action heads to predict discretized or continuous actions constrains adaptability to heterogeneous action spaces. We present Dita, a scalable framework that leverages Transformer architectures to directly denoise continuous action sequences through a unified multimodal diffusion process. Departing from prior methods that condition denoising on fused embeddings via shallow networks, Dita employs in-context conditioning-enabling fine-grained alignment between denoised actions and raw visual tokens from historical…",
+     "id": "2505.00702",
+     "title": "Rayzer: a Self-Supervised Large View Synthesis Model",
+     "url": "https://arxiv.org/abs/2505.00702",
+     "abstract": "We present RayZer, a self-supervised multi-view 3D Vision model trained without any 3D supervision, i.e., camera poses and scene geometry, while exhibiting emerging 3D awareness. Concretely, RayZer takes unposed and uncalibrated images as input, recovers camera parameters, reconstructs a scene representation, and synthesizes novel views. During training, RayZer relies solely on its self-predicted camera poses to render target views, eliminating the need for any ground-truth camera annotations and allowing RayZer to be trained with 2D image supervision. The emerging 3D awareness of RayZer is attributed to two key factors. First, we design a self-supervised framework, which achieves 3D-aware…",
      "authors": [
-      "Zhi Hou",
-      "Tian-Yi Zhang",
-      "Yuwen Xiong",
-      "Hao-Nan Duan",
-      "Heng-Jun Pu"
+      "Hanwen Jiang",
+      "Hao Tan",
+      "Peng Wang",
+      "Haian Jin",
+      "Yue Zhao"
      ],
      "more": 6,
      "cites": 126,
      "topics": [
-      "vision",
-      "robot"
+      "vision"
      ]
     },
     {
@@ -684,6 +702,57 @@
      ],
      "more": 6,
      "cites": 125,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2506.07310",
+     "title": "AllTracker: Efficient Dense Point Tracking at High Resolution",
+     "url": "https://arxiv.org/abs/2506.07310",
+     "abstract": "We introduce AllTracker: a model that estimates longrange point tracks by way of estimating the flow field between a query frame and every other frame of a video. Unlike existing point tracking methods, our approach delivers high-resolution and dense (all-pixel) correspondence fields, which can be visualized as flow maps. Unlike existing optical flow methods, our approach corresponds one frame to hundreds of subsequent frames, rather than just the next frame. We develop a new architecture for this task, blending techniques from existing work in optical flow and point tracking: the model performs iterative inference on lowresolution grids of correspondence estimates, propagating information…",
+     "authors": [
+      "Adam W. Harley",
+      "Yang You",
+      "Xinglong Sun",
+      "Yang Zheng",
+      "Nikhil Raghuraman"
+     ],
+     "more": 9,
+     "cites": 123
+    },
+    {
+     "id": "2503.09641",
+     "title": "SANA-Sprint: One-Step Diffusion with Continuous-Time Consistency Distillation",
+     "url": "https://arxiv.org/abs/2503.09641",
+     "abstract": "This paper presents SANA-Sprint, an efficient diffusion model for ultra-fast text-to-image (T2I) generation. SANA-Sprint is built on a pre-trained foundation model and augmented with hybrid distillation, dramatically reducing inference steps from 20 to 1-4. We introduce three key innovations: (1) We propose a training-free approach that transforms a pretrained flow-matching model for continuous-time consistency distillation (sCM), eliminating costly training from scratch and achieving high training efficiency. Our hybrid distillation strategy combines sCM with latent adversarial distillation (LADD): sCM ensures alignment with the teacher model, while LADD enhances single-step generation…",
+     "authors": [
+      "Jun-Song Chen",
+      "Shuchen Xue",
+      "Yuyang Zhao",
+      "Jin-Cheng Yu",
+      "Sayak Paul"
+     ],
+     "more": 4,
+     "cites": 122,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2503.21758",
+     "title": "Lumina-Image 2.0: a Unified and Efficient Image Generative Framework",
+     "url": "https://arxiv.org/abs/2503.21758",
+     "abstract": "We introduce Lumina-Image 2.0, an advanced text-to-image (T2I) model that surpasses previous state-of-the-art methods across multiple benchmarks. Lumina-Image 2.0 is characterized by two key features: (1) Unification - it adopts a unified architecture (Unified Next-DiT) that treats text and image tokens as a joint sequence, enabling natural cross-modal interactions and allowing seamless task expansion. Besides, since high-quality captioners can provide semantically well-aligned text-image training pairs, we introduce a unified captioning system, Unified Captioner (UniCap), which can generate detailed and accurate multilingual captions for our model. This not only accelerates model…",
+     "authors": [
+      "Qi Qin",
+      "Le Zhuo",
+      "Yi Xin",
+      "Ruo-Yi Du",
+      "Zhen Li"
+     ],
+     "more": 18,
+     "cites": 121,
      "topics": [
       "vision"
      ]
@@ -708,75 +777,6 @@
      ]
     },
     {
-     "id": "2503.21758",
-     "title": "Lumina-Image 2.0: a Unified and Efficient Image Generative Framework",
-     "url": "https://arxiv.org/abs/2503.21758",
-     "abstract": "We introduce Lumina-Image 2.0, an advanced text-to-image (T2I) model that surpasses previous state-of-the-art methods across multiple benchmarks. Lumina-Image 2.0 is characterized by two key features: (1) Unification - it adopts a unified architecture (Unified Next-DiT) that treats text and image tokens as a joint sequence, enabling natural cross-modal interactions and allowing seamless task expansion. Besides, since high-quality captioners can provide semantically well-aligned text-image training pairs, we introduce a unified captioning system, Unified Captioner (UniCap), which can generate detailed and accurate multilingual captions for our model. This not only accelerates model…",
-     "authors": [
-      "Qi Qin",
-      "Le Zhuo",
-      "Yi Xin",
-      "Ruo-Yi Du",
-      "Zhen Li"
-     ],
-     "more": 18,
-     "cites": 120,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2503.09641",
-     "title": "SANA-Sprint: One-Step Diffusion with Continuous-Time Consistency Distillation",
-     "url": "https://arxiv.org/abs/2503.09641",
-     "abstract": "This paper presents SANA-Sprint, an efficient diffusion model for ultra-fast text-to-image (T2I) generation. SANA-Sprint is built on a pre-trained foundation model and augmented with hybrid distillation, dramatically reducing inference steps from 20 to 1-4. We introduce three key innovations: (1) We propose a training-free approach that transforms a pretrained flow-matching model for continuous-time consistency distillation (sCM), eliminating costly training from scratch and achieving high training efficiency. Our hybrid distillation strategy combines sCM with latent adversarial distillation (LADD): sCM ensures alignment with the teacher model, while LADD enhances single-step generation…",
-     "authors": [
-      "Jun-Song Chen",
-      "Shuchen Xue",
-      "Yuyang Zhao",
-      "Jin-Cheng Yu",
-      "Sayak Paul"
-     ],
-     "more": 4,
-     "cites": 119,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2506.07310",
-     "title": "AllTracker: Efficient Dense Point Tracking at High Resolution",
-     "url": "https://arxiv.org/abs/2506.07310",
-     "abstract": "We introduce AllTracker: a model that estimates longrange point tracks by way of estimating the flow field between a query frame and every other frame of a video. Unlike existing point tracking methods, our approach delivers high-resolution and dense (all-pixel) correspondence fields, which can be visualized as flow maps. Unlike existing optical flow methods, our approach corresponds one frame to hundreds of subsequent frames, rather than just the next frame. We develop a new architecture for this task, blending techniques from existing work in optical flow and point tracking: the model performs iterative inference on lowresolution grids of correspondence estimates, propagating information…",
-     "authors": [
-      "Adam W. Harley",
-      "Yang You",
-      "Xinglong Sun",
-      "Yang Zheng",
-      "Nikhil Raghuraman"
-     ],
-     "more": 9,
-     "cites": 119
-    },
-    {
-     "id": "2505.00702",
-     "title": "Rayzer: a Self-Supervised Large View Synthesis Model",
-     "url": "https://arxiv.org/abs/2505.00702",
-     "abstract": "We present RayZer, a self-supervised multi-view 3D Vision model trained without any 3D supervision, i.e., camera poses and scene geometry, while exhibiting emerging 3D awareness. Concretely, RayZer takes unposed and uncalibrated images as input, recovers camera parameters, reconstructs a scene representation, and synthesizes novel views. During training, RayZer relies solely on its self-predicted camera poses to render target views, eliminating the need for any ground-truth camera annotations and allowing RayZer to be trained with 2D image supervision. The emerging 3D awareness of RayZer is attributed to two key factors. First, we design a self-supervised framework, which achieves 3D-aware…",
-     "authors": [
-      "Hanwen Jiang",
-      "Hao Tan",
-      "Peng Wang",
-      "Haian Jin",
-      "Yue Zhao"
-     ],
-     "more": 6,
-     "cites": 118,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
      "id": "2503.21732",
      "title": "SparseFlex: High-Resolution and Arbitrary-Topology 3D Shape Modeling",
      "url": "https://arxiv.org/abs/2503.21732",
@@ -789,7 +789,80 @@
       "Ding Liang"
      ],
      "more": 4,
-     "cites": 111
+     "cites": 115
+    },
+    {
+     "id": "2507.01016",
+     "title": "VQ-VLA: Improving Vision-Language-Action Models via Scaling Vector-Quantized Action Tokenizers",
+     "url": "https://arxiv.org/abs/2507.01016",
+     "abstract": "In this paper, we introduce an innovative vector quantization based action tokenizer built upon the largest-scale action trajectory dataset to date, leveraging over 100 times more data than previous approaches. This extensive dataset enables our tokenizer to capture rich spatiotemporal dynamics, resulting in a model that not only accelerates inference but also generates smoother and more coherent action outputs. Once trained, the tokenizer can be seamlessly adapted to a wide range of downstream tasks in a zero-shot manner, from short-horizon reactive behaviors to long-horizon planning. A key finding of our work is that the domain gap between synthetic and real action trajectories is…",
+     "authors": [
+      "Ya-Ting Wang",
+      "Hao-Yi Zhu",
+      "Ming-Yu Liu",
+      "Jian-Ge Yang",
+      "Hao-Yang Fang",
+      "Tong He"
+     ],
+     "cites": 114,
+     "topics": [
+      "robot",
+      "vision"
+     ]
+    },
+    {
+     "id": "2505.20171",
+     "title": "Long-Context State-Space Video World Models",
+     "url": "https://arxiv.org/abs/2505.20171",
+     "abstract": "Video diffusion models have recently shown promise for world modeling through autoregressive frame prediction conditioned on actions. However, they struggle to maintain long-term memory due to the high computational cost associated with processing extended sequences in attention layers. To overcome this limitation, we propose a novel architecture leveraging state-space models (SSMs) to extend temporal memory without compromising computational efficiency. Unlike previous approaches that retrofit SSMs for non-causal vision tasks, our method fully exploits the inherent advantages of SSMs in causal sequence modeling. Central to our design is a block-wise SSM scanning scheme, which strategically…",
+     "authors": [
+      "Ryan Po",
+      "Yotam Nitzan",
+      "Richard Zhang",
+      "Berlin Chen",
+      "Tri Dao"
+     ],
+     "more": 3,
+     "cites": 113,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2502.21079",
+     "title": "Training-Free and Adaptive Sparse Attention for Efficient Long Video Generation",
+     "url": "https://arxiv.org/abs/2502.21079",
+     "abstract": "Generating high-quality long videos with Diffusion Transformers (DiTs) faces significant latency due to computationally intensive attention mechanisms. For instance, generating an 8s 720p video (110K tokens) with HunyuanVideo requires around 600 PFLOPs, with attention computations consuming about 500 PFLOPs. To tackle this, we propose AdaSpa, the first Dynamic Pattern and Online Precise Search sparse attention method for DiTs. First, AdaSpa uses a blockified pattern to efficiently represent the hierarchical sparsity inherent in DiTs, significantly reducing attention complexity while preserving video fidelity. This is motivated by our observation that DiTs' sparsity exhibits hierarchical and…",
+     "authors": [
+      "Yi-Fei Xia",
+      "Su-Han Ling",
+      "Fang-Cheng Fu",
+      "Yu-Jie Wang",
+      "Huixia Li"
+     ],
+     "more": 2,
+     "cites": 113,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2507.07095",
+     "title": "Go to Zero: Towards Zero-Shot Motion Generation with Million-Scale Data",
+     "url": "https://arxiv.org/abs/2507.07095",
+     "abstract": "Generating diverse and natural human motion sequences based on textual descriptions constitutes a fundamental and challenging research area within the domains of computer vision, graphics, and robotics. Despite significant advancements in this field, current methodologies often face challenges regarding zero-shot generalization capabilities, largely attributable to the limited size of training datasets. Moreover, the lack of a comprehensive evaluation framework impedes the advancement of this task by failing to identify directions for improvement. In this work, we aim to push text-to-motion into a new era, that is, to achieve the generalization ability of zero-shot. To this end, firstly, we…",
+     "authors": [
+      "Ke Fan",
+      "Shun-Lin Lu",
+      "Min-Yue Dai",
+      "Run-Yi Yu",
+      "Lixing Xiao"
+     ],
+     "more": 4,
+     "cites": 111,
+     "topics": [
+      "vision"
+     ]
     },
     {
      "id": "2503.23765",
@@ -811,74 +884,19 @@
      ]
     },
     {
-     "id": "2507.07095",
-     "title": "Go to Zero: Towards Zero-Shot Motion Generation with Million-Scale Data",
-     "url": "https://arxiv.org/abs/2507.07095",
-     "abstract": "Generating diverse and natural human motion sequences based on textual descriptions constitutes a fundamental and challenging research area within the domains of computer vision, graphics, and robotics. Despite significant advancements in this field, current methodologies often face challenges regarding zero-shot generalization capabilities, largely attributable to the limited size of training datasets. Moreover, the lack of a comprehensive evaluation framework impedes the advancement of this task by failing to identify directions for improvement. In this work, we aim to push text-to-motion into a new era, that is, to achieve the generalization ability of zero-shot. To this end, firstly, we…",
+     "id": "2503.11849",
+     "title": "Towards a Unified Copernicus Foundation Model for Earth Vision",
+     "url": "https://arxiv.org/abs/2503.11849",
+     "abstract": "Advances in Earth observation (EO) foundation models have unlocked the potential of big satellite data to learn generic representations from space, benefiting a wide range of downstream applications crucial to our planet. However, most existing efforts remain limited to fixed spectral sensors, focus solely on the Earth's surface, and overlook valuable metadata beyond imagery. In this work, we take a step towards next-generation EO foundation models with three key components: 1) Copernicus-Pretrain, a massivescale pretraining dataset that integrates 18.7M aligned images from all major Copernicus Sentinel missions, spanning from the Earth's surface to its atmosphere; 2) CopernicusFM, a…",
      "authors": [
-      "Ke Fan",
-      "Shun-Lin Lu",
-      "Min-Yue Dai",
-      "Run-Yi Yu",
-      "Lixing Xiao"
+      "Yi Wang",
+      "Zhi-Tong Xiong",
+      "Chen-Ying Liu",
+      "Adam J. Stewart",
+      "T. Dujardin"
      ],
-     "more": 4,
-     "cites": 110,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2507.01016",
-     "title": "VQ-VLA: Improving Vision-Language-Action Models via Scaling Vector-Quantized Action Tokenizers",
-     "url": "https://arxiv.org/abs/2507.01016",
-     "abstract": "In this paper, we introduce an innovative vector quantization based action tokenizer built upon the largest-scale action trajectory dataset to date, leveraging over 100 times more data than previous approaches. This extensive dataset enables our tokenizer to capture rich spatiotemporal dynamics, resulting in a model that not only accelerates inference but also generates smoother and more coherent action outputs. Once trained, the tokenizer can be seamlessly adapted to a wide range of downstream tasks in a zero-shot manner, from short-horizon reactive behaviors to long-horizon planning. A key finding of our work is that the domain gap between synthetic and real action trajectories is…",
-     "authors": [
-      "Ya-Ting Wang",
-      "Hao-Yi Zhu",
-      "Ming-Yu Liu",
-      "Jian-Ge Yang",
-      "Hao-Yang Fang",
-      "Tong He"
-     ],
-     "cites": 109,
-     "topics": [
-      "robot",
-      "vision"
-     ]
-    },
-    {
-     "id": "2502.21079",
-     "title": "Training-Free and Adaptive Sparse Attention for Efficient Long Video Generation",
-     "url": "https://arxiv.org/abs/2502.21079",
-     "abstract": "Generating high-quality long videos with Diffusion Transformers (DiTs) faces significant latency due to computationally intensive attention mechanisms. For instance, generating an 8s 720p video (110K tokens) with HunyuanVideo requires around 600 PFLOPs, with attention computations consuming about 500 PFLOPs. To tackle this, we propose AdaSpa, the first Dynamic Pattern and Online Precise Search sparse attention method for DiTs. First, AdaSpa uses a blockified pattern to efficiently represent the hierarchical sparsity inherent in DiTs, significantly reducing attention complexity while preserving video fidelity. This is motivated by our observation that DiTs' sparsity exhibits hierarchical and…",
-     "authors": [
-      "Yi-Fei Xia",
-      "Su-Han Ling",
-      "Fang-Cheng Fu",
-      "Yu-Jie Wang",
-      "Huixia Li"
-     ],
-     "more": 2,
-     "cites": 109,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2505.20171",
-     "title": "Long-Context State-Space Video World Models",
-     "url": "https://arxiv.org/abs/2505.20171",
-     "abstract": "Video diffusion models have recently shown promise for world modeling through autoregressive frame prediction conditioned on actions. However, they struggle to maintain long-term memory due to the high computational cost associated with processing extended sequences in attention layers. To overcome this limitation, we propose a novel architecture leveraging state-space models (SSMs) to extend temporal memory without compromising computational efficiency. Unlike previous approaches that retrofit SSMs for non-causal vision tasks, our method fully exploits the inherent advantages of SSMs in causal sequence modeling. Central to our design is a block-wise SSM scanning scheme, which strategically…",
-     "authors": [
-      "Ryan Po",
-      "Yotam Nitzan",
-      "Richard Zhang",
-      "Berlin Chen",
-      "Tri Dao"
-     ],
-     "more": 3,
-     "cites": 106,
+     "more": 6,
+     "cites": 107,
      "topics": [
       "vision"
      ]
@@ -893,7 +911,25 @@
       "B. S. Kim",
       "Jong Chul Ye"
      ],
-     "cites": 104
+     "cites": 107
+    },
+    {
+     "id": "2505.01425",
+     "title": "GENMO: A GENeralist Model for Human MOtion",
+     "url": "https://arxiv.org/abs/2505.01425",
+     "abstract": "Human motion modeling traditionally separates motion generation and estimation into distinct tasks with specialized models. Motion generation models focus on creating diverse, realistic motions from inputs like text, audio, or keyframes, while motion estimation models aim to reconstruct accurate motion trajectories from observations like videos. Despite sharing underlying representations of temporal dynamics and kinematics, this separation limits knowledge transfer between tasks and requires maintaining separate models. We present GENMO, a unified Generalist Model for Human Motion that bridges motion estimation and generation in a single framework. Our key insight is to reformulate motion…",
+     "authors": [
+      "Jie-Feng Li",
+      "Jin-Kun Cao",
+      "Haotian Zhang",
+      "Davis Rempe",
+      "J. Kautz"
+     ],
+     "more": 2,
+     "cites": 106,
+     "topics": [
+      "vision"
+     ]
     },
     {
      "id": "2503.21979",
@@ -911,6 +947,25 @@
      "cites": 103,
      "topics": [
       "vision"
+     ]
+    },
+    {
+     "id": "2502.13059",
+     "title": "SimpleVQA: Multimodal Factuality Evaluation for Multimodal Large Language Models",
+     "url": "https://arxiv.org/abs/2502.13059",
+     "abstract": "The increasing application of multi-modal large language models (MLLMs) across various sectors has spotlighted the essence of their output reliability and accuracy, particularly their ability to produce content grounded in factual information (e.g. common and domain-specific knowledge). In this work, we introduce SimpleVQA, the first comprehensive multi-modal benchmark to evaluate the factuality ability of MLLMs to answer natural language short questions. SimpleVQA is characterized by 7 key features: it is based on bilingual, it covers multiple tasks and multiple scenarios, ensures high quality and challenging queries, maintains static and timeless reference answers, and is straightforward…",
+     "authors": [
+      "Xian-Fu Cheng",
+      "Wei Zhang",
+      "Shi-Wei Zhang",
+      "Jian Yang",
+      "Xiang-Yuan Guan"
+     ],
+     "more": 15,
+     "cites": 102,
+     "topics": [
+      "vision",
+      "llm"
      ]
     },
     {
@@ -932,61 +987,6 @@
      ]
     },
     {
-     "id": "2505.01425",
-     "title": "GENMO: A GENeralist Model for Human MOtion",
-     "url": "https://arxiv.org/abs/2505.01425",
-     "abstract": "Human motion modeling traditionally separates motion generation and estimation into distinct tasks with specialized models. Motion generation models focus on creating diverse, realistic motions from inputs like text, audio, or keyframes, while motion estimation models aim to reconstruct accurate motion trajectories from observations like videos. Despite sharing underlying representations of temporal dynamics and kinematics, this separation limits knowledge transfer between tasks and requires maintaining separate models. We present GENMO, a unified Generalist Model for Human Motion that bridges motion estimation and generation in a single framework. Our key insight is to reformulate motion…",
-     "authors": [
-      "Jie-Feng Li",
-      "Jin-Kun Cao",
-      "Haotian Zhang",
-      "Davis Rempe",
-      "J. Kautz"
-     ],
-     "more": 2,
-     "cites": 102,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2502.13059",
-     "title": "SimpleVQA: Multimodal Factuality Evaluation for Multimodal Large Language Models",
-     "url": "https://arxiv.org/abs/2502.13059",
-     "abstract": "The increasing application of multi-modal large language models (MLLMs) across various sectors has spotlighted the essence of their output reliability and accuracy, particularly their ability to produce content grounded in factual information (e.g. common and domain-specific knowledge). In this work, we introduce SimpleVQA, the first comprehensive multi-modal benchmark to evaluate the factuality ability of MLLMs to answer natural language short questions. SimpleVQA is characterized by 7 key features: it is based on bilingual, it covers multiple tasks and multiple scenarios, ensures high quality and challenging queries, maintains static and timeless reference answers, and is straightforward…",
-     "authors": [
-      "Xian-Fu Cheng",
-      "Wei Zhang",
-      "Shi-Wei Zhang",
-      "Jian Yang",
-      "Xiang-Yuan Guan"
-     ],
-     "more": 15,
-     "cites": 100,
-     "topics": [
-      "vision",
-      "llm"
-     ]
-    },
-    {
-     "id": "2503.11849",
-     "title": "Towards a Unified Copernicus Foundation Model for Earth Vision",
-     "url": "https://arxiv.org/abs/2503.11849",
-     "abstract": "Advances in Earth observation (EO) foundation models have unlocked the potential of big satellite data to learn generic representations from space, benefiting a wide range of downstream applications crucial to our planet. However, most existing efforts remain limited to fixed spectral sensors, focus solely on the Earth's surface, and overlook valuable metadata beyond imagery. In this work, we take a step towards next-generation EO foundation models with three key components: 1) Copernicus-Pretrain, a massivescale pretraining dataset that integrates 18.7M aligned images from all major Copernicus Sentinel missions, spanning from the Earth's surface to its atmosphere; 2) CopernicusFM, a…",
-     "authors": [
-      "Yi Wang",
-      "Zhi-Tong Xiong",
-      "Chen-Ying Liu",
-      "Adam J. Stewart",
-      "T. Dujardin"
-     ],
-     "more": 6,
-     "cites": 99,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
      "id": "2506.23468",
      "title": "NavMorph: A Self-Evolving World Model for Vision-and-Language Navigation in Continuous Environments",
      "url": "https://arxiv.org/abs/2506.23468",
@@ -996,7 +996,7 @@
       "Junyu Gao",
       "Chang-Sheng Xu"
      ],
-     "cites": 98
+     "cites": 100
     },
     {
      "id": "2503.16421",
@@ -1011,10 +1011,25 @@
       "Hui Zhang"
      ],
      "more": 2,
-     "cites": 96,
+     "cites": 98,
      "topics": [
       "vision"
      ]
+    },
+    {
+     "id": "d4a8ffc4989e57430bc00ecc3d46965af393318f",
+     "title": "SpatialTrackerV2: Advancing 3D Point Tracking with Explicit Camera Motion",
+     "url": "https://www.semanticscholar.org/paper/d4a8ffc4989e57430bc00ecc3d46965af393318f",
+     "abstract": "We present SpatialTrackerV2, a feed-forward 3D point tracking method for monocular videos. Going beyond modular pipelines built on off-the-shelf components for 3D tracking, our approach unifies the intrinsic connections between point tracking, monocular depth, and camera pose estimation into a high-performing and feedforward 3D point tracker. It decomposes world-space 3D motion into scene geometry, camera ego-motion, and pixel-wise object motion, with a fully differentiable and end-to-end architecture, allowing scalable training across a wide range of datasets, including synthetic sequences, posed RGB-D videos, and unlabeled in-the-wild footage. By learning geometry and motion jointly from…",
+     "authors": [
+      "Yu-Xi Xiao",
+      "Jian-Yuan Wang",
+      "Nan Xue",
+      "Nikita Karaev",
+      "Yuri Makarov"
+     ],
+     "more": 5,
+     "cites": 97
     },
     {
      "id": "2503.15265",
@@ -1029,7 +1044,60 @@
       "Yiwen Chen"
      ],
      "more": 2,
-     "cites": 95,
+     "cites": 97,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2503.10200",
+     "title": "LVAgent: Long Video Understanding by Multi-Round Dynamical Collaboration of MLLM Agents",
+     "url": "https://arxiv.org/abs/2503.10200",
+     "abstract": "Existing MLLMs encounter significant challenges in modeling the temporal context within long videos. Currently, mainstream Agent-based methods use external tools to assist a single MLLM in answering long video questions. Despite such tool-based support, a solitary MLLM still offers only a partial understanding of long videos, resulting in limited performance. In order to better address long video tasks, we introduce LVAgent, the first framework enabling multi-round dynamic collaboration of MLLM agents in long video understanding. Our method consists of four key steps: 1)Selection: We pre-select appropriate agents from the model library to form optimal agent teams based on different tasks.…",
+     "authors": [
+      "Bo-Yu Chen",
+      "Zheng-Rong Yue",
+      "Si-Ran Chen",
+      "Zi-Kang Wang",
+      "Yang Liu"
+     ],
+     "more": 2,
+     "cites": 97,
+     "topics": [
+      "vision",
+      "llm"
+     ]
+    },
+    {
+     "id": "2504.07961",
+     "title": "Geo4D: Leveraging Video Generators for Geometric 4D Scene Reconstruction",
+     "url": "https://arxiv.org/abs/2504.07961",
+     "abstract": "We introduce Geo4D, a method to repurpose video diffusion models for monocular 3D reconstruction of dynamic scenes. By leveraging the strong dynamic priors captured by large-scale pre-trained video models, Geo4D can be trained using only synthetic data while generalizing well to real data in a zero-shot manner. Geo4D predicts several complementary geometric modalities, namely point, disparity, and ray maps. We propose a new multi-modal alignment algorithm to align and fuse these modalities, as well as a sliding window approach at inference time, thus enabling robust and accurate 4D reconstruction of long videos. Extensive experiments across multiple benchmarks show that Geo4D significantly…",
+     "authors": [
+      "Zeren Jiang",
+      "Chuan-Xia Zheng",
+      "Iro Laina",
+      "Diane Larlus",
+      "A. Vedaldi"
+     ],
+     "cites": 97,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2503.06674",
+     "title": "Learning Few-Step Diffusion Models by Trajectory Distribution Matching",
+     "url": "https://arxiv.org/abs/2503.06674",
+     "abstract": "Accelerating diffusion model sampling is crucial for efficient AIGC deployment. While diffusion distillation methods-based on distribution matching [19], [41] and trajectory matching [27], [35]—reduce sampling to as few as one step, they fall short on complex tasks like text-to-image generation. Few-step generation offers a better balance between speed and quality, but existing approaches face a persistent trade-off: distribution matching lacks flexibility for multi-step sampling, while trajectory matching often yields suboptimal image quality. To bridge this gap, we propose learning few-step diffusion models by Trajectory Distribution Matching (TDM), a unified distillation paradigm that…",
+     "authors": [
+      "Yihong Luo",
+      "Tianyang Hu",
+      "Jia-Cheng Sun",
+      "Yu-Jun Cai",
+      "Jing Tang"
+     ],
+     "cites": 96,
      "topics": [
       "vision"
      ]
@@ -1053,71 +1121,6 @@
      ]
     },
     {
-     "id": "2503.10200",
-     "title": "LVAgent: Long Video Understanding by Multi-Round Dynamical Collaboration of MLLM Agents",
-     "url": "https://arxiv.org/abs/2503.10200",
-     "abstract": "Existing MLLMs encounter significant challenges in modeling the temporal context within long videos. Currently, mainstream Agent-based methods use external tools to assist a single MLLM in answering long video questions. Despite such tool-based support, a solitary MLLM still offers only a partial understanding of long videos, resulting in limited performance. In order to better address long video tasks, we introduce LVAgent, the first framework enabling multi-round dynamic collaboration of MLLM agents in long video understanding. Our method consists of four key steps: 1)Selection: We pre-select appropriate agents from the model library to form optimal agent teams based on different tasks.…",
-     "authors": [
-      "Bo-Yu Chen",
-      "Zheng-Rong Yue",
-      "Si-Ran Chen",
-      "Zi-Kang Wang",
-      "Yang Liu"
-     ],
-     "more": 2,
-     "cites": 95,
-     "topics": [
-      "vision",
-      "llm"
-     ]
-    },
-    {
-     "id": "2504.07961",
-     "title": "Geo4D: Leveraging Video Generators for Geometric 4D Scene Reconstruction",
-     "url": "https://arxiv.org/abs/2504.07961",
-     "abstract": "We introduce Geo4D, a method to repurpose video diffusion models for monocular 3D reconstruction of dynamic scenes. By leveraging the strong dynamic priors captured by large-scale pre-trained video models, Geo4D can be trained using only synthetic data while generalizing well to real data in a zero-shot manner. Geo4D predicts several complementary geometric modalities, namely point, disparity, and ray maps. We propose a new multi-modal alignment algorithm to align and fuse these modalities, as well as a sliding window approach at inference time, thus enabling robust and accurate 4D reconstruction of long videos. Extensive experiments across multiple benchmarks show that Geo4D significantly…",
-     "authors": [
-      "Zeren Jiang",
-      "Chuan-Xia Zheng",
-      "Iro Laina",
-      "Diane Larlus",
-      "A. Vedaldi"
-     ],
-     "cites": 95,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "d4a8ffc4989e57430bc00ecc3d46965af393318f",
-     "title": "SpatialTrackerV2: Advancing 3D Point Tracking with Explicit Camera Motion",
-     "url": "https://www.semanticscholar.org/paper/d4a8ffc4989e57430bc00ecc3d46965af393318f",
-     "abstract": "We present SpatialTrackerV2, a feed-forward 3D point tracking method for monocular videos. Going beyond modular pipelines built on off-the-shelf components for 3D tracking, our approach unifies the intrinsic connections between point tracking, monocular depth, and camera pose estimation into a high-performing and feedforward 3D point tracker. It decomposes world-space 3D motion into scene geometry, camera ego-motion, and pixel-wise object motion, with a fully differentiable and end-to-end architecture, allowing scalable training across a wide range of datasets, including synthetic sequences, posed RGB-D videos, and unlabeled in-the-wild footage. By learning geometry and motion jointly from…",
-     "authors": [
-      "Yu-Xi Xiao",
-      "Jian-Yuan Wang",
-      "Nan Xue",
-      "Nikita Karaev",
-      "Yuri Makarov"
-     ],
-     "more": 5,
-     "cites": 94
-    },
-    {
-     "id": "2503.13439",
-     "title": "Amodal3R: Amodal 3D Reconstruction from Occluded 2D Images",
-     "url": "https://arxiv.org/abs/2503.13439",
-     "abstract": "Most existing image-to-3D models assume that objects are fully visible, ignoring occlusions that commonly occur in real-world scenarios. In this paper, we introduce Amodal3R, a conditional image-to-3D model designed to reconstruct plausible 3D geometry and appearance from partial observations. We extend a “foundation” 3D generator by introducing a visible mask-weighted attention mechanism and an occlusion-aware attention layer that explicitly leverage visible and occlusion priors to guide the reconstruction process. We demonstrate that, by training solely on synthetic data, Amodal3R learns to recover full 3D objects even in the presence of occlusions in real scenes. It substantially…",
-     "authors": [
-      "Tianhao Wu",
-      "Chuan-Xia Zheng",
-      "F. Guan",
-      "A. Vedaldi",
-      "Tat-Jen Cham"
-     ],
-     "cites": 92
-    },
-    {
      "id": "2504.01901",
      "title": "Ross3d: Reconstructive Visual Instruction Tuning With 3D-Awareness",
      "url": "https://arxiv.org/abs/2504.01901",
@@ -1130,24 +1133,7 @@
       "Xiang-Yu Zhang",
       "Zhao-Xiang Zhang"
      ],
-     "cites": 91,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2503.06674",
-     "title": "Learning Few-Step Diffusion Models by Trajectory Distribution Matching",
-     "url": "https://arxiv.org/abs/2503.06674",
-     "abstract": "Accelerating diffusion model sampling is crucial for efficient AIGC deployment. While diffusion distillation methods-based on distribution matching [19], [41] and trajectory matching [27], [35]—reduce sampling to as few as one step, they fall short on complex tasks like text-to-image generation. Few-step generation offers a better balance between speed and quality, but existing approaches face a persistent trade-off: distribution matching lacks flexibility for multi-step sampling, while trajectory matching often yields suboptimal image quality. To bridge this gap, we propose learning few-step diffusion models by Trajectory Distribution Matching (TDM), a unified distillation paradigm that…",
-     "authors": [
-      "Yihong Luo",
-      "Tianyang Hu",
-      "Jia-Cheng Sun",
-      "Yu-Jun Cai",
-      "Jing Tang"
-     ],
-     "cites": 91,
+     "cites": 94,
      "topics": [
       "vision"
      ]
@@ -1165,10 +1151,24 @@
       "Arthur Brussee"
      ],
      "more": 4,
-     "cites": 91,
+     "cites": 93,
      "topics": [
       "vision"
      ]
+    },
+    {
+     "id": "2503.13439",
+     "title": "Amodal3R: Amodal 3D Reconstruction from Occluded 2D Images",
+     "url": "https://arxiv.org/abs/2503.13439",
+     "abstract": "Most existing image-to-3D models assume that objects are fully visible, ignoring occlusions that commonly occur in real-world scenarios. In this paper, we introduce Amodal3R, a conditional image-to-3D model designed to reconstruct plausible 3D geometry and appearance from partial observations. We extend a “foundation” 3D generator by introducing a visible mask-weighted attention mechanism and an occlusion-aware attention layer that explicitly leverage visible and occlusion priors to guide the reconstruction process. We demonstrate that, by training solely on synthetic data, Amodal3R learns to recover full 3D objects even in the presence of occlusions in real scenes. It substantially…",
+     "authors": [
+      "Tianhao Wu",
+      "Chuan-Xia Zheng",
+      "F. Guan",
+      "A. Vedaldi",
+      "Tat-Jen Cham"
+     ],
+     "cites": 93
     },
     {
      "id": "2503.15264",
@@ -1178,7 +1178,7 @@
      "authors": [
       "Heng-Rui Kang",
       "Siwei Wen",
-      "Zichen Wen",
+      "Zi-Chen Wen",
       "Jun-Yan Ye",
       "Wei-Jia Li"
      ],
@@ -1187,24 +1187,6 @@
      "topics": [
       "vision",
       "llm"
-     ]
-    },
-    {
-     "id": "2503.23580",
-     "title": "DiT4SR: Taming Diffusion Transformer for Real-World Image Super-Resolution",
-     "url": "https://arxiv.org/abs/2503.23580",
-     "abstract": "Large-scale pre-trained diffusion models are becoming increasingly popular in solving the Real-World Image Super-Resolution (Real-ISR) problem because of their rich generative priors. The recent development of diffusion transformer (DiT) has witnessed overwhelming performance over the traditional UNet-based architecture in image generation, which also raises the question: Can we adopt the advanced DiT-based diffusion model for Real-ISR? To this end, we propose our DiT4SR, one of the pioneering works to tame the large-scale DiT model for Real-ISR. Instead of directly injecting embeddings extracted from low-resolution (LR) images like ControlNet, we integrate the LR embeddings into the…",
-     "authors": [
-      "Zheng-Peng Duan",
-      "Jiawei Zhang",
-      "Xin Jin",
-      "Ziheng Zhang",
-      "Zheng Xiong"
-     ],
-     "more": 4,
-     "cites": 89,
-     "topics": [
-      "vision"
      ]
     },
     {
@@ -1220,7 +1202,25 @@
       "Jun Zhou"
      ],
      "more": 5,
-     "cites": 87,
+     "cites": 90,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2503.23580",
+     "title": "DiT4SR: Taming Diffusion Transformer for Real-World Image Super-Resolution",
+     "url": "https://arxiv.org/abs/2503.23580",
+     "abstract": "Large-scale pre-trained diffusion models are becoming increasingly popular in solving the Real-World Image Super-Resolution (Real-ISR) problem because of their rich generative priors. The recent development of diffusion transformer (DiT) has witnessed overwhelming performance over the traditional UNet-based architecture in image generation, which also raises the question: Can we adopt the advanced DiT-based diffusion model for Real-ISR? To this end, we propose our DiT4SR, one of the pioneering works to tame the large-scale DiT model for Real-ISR. Instead of directly injecting embeddings extracted from low-resolution (LR) images like ControlNet, we integrate the LR embeddings into the…",
+     "authors": [
+      "Zheng-Peng Duan",
+      "Jiawei Zhang",
+      "Xin Jin",
+      "Ziheng Zhang",
+      "Zheng Xiong"
+     ],
+     "more": 4,
+     "cites": 90,
      "topics": [
       "vision"
      ]
@@ -1238,7 +1238,7 @@
       "Ren-Rui Zhang"
      ],
      "more": 4,
-     "cites": 86,
+     "cites": 88,
      "topics": [
       "vision"
      ]
@@ -1256,10 +1256,22 @@
       "Charles Herrmann"
      ],
      "more": 2,
-     "cites": 86,
+     "cites": 87,
      "topics": [
       "vision"
      ]
+    },
+    {
+     "id": "99f829c9b9ab77de7286b744fb23466a40df19da",
+     "title": "TrustMark: Robust Watermarking and Watermark Removal for Arbitrary Resolution Images",
+     "url": "https://www.semanticscholar.org/paper/99f829c9b9ab77de7286b744fb23466a40df19da",
+     "abstract": "Imperceptible digital watermarking is important in copyright protection, misinformation prevention, and responsible generative AI. We propose TrustMark - a watermarking method that leverages a spatio-spectral loss function and a $1 \\times 1$ convolution layer to enhance encoding quality. TrustMark is robust against both in-place and out-of-place perturbations while maintaining image quality above 43 dB. Additionally, we propose ReMark, a watermark removal method designed for re-watermarking, along with a simple yet effective algorithm that enables both TrustMark and ReMark to operate across arbitrary resolutions. Our methods achieve state-of-art performance on 3 benchmarks11Models and code…",
+     "authors": [
+      "Bui Tu",
+      "S. Agarwal",
+      "J. Collomosse"
+     ],
+     "cites": 86
     },
     {
      "id": "2502.10059",
@@ -1274,9 +1286,46 @@
       "Tao Wu"
      ],
      "more": 7,
-     "cites": 83,
+     "cites": 86,
      "topics": [
       "vision"
+     ]
+    },
+    {
+     "id": "2503.18052",
+     "title": "SceneSplat: Gaussian Splatting-Based Scene Understanding with Vision-Language Pretraining",
+     "url": "https://arxiv.org/abs/2503.18052",
+     "abstract": "Recognizing arbitrary or previously unseen categories is essential for comprehensive real-world 3D scene understanding. Currently, all existing methods rely on 2D or textual modalities during training or together at inference. This highlights the clear absence of a model capable of processing 3D data alone for learning semantics end-to-end, along with the necessary data to train such a model. Meanwhile, 3D Gaussian Splatting (3DGS) has emerged as the de facto standard for 3D scene representation across various vision tasks. However, effectively integrating semantic reasoning into 3DGS in a generalizable manner remains an open challenge. To address these limitations, we introduce SceneSplat…",
+     "authors": [
+      "Yue Li",
+      "Qi Ma",
+      "Run-Yi Yang",
+      "Hua-Peng Li",
+      "Meng-Jiao Ma"
+     ],
+     "more": 8,
+     "cites": 84,
+     "topics": [
+      "vision"
+     ]
+    },
+    {
+     "id": "2501.14729",
+     "title": "HERMES: A Unified Self-Driving World Model for Simultaneous 3D Scene Understanding and Generation",
+     "url": "https://arxiv.org/abs/2501.14729",
+     "abstract": "Driving World Models (DWMs) have become essential for autonomous driving by enabling future scene prediction. However, existing DWMs are limited to scene generation and fail to incorporate scene understanding, which involves interpreting and reasoning about the driving environment. In this paper, we present a unified Driving World Model named Hermes. We seamlessly integrate 3D scene understanding and future scene evolution (generation) through a unified framework in driving scenarios. Specifically, Hermes leverages a Bird's-Eye View (BEV) representation to consolidate multi-view spatial information while preserving geometric relationships and interactions. We also introduce world queries,…",
+     "authors": [
+      "Xin Zhou",
+      "Ding-Kang Liang",
+      "Si-Fan Tu",
+      "Xi-Wu Chen",
+      "Yi-Kang Ding"
+     ],
+     "more": 4,
+     "cites": 83,
+     "topics": [
+      "robot",
+      "llm"
      ]
     },
     {
@@ -1295,18 +1344,18 @@
      "cites": 82
     },
     {
-     "id": "2503.18052",
-     "title": "SceneSplat: Gaussian Splatting-Based Scene Understanding with Vision-Language Pretraining",
-     "url": "https://arxiv.org/abs/2503.18052",
-     "abstract": "Recognizing arbitrary or previously unseen categories is essential for comprehensive real-world 3D scene understanding. Currently, all existing methods rely on 2D or textual modalities during training or together at inference. This highlights the clear absence of a model capable of processing 3D data alone for learning semantics end-to-end, along with the necessary data to train such a model. Meanwhile, 3D Gaussian Splatting (3DGS) has emerged as the de facto standard for 3D scene representation across various vision tasks. However, effectively integrating semantic reasoning into 3DGS in a generalizable manner remains an open challenge. To address these limitations, we introduce SceneSplat…",
+     "id": "2503.20287",
+     "title": "InsViE-1M: Effective Instruction-Based Video Editing with Elaborate Dataset Construction",
+     "url": "https://arxiv.org/abs/2503.20287",
+     "abstract": "Instruction-based video editing allows effective and interactive editing of videos using only instructions without extra inputs such as masks or attributes. However, collecting high-quality training triplets (source video, edited video, instruction) is a challenging task. Existing datasets mostly consist of low-resolution, short duration, and limited amount of source videos with unsatisfactory editing quality, limiting the performance of trained editing models. In this work, we present a high-quality Instruction-based Video Editing dataset with 1M triplets, namely InsViE1M. We first curate high-resolution and high-quality source videos and images, then design an effective editing-filtering…",
      "authors": [
-      "Yue Li",
-      "Qi Ma",
-      "Run-Yi Yang",
-      "Hua-Peng Li",
-      "Meng-Jiao Ma"
+      "Yu-Hui Wu",
+      "Li-Yi Chen",
+      "Rui-Bin Li",
+      "Shi-Hao Wang",
+      "Chen-Xi Xie",
+      "Lei Zhang"
      ],
-     "more": 8,
      "cites": 82,
      "topics": [
       "vision"
@@ -1325,7 +1374,7 @@
       "Lei Bai"
      ],
      "more": 6,
-     "cites": 81,
+     "cites": 82,
      "topics": [
       "vision",
       "llm"
@@ -1344,61 +1393,7 @@
       "De-Chao Meng"
      ],
      "more": 4,
-     "cites": 81,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2503.20287",
-     "title": "InsViE-1M: Effective Instruction-Based Video Editing with Elaborate Dataset Construction",
-     "url": "https://arxiv.org/abs/2503.20287",
-     "abstract": "Instruction-based video editing allows effective and interactive editing of videos using only instructions without extra inputs such as masks or attributes. However, collecting high-quality training triplets (source video, edited video, instruction) is a challenging task. Existing datasets mostly consist of low-resolution, short duration, and limited amount of source videos with unsatisfactory editing quality, limiting the performance of trained editing models. In this work, we present a high-quality Instruction-based Video Editing dataset with 1M triplets, namely InsViE1M. We first curate high-resolution and high-quality source videos and images, then design an effective editing-filtering…",
-     "authors": [
-      "Yu-Hui Wu",
-      "Li-Yi Chen",
-      "Rui-Bin Li",
-      "Shi-Hao Wang",
-      "Chen-Xi Xie",
-      "Lei Zhang"
-     ],
-     "cites": 79,
-     "topics": [
-      "vision"
-     ]
-    },
-    {
-     "id": "2508.17600",
-     "title": "GWM: Towards Scalable Gaussian World Models for Robotic Manipulation",
-     "url": "https://arxiv.org/abs/2508.17600",
-     "abstract": "Training robot policies within a learned world model is trending due to the inefficiency of real-world interactions. The established image-based world models and policies have shown prior success, but lack robust geometric information that requires consistent spatial and physical understanding of the three-dimensional world, even pretrained on internet-scale video sources. To this end, we propose a novel branch of world model named Gaussian World Model (GWM) for robotic manipulation, which reconstructs the future state by inferring the propagation of Gaussian primitives under the effect of robot actions. At its core is a latent Diffusion Transformer (DiT) combined with a 3D variational…",
-     "authors": [
-      "Guan-Xing Lu",
-      "Baoxiong Jia",
-      "Pu-Hao Li",
-      "Yi-Xin Chen",
-      "Zi-Wei Wang"
-     ],
-     "more": 2,
-     "cites": 78,
-     "topics": [
-      "robot",
-      "vision"
-     ]
-    },
-    {
-     "id": "2503.16396",
-     "title": "SV4D 2.0: Enhancing Spatio-Temporal Consistency in Multi-View Video Diffusion for High-Quality 4D Generation",
-     "url": "https://arxiv.org/abs/2503.16396",
-     "abstract": "We present Stable Video 4D 2.0 (SV4D 2.0), a multi-view video diffusion model for dynamic 3D asset generation. Compared to its predecessor SV4D [69], SV4D 2.0 is more robust to occlusions and large motion, generalizes better to realworld videos, and produces higher-quality outputs in terms of detail sharpness and spatio-temporal consistency. We achieve this by introducing key improvements in multiple aspects: 1) network architecture: eliminating the dependency of reference multi-views and designing blending mechanism for 3D and frame attention, 2) data: enhancing quality and quantity of training data, 3) training strategy: adopting progressive 3D-4D training for better generalization, and…",
-     "authors": [
-      "Chun-Han Yao",
-      "Yi-Ming Xie",
-      "Vikram S. Voleti",
-      "Huai-Zu Jiang",
-      "Varun Jampani"
-     ],
-     "cites": 77,
+     "cites": 82,
      "topics": [
       "vision"
      ]

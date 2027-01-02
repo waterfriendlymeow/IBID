@@ -1,6 +1,6 @@
 {
  "neurips": {
-  "updated": "2026-12-24T09:09:52+00:00",
+  "updated": "2027-01-02T08:21:01+00:00",
   "papers": [
    {
     "title": "HABIT: Human-Aware Behavior and Interaction Training Dataset for Robot Manipulation",
@@ -221,7 +221,7 @@
      "Scott Emmons"
     ],
     "url": "https://openreview.net/forum?id=zLwGdQLBbW",
-    "id": "neurips-2026-148242",
+    "id": "neurips-2026-148241",
     "topics": [
      "llm"
     ]
@@ -251,7 +251,7 @@
      "Mohsen Lesani"
     ],
     "url": "https://openreview.net/forum?id=jp8UqwXlAw",
-    "id": "neurips-2026-150230",
+    "id": "neurips-2026-150231",
     "topics": [
      "llm"
     ]
@@ -455,7 +455,7 @@
      "Yanhui Li"
     ],
     "url": "https://openreview.net/forum?id=ay0UXDsniW",
-    "id": "neurips-2026-139266",
+    "id": "neurips-2026-139265",
     "topics": [
      "llm"
     ]
@@ -1246,7 +1246,7 @@
      "Matthew Stamm"
     ],
     "url": "https://openreview.net/forum?id=pnZvRHgjWk",
-    "id": "neurips-2026-149484",
+    "id": "neurips-2026-149485",
     "topics": [
      "vision"
     ]
@@ -1919,7 +1919,7 @@
   ]
  },
  "icml": {
-  "updated": "2026-12-24T09:09:52+00:00",
+  "updated": "2027-01-02T08:21:01+00:00",
   "papers": [
    {
     "title": "Motion Attribution for Video Generation",
@@ -3888,7 +3888,7 @@
   ]
  },
  "iclr": {
-  "updated": "2026-12-24T09:09:52+00:00",
+  "updated": "2027-01-02T08:21:01+00:00",
   "papers": [
    {
     "title": "LLMs Get Lost In Multi-Turn Conversation",
@@ -6013,7 +6013,7 @@
   ]
  },
  "eccv": {
-  "updated": "2026-12-24T09:09:52+00:00",
+  "updated": "2027-01-02T08:21:01+00:00",
   "papers": [
    {
     "title": "Heat Kernel Textures -- the Geodesic Gaussians That Do Not Splat",
@@ -7973,7 +7973,7 @@
   ]
  },
  "cvpr": {
-  "updated": "2026-12-24T09:11:57+00:00",
+  "updated": "2027-01-02T08:21:01+00:00",
   "papers": [
    {
     "title": "SliderEdit: Continuous Image Editing with Fine-Grained Instruction Control",
@@ -9270,7 +9270,7 @@
   ]
  },
  "written": {
-  "updated": "2026-12-30T23:03:01+00:00",
+  "updated": "2027-01-02T08:21:01+00:00",
   "papers": [
    {
     "id": "2505.06120",
