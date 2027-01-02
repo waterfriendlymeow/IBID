@@ -105,6 +105,11 @@ def edition(cfg, v, year, usual=0):
     return {"year": year, "known": total + len(extra), "from_arxiv": len(extra), "papers": out, "partial": partial}
 
 
+def editions(v, this):
+    """최근 두 회차의 연도. 2년에 한 번 열리는 학회는 네 해를 봐야 두 번이 나온다."""
+    return [y for y in range(this, this - 4, -1) if v.get("parity") in (None, "odd" if y % 2 else "even")][:2]
+
+
 def update(cfg, only=(), budget=240):
     """오래된 학회부터 budget초 안에서 갱신한다."""
     OUT.mkdir(parents=True, exist_ok=True)
@@ -121,14 +126,13 @@ def update(cfg, only=(), budget=240):
         if time.monotonic() - begin > budget:
             print("  학회: 남은 곳은 다음 실행 때 이어서 받습니다.")
             break
-        this = date.today().year
-        years = [y for y in (this, this - 1, this - 2) if v.get("parity") in (None, "odd" if y % 2 else "even")][:2]
+        years = editions(v, date.today().year)
         try:
             old = edition(cfg, v, years[1])
             new = edition(cfg, v, years[0], old["known"] - old["from_arxiv"])
             got = [e for e in (new, old) if len(e["papers"]) >= 5]
-        except (Busy, OSError) as e:
-            print(f"  ! {v['short']}: {e}", flush=True)
+        except Exception as e:  # 한 학회가 실패해도 나머지 자료는 저장한다
+            print(f"  ! {v['short']}: {type(e).__name__}: {e}", flush=True)
             continue
         if got:
             seen = now - (FRESH - timedelta(hours=20) if any([e.pop("partial") for e in got]) else timedelta())

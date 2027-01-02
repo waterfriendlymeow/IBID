@@ -3,7 +3,7 @@ import unittest
 from datetime import datetime, timezone
 from pathlib import Path
 
-from radar import honors, rank, social, sources
+from radar import honors, rank, social, sources, venues
 from radar.__main__ import build_news, build_papers, last_week, slim
 
 CFG = tomllib.loads((Path(__file__).parent.parent / "config.toml").read_text("utf-8"))
@@ -96,6 +96,11 @@ class Radar(unittest.TestCase):
         got = build_news(CFG, rows, [], datetime(2026, 12, 20, tzinfo=timezone.utc), NOW)
         self.assertEqual(len(got), 1)
         self.assertEqual(len(got[0]["also"]), 1)
+
+    def test_every_conference_has_two_editions_in_any_year(self):
+        for this in range(2026, 2031):
+            for v in CFG["venues"]:
+                self.assertEqual(len(venues.editions(v, this)), 2, f"{v['id']} {this}")
 
 
 if __name__ == "__main__":

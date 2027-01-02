@@ -31,7 +31,7 @@ $("#mode").addEventListener("click", () => { const t = root.dataset.theme === "d
 $("#lang").addEventListener("click", () => { lang = L("en", "ko"); store.set("lang", lang); shell(); if (index) { labels(); freshNote(); draw(); } });
 const PAGE = 12;
 let index, day, shown = {};    // shown: 지금 화면에 있는 항목
-let topic = "", query = "", pageNo = 1;
+let topic = "", conf = "", sort = "", query = "", pageNo = 1;
 let saved = store.get("saved", {}), read = store.get("read", {});
 
 /* 새 글: 지난번 방문 때 있던 id를 기억해 두고, 자료가 바뀌면 없던 것만 표시한다. 첫 방문에는 표시하지 않는다. */
@@ -87,6 +87,8 @@ async function json(path) {
 }
 
 const EN = { npu: "NPU", llm: "LLM & Agents", vision: "Vision & Multimodal", robot: "Robotics & Physical AI" };
+const SHORT = { npu: ["NPU", "NPU"], llm: ["LLM", "LLM"], vision: ["비전", "Vision"], robot: ["로보틱스", "Robotics"] };
+const shortName = id => SHORT[id] ? L(...SHORT[id]) : topicName(id);
 const topicName = id => L(index.topics.find(t => t.id === id)?.name, EN[id]) || L("기타", "Other");
 const day0 = d => new Date(d + "T00:00");
 const paperDate = d => day0(d).toLocaleDateString(locale(), { weekday: "long", day: "numeric", month: "long", year: "numeric" });
@@ -101,8 +103,10 @@ function ago(iso) {
 }
 const get = (d, ids) => (ids || []).map(i => d.papers[i]).filter(Boolean);
 
-function match(x) {
-  if (topic && !(x.topics || []).includes(topic)) return false;
+/* skip에 적은 조건은 빼고 본다. 버튼과 목록 옆의 편수를 셀 때 쓴다. */
+function match(x, skip) {
+  if (skip !== "topic" && topic && !(x.topics || []).includes(topic)) return false;
+  if (skip !== "conf" && conf && x.honor?.name !== conf) return false;
   if (!query) return true;
   const text = [x.title, x.abstract, x.tldr, x.excerpt, x.source, badge(x), ...(x.authors || [])].join(" ").toLowerCase();
   return query.toLowerCase().split(/\s+/).every(w => text.includes(w));
@@ -131,6 +135,8 @@ const side = {
   buzz: x => [loud(x, 2), kind(x)],
   loud: x => [loud(x, 1), ""],
   cites: x => [kind(x), L(`인용 ${num(x.cites)}`, `${num(x.cites)} citations`)],
+  date: x => [badge(x) || kind(x), ago(x.published)],
+  react: x => [badge(x) || kind(x), loud(x, 2)],
   hit: x => [kind(x), x.hit.slice(0, 2).join(", ")],
 };
 const summary = x => x.tldr || x.abstract || x.excerpt;
@@ -144,7 +150,7 @@ function entry(x, by, text) {
   shown[x.id] = x;
   const [a, b] = side[x.source ? "ago" : by](x), say = text && summary(x);
   return `<li class="story${read[x.id] ? " read" : ""}"><div class="tt"><button class="t" data-open="${esc(x.id)}">${isNew(x) ? `<span class="dot"><span class="sr">${L("새 글", "New")}</span></span>` : ""}${esc(x.title)}</button><div class="ic">${keep(x)}</div></div>
-    ${x.authors?.length ? `<p class="au">${esc(people(x, 3))}</p>` : ""}<p class="at"><span>${esc(a)}</span>${b ? `<span>${esc(b)}</span>` : ""}</p>${say ? `<p class="ab">${esc(say)}</p>` : ""}</li>`;
+    ${x.authors?.length ? `<p class="au">${esc(people(x, 3))}</p>` : ""}<p class="at"><span>${esc(a)}</span>${b ? `<span>${esc(b)}</span>` : ""}</p>${say ? `<p class="ab"${x.source ? "" : ' lang="en"'}>${esc(say)}</p>` : ""}</li>`;
 }
 /* 초록은 문장 단위로 앞부분만 보여준다. */
 function opening(text, max) {
@@ -168,7 +174,7 @@ function story(x, by, text) {
   return `<li class="story${first ? " lead" : ""}${read[x.id] ? " read" : ""}"><div class="k"><span>${esc(a)}</span><span>${esc(b)}</span></div>
     <div class="tt"><button class="t" data-open="${esc(x.id)}">${isNew(x) ? `<span class="dot"><span class="sr">${L("새 글", "New")}</span></span>` : ""}${esc(x.title)}</button><div class="ic">${keep(x)}${peekButton(x)}</div></div>${say ? `<p class="clamp">${esc(say)}</p>` : ""}</li>`;
 }
-const items = (list, by) => `<ol class="rows">${list.map(x => story(x, by)).join("")}</ol>`;
+const items = (list, by) => `<ol class="rows">${list.map(x => story(x, by, true)).join("")}</ol>`;
 const cols = (list, by, text) => `<ol class="cols">${list.map(x => story(x, by, text)).join("")}</ol>`;
 /* 번호는 다섯 개까지, 지금 쪽이 가운데 오게 보여준다. */
 function pager(last) {
@@ -184,15 +190,31 @@ async function turnTo(n) {
   if (list) scrollTo(0, scrollY + list.getBoundingClientRect().top - $("body > nav").offsetHeight - 24);
   main.focus({ preventScroll: true });
 }
+/* 정렬: 고르지 않으면 받은 순서 그대로 둔다. 고른 기준은 목록에도 값으로 보여준다. */
+const total = x => places(x).reduce((n, p) => n + p.n, 0);
+const SORTS = {
+  new: { by: "date", fn: (a, b) => (Date.parse(b.published) || 0) - (Date.parse(a.published) || 0) },
+  loud: { by: "react", fn: (a, b) => total(b) - total(a) },
+};
 function found(list, by) {
-  const hit = list.filter(match);
-  if (!hit.length) return `<p class="empty">${L("맞는 항목이 없어요. 분야나 검색어를 바꿔 보세요.", "Nothing matches. Try another field or search.")}</p>`;
+  let hit = list.filter(x => match(x));
+  if (!hit.length) return `<p class="empty">${L("맞는 항목이 없어요. 분야나 검색어를 바꿔 보세요.", "Nothing matches. Try another field or search.")}</p>${topic || conf || query ? `<p class="empty"><button class="btn" data-reset>${L("조건 지우기", "Clear filters")}</button></p>` : ""}`;
+  if (SORTS[sort]) { hit = [...hit].sort(SORTS[sort].fn); by = SORTS[sort].by; }
   const last = Math.ceil(hit.length / PAGE);
   pageNo = Math.min(pageNo, last);
   return items(hit.slice((pageNo - 1) * PAGE, pageNo * PAGE), by) + pager(last);
 }
 const pick = (id, label, list, on) => `<select id="${id}" aria-label="${label}">${list.map(([v, name]) => `<option value="${esc(v)}"${String(v) === String(on) ? " selected" : ""}>${esc(name)}</option>`).join("")}</select>`;
-const finder = () => `${pick("topic", L("분야", "Field"), [["", L("모든 분야", "All fields")], ...index.topics.map(t => [t.id, topicName(t.id)])], topic)}<input id="q" type="search" placeholder="${L("검색", "Search")}" aria-label="${L("검색", "Search")}" value="${esc(query)}">`;
+/* 한 줄에 분야, 학회·정렬, 검색. first는 기본 순서의 이름이고 없으면 정렬을 보이지 않는다. */
+function finder(list, first) {
+  const count = (skip, ok) => list.filter(x => match(x, skip) && ok(x)).length;
+  const fields = [["", L("전체", "All"), L("모든 분야", "All fields")], ...index.topics.map(t => [t.id, shortName(t.id), topicName(t.id)])];
+  const names = [...new Set(list.map(x => x.honor?.name))], confs = names.filter(Boolean).map(n => [n, count("conf", x => x.honor?.name === n)]).sort((a, b) => b[1] - a[1]);
+  return `<div class="find"><div class="fields" role="group" aria-label="${L("분야", "Field")}">${fields.map(([id, name, full]) => {
+    const n = count("topic", x => !id || (x.topics || []).includes(id));
+    return `<button data-topic="${esc(id)}" aria-pressed="${id === topic}" aria-label="${esc(`${full} ${L(num(n) + "개", num(n))}`)}"${n ? "" : ' class="none"'}>${esc(name)} <small>${num(n)}</small></button>`;
+  }).join("")}</div>${names.length > 1 || first ? `<div class="sift">${names.length > 1 ? pick("conf", L("학회", "Conference"), [["", L("모든 학회", "All conferences")], ...confs.map(([n, c]) => [n, `${n} (${num(c)})`])], conf) : ""}${first ? pick("sort", L("정렬", "Sort"), [["", first], ["new", L("최신순", "Newest")], ["loud", L("반응순", "Reactions")]], sort) : ""}</div>` : ""}<input id="q" type="search" placeholder="${L("검색", "Search")}" aria-label="${L("검색", "Search")}" value="${esc(query)}"></div>`;
+}
 const tabs = list => `<div class="tabs">${list.map(([href, name, on]) => `<a href="${href}"${on ? ' aria-current="true"' : ""}>${name}</a>`).join("")}</div>`;
 const page = (head, body) => `<div class="narrow">${head}${body}</div>`;
 const dayPick = () => index.days.length > 1 ? pick("day", L("날짜", "Date"), index.days.map(d => [d, date(d, { weekday: "long" })]), day) : "";
@@ -202,7 +224,7 @@ const GROUP_EN = { "NPU·컴퓨터 구조": "NPU & Architecture", "AI 전반": "
 function about(d) {
   const bad = d.sources.filter(s => !s.ok).length, at = new Date(d.generated).toLocaleString(locale(), { month: "long", day: "numeric", hour: "numeric", minute: "2-digit" });
   return `<details class="about"><summary>${esc(L(`${at} 업데이트${bad ? `, ${bad}곳은 받지 못했어요` : ""}`, `Updated ${at}${bad ? `, ${bad} sources unavailable` : ""}`))}</summary>
-    <p>${L("Ibid.는 각주에서 ‘바로 앞과 같은 출처’를 뜻하는 말이에요.", "Ibid. is the footnote shorthand for “in the same place.”")}</p>
+    <p>${L("ibid.는 각주에서 ‘바로 앞과 같은 출처’를 뜻하는 말이에요.", "The name comes from ibid., the footnote shorthand for “in the same place.”")}</p>
     <p>${d.sources.map(s => `${esc(L(s.name, SOURCE_EN[s.name] || s.name))} ${s.ok ? num(s.count) : L("실패", "failed")}`).join(", ")}</p>
     <p>${L("수상작과 발표 등급은 학회 공식 홈페이지, ‘채택’은 저자가 arXiv에 적은 표시, 학회 논문과 인용 수는 Semantic Scholar 자료예요. arXiv 메타데이터를 사용하지만 arXiv가 만든 서비스는 아니에요.",
       "Awards and presentation tiers come from official conference sites, “accepted” from authors’ own notes on arXiv, and conference papers and citations from Semantic Scholar. Thank you to arXiv for use of its open access interoperability.")}</p></details>`;
@@ -248,7 +270,7 @@ const views = {
         sec(L("학회가 인정한 논문", "Awards & Orals"), L("학회가 공식 발표한 수상작과 Oral이에요. 날마다 바뀌어요.", "Award papers and orals announced by conferences. Changes daily."), "#/papers/awards", best.slice(0, 4), "prize") +
         sec(L("커뮤니티 화제", "Community buzz"), L("최근 7일 동안 온라인에서 반응이 컸어요.", "Most talked about online in the past 7 days."), "#/papers/buzz", buzz.slice(0, 4), "loud") +
         (heads.length ? `<section class="part refs"><div class="h"><h2>${L("업계 소식", "Industry")}</h2>${more("#/news", L("업계 소식", "Industry"))}</div><ol>${heads.map(p => entry(p, "ago")).join("")}</ol></section>` : "") +
-        `<p class="foot">${L("Ibid.는 각주에서 ‘앞과 같은 출처’를 뜻해요. 매일 아침 같은 곳으로 돌아와 새 논문을 읽는 자리예요.", "In a footnote, ibid. means “in the same place.” Come back to this one each morning for new papers.")}</p>` +
+        `<p class="foot">${L("ibid.는 각주에서 ‘앞과 같은 출처’를 뜻해요. 매일 아침 같은 곳으로 돌아와 새 논문을 읽는 자리예요.", "In a footnote, ibid. means “in the same place.” Come back to this one each morning for new papers.")}</p>` +
         (index.days.length > 1 ? `<div class="ctl">${dayPick()}</div>` : "") + about(d);
     }
     return (x ? `<ol class="top">${story(x, "why", "lead")}</ol>` : `<p class="empty">${L("오늘은 추천할 논문이 없어요.", "No picks today.")}</p>`) +
@@ -262,7 +284,7 @@ const views = {
   },
   async mine() {
     const { total, out } = await mine();
-    return page(`<h1>${L("관심 키워드", "My keywords")}</h1><p>${L(`최근 논문 ${num(total)}편에서 찾았어요. 키워드는 이 브라우저에만 남아요.`, `Searched ${num(total)} recent papers. Keywords stay in this browser.`)}</p>${keyBox()}${out.length ? `<div class="ctl">${finder()}</div>` : ""}`,
+    return page(`<h1>${L("관심 키워드", "My keywords")}</h1><p>${L(`최근 논문 ${num(total)}편에서 찾았어요. 키워드는 이 브라우저에만 남아요.`, `Searched ${num(total)} recent papers. Keywords stay in this browser.`)}</p>${keyBox()}${out.length ? finder(out) : ""}`,
       !keys.length ? `<p class="empty">${L("키워드를 추가하면 맞는 논문이 여기에 모여요.", "Add a keyword and matching papers gather here.")}</p>` : out.length ? found(out, "hit") : noKey(total));
   },
   async week(name) {
@@ -280,12 +302,13 @@ const views = {
     if (kind === "hot" || kind === "talk") kind = "buzz";
     if (!KINDS[kind]) kind = "accepted";
     const d = await json(`daily/${day}.json`);
-    const note = { accepted: L("유명 학회에 채택됐다고 저자가 arXiv에 적었거나 학회가 발표한 최근 논문이에요.", "Recent papers accepted to major conferences, as noted by the authors on arXiv or announced by the conference."),
-      awards: L("학회가 공식 발표한 수상작, Oral, Spotlight 논문이에요.", "Award papers, orals and spotlights announced by the conferences."),
-      buzz: L("최근 7일 동안 Hugging Face, Hacker News, Bluesky, Mastodon, Lobsters에서 반응이 컸어요.", "Most talked about in the past 7 days on Hugging Face, Hacker News, Bluesky, Mastodon and Lobsters."),
-      new: L("최근 4일 안에 arXiv에 올라왔어요.", "Posted to arXiv in the past 4 days.") }[kind];
-    return page(`<h1>${L("논문", "Papers")}</h1>${paperTabs(kind)}<p>${note}</p><div class="ctl">${finder()}</div>`,
-      found(kind === "awards" ? await honored() : get(d, d.lists[kind]), { accepted: "honor", awards: "honor", buzz: "buzz", new: "ago" }[kind]));
+    const note = { accepted: L("저자나 학회가 채택됐다고 밝힌 최근 논문", "Recent papers accepted to major conferences, per authors or organizers"),
+      awards: L("학회가 공식 발표한 수상작, Oral, Spotlight", "Official award papers, orals and spotlights"),
+      buzz: L("최근 7일 동안 온라인에서 반응이 컸던 논문", "Most talked about online in the past 7 days"),
+      new: L("최근 4일 안에 arXiv에 올라온 논문", "Posted to arXiv in the past 4 days") }[kind];
+    const list = kind === "awards" ? await honored() : get(d, d.lists[kind]);
+    return page(`<h1 class="sr">${L("논문", "Papers")}</h1>${paperTabs(kind)}<p>${note}</p>${finder(list, { accepted: L("추천순", "Top"), buzz: L("기본순", "Default order"), new: L("기본순", "Default order") }[kind])}`,
+      found(list, { accepted: "honor", awards: "honor", buzz: "buzz", new: "ago" }[kind]));
   },
   async venues(id, year) {
     const list = index.venues || [];
@@ -293,19 +316,19 @@ const views = {
     const v = list.find(v => v.id === id) || list.find(v => v.id === store.get("venue", "")) || list[0];
     store.set("venue", v.id);
     const d = await json(`venues/${v.id}.json`), e = d.years.find(y => y.year === +year) || d.years.find(y => y.known >= 50) || d.years[0];
-    const groups = [...new Set(list.map(v => v.group))];
+    const groups = [...new Set(list.map(v => v.group))], rows = e.papers.map(p => ({ cites: 0, ...p, venue: { name: v.name, full: v.full, year: e.year } }));
     return page(`<h1>${esc(v.name)} ${e.year}</h1><p>${L(`확인된 ${num(e.known)}편 중 인용이 많은 순서예요.`, `Most cited of ${num(e.known)} known papers.`)}${e.from_arxiv ? L(` ${num(e.from_arxiv)}편은 저자가 arXiv에 적은 채택 표시로 찾았어요.`, ` ${num(e.from_arxiv)} were found through authors’ notes on arXiv.`) : ""}</p>
       <div class="ctl"><select id="venue" aria-label="${L("학회", "Conference")}">${groups.map(g => `<optgroup label="${esc(L(g, GROUP_EN[g] || g))}">${list.filter(x => x.group === g).map(x => `<option value="${esc(x.id)}"${x === v ? " selected" : ""}>${esc(x.name)}</option>`).join("")}</optgroup>`).join("")}</select>
-      ${pick("year", L("연도", "Year"), d.years.map(y => [y.year, L(y.year + "년", y.year)]), e.year)}${finder()}</div>`,
-      found(e.papers.map(p => ({ cites: 0, ...p, venue: { name: v.name, full: v.full, year: e.year } })), "cites"));
+      ${pick("year", L("연도", "Year"), d.years.map(y => [y.year, L(y.year + "년", y.year)]), e.year)}</div>${finder(rows)}`,
+      found(rows, "cites"));
   },
   async news() {
     const d = await json(`daily/${day}.json`);
-    return page(`<h1>${L("업계 소식", "Industry")}</h1><p>${L("최근 3일 동안 나온 소식이에요.", "News from the past 3 days, in its original language.")}</p><div class="ctl">${finder()}</div>`, found(d.news, "ago"));
+    return page(`<h1 class="sr">${L("업계 소식", "Industry")}</h1><p>${L("최근 3일 동안 나온 소식이에요.", "News from the past 3 days, in its original language.")}</p>${finder(d.news)}`, found(d.news, "ago"));
   },
   async saved() {
     const list = Object.values(saved).sort((a, b) => b.savedAt - a.savedAt);
-    return page(`<h1>${L("저장한 글", "Saved")}</h1><p>${L("이 브라우저에만 남아요.", "Kept only in this browser.")}</p>${list.length ? `<div class="ctl">${finder()}</div>` : ""}`,
+    return page(`<h1 class="sr">${L("저장한 글", "Saved")}</h1><p>${L("이 브라우저에만 남아요.", "Kept only in this browser.")}</p>${list.length ? finder(list) : ""}`,
       list.length ? found(list, "ago") : `<p class="empty">${L("아직 저장한 게 없어요. 제목 옆 책갈피를 누르면 여기에 모여요.", "Nothing saved yet. Tap the bookmark next to a title to keep it here.")}</p>`);
   },
 };
@@ -442,7 +465,7 @@ function toggle(id) {
 
 document.addEventListener("click", e => {
   if (pinned && !e.target.closest("#peek,[data-peek]")) hidePeek();
-  const d = e.target.closest("[data-peek],[data-unpeek],[data-open],[data-save],[data-cite],[data-key],[data-unkey],[data-page],[data-close]")?.dataset;
+  const d = e.target.closest("[data-peek],[data-unpeek],[data-open],[data-save],[data-cite],[data-key],[data-unkey],[data-page],[data-topic],[data-reset],[data-close]")?.dataset;
   if (!d) return;
   if (d.peek) { const again = pinned && peekId === d.peek; clearTimeout(leaveWait); again ? hidePeek(true) : showPeek(d.peek, e.target.closest("button"), true); }
   else if ("unpeek" in d) hidePeek(true);
@@ -452,19 +475,24 @@ document.addEventListener("click", e => {
   else if (d.unkey) { keys = keys.filter(k => k !== d.unkey); store.set("keywords", keys); freshNote(); draw().then(() => $("#key")?.focus({ preventScroll: true })); }
   else if (d.save) toggle(d.save);
   else if (d.page) turnTo(+d.page);
+  else if ("topic" in d) setTopic(d.topic);
+  else if ("reset" in d) { conf = query = ""; setTopic(""); }
   else sheet.close();
 });
+async function setTopic(id) {
+  topic = id; pageNo = 1; clearTimeout(wait);
+  const [, name, kind] = location.hash.split("/");
+  if (name === "papers") history.replaceState(null, "", `#/papers/${kind || "accepted"}/${topic || "all"}`);
+  await draw();
+  document.querySelector(`[data-topic="${CSS.escape(id)}"]`)?.focus({ preventScroll: true });
+}
 document.addEventListener("change", async e => {
   const { id, value } = e.target;
   if (id === "venue") location.hash = "#/venues/" + value;
   else if (id === "year") location.hash = `#/venues/${$("#venue").value}/${value}`;
   else if (id === "week") location.hash = "#/week/" + value;
-  else if (id === "day" || id === "topic") {
-    if (id === "day") { day = value; labels(); } else {
-      topic = value;
-      const [, name, kind] = location.hash.split("/");
-      if (name === "papers") history.replaceState(null, "", `#/papers/${kind || "accepted"}/${topic || "all"}`);
-    }
+  else if (["day", "conf", "sort"].includes(id)) {
+    if (id === "day") { day = value; labels(); } else if (id === "conf") conf = value; else sort = value;
     pageNo = 1;
     await draw(); $("#" + id)?.focus({ preventScroll: true });
   }
@@ -483,7 +511,7 @@ function search(box) {
 }
 document.addEventListener("input", e => { if (e.target.id === "q" && !e.isComposing) search(e.target); });
 document.addEventListener("compositionend", e => { if (e.target.id === "q") search(e.target); });
-addEventListener("hashchange", () => { clearTimeout(wait); query = ""; pageNo = 1; if (sheet.open) sheet.close(); topicFromHash(); draw(true); });
+addEventListener("hashchange", () => { clearTimeout(wait); query = conf = sort = ""; pageNo = 1; if (sheet.open) sheet.close(); topicFromHash(); draw(true); });
 
 function labels() { $("#date").textContent = paperDate(day); }
 (async () => {

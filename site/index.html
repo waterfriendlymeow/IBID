@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Ibid</title>
+<title>IBID</title>
 <meta name="description" content="학회가 인정하고 커뮤니티가 주목한 AI·반도체 논문을 매일 아침 한곳에서">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231c72b0'/><text x='16' y='24' font-family='Georgia,serif' font-weight='700' font-size='23' text-anchor='middle' fill='white'>I</text></svg>">
 <meta name="theme-color" content="#ffffff">
@@ -18,10 +18,10 @@ if (new URLSearchParams(location.search).get("look") !== "blog") r.look = "paper
 r.theme = g("theme") === "dark" ? "dark" : "light"; document.documentElement.lang = g("lang") === "en" ? "en" : "ko"; })();</script>
 </head>
 <body>
-<header class="top"><a class="brand" href="#/today" aria-label="Ibid, 처음으로">Ibid</a><p data-en="Same place. New papers. Every morning.">같은 곳에서, 매일 아침 새로운 논문</p><div class="tools"><button id="lang" type="button"></button><button id="mode" type="button"></button></div></header>
+<header class="top"><a class="brand" href="#/today" aria-label="IBID, 처음으로">IBID</a><p lang="en">Same place, new papers.</p><div class="tools"><button id="lang" type="button"></button><button id="mode" type="button"></button></div></header>
 <nav aria-label="메뉴"><a href="#/today" data-en="Today">오늘</a><a href="#/week" data-en="Last Week">지난주</a><a href="#/papers" data-en="Papers">논문</a><a href="#/venues" data-en="Conferences">학회</a><a href="#/news" data-en="Industry">업계 소식</a><a href="#/saved" data-en="Saved">저장</a></nav>
 <div class="app">
-<aside class="side" aria-label="카테고리와 학회"><section class="box"><p class="date" id="date"></p><p class="intro" data-en="In a footnote, ibid. means “in the same place.” Come back to this one each morning for AI and chip papers that conferences honored and communities noticed.">Ibid.는 각주에서 ‘앞과 같은 출처’를 뜻해요. 학회가 인정하고 커뮤니티가 주목한 AI·반도체 논문을, 매일 아침 같은 곳에 모아 둬요.</p><p class="fresh" id="fresh"></p></section>
+<aside class="side" aria-label="카테고리와 학회"><section class="box"><p class="date" id="date"></p><p class="intro" data-en="In a footnote, ibid. means “in the same place.” Come back to this one each morning for AI and chip papers that conferences honored and communities noticed.">ibid.는 각주에서 ‘앞과 같은 출처’를 뜻해요. 학회가 인정하고 커뮤니티가 주목한 AI·반도체 논문을, 매일 아침 같은 곳에 모아 둬요.</p><p class="fresh" id="fresh"></p></section>
 <section class="box"><h2 data-en="Category">분야</h2><div class="cats" id="cats"></div></section>
 <section class="box"><h2 data-en="Conferences">학회</h2><div class="confs" id="confs"></div></section></aside>
 <main id="main" tabindex="-1"><p class="empty">불러오는 중이에요.</p></main>
